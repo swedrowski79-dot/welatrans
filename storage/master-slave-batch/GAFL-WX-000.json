@@ -1,0 +1,151 @@
+{
+  "artikelname": {
+    "de": "Flansch GAFL-WX für geschweißte Rohre",
+    "nl": "Flens GAFL-WX voor gelaste buizen",
+    "fr": "Bride GAFL-WX pour tuyaux soudés",
+    "en": "Flange GAFL-WX for welded pipes"
+  },
+  "werbetext": {
+    "de": "<p><strong>Robuste Verbindung für Ihre Absauganlagen – der Flansch GAFL-WX</strong></p><p>Mit dem Flansch GAFL-WX schaffen Sie eine zuverlässige und langlebige Verbindung für Ihre geschweißten Rohrsysteme. Er sorgt für eine sichere Abdichtung und stabile Montage, damit Ihre Absauganlage optimal funktioniert.</p><p>Ideal geeignet für industrielle Anwendungen, bei denen es auf Dichtigkeit und Belastbarkeit ankommt. Ob bei der Erweiterung oder dem Neubau Ihrer Anlage – dieser Flansch passt perfekt in das WELAfix Baukastensystem.</p><ul><li>Hohe Qualität für dauerhafte Sicherheit</li><li>Einfache Montage dank passgenauer Fertigung</li><li>Kompatibel mit verschiedenen Rohrdurchmessern</li><li>Optimal für Absaug- und Entstaubungssysteme</li></ul>"
+  },
+  "einleitungstext": {
+    "de": "<p>Der Flansch GAFL-WX ist Ihre erste Wahl, wenn es um stabile Verbindungen bei geschweißten Rohren geht. Er garantiert eine sichere Verbindung und ist perfekt auf das WELAfix Rohrsystem abgestimmt. Mit seiner robusten Bauweise unterstützt er eine dichte und langlebige Montage, die den hohen Anforderungen in der Industrie standhält.</p><p>Ob Sie Ihre Absauganlage erweitern oder neu aufbauen – mit dem GAFL-WX Flansch setzen Sie auf Qualität und Zuverlässigkeit. Er ist kompatibel mit verschiedenen Rohrgrößen und erleichtert Ihnen die Installation durch seine präzise Passform.</p>"
+  },
+  "meta_title": {
+    "de": "Flansch GAFL-WX für geschweißte Rohre | Welafix",
+    "nl": "Flens GAFL-WX voor gelaste buizen | Welafix",
+    "fr": "Bride GAFL-WX pour tuyaux soudés | Welafix",
+    "en": "Flange GAFL-WX for welded pipes | Welafix"
+  },
+  "meta_description": {
+    "de": "Flansch GAFL-WX &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+    "nl": "Flens GAFL-WX &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
+    "fr": "Bride GAFL-WX &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
+    "en": "Flange GAFL-WX &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
+  },
+  "varianten": [
+    {
+      "sku": "GAFL-WX-080",
+      "artikelname": {
+        "de": "Flansch GAFL-WX-NW080",
+        "nl": "Flens GAFL-WX-NW080",
+        "fr": "Bride GAFL-WX-NW080",
+        "en": "Flange GAFL-WX-NW080"
+      },
+      "einleitungstext": {
+        "de": "<p>Der Flansch GAFL-WX-NW080 bietet eine passgenaue Verbindung für Rohre mit einem Nennweite von 80 mm. Er überzeugt durch seine robuste Bauweise und einfache Montage, ideal für den Einsatz in Absaug- und Entstaubungsanlagen.</p><p>Seine präzise Fertigung sorgt für eine dichte Verbindung und erhöht die Betriebssicherheit Ihrer Anlage.</p>",
+        "nl": "<p>De Flens GAFL-WX-NW080 biedt een perfecte aansluiting voor buizen met een nominale diameter van 80 mm. Hij overtuigt door zijn robuuste constructie en eenvoudige montage, ideaal voor gebruik in afzuig- en stofafzuigsystemen.</p><p>De nauwkeurige fabricage zorgt voor een dichte verbinding en verhoogt de operationele veiligheid van uw installatie.</p>",
+        "fr": "<p>La bride GAFL-WX-NW080 offre une connexion parfaite pour les tuyaux de diamètre nominal 80 mm. Elle séduit par sa construction robuste et son montage facile, idéale pour les systèmes d’aspiration et de dépoussiérage.</p><p>Sa fabrication précise garantit une étanchéité parfaite et augmente la sécurité de fonctionnement de votre installation.</p>",
+        "en": "<p>The flange GAFL-WX-NW080 provides a precise connection for pipes with a nominal diameter of 80 mm. It impresses with its robust design and easy installation, ideal for use in extraction and dust removal systems.</p><p>Its precise manufacturing ensures a tight seal and enhances the operational safety of your system.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "80 mm" },
+          { "schluessel": "Material", "wert": "Stahl" },
+          { "schluessel": "Anwendung", "wert": "geschweißte Rohre" },
+          { "schluessel": "Kompatibilität", "wert": "WELAfix Rohrbauteile" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "80 mm" },
+          { "schluessel": "Materiaal", "wert": "Staal" },
+          { "schluessel": "Toepassing", "wert": "gelaste buizen" },
+          { "schluessel": "Compatibiliteit", "wert": "WELAfix buiscomponenten" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "80 mm" },
+          { "schluessel": "Matériau", "wert": "Acier" },
+          { "schluessel": "Application", "wert": "tuyaux soudés" },
+          { "schluessel": "Compatibilité", "wert": "éléments de tuyauterie WELAfix" }
+        ],
+        "en": [
+          { "schluessel": "Nominal diameter", "wert": "80 mm" },
+          { "schluessel": "Material", "wert": "Steel" },
+          { "schluessel": "Application", "wert": "welded pipes" },
+          { "schluessel": "Compatibility", "wert": "WELAfix pipe components" }
+        ]
+      }
+    },
+    {
+      "sku": "GAFL-WX-100",
+      "artikelname": {
+        "de": "Flansch GAFL-WX-NW100",
+        "nl": "Flens GAFL-WX-NW100",
+        "fr": "Bride GAFL-WX-NW100",
+        "en": "Flange GAFL-WX-NW100"
+      },
+      "einleitungstext": {
+        "de": "<p>Der Flansch GAFL-WX-NW100 ist speziell für Rohre mit 100 mm Nennweite gefertigt. Er bietet eine sichere und dichte Verbindung, die Ihre Absauganlage zuverlässig unterstützt.</p><p>Dank seiner robusten Ausführung ist er bestens geeignet für industrielle Anwendungen mit hohen Anforderungen.</p>",
+        "nl": "<p>De Flens GAFL-WX-NW100 is speciaal gemaakt voor buizen met een nominale diameter van 100 mm. Hij biedt een veilige en dichte verbinding die uw afzuigsysteem betrouwbaar ondersteunt.</p><p>Dankzij zijn robuuste uitvoering is hij ideaal voor industriële toepassingen met hoge eisen.</p>",
+        "fr": "<p>La bride GAFL-WX-NW100 est spécialement conçue pour les tuyaux de diamètre nominal 100 mm. Elle offre une connexion sûre et étanche qui soutient fiablement votre système d’aspiration.</p><p>Grâce à sa construction robuste, elle est parfaitement adaptée aux applications industrielles exigeantes.</p>",
+        "en": "<p>The flange GAFL-WX-NW100 is specially designed for pipes with a nominal diameter of 100 mm. It provides a secure and tight connection that reliably supports your extraction system.</p><p>Thanks to its robust design, it is ideal for demanding industrial applications.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "100 mm" },
+          { "schluessel": "Material", "wert": "Stahl" },
+          { "schluessel": "Anwendung", "wert": "geschweißte Rohre" },
+          { "schluessel": "Kompatibilität", "wert": "WELAfix Rohrbauteile" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "100 mm" },
+          { "schluessel": "Materiaal", "wert": "Staal" },
+          { "schluessel": "Toepassing", "wert": "gelaste buizen" },
+          { "schluessel": "Compatibiliteit", "wert": "WELAfix buiscomponenten" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "100 mm" },
+          { "schluessel": "Matériau", "wert": "Acier" },
+          { "schluessel": "Application", "wert": "tuyaux soudés" },
+          { "schluessel": "Compatibilité", "wert": "éléments de tuyauterie WELAfix" }
+        ],
+        "en": [
+          { "schluessel": "Nominal diameter", "wert": "100 mm" },
+          { "schluessel": "Material", "wert": "Steel" },
+          { "schluessel": "Application", "wert": "welded pipes" },
+          { "schluessel": "Compatibility", "wert": "WELAfix pipe components" }
+        ]
+      }
+    },
+    {
+      "sku": "GAFL-WX-120",
+      "artikelname": {
+        "de": "Flansch GAFL-WX-NW120",
+        "nl": "Flens GAFL-WX-NW120",
+        "fr": "Bride GAFL-WX-NW120",
+        "en": "Flange GAFL-WX-NW120"
+      },
+      "einleitungstext": {
+        "de": "<p>Der Flansch GAFL-WX-NW120 ist ideal für Rohrsysteme mit 120 mm Nennweite. Er sorgt für eine zuverlässige Verbindung und unterstützt die Effizienz Ihrer Absauganlage.</p><p>Seine stabile Konstruktion garantiert eine lange Lebensdauer und einfache Montage.</p>",
+        "nl": "<p>De Flens GAFL-WX-NW120 is ideaal voor buissystemen met een nominale diameter van 120 mm. Hij zorgt voor een betrouwbare verbinding en ondersteunt de efficiëntie van uw afzuigsysteem.</p><p>Zijn stabiele constructie garandeert een lange levensduur en eenvoudige montage.</p>",
+        "fr": "<p>La bride GAFL-WX-NW120 est idéale pour les systèmes de tuyauterie de diamètre nominal 120 mm. Elle assure une connexion fiable et soutient l’efficacité de votre système d’aspiration.</p><p>Sa construction stable garantit une longue durée de vie et un montage facile.</p>",
+        "en": "<p>The flange GAFL-WX-NW120 is ideal for pipe systems with a nominal diameter of 120 mm. It ensures a reliable connection and supports the efficiency of your extraction system.</p><p>Its sturdy construction guarantees long service life and easy installation.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "120 mm" },
+          { "schluessel": "Material", "wert": "Stahl" },
+          { "schluessel": "Anwendung", "wert": "geschweißte Rohre" },
+          { "schluessel": "Kompatibilität", "wert": "WELAfix Rohrbauteile" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "120 mm" },
+          { "schluessel": "Materiaal", "wert": "Staal" },
+          { "schluessel": "Toepassing", "wert": "gelaste buizen" },
+          { "schluessel": "Compatibiliteit", "wert": "WELAfix buiscomponenten" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "120 mm" },
+          { "schluessel": "Matériau", "wert": "Acier" },
+          { "schluessel": "Application", "wert": "tuyaux soudés" },
+          { "schluessel": "Compatibilité", "wert": "éléments de tuyauterie WELAfix" }
+        ],
+        "en": [
+          { "schluessel": "Nominal diameter", "wert": "120 mm" },
+          { "schluessel": "Material", "wert": "Steel" },
+          { "schluessel": "Application", "wert": "welded pipes" },
+          { "schluessel": "Compatibility", "wert": "WELAfix pipe components" }
+        ]
+      }
+    }
+  ]
+}

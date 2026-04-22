@@ -1,0 +1,1 @@
+HTTP 413: {"error":{"code":"tokens_limit_reached","message":"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.","details":"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens."}}

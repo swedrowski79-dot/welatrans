@@ -1,0 +1,400 @@
+{
+  "artikelname": {
+    "de": "Konus mit Schlauchanschluss GACH verzinkt",
+    "nl": "Kegel met slangaansluiting GACH verzinkt",
+    "fr": "Cône avec raccord de tuyau GACH galvanisé",
+    "en": "Cone with Hose Connection GACH Galvanized"
+  },
+  "werbetext": {
+    "de": "<p><strong>Perfekte Verbindung für Ihre Absauganlage – der Konus mit Schlauchanschluss GACH verzinkt</strong></p><p>Mit dem GACH-Konus verbinden Sie Schläuche und Rohrsysteme zuverlässig und sicher. Die verzinkte Oberfläche garantiert Langlebigkeit und schützt vor Korrosion – ideal für den industriellen Einsatz. So stellen Sie sicher, dass Ihre Absauganlage stets optimal funktioniert und keine Luftverluste entstehen.</p><p>Ob in der Metallverarbeitung, Holzindustrie oder in Werkstätten – dieser Konus passt überall dort, wo flexible Schlauchverbindungen benötigt werden. Profitieren Sie von einer einfachen Montage dank des praktischen Einfachbords und der robusten Bauweise.</p><ul><li>Korrosionsbeständig durch Verzinkung</li><li>Passgenaue Verbindung für verschiedene Nennweiten</li><li>Einfacher Schlauchanschluss für schnelle Installation</li><li>Robust und langlebig für den harten Industriealltag</li></ul>"
+  },
+  "einleitungstext": {
+    "de": "<p>Der Konus mit Schlauchanschluss GACH verzinkt bietet Ihnen eine zuverlässige Verbindung zwischen Schlauch und Rohrsystem. Dank der robusten Verzinkung ist er besonders widerstandsfähig gegen Korrosion und eignet sich perfekt für den Einsatz in anspruchsvollen Industrieumgebungen. Der Einfachbord sorgt für eine sichere und schnelle Montage, während die verschiedenen Nennweiten eine flexible Anpassung an Ihre Anlage ermöglichen.</p>",
+    "nl": "<p>De kegel met slangaansluiting GACH verzinkt biedt een betrouwbare verbinding tussen slang en buizensysteem. Dankzij de robuuste verzinking is hij bijzonder bestand tegen corrosie en ideaal voor gebruik in veeleisende industriële omgevingen. De eenvoudige rand zorgt voor een veilige en snelle montage, terwijl de verschillende nominale maten een flexibele aanpassing aan uw installatie mogelijk maken.</p>",
+    "fr": "<p>Le cône avec raccord de tuyau GACH galvanisé vous offre une connexion fiable entre le tuyau et le système de conduits. Grâce à sa galvanisation robuste, il résiste parfaitement à la corrosion, idéal pour les environnements industriels exigeants. Le bord simple garantit un montage sûr et rapide, tandis que les différentes dimensions nominales permettent une adaptation flexible à votre installation.</p>",
+    "en": "<p>The cone with hose connection GACH galvanized provides a reliable link between hose and pipe system. Its robust galvanized coating ensures excellent corrosion resistance, making it ideal for demanding industrial environments. The simple flange allows for secure and quick installation, while various nominal sizes offer flexible adaptation to your system.</p>"
+  },
+  "meta_title": {
+    "de": "Konus mit Schlauchanschluss GACH verzinkt - langlebig & zuverlässig",
+    "nl": "Kegel met slangaansluiting GACH verzinkt - duurzaam & betrouwbaar",
+    "fr": "Cône avec raccord de tuyau GACH galvanisé - durable & fiable",
+    "en": "Cone with Hose Connection GACH Galvanized - Durable & Reliable"
+  },
+  "meta_description": {
+    "de": "Konus mit Schlauchanschluss GACH verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+    "nl": "Kegel met slangaansluiting GACH verzinkt &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
+    "fr": "Cône avec raccord de tuyau GACH galvanisé &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
+    "en": "Cone with hose connection GACH galvanized &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
+  },
+  "varianten": [
+    {
+      "sku": "GACH-080-050-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW080-050 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW080-050 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW080-050 galvanisé",
+        "en": "Cone with Hose Connection GACH NW080-050 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW080-050 verzinkt verbindet zuverlässig einen NW080 Rohranschluss mit einem NW050 Schlauch. Die verzinkte Oberfläche schützt vor Rost und sorgt für eine lange Lebensdauer. Ideal für flexible und sichere Absaugsysteme in Industrie und Handwerk.</p>",
+        "nl": "<p>De GACH-kegel NW080-050 verzinkt verbindt betrouwbaar een NW080 buisaansluiting met een NW050 slang. De verzinkte afwerking beschermt tegen roest en zorgt voor een lange levensduur. Ideaal voor flexibele en veilige afzuigsystemen in industrie en ambacht.</p>",
+        "fr": "<p>Le cône GACH NW080-050 galvanisé relie de manière fiable une connexion de tuyau NW080 à un tuyau NW050. La surface galvanisée protège contre la rouille et assure une longue durée de vie. Idéal pour des systèmes d'aspiration flexibles et sûrs en industrie et artisanat.</p>",
+        "en": "<p>The GACH cone NW080-050 galvanized reliably connects an NW080 pipe connection to an NW050 hose. The galvanized surface protects against rust and ensures long service life. Ideal for flexible and secure extraction systems in industry and craft.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW080" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW050" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW080" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW050" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW080" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW050" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW080" },
+          { "schluessel": "Nominal hose size", "wert": "NW050" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    },
+    {
+      "sku": "GACH-080-060-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW080-060 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW080-060 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW080-060 galvanisé",
+        "en": "Cone with Hose Connection GACH NW080-060 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW080-060 verzinkt verbindet einen NW080 Rohranschluss mit einem NW060 Schlauch sicher und langlebig. Die Verzinkung schützt vor Korrosion, ideal für industrielle Absauganlagen mit wechselnden Schlauchgrößen.</p>",
+        "nl": "<p>De GACH-kegel NW080-060 verzinkt verbindt een NW080 buisaansluiting met een NW060 slang veilig en duurzaam. De verzinking beschermt tegen corrosie, ideaal voor industriële afzuigsystemen met wisselende slangmaten.</p>",
+        "fr": "<p>Le cône GACH NW080-060 galvanisé relie une connexion de tuyau NW080 à un tuyau NW060 de manière sûre et durable. La galvanisation protège contre la corrosion, idéal pour les systèmes d'aspiration industriels avec des tailles de tuyaux flexibles.</p>",
+        "en": "<p>The GACH cone NW080-060 galvanized securely connects an NW080 pipe connection to an NW060 hose. The galvanization protects against corrosion, ideal for industrial extraction systems with varying hose sizes.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW080" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW060" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW080" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW060" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW080" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW060" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW080" },
+          { "schluessel": "Nominal hose size", "wert": "NW060" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    },
+    {
+      "sku": "GACH-100-050-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW100-050 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW100-050 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW100-050 galvanisé",
+        "en": "Cone with Hose Connection GACH NW100-050 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW100-050 verzinkt verbindet einen NW100 Rohranschluss mit einem NW050 Schlauch. Die Verzinkung sorgt für Schutz gegen Rost und eine lange Nutzungsdauer, perfekt für flexible Absaugsysteme.</p>",
+        "nl": "<p>De GACH-kegel NW100-050 verzinkt verbindt een NW100 buisaansluiting met een NW050 slang. De verzinking beschermt tegen roest en zorgt voor een lange levensduur, ideaal voor flexibele afzuigsystemen.</p>",
+        "fr": "<p>Le cône GACH NW100-050 galvanisé relie une connexion de tuyau NW100 à un tuyau NW050. La galvanisation protège contre la rouille et assure une longue durée de vie, parfait pour des systèmes d'aspiration flexibles.</p>",
+        "en": "<p>The GACH cone NW100-050 galvanized connects an NW100 pipe connection to an NW050 hose. The galvanization protects against rust and ensures long service life, perfect for flexible extraction systems.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW100" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW050" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW100" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW050" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW100" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW050" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW100" },
+          { "schluessel": "Nominal hose size", "wert": "NW050" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    },
+    {
+      "sku": "GACH-100-060-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW100-060 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW100-060 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW100-060 galvanisé",
+        "en": "Cone with Hose Connection GACH NW100-060 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW100-060 verzinkt verbindet einen NW100 Rohranschluss mit einem NW060 Schlauch sicher und langlebig. Die Verzinkung schützt vor Korrosion und ist ideal für industrielle Absaugsysteme.</p>",
+        "nl": "<p>De GACH-kegel NW100-060 verzinkt verbindt een NW100 buisaansluiting met een NW060 slang veilig en duurzaam. De verzinking beschermt tegen corrosie en is ideaal voor industriële afzuigsystemen.</p>",
+        "fr": "<p>Le cône GACH NW100-060 galvanisé relie une connexion de tuyau NW100 à un tuyau NW060 de manière sûre et durable. La galvanisation protège contre la corrosion et est idéale pour les systèmes d'aspiration industriels.</p>",
+        "en": "<p>The GACH cone NW100-060 galvanized securely connects an NW100 pipe connection to an NW060 hose. The galvanization protects against corrosion and is ideal for industrial extraction systems.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW100" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW060" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW100" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW060" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW100" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW060" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW100" },
+          { "schluessel": "Nominal hose size", "wert": "NW060" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    },
+    {
+      "sku": "GACH-100-080-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW100-080 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW100-080 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW100-080 galvanisé",
+        "en": "Cone with Hose Connection GACH NW100-080 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW100-080 verzinkt verbindet einen NW100 Rohranschluss mit einem NW080 Schlauch. Die Verzinkung schützt vor Rost und sorgt für eine lange Lebensdauer in industriellen Umgebungen.</p>",
+        "nl": "<p>De GACH-kegel NW100-080 verzinkt verbindt een NW100 buisaansluiting met een NW080 slang. De verzinking beschermt tegen roest en zorgt voor een lange levensduur in industriële omgevingen.</p>",
+        "fr": "<p>Le cône GACH NW100-080 galvanisé relie une connexion de tuyau NW100 à un tuyau NW080. La galvanisation protège contre la rouille et assure une longue durée de vie en milieu industriel.</p>",
+        "en": "<p>The GACH cone NW100-080 galvanized connects an NW100 pipe connection to an NW080 hose. The galvanization protects against rust and ensures long service life in industrial environments.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW100" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW080" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW100" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW080" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW100" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW080" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW100" },
+          { "schluessel": "Nominal hose size", "wert": "NW080" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    },
+    {
+      "sku": "S-GACH-150-100-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW150-NW100 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW150-NW100 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW150-NW100 galvanisé",
+        "en": "Cone with Hose Connection GACH NW150-NW100 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW150-NW100 verzinkt verbindet einen NW150 Rohranschluss mit einem NW100 Schlauch. Die robuste Verzinkung schützt vor Korrosion und sorgt für eine sichere Verbindung in anspruchsvollen Absaugsystemen.</p>",
+        "nl": "<p>De GACH-kegel NW150-NW100 verzinkt verbindt een NW150 buisaansluiting met een NW100 slang. De robuuste verzinking beschermt tegen corrosie en zorgt voor een veilige verbinding in veeleisende afzuigsystemen.</p>",
+        "fr": "<p>Le cône GACH NW150-NW100 galvanisé relie une connexion de tuyau NW150 à un tuyau NW100. La galvanisation robuste protège contre la corrosion et assure une connexion sûre dans les systèmes d'aspiration exigeants.</p>",
+        "en": "<p>The GACH cone NW150-NW100 galvanized connects an NW150 pipe connection to an NW100 hose. The robust galvanization protects against corrosion and ensures a secure connection in demanding extraction systems.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW150" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW100" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW150" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW100" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW150" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW100" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW150" },
+          { "schluessel": "Nominal hose size", "wert": "NW100" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    },
+    {
+      "sku": "S-GACH-150-114-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW150-NW114 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW150-NW114 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW150-NW114 galvanisé",
+        "en": "Cone with Hose Connection GACH NW150-NW114 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW150-NW114 verzinkt verbindet einen NW150 Rohranschluss mit einem glatten NW114 Schlauch. Die Verzinkung schützt zuverlässig vor Korrosion und garantiert eine langlebige Verbindung.</p>",
+        "nl": "<p>De GACH-kegel NW150-NW114 verzinkt verbindt een NW150 buisaansluiting met een gladde NW114 slang. De verzinking beschermt betrouwbaar tegen corrosie en garandeert een duurzame verbinding.</p>",
+        "fr": "<p>Le cône GACH NW150-NW114 galvanisé relie une connexion de tuyau NW150 à un tuyau lisse NW114. La galvanisation protège efficacement contre la corrosion et garantit une connexion durable.</p>",
+        "en": "<p>The GACH cone NW150-NW114 galvanized connects an NW150 pipe connection to a smooth NW114 hose. The galvanization reliably protects against corrosion and ensures a durable connection.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW150" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW114" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW150" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW114" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW150" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW114" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW150" },
+          { "schluessel": "Nominal hose size", "wert": "NW114" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    },
+    {
+      "sku": "S-GACH-160-080-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW160-080 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW160-080 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW160-080 galvanisé",
+        "en": "Cone with Hose Connection GACH NW160-080 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW160-080 verzinkt verbindet einen NW160 Rohranschluss mit einem NW080 Schlauch. Die Verzinkung schützt vor Rost und garantiert eine langlebige Verbindung für industrielle Absaugsysteme.</p>",
+        "nl": "<p>De GACH-kegel NW160-080 verzinkt verbindt een NW160 buisaansluiting met een NW080 slang. De verzinking beschermt tegen roest en garandeert een duurzame verbinding voor industriële afzuigsystemen.</p>",
+        "fr": "<p>Le cône GACH NW160-080 galvanisé relie une connexion de tuyau NW160 à un tuyau NW080. La galvanisation protège contre la rouille et garantit une connexion durable pour les systèmes d'aspiration industriels.</p>",
+        "en": "<p>The GACH cone NW160-080 galvanized connects an NW160 pipe connection to an NW080 hose. The galvanization protects against rust and ensures a durable connection for industrial extraction systems.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW160" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW080" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW160" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW080" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW160" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW080" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW160" },
+          { "schluessel": "Nominal hose size", "wert": "NW080" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    },
+    {
+      "sku": "S-GACH-160-100-verz",
+      "artikelname": {
+        "de": "Konus m. Schlauchanschluss GACH NW160-100 verzinkt",
+        "nl": "Kegel met slangaansluiting GACH NW160-100 verzinkt",
+        "fr": "Cône avec raccord de tuyau GACH NW160-100 galvanisé",
+        "en": "Cone with Hose Connection GACH NW160-100 Galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Der GACH-Konus NW160-100 verzinkt verbindet einen NW160 Rohranschluss mit einem NW100 Schlauch. Die Verzinkung bietet zuverlässigen Schutz gegen Korrosion und sorgt für eine langlebige Verbindung in Absaugsystemen.</p>",
+        "nl": "<p>De GACH-kegel NW160-100 verzinkt verbindt een NW160 buisaansluiting met een NW100 slang. De verzinking biedt betrouwbare bescherming tegen corrosie en zorgt voor een duurzame verbinding in afzuigsystemen.</p>",
+        "fr": "<p>Le cône GACH NW160-100 galvanisé relie une connexion de tuyau NW160 à un tuyau NW100. La galvanisation offre une protection fiable contre la corrosion et assure une connexion durable dans les systèmes d'aspiration.</p>",
+        "en": "<p>The GACH cone NW160-100 galvanized connects an NW160 pipe connection to an NW100 hose. The galvanization provides reliable corrosion protection and ensures a durable connection in extraction systems.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite Rohr", "wert": "NW160" },
+          { "schluessel": "Nennweite Schlauch", "wert": "NW100" },
+          { "schluessel": "Material", "wert": "Stahl verzinkt" },
+          { "schluessel": "Anschlussart", "wert": "Einfachbord" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale buisdiameter", "wert": "NW160" },
+          { "schluessel": "Nominale slangdiameter", "wert": "NW100" },
+          { "schluessel": "Materiaal", "wert": "Verzinkt staal" },
+          { "schluessel": "Aansluitingswijze", "wert": "Eenvoudige rand" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal tuyau", "wert": "NW160" },
+          { "schluessel": "Diamètre nominal tuyau flexible", "wert": "NW100" },
+          { "schluessel": "Matériau", "wert": "Acier galvanisé" },
+          { "schluessel": "Type de raccord", "wert": "Bord simple" }
+        ],
+        "en": [
+          { "schluessel": "Nominal pipe size", "wert": "NW160" },
+          { "schluessel": "Nominal hose size", "wert": "NW100" },
+          { "schluessel": "Material", "wert": "Galvanized steel" },
+          { "schluessel": "Connection type", "wert": "Simple flange" }
+        ]
+      }
+    }
+  ]
+}

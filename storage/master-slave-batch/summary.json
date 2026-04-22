@@ -1,0 +1,1672 @@
+{
+    "total": 270,
+    "success": 44,
+    "failed": 226,
+    "model": "gpt-4.1-mini",
+    "items": [
+        {
+            "sku": "A-000",
+            "article_id": "51583",
+            "rows": 20,
+            "articles": 5,
+            "status": "ok"
+        },
+        {
+            "sku": "AD-000",
+            "article_id": "51584",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "ADWM-000",
+            "article_id": "51568",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "ADWMH-000",
+            "article_id": "51569",
+            "rows": 32,
+            "articles": 8,
+            "status": "ok"
+        },
+        {
+            "sku": "ADWMS-000",
+            "article_id": "51578",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "ADWP-000",
+            "article_id": "51561",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "ADWP-Festo-000",
+            "article_id": "61043",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "ADWPH-000",
+            "article_id": "51564",
+            "rows": 20,
+            "articles": 5,
+            "status": "ok"
+        },
+        {
+            "sku": "ADWPH-Festo-000",
+            "article_id": "61041",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 47 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 47 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "ADWPHS-000",
+            "article_id": "51577",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 34 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 34 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "ADWPS-000",
+            "article_id": "51576",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "AKS-000",
+            "article_id": "51389",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 8 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 8 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "AM-000",
+            "article_id": "51589",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "ANHO-000",
+            "article_id": "51553",
+            "rows": 68,
+            "articles": 17,
+            "status": "ok"
+        },
+        {
+            "sku": "Aramid-000",
+            "article_id": "51491",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "AS-000",
+            "article_id": "51590",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "AUAA-000",
+            "article_id": "63486",
+            "rows": 52,
+            "articles": 13,
+            "status": "ok"
+        },
+        {
+            "sku": "AUDA-EX-000",
+            "article_id": "52564",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "B-000",
+            "article_id": "51585",
+            "rows": 40,
+            "articles": 10,
+            "status": "ok"
+        },
+        {
+            "sku": "BPG-000",
+            "article_id": "51360",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 46 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 46 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "BS-000",
+            "article_id": "51586",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "BSAD-000",
+            "article_id": "61488",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 20 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 20 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "BSBE-000",
+            "article_id": "51419",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "BSBE-R-000",
+            "article_id": "63377",
+            "rows": 12,
+            "articles": 3,
+            "status": "ok"
+        },
+        {
+            "sku": "BSBEP-000",
+            "article_id": "51420",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "BSBF-000",
+            "article_id": "51421",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "BSBP-000",
+            "article_id": "51425",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "BSCO-000",
+            "article_id": "51428",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "BSNI-000",
+            "article_id": "51418",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "BSPF-000",
+            "article_id": "51423",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "BSPI-000",
+            "article_id": "51424",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "BSPT-000",
+            "article_id": "51429",
+            "rows": 60,
+            "articles": 15,
+            "status": "ok"
+        },
+        {
+            "sku": "BSSP-000",
+            "article_id": "52958",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "BSTB-000",
+            "article_id": "56922",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "BSTP-000",
+            "article_id": "51430",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "C-000",
+            "article_id": "51587",
+            "rows": 28,
+            "articles": 7,
+            "status": "ok"
+        },
+        {
+            "sku": "CE-000",
+            "article_id": "51582",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "CLBE-000",
+            "article_id": "51593",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 46 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 46 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "CLBP-000",
+            "article_id": "51622",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "CLPA-000",
+            "article_id": "51614",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 20 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 20 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "CLPC-000",
+            "article_id": "51605",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "CLPI-000",
+            "article_id": "51594",
+            "rows": 12,
+            "articles": 3,
+            "status": "ok"
+        },
+        {
+            "sku": "CLPS-EX-000",
+            "article_id": "53065",
+            "rows": 12,
+            "articles": 3,
+            "status": "ok"
+        },
+        {
+            "sku": "CNC-000",
+            "article_id": "51556",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "COKL-000",
+            "article_id": "51439",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "CONO-000",
+            "article_id": "51596",
+            "rows": 12,
+            "articles": 3,
+            "status": "ok"
+        },
+        {
+            "sku": "CONO-EX-000",
+            "article_id": "53061",
+            "rows": 12,
+            "articles": 3,
+            "status": "ok"
+        },
+        {
+            "sku": "CYBU-000",
+            "article_id": "59342",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "CYLA-000",
+            "article_id": "51469",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "CYST-000",
+            "article_id": "51470",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "DHB-000",
+            "article_id": "58279",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 46 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 46 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "DK-000",
+            "article_id": "51399",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "DS-000",
+            "article_id": "51571",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 20 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 20 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "ERBA-000",
+            "article_id": "63312",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "FD-000",
+            "article_id": "51579",
+            "rows": 40,
+            "articles": 10,
+            "status": "ok"
+        },
+        {
+            "sku": "FD-002",
+            "article_id": "51580",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "FDI-000",
+            "article_id": "51581",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "FEBA-000",
+            "article_id": "64362",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "FIFD-000",
+            "article_id": "52933",
+            "rows": 44,
+            "articles": 11,
+            "status": "ok"
+        },
+        {
+            "sku": "FIFI-000",
+            "article_id": "52886",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "FLNO-000",
+            "article_id": "51595",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 47 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 47 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "FLNO-EX-000",
+            "article_id": "53062",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 34 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 34 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "FLNZ-038",
+            "article_id": "2852",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 21 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 21 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "FSDA-000",
+            "article_id": "51575",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 3 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 3 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "FSDA-SS-000",
+            "article_id": "59637",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 3 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 3 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "FSWP-000",
+            "article_id": "51574",
+            "status": "failed",
+            "error": "Operation timed out after 180001 milliseconds with 0 bytes received"
+        },
+        {
+            "sku": "FSWP-SS-000",
+            "article_id": "59650",
+            "status": "failed",
+            "error": "Operation timed out after 180001 milliseconds with 0 bytes received"
+        },
+        {
+            "sku": "GAAB-000",
+            "article_id": "53019",
+            "rows": 48,
+            "articles": 12,
+            "status": "ok"
+        },
+        {
+            "sku": "GAAL-000",
+            "article_id": "56863",
+            "rows": 20,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "GABD-000",
+            "article_id": "51368",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "GABE-000",
+            "article_id": "51391",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GABEP-000",
+            "article_id": "51387",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GABP-000",
+            "article_id": "51401",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GABP-90-000",
+            "article_id": "61582",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GABR-000",
+            "article_id": "51364",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GACH-000",
+            "article_id": "51385",
+            "rows": 40,
+            "articles": 10,
+            "status": "ok"
+        },
+        {
+            "sku": "GACO-000",
+            "article_id": "51384",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GACP-000",
+            "article_id": "51366",
+            "rows": 24,
+            "articles": 6,
+            "status": "ok"
+        },
+        {
+            "sku": "GAEA-000",
+            "article_id": "56902",
+            "rows": 64,
+            "articles": 16,
+            "status": "ok"
+        },
+        {
+            "sku": "GAEG-000",
+            "article_id": "56865",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 46 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 46 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GAEN-000",
+            "article_id": "51380",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GAFL-000",
+            "article_id": "51381",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 20 seconds before retrying.\",\"details\":\"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 20 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GAFL-R2-000",
+            "article_id": "57979",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GAFL-WX-000",
+            "article_id": "52793",
+            "rows": 16,
+            "articles": 4,
+            "status": "ok"
+        },
+        {
+            "sku": "GAKF-000",
+            "article_id": "51398",
+            "rows": 36,
+            "articles": 9,
+            "status": "ok"
+        },
+        {
+            "sku": "GANI-000",
+            "article_id": "51369",
+            "rows": 40,
+            "articles": 10,
+            "status": "ok"
+        },
+        {
+            "sku": "GANR-000",
+            "article_id": "56602",
+            "rows": 64,
+            "articles": 16,
+            "status": "ok"
+        },
+        {
+            "sku": "GAPI-P-000",
+            "article_id": "56939",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79621 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79621 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GAPL-000",
+            "article_id": "51363",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GAPT-000",
+            "article_id": "51395",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79595 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79595 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GARP-000",
+            "article_id": "51367",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79582 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79582 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GASC-000",
+            "article_id": "51400",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79568 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79568 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GASH-000",
+            "article_id": "51365",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79555 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79555 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GASI-000",
+            "article_id": "52770",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GASI-B-000",
+            "article_id": "57253",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79529 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79529 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GASI-P-000",
+            "article_id": "52796",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GAST-000",
+            "article_id": "51482",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79503 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79503 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GATG-000",
+            "article_id": "56810",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79490 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79490 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GATP-000",
+            "article_id": "51382",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "GATR-000",
+            "article_id": "51396",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79463 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79463 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GATR-FL-000",
+            "article_id": "63414",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79450 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79450 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GATV-000",
+            "article_id": "51573",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79437 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79437 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GEMP-000",
+            "article_id": "57114",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79424 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79424 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GTVE-000",
+            "article_id": "61956",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79411 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79411 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "GTVP-000",
+            "article_id": "56444",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "HA-000",
+            "article_id": "51624",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79385 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79385 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "Hitex-000",
+            "article_id": "51492",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "HOCH-000",
+            "article_id": "51451",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79359 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79359 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOCN-000",
+            "article_id": "51454",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79346 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79346 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOCO-000",
+            "article_id": "51452",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79333 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79333 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOCP-000",
+            "article_id": "62168",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOCS-000",
+            "article_id": "51468",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79307 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79307 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOMS-000",
+            "article_id": "60106",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79294 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79294 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOPO-000",
+            "article_id": "51453",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79281 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79281 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOSA-000",
+            "article_id": "53211",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79268 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79268 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOSR-000",
+            "article_id": "51591",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOSR-EX-000",
+            "article_id": "51592",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79241 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79241 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOST-000",
+            "article_id": "60104",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79228 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79228 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HOSV-000",
+            "article_id": "59283",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79215 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79215 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HSD-000",
+            "article_id": "51566",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79202 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79202 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HSDH-000",
+            "article_id": "51567",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 3 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 3 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HSE-000",
+            "article_id": "51565",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79172 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79172 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "HYP-000",
+            "article_id": "51541",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "JECA-000",
+            "article_id": "51358",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79146 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79146 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "JK-D-000",
+            "article_id": "51486",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79133 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79133 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "JK-K-000",
+            "article_id": "51487",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79120 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79120 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLF-000",
+            "article_id": "51383",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79106 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79106 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLPE-000",
+            "article_id": "63508",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79093 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79093 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLPM-000",
+            "article_id": "51440",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79080 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79080 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLVA-000",
+            "article_id": "51441",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79067 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79067 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLVE-000",
+            "article_id": "52007",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79054 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79054 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLVH-000",
+            "article_id": "51442",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79040 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79040 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLVM-000",
+            "article_id": "51443",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79027 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79027 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLVP-000",
+            "article_id": "51444",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79014 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79014 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLVS-000",
+            "article_id": "51466",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KLVSM-000",
+            "article_id": "51467",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78988 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78988 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KONS-000",
+            "article_id": "51483",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78975 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78975 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "KS-000",
+            "article_id": "51570",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78962 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78962 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "LD-000",
+            "article_id": "51437",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78949 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78949 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "LG-KSH-000",
+            "article_id": "62787",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "LOB-000",
+            "article_id": "60481",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78922 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78922 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "LPE-000",
+            "article_id": "64081",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78909 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78909 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "MEC-000",
+            "article_id": "63536",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78896 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78896 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "MES-000",
+            "article_id": "51490",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "MOB-000",
+            "article_id": "51485",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78870 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78870 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "MS-000",
+            "article_id": "51386",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78857 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78857 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "MUCO-000",
+            "article_id": "51597",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78844 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78844 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "MUHO-000",
+            "article_id": "51598",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78831 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78831 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "MUHO-EX-000",
+            "article_id": "53074",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78818 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78818 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "NRV-COMBO-000",
+            "article_id": "53121",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "NS-000",
+            "article_id": "52649",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78791 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78791 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "OPT-000",
+            "article_id": "51588",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78778 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78778 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "P02-000",
+            "article_id": "51626",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78765 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78765 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "P02-02-000",
+            "article_id": "63642",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78752 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78752 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "P07-000",
+            "article_id": "51625",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "P07-SS",
+            "article_id": "51629",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78726 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78726 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-000",
+            "article_id": "60482",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78709 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78709 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-AN-000",
+            "article_id": "60493",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78696 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78696 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-B-O-CLAMP-000",
+            "article_id": "60508",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78683 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78683 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-BAN-000",
+            "article_id": "60498",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 3 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 3 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-BE-000",
+            "article_id": "60506",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78657 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78657 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-EXT-U-000",
+            "article_id": "60521",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78643 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78643 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-P-000",
+            "article_id": "60525",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78630 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78630 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-PC-000",
+            "article_id": "63031",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78617 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78617 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-SNKL-000",
+            "article_id": "60552",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 1 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 1 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-SNL-000",
+            "article_id": "60557",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78591 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78591 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-SNP-000",
+            "article_id": "60564",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78578 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78578 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-SNP-SR-NK-000",
+            "article_id": "60569",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78565 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78565 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-U-000",
+            "article_id": "60543",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78552 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78552 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-U-BCLAMP-000",
+            "article_id": "60547",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78539 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78539 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-W-41-000",
+            "article_id": "60574",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78525 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78525 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-WK-41-000",
+            "article_id": "60590",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78512 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78512 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PEFA-Z-000",
+            "article_id": "60600",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78499 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78499 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PGSK-000",
+            "article_id": "51632",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PGST-000",
+            "article_id": "51633",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78473 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78473 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PICH-000",
+            "article_id": "51448",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78460 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78460 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PICO-000",
+            "article_id": "51449",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78447 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78447 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PICO-GALVA-lang-000",
+            "article_id": "53002",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78434 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78434 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PICO-SS-lang-000",
+            "article_id": "51450",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 8 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 8 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PICS-000",
+            "article_id": "59483",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78408 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78408 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PIDI-000",
+            "article_id": "51604",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78394 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78394 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PISL-000",
+            "article_id": "51481",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78381 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78381 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PISU-000",
+            "article_id": "51480",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78368 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78368 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PISW-000",
+            "article_id": "61987",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PKBR-038",
+            "article_id": "47015",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78342 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78342 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PLNO-000",
+            "article_id": "51599",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78329 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78329 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PLPA-000",
+            "article_id": "51445",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78316 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78316 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PLPI-000",
+            "article_id": "61902",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78303 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78303 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PLPM-000",
+            "article_id": "51446",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PR23-000",
+            "article_id": "63288",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78276 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78276 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PRTB-000",
+            "article_id": "53266",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78262 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78262 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PRTE-000",
+            "article_id": "61867",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78249 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78249 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PRTS-000",
+            "article_id": "60792",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78236 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78236 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PS-000",
+            "article_id": "58011",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 6 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 6 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PSSR-000",
+            "article_id": "61042",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78210 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78210 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PTNO-000",
+            "article_id": "51616",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78197 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78197 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PTNO-EX-000",
+            "article_id": "53068",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78184 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78184 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PU-000",
+            "article_id": "51488",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "PU-002",
+            "article_id": "51489",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "PU-HS-000",
+            "article_id": "56601",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78144 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78144 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "PWD-000",
+            "article_id": "51359",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78131 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78131 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "REHA-000",
+            "article_id": "51388",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78118 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78118 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RGSK-000",
+            "article_id": "51630",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78105 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78105 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RGST-000",
+            "article_id": "51631",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78092 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78092 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RKL-000",
+            "article_id": "51390",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78079 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78079 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RORS-000",
+            "article_id": "53169",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78066 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78066 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RSG-000",
+            "article_id": "51478",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78053 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78053 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RSSG-000",
+            "article_id": "59501",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 8 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 8 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RUBE-000",
+            "article_id": "58285",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78026 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78026 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RUCO-000",
+            "article_id": "58299",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78013 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 78013 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RUFL-000",
+            "article_id": "61148",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77996 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77996 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RUPR-000",
+            "article_id": "57325",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77983 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77983 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RVA-ATEX-000",
+            "article_id": "52008",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 3 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 3 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RVA-EK-ATEX-000",
+            "article_id": "52567",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77957 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77957 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RVLA-000",
+            "article_id": "51475",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77944 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77944 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "RVLA-EK-000",
+            "article_id": "51477",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77931 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77931 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SBPS-000",
+            "article_id": "51462",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77918 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77918 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SH-000",
+            "article_id": "51572",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 1 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 1 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SHS-000",
+            "article_id": "51548",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77892 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77892 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SHS-PU-000",
+            "article_id": "51547",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77878 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77878 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SKFI-000",
+            "article_id": "53464",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77865 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77865 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SMER-000",
+            "article_id": "51397",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77848 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77848 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SNR-000",
+            "article_id": "53097",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77835 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77835 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SPDA-000",
+            "article_id": "52860",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77822 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77822 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSAD-000",
+            "article_id": "62710",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77809 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77809 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSBE-000",
+            "article_id": "52039",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "SSBJ-000",
+            "article_id": "61015",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77779 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77779 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSBP-000",
+            "article_id": "52297",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "SSCO-000",
+            "article_id": "56777",
+            "status": "failed",
+            "error": "HTTP 413: {\"error\":{\"code\":\"tokens_limit_reached\",\"message\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\",\"details\":\"Request body too large for gpt-4.1-mini model. Max size: 8000 tokens.\"}}"
+        },
+        {
+            "sku": "SSMS-000",
+            "article_id": "52041",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77739 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77739 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSNI-000",
+            "article_id": "52040",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77726 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77726 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSPE-000",
+            "article_id": "60771",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77713 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77713 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSPI-000",
+            "article_id": "52013",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77700 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77700 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSTB-000",
+            "article_id": "61162",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77687 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77687 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSTD-000",
+            "article_id": "64376",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77674 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77674 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SSTG-000",
+            "article_id": "61181",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STAD-000",
+            "article_id": "51600",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77648 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77648 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STBD-000",
+            "article_id": "51456",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77635 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77635 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STBE-000",
+            "article_id": "51435",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77621 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77621 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STBE-R-000",
+            "article_id": "56666",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77608 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77608 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STBH-000",
+            "article_id": "51455",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STBP-000",
+            "article_id": "51432",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77582 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77582 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STBP-R-000",
+            "article_id": "56679",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77569 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77569 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STBS-000",
+            "article_id": "51463",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77556 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77556 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STCN-000",
+            "article_id": "51447",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77543 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77543 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STCO-000",
+            "article_id": "51434",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STCS-000",
+            "article_id": "51464",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77517 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77517 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STEN-000",
+            "article_id": "51433",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77504 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77504 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STNO-000",
+            "article_id": "51601",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77490 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77490 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STPI-000",
+            "article_id": "51431",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77477 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77477 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STPS-000",
+            "article_id": "53236",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STTP-000",
+            "article_id": "51436",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77451 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77451 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "STTS-000",
+            "article_id": "51465",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77438 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77438 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SV-000",
+            "article_id": "51438",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77425 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77425 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SVB-000",
+            "article_id": "51549",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77412 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77412 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "SVCO-000",
+            "article_id": "51602",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 8 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 8 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "TAFA-000",
+            "article_id": "53284",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77386 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77386 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "TFNO-000",
+            "article_id": "51603",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77373 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77373 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "TRKL-000",
+            "article_id": "51484",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77359 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77359 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "V-GR-1/8-6",
+            "article_id": "47264",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77345 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77345 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "V-PU-000",
+            "article_id": "62857",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 6 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 6 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "V-SP-000",
+            "article_id": "51558",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77319 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77319 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "V-SP-002",
+            "article_id": "51559",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77306 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77306 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "V-TS-6",
+            "article_id": "2413",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77293 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77293 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "VENTURIE-000",
+            "article_id": "64361",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77280 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77280 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "W02-000",
+            "article_id": "51623",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 1 seconds before retrying.\",\"details\":\"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 1 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "W02-SS",
+            "article_id": "51628",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77254 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77254 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "W02T-000",
+            "article_id": "59191",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77241 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77241 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "ZWR-000",
+            "article_id": "51627",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77228 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77228 seconds before retrying.\"}}"
+        },
+        {
+            "sku": "Zyl-000",
+            "article_id": "51557",
+            "status": "failed",
+            "error": "HTTP 429: {\"error\":{\"code\":\"RateLimitReached\",\"message\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77215 seconds before retrying.\",\"details\":\"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 77215 seconds before retrying.\"}}"
+        }
+    ]
+}

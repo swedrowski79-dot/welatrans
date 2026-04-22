@@ -1,0 +1,236 @@
+{
+  "artikelname": {
+    "de": "Spannschelle A-S ohne Dichtung aus Edelstahl",
+    "nl": "Spannbeugel A-S zonder afdichting van roestvrij staal",
+    "fr": "Collier de serrage A-S sans joint en acier inoxydable",
+    "en": "Clamp A-S without Gasket made of Stainless Steel"
+  },
+  "werbetext": {
+    "de": "<p><strong>Robust, zuverlässig und flexibel – die Spannschelle A-S aus Edelstahl</strong></p><p>Mit der Spannschelle A-S sichern Sie Ihre Verbindungen schnell und sicher – ganz ohne Dichtung. Dank hochwertigem Edelstahl ist sie besonders langlebig und widerstandsfähig gegen Korrosion. So profitieren Sie von einer wartungsarmen Lösung, die auch unter anspruchsvollen Bedingungen standhält.</p><p>Ideal geeignet für industrielle Absauganlagen, Rohrsysteme und viele weitere Anwendungen, bei denen eine stabile Verbindung gefragt ist. Die Hebelverschluss-Technik ermöglicht Ihnen ein einfaches und schnelles Öffnen und Schließen, was die Montage und Wartung deutlich erleichtert.</p><ul><li>Hochwertiger Edelstahl für maximale Langlebigkeit</li><li>Hebelverschluss für schnelle Handhabung</li><li>Ohne Dichtung – flexibel einsetzbar</li><li>Perfekt für industrielle Absaug- und Rohrsysteme</li></ul>"
+  },
+  "einleitungstext": {
+    "de": "<p>Die Spannschelle A-S aus Edelstahl bietet Ihnen eine robuste und langlebige Verbindungslösung ohne Dichtung. Sie überzeugt durch ihren praktischen Hebelverschluss, der eine schnelle Montage und Demontage ermöglicht. Perfekt für industrielle Absaug- und Rohrsysteme, wo Zuverlässigkeit und einfache Handhabung gefragt sind.</p>",
+    "nl": "<p>De A-S spannbeugel van roestvrij staal biedt een robuuste en duurzame verbindingsoplossing zonder afdichting. Dankzij de praktische hefboomsluiting monteert en demonteert u snel en eenvoudig. Ideaal voor industriële afzuig- en buissystemen waar betrouwbaarheid en gebruiksgemak centraal staan.</p>",
+    "fr": "<p>Le collier de serrage A-S en acier inoxydable vous offre une solution de fixation robuste et durable sans joint. Son verrou à levier pratique permet un montage et un démontage rapides. Parfait pour les systèmes d'aspiration industrielle et les réseaux de tuyauterie, où fiabilité et facilité d'utilisation sont essentielles.</p>",
+    "en": "<p>The A-S clamp made of stainless steel provides a robust and durable connection solution without a gasket. Its practical lever closure ensures quick and easy assembly and disassembly. Ideal for industrial extraction and piping systems where reliability and ease of use are key.</p>"
+  },
+  "meta_title": {
+    "de": "Spannschelle A-S Edelstahl ohne Dichtung | Welafix",
+    "nl": "Spannbeugel A-S roestvrij staal zonder afdichting | Welafix",
+    "fr": "Collier de serrage A-S acier inoxydable sans joint | Welafix",
+    "en": "Clamp A-S Stainless Steel without Gasket | Welafix"
+  },
+  "meta_description": {
+    "de": "Spannschelle A-S aus Edelstahl ohne Dichtung – langlebig, korrosionsbeständig und mit praktischem Hebelverschluss. Jetzt bei Welafix kaufen!",
+    "nl": "A-S spannbeugel van roestvrij staal zonder afdichting – duurzaam, corrosiebestendig en met handige hefboomsluiting. Nu kopen bij Welafix!",
+    "fr": "Collier de serrage A-S en acier inoxydable sans joint – durable, résistant à la corrosion et avec verrou à levier pratique. Achetez maintenant chez Welafix !",
+    "en": "A-S clamp made of stainless steel without gasket – durable, corrosion-resistant and with practical lever closure. Buy now at Welafix!"
+  },
+  "varianten": [
+    {
+      "sku": "A-S-080-Edelstahl",
+      "artikelname": {
+        "de": "Spannschelle A-S NW080 Edelstahl ohne Dichtung",
+        "nl": "Spannbeugel A-S NW080 roestvrij staal zonder afdichting",
+        "fr": "Collier de serrage A-S NW080 acier inoxydable sans joint",
+        "en": "Clamp A-S NW080 Stainless Steel without Gasket"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Spannschelle A-S NW080 aus Edelstahl verbindet Ihre Rohre sicher und schnell. Mit Hebelverschluss und ohne Dichtung ist sie besonders wartungsarm und vielseitig einsetzbar. Ideal für Absauganlagen mit einem Nennweite von 80 mm.</p>",
+        "nl": "<p>De A-S NW080 spannbeugel van roestvrij staal verbindt uw buizen snel en veilig. Met hefboomsluiting en zonder afdichting is hij onderhoudsarm en veelzijdig inzetbaar. Ideaal voor afzuigsystemen met een nominale diameter van 80 mm.</p>",
+        "fr": "<p>Le collier de serrage A-S NW080 en acier inoxydable assure une connexion rapide et sûre. Avec verrou à levier et sans joint, il est peu exigeant en entretien et polyvalent. Idéal pour les systèmes d'aspiration de diamètre nominal 80 mm.</p>",
+        "en": "<p>The A-S NW080 clamp made of stainless steel connects your pipes securely and quickly. Featuring a lever closure and no gasket, it is low-maintenance and versatile. Ideal for extraction systems with a nominal diameter of 80 mm.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "80 mm" },
+          { "schluessel": "Material", "wert": "Edelstahl" },
+          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
+          { "schluessel": "Dichtung", "wert": "Keine" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "80 mm" },
+          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
+          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
+          { "schluessel": "Afdichting", "wert": "Geen" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "80 mm" },
+          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
+          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
+          { "schluessel": "Joint", "wert": "Aucun" }
+        ],
+        "en": [
+          { "schluessel": "Nominal Diameter", "wert": "80 mm" },
+          { "schluessel": "Material", "wert": "Stainless Steel" },
+          { "schluessel": "Closure Type", "wert": "Lever Closure" },
+          { "schluessel": "Gasket", "wert": "None" }
+        ]
+      }
+    },
+    {
+      "sku": "A-S-100-Edelstahl",
+      "artikelname": {
+        "de": "Spannschelle A-S NW100 Edelstahl ohne Dichtung",
+        "nl": "Spannbeugel A-S NW100 roestvrij staal zonder afdichting",
+        "fr": "Collier de serrage A-S NW100 acier inoxydable sans joint",
+        "en": "Clamp A-S NW100 Stainless Steel without Gasket"
+      },
+      "einleitungstext": {
+        "de": "<p>Mit der Spannschelle A-S NW100 aus Edelstahl sichern Sie Ihre Rohrverbindungen schnell und zuverlässig. Der Hebelverschluss sorgt für einfache Handhabung, ohne dass eine Dichtung benötigt wird. Optimal für Rohrsysteme mit 100 mm Nennweite.</p>",
+        "nl": "<p>Met de A-S NW100 spannbeugel van roestvrij staal bevestigt u uw buisverbindingen snel en betrouwbaar. De hefboomsluiting zorgt voor eenvoudige bediening zonder afdichting. Perfect voor buissystemen met een nominale diameter van 100 mm.</p>",
+        "fr": "<p>Le collier de serrage A-S NW100 en acier inoxydable assure une fixation rapide et fiable. Le verrou à levier facilite la manipulation sans joint. Idéal pour les réseaux de tuyauterie de 100 mm de diamètre nominal.</p>",
+        "en": "<p>The A-S NW100 clamp made of stainless steel secures your pipe connections quickly and reliably. The lever closure allows easy handling without a gasket. Perfect for piping systems with 100 mm nominal diameter.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "100 mm" },
+          { "schluessel": "Material", "wert": "Edelstahl" },
+          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
+          { "schluessel": "Dichtung", "wert": "Keine" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "100 mm" },
+          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
+          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
+          { "schluessel": "Afdichting", "wert": "Geen" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "100 mm" },
+          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
+          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
+          { "schluessel": "Joint", "wert": "Aucun" }
+        ],
+        "en": [
+          { "schluessel": "Nominal Diameter", "wert": "100 mm" },
+          { "schluessel": "Material", "wert": "Stainless Steel" },
+          { "schluessel": "Closure Type", "wert": "Lever Closure" },
+          { "schluessel": "Gasket", "wert": "None" }
+        ]
+      }
+    },
+    {
+      "sku": "A-S-120-Edelstahl",
+      "artikelname": {
+        "de": "Spannschelle A-S NW120 Edelstahl ohne Dichtung",
+        "nl": "Spannbeugel A-S NW120 roestvrij staal zonder afdichting",
+        "fr": "Collier de serrage A-S NW120 acier inoxydable sans joint",
+        "en": "Clamp A-S NW120 Stainless Steel without Gasket"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Spannschelle A-S NW120 aus Edelstahl bietet eine schnelle und sichere Verbindung ohne Dichtung. Der Hebelverschluss erleichtert die Montage, ideal für Rohrsysteme mit 120 mm Nennweite in Absauganlagen.</p>",
+        "nl": "<p>De A-S NW120 spannbeugel van roestvrij staal zorgt voor een snelle en veilige verbinding zonder afdichting. De hefboomsluiting maakt montage eenvoudig, ideaal voor buissystemen van 120 mm in afzuigsystemen.</p>",
+        "fr": "<p>Le collier de serrage A-S NW120 en acier inoxydable assure une connexion rapide et sûre sans joint. Le verrou à levier facilite le montage, idéal pour les réseaux de tuyauterie de 120 mm dans les systèmes d'aspiration.</p>",
+        "en": "<p>The A-S NW120 clamp made of stainless steel provides a quick and secure connection without a gasket. The lever closure simplifies assembly, ideal for 120 mm piping systems in extraction units.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "120 mm" },
+          { "schluessel": "Material", "wert": "Edelstahl" },
+          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
+          { "schluessel": "Dichtung", "wert": "Keine" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "120 mm" },
+          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
+          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
+          { "schluessel": "Afdichting", "wert": "Geen" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "120 mm" },
+          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
+          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
+          { "schluessel": "Joint", "wert": "Aucun" }
+        ],
+        "en": [
+          { "schluessel": "Nominal Diameter", "wert": "120 mm" },
+          { "schluessel": "Material", "wert": "Stainless Steel" },
+          { "schluessel": "Closure Type", "wert": "Lever Closure" },
+          { "schluessel": "Gasket", "wert": "None" }
+        ]
+      }
+    },
+    {
+      "sku": "A-S-125-Edelstahl",
+      "artikelname": {
+        "de": "Spannschelle A-S NW125 Edelstahl ohne Dichtung",
+        "nl": "Spannbeugel A-S NW125 roestvrij staal zonder afdichting",
+        "fr": "Collier de serrage A-S NW125 acier inoxydable sans joint",
+        "en": "Clamp A-S NW125 Stainless Steel without Gasket"
+      },
+      "einleitungstext": {
+        "de": "<p>Mit der Spannschelle A-S NW125 aus Edelstahl erhalten Sie eine langlebige Verbindung ohne Dichtung. Der Hebelverschluss sorgt für eine unkomplizierte Montage, perfekt für Rohrsysteme mit 125 mm Nennweite.</p>",
+        "nl": "<p>Met de A-S NW125 spannbeugel van roestvrij staal krijgt u een duurzame verbinding zonder afdichting. De hefboomsluiting zorgt voor eenvoudige montage, perfect voor buissystemen van 125 mm.</p>",
+        "fr": "<p>Le collier de serrage A-S NW125 en acier inoxydable offre une fixation durable sans joint. Le verrou à levier facilite le montage, idéal pour les réseaux de tuyauterie de 125 mm.</p>",
+        "en": "<p>The A-S NW125 clamp made of stainless steel provides a durable connection without gasket. The lever closure allows easy assembly, perfect for 125 mm piping systems.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "125 mm" },
+          { "schluessel": "Material", "wert": "Edelstahl" },
+          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
+          { "schluessel": "Dichtung", "wert": "Keine" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "125 mm" },
+          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
+          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
+          { "schluessel": "Afdichting", "wert": "Geen" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "125 mm" },
+          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
+          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
+          { "schluessel": "Joint", "wert": "Aucun" }
+        ],
+        "en": [
+          { "schluessel": "Nominal Diameter", "wert": "125 mm" },
+          { "schluessel": "Material", "wert": "Stainless Steel" },
+          { "schluessel": "Closure Type", "wert": "Lever Closure" },
+          { "schluessel": "Gasket", "wert": "None" }
+        ]
+      }
+    },
+    {
+      "sku": "A-S-140-Edelstahl",
+      "artikelname": {
+        "de": "Spannschelle A-S NW140 Edelstahl ohne Dichtung",
+        "nl": "Spannbeugel A-S NW140 roestvrij staal zonder afdichting",
+        "fr": "Collier de serrage A-S NW140 acier inoxydable sans joint",
+        "en": "Clamp A-S NW140 Stainless Steel without Gasket"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Spannschelle A-S NW140 aus Edelstahl verbindet Ihre Rohre sicher und wartungsarm. Der Hebelverschluss ermöglicht eine schnelle Montage, ideal für Absaugsysteme mit 140 mm Nennweite.</p>",
+        "nl": "<p>De A-S NW140 spannbeugel van roestvrij staal verbindt uw buizen veilig en onderhoudsarm. De hefboomsluiting zorgt voor snelle montage, ideaal voor afzuigsystemen met 140 mm nominale diameter.</p>",
+        "fr": "<p>Le collier de serrage A-S NW140 en acier inoxydable assure une connexion sûre et peu exigeante en entretien. Le verrou à levier permet un montage rapide, idéal pour les systèmes d'aspiration de 140 mm.</p>",
+        "en": "<p>The A-S NW140 clamp made of stainless steel connects your pipes securely and with low maintenance. The lever closure allows quick assembly, ideal for extraction systems with 140 mm nominal diameter.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "140 mm" },
+          { "schluessel": "Material", "wert": "Edelstahl" },
+          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
+          { "schluessel": "Dichtung", "wert": "Keine" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "140 mm" },
+          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
+          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
+          { "schluessel": "Afdichting", "wert": "Geen" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "140 mm" },
+          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
+          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
+          { "schluessel": "Joint", "wert": "Aucun" }
+        ],
+        "en": [
+          { "schluessel": "Nominal Diameter", "wert": "140 mm" },
+          { "schluessel": "Material", "wert": "Stainless Steel" },
+          { "schluessel": "Closure Type", "wert": "Lever Closure" },
+          { "schluessel": "Gasket", "wert": "None" }
+        ]
+      }
+    }
+  ]
+}

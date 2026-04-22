@@ -1,0 +1,324 @@
+{
+  "artikelname": {
+    "de": "Filtergerät CE automatische Abreinigung",
+    "nl": "Filterapparaat CE met automatische reiniging",
+    "fr": "Appareil de filtration CE avec nettoyage automatique",
+    "en": "Filter Unit CE with Automatic Cleaning"
+  },
+  "werbetext": {
+    "de": "<p><strong>Setzen Sie auf saubere Luft mit dem Filtergerät CE und automatischer Abreinigung!</strong> Dieses leistungsstarke Filtergerät sorgt zuverlässig für reine Luft an Ihrem Arbeitsplatz und schützt Ihre Mitarbeiter vor schädlichen Stäuben und Partikeln. Dank der automatischen Abreinigung bleibt die Filterfläche stets optimal nutzbar – das bedeutet weniger Wartungsaufwand und eine dauerhaft hohe Filterleistung.</p><p>Ideal geeignet für Industrie und Handwerk, wo saubere Luft und Sicherheit oberste Priorität haben. Ob in der Metallverarbeitung, Holzindustrie oder anderen Bereichen mit Staub- und Rauchentwicklung – das Filtergerät CE ist Ihr zuverlässiger Partner.</p><ul><li>Automatische Filterabreinigung für dauerhafte Effizienz</li><li>Robuste Bauweise für den harten Industrieeinsatz</li><li>Vielseitig einsetzbar für verschiedene Absauganlagen</li></ul>"
+  },
+  "einleitungstext": {
+    "de": "<p>Das Filtergerät CE mit automatischer Abreinigung bietet Ihnen eine effiziente Lösung zur Luftreinigung in Ihrer Absauganlage. Mit seiner automatischen Filterabreinigung sorgt es für eine konstant hohe Filterleistung und reduziert den Wartungsaufwand deutlich. Die robuste Konstruktion garantiert Langlebigkeit auch bei anspruchsvollen Einsatzbedingungen.</p><p>Profitieren Sie von einer optimalen Luftmenge und einem stabilen Druck, die für eine zuverlässige Absaugung sorgen. Das Filtergerät CE ist vielseitig einsetzbar und passt sich flexibel an Ihre Anforderungen an.</p>",
+    "nl": "<p>Het filterapparaat CE met automatische reiniging biedt een efficiënte oplossing voor luchtzuivering in uw afzuigsysteem. Dankzij de automatische filterreiniging blijft de filterprestatie constant hoog en wordt het onderhoud aanzienlijk verminderd. De robuuste constructie garandeert duurzaamheid, zelfs onder zware omstandigheden.</p><p>Profiteer van een optimale luchthoeveelheid en stabiele druk voor betrouwbare afzuiging. Het filterapparaat CE is veelzijdig inzetbaar en past zich flexibel aan uw behoeften aan.</p>",
+    "fr": "<p>L'appareil de filtration CE avec nettoyage automatique vous offre une solution efficace pour la purification de l'air dans votre système d'aspiration. Grâce au nettoyage automatique du filtre, la performance reste constante et l'entretien est réduit. Sa construction robuste assure une longue durée de vie même dans des conditions exigeantes.</p><p>Bénéficiez d'un débit d'air optimal et d'une pression stable pour une aspiration fiable. L'appareil CE est polyvalent et s'adapte facilement à vos besoins.</p>",
+    "en": "<p>The CE filter unit with automatic cleaning provides an efficient solution for air purification in your extraction system. Its automatic filter cleaning ensures consistently high performance and significantly reduces maintenance. The robust design guarantees durability even under demanding conditions.</p><p>Benefit from optimal airflow and stable pressure for reliable extraction. The CE filter unit is versatile and adapts flexibly to your requirements.</p>"
+  },
+  "meta_title": {
+    "de": "Filtergerät CE automatische Abreinigung | Welafix Industrietechnik",
+    "nl": "Filterapparaat CE met automatische reiniging | Welafix Industrietechniek",
+    "fr": "Appareil de filtration CE avec nettoyage automatique | Welafix Industrie",
+    "en": "Filter Unit CE with Automatic Cleaning | Welafix Industrial Technology"
+  },
+  "meta_description": {
+    "de": "Filtergerät CE automatische Abreinigung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+    "nl": "Filterapparaat CE met automatische reiniging &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
+    "fr": "Appareil de filtration CE avec nettoyage automatique &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
+    "en": "Filter Unit CE with Automatic Cleaning &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
+  },
+  "varianten": [
+    {
+      "sku": "CE-13",
+      "artikelname": {
+        "de": "Filtergerät-CE-13",
+        "nl": "Filterapparaat CE-13",
+        "fr": "Appareil de filtration CE-13",
+        "en": "Filter Unit CE-13"
+      },
+      "einleitungstext": {
+        "de": "<p>Das Filtergerät CE-13 überzeugt mit 13 KW Leistung und einer Luftmenge von 1.140 cbm/h. Es arbeitet mit einem maximalen Druck von 300 daPa und verfügt über automatische Abreinigung für dauerhafte Effizienz. Die großzügige Filterfläche von 10 qm sorgt für zuverlässige Luftreinigung in industriellen Anwendungen.</p>",
+        "nl": "<p>Het filterapparaat CE-13 levert 13 kW vermogen en een luchtvolume van 1.140 m³/u. Het werkt met een maximale druk van 300 daPa en heeft automatische reiniging voor blijvende efficiëntie. Het royale filteroppervlak van 10 m² zorgt voor betrouwbare luchtzuivering in industriële toepassingen.</p>",
+        "fr": "<p>L'appareil de filtration CE-13 offre une puissance de 13 kW et un débit d'air de 1 140 m³/h. Il fonctionne avec une pression maximale de 300 daPa et dispose d'un nettoyage automatique pour une efficacité durable. La surface de filtre généreuse de 10 m² assure une purification de l'air fiable dans les applications industrielles.</p>",
+        "en": "<p>The CE-13 filter unit delivers 13 kW power and an airflow of 1,140 m³/h. It operates at a maximum pressure of 300 daPa and features automatic cleaning for lasting efficiency. The generous 10 m² filter area ensures reliable air purification in industrial applications.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Leistung", "wert": "13 KW" },
+          { "schluessel": "Spannung", "wert": "400V" },
+          { "schluessel": "Luftmenge (frei ansaugend)", "wert": "1.140 cbm/h" },
+          { "schluessel": "Druck", "wert": "300 daPa" },
+          { "schluessel": "max. Ansaugöffnung", "wert": "102 mm" },
+          { "schluessel": "Ausblasöffnung", "wert": "100 mm" },
+          { "schluessel": "Abreinigung", "wert": "automatisch" },
+          { "schluessel": "Filterfläche", "wert": "10 qm" }
+        ],
+        "nl": [
+          { "schluessel": "Vermogen", "wert": "13 kW" },
+          { "schluessel": "Spanning", "wert": "400V" },
+          { "schluessel": "Luchtvolume (vrije aanzuiging)", "wert": "1.140 m³/u" },
+          { "schluessel": "Druk", "wert": "300 daPa" },
+          { "schluessel": "Max. aanzuigopening", "wert": "102 mm" },
+          { "schluessel": "Uitblaasopening", "wert": "100 mm" },
+          { "schluessel": "Reiniging", "wert": "automatisch" },
+          { "schluessel": "Filteroppervlak", "wert": "10 m²" }
+        ],
+        "fr": [
+          { "schluessel": "Puissance", "wert": "13 kW" },
+          { "schluessel": "Tension", "wert": "400V" },
+          { "schluessel": "Débit d'air (aspiration libre)", "wert": "1 140 m³/h" },
+          { "schluessel": "Pression", "wert": "300 daPa" },
+          { "schluessel": "Ouverture d'aspiration max.", "wert": "102 mm" },
+          { "schluessel": "Ouverture de refoulement", "wert": "100 mm" },
+          { "schluessel": "Nettoyage", "wert": "automatique" },
+          { "schluessel": "Surface de filtre", "wert": "10 m²" }
+        ],
+        "en": [
+          { "schluessel": "Power", "wert": "13 kW" },
+          { "schluessel": "Voltage", "wert": "400V" },
+          { "schluessel": "Airflow (free suction)", "wert": "1,140 m³/h" },
+          { "schluessel": "Pressure", "wert": "300 daPa" },
+          { "schluessel": "Max. suction opening", "wert": "102 mm" },
+          { "schluessel": "Blow-out opening", "wert": "100 mm" },
+          { "schluessel": "Cleaning", "wert": "automatic" },
+          { "schluessel": "Filter area", "wert": "10 m²" }
+        ]
+      }
+    },
+    {
+      "sku": "CE-13F",
+      "artikelname": {
+        "de": "Filtergerät-CE-13F",
+        "nl": "Filterapparaat CE-13F",
+        "fr": "Appareil de filtration CE-13F",
+        "en": "Filter Unit CE-13F"
+      },
+      "einleitungstext": {
+        "de": "<p>Das Filtergerät CE-13F bietet 13 KW Leistung mit integriertem Frequenzumrichter für flexible Steuerung. Es liefert eine Luftmenge von 1.140 cbm/h bei 300 daPa Druck und verfügt über automatische Abreinigung. Die 10 qm Filterfläche garantiert effiziente Luftreinigung bei variabler Leistungsanpassung.</p>",
+        "nl": "<p>Het filterapparaat CE-13F levert 13 kW vermogen met geïntegreerde frequentieregelaar voor flexibele bediening. Het biedt een luchtvolume van 1.140 m³/u bij 300 daPa druk en heeft automatische reiniging. Het filteroppervlak van 10 m² garandeert efficiënte luchtzuivering met variabele prestatie-aanpassing.</p>",
+        "fr": "<p>L'appareil de filtration CE-13F offre 13 kW de puissance avec variateur intégré pour un contrôle flexible. Il fournit un débit d'air de 1 140 m³/h à 300 daPa de pression et dispose d'un nettoyage automatique. La surface de filtre de 10 m² garantit une purification efficace de l'air avec ajustement de puissance variable.</p>",
+        "en": "<p>The CE-13F filter unit delivers 13 kW power with integrated frequency converter for flexible control. It provides airflow of 1,140 m³/h at 300 daPa pressure and features automatic cleaning. The 10 m² filter area ensures efficient air purification with variable performance adjustment.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Leistung", "wert": "13 KW" },
+          { "schluessel": "Spannung", "wert": "400V" },
+          { "schluessel": "Frequenzumrichter", "wert": "inklusive" },
+          { "schluessel": "Luftmenge (frei ansaugend)", "wert": "1.140 cbm/h" },
+          { "schluessel": "Druck", "wert": "300 daPa" },
+          { "schluessel": "max. Ansaugöffnung", "wert": "102 mm" },
+          { "schluessel": "Ausblasöffnung", "wert": "100 mm" },
+          { "schluessel": "Abreinigung", "wert": "automatisch" },
+          { "schluessel": "Filterfläche", "wert": "10 qm" }
+        ],
+        "nl": [
+          { "schluessel": "Vermogen", "wert": "13 kW" },
+          { "schluessel": "Spanning", "wert": "400V" },
+          { "schluessel": "Frequentieregelaar", "wert": "inbegrepen" },
+          { "schluessel": "Luchtvolume (vrije aanzuiging)", "wert": "1.140 m³/u" },
+          { "schluessel": "Druk", "wert": "300 daPa" },
+          { "schluessel": "Max. aanzuigopening", "wert": "102 mm" },
+          { "schluessel": "Uitblaasopening", "wert": "100 mm" },
+          { "schluessel": "Reiniging", "wert": "automatisch" },
+          { "schluessel": "Filteroppervlak", "wert": "10 m²" }
+        ],
+        "fr": [
+          { "schluessel": "Puissance", "wert": "13 kW" },
+          { "schluessel": "Tension", "wert": "400V" },
+          { "schluessel": "Variateur de fréquence", "wert": "inclus" },
+          { "schluessel": "Débit d'air (aspiration libre)", "wert": "1 140 m³/h" },
+          { "schluessel": "Pression", "wert": "300 daPa" },
+          { "schluessel": "Ouverture d'aspiration max.", "wert": "102 mm" },
+          { "schluessel": "Ouverture de refoulement", "wert": "100 mm" },
+          { "schluessel": "Nettoyage", "wert": "automatique" },
+          { "schluessel": "Surface de filtre", "wert": "10 m²" }
+        ],
+        "en": [
+          { "schluessel": "Power", "wert": "13 kW" },
+          { "schluessel": "Voltage", "wert": "400V" },
+          { "schluessel": "Frequency converter", "wert": "included" },
+          { "schluessel": "Airflow (free suction)", "wert": "1,140 m³/h" },
+          { "schluessel": "Pressure", "wert": "300 daPa" },
+          { "schluessel": "Max. suction opening", "wert": "102 mm" },
+          { "schluessel": "Blow-out opening", "wert": "100 mm" },
+          { "schluessel": "Cleaning", "wert": "automatic" },
+          { "schluessel": "Filter area", "wert": "10 m²" }
+        ]
+      }
+    },
+    {
+      "sku": "CE-3",
+      "artikelname": {
+        "de": "Filtergerät-CE-3",
+        "nl": "Filterapparaat CE-3",
+        "fr": "Appareil de filtration CE-3",
+        "en": "Filter Unit CE-3"
+      },
+      "einleitungstext": {
+        "de": "<p>Das kompakte Filtergerät CE-3 mit 3 KW Leistung ist ideal für kleinere Absauganlagen. Es bietet eine Luftmenge von 312 cbm/h bei 250 daPa Druck und verfügt über automatische Abreinigung. Die 7,5 qm Filterfläche sorgt für effektive Luftreinigung bei geringem Platzbedarf.</p>",
+        "nl": "<p>Het compacte filterapparaat CE-3 met 3 kW vermogen is ideaal voor kleinere afzuigsystemen. Het biedt een luchtvolume van 312 m³/u bij 250 daPa druk en heeft automatische reiniging. Het filteroppervlak van 7,5 m² zorgt voor effectieve luchtzuivering met een kleine footprint.</p>",
+        "fr": "<p>L'appareil de filtration compact CE-3 avec une puissance de 3 kW est idéal pour les petits systèmes d'aspiration. Il offre un débit d'air de 312 m³/h à 250 daPa de pression et dispose d'un nettoyage automatique. La surface de filtre de 7,5 m² assure une purification efficace de l'air avec un encombrement réduit.</p>",
+        "en": "<p>The compact CE-3 filter unit with 3 kW power is ideal for smaller extraction systems. It provides an airflow of 312 m³/h at 250 daPa pressure and features automatic cleaning. The 7.5 m² filter area ensures effective air purification with a small footprint.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Leistung", "wert": "3 KW" },
+          { "schluessel": "Spannung", "wert": "400V" },
+          { "schluessel": "Luftmenge (frei ansaugend)", "wert": "312 cbm/h" },
+          { "schluessel": "Druck", "wert": "250 daPa" },
+          { "schluessel": "max. Ansaugöffnung", "wert": "76 mm" },
+          { "schluessel": "Ausblasöffnung", "wert": "80 mm" },
+          { "schluessel": "Abreinigung", "wert": "automatisch" },
+          { "schluessel": "Filterfläche", "wert": "7,5 qm" }
+        ],
+        "nl": [
+          { "schluessel": "Vermogen", "wert": "3 kW" },
+          { "schluessel": "Spanning", "wert": "400V" },
+          { "schluessel": "Luchtvolume (vrije aanzuiging)", "wert": "312 m³/u" },
+          { "schluessel": "Druk", "wert": "250 daPa" },
+          { "schluessel": "Max. aanzuigopening", "wert": "76 mm" },
+          { "schluessel": "Uitblaasopening", "wert": "80 mm" },
+          { "schluessel": "Reiniging", "wert": "automatisch" },
+          { "schluessel": "Filteroppervlak", "wert": "7,5 m²" }
+        ],
+        "fr": [
+          { "schluessel": "Puissance", "wert": "3 kW" },
+          { "schluessel": "Tension", "wert": "400V" },
+          { "schluessel": "Débit d'air (aspiration libre)", "wert": "312 m³/h" },
+          { "schluessel": "Pression", "wert": "250 daPa" },
+          { "schluessel": "Ouverture d'aspiration max.", "wert": "76 mm" },
+          { "schluessel": "Ouverture de refoulement", "wert": "80 mm" },
+          { "schluessel": "Nettoyage", "wert": "automatique" },
+          { "schluessel": "Surface de filtre", "wert": "7,5 m²" }
+        ],
+        "en": [
+          { "schluessel": "Power", "wert": "3 kW" },
+          { "schluessel": "Voltage", "wert": "400V" },
+          { "schluessel": "Airflow (free suction)", "wert": "312 m³/h" },
+          { "schluessel": "Pressure", "wert": "250 daPa" },
+          { "schluessel": "Max. suction opening", "wert": "76 mm" },
+          { "schluessel": "Blow-out opening", "wert": "80 mm" },
+          { "schluessel": "Cleaning", "wert": "automatic" },
+          { "schluessel": "Filter area", "wert": "7.5 m²" }
+        ]
+      }
+    },
+    {
+      "sku": "CE-5",
+      "artikelname": {
+        "de": "Filtergerät-CE-5",
+        "nl": "Filterapparaat CE-5",
+        "fr": "Appareil de filtration CE-5",
+        "en": "Filter Unit CE-5"
+      },
+      "einleitungstext": {
+        "de": "<p>Das Filtergerät CE-5 bietet 5,5 KW Leistung und eine Luftmenge von 550 cbm/h bei 260 daPa Druck. Es verfügt über automatische Abreinigung und eine Filterfläche von 7,5 qm. Ideal für mittlere Absauganlagen, die zuverlässige Luftreinigung bei kompakter Bauweise benötigen.</p>",
+        "nl": "<p>Het filterapparaat CE-5 levert 5,5 kW vermogen en een luchtvolume van 550 m³/u bij 260 daPa druk. Het beschikt over automatische reiniging en een filteroppervlak van 7,5 m². Ideaal voor middelgrote afzuigsystemen die betrouwbare luchtzuivering in een compacte uitvoering vereisen.</p>",
+        "fr": "<p>L'appareil de filtration CE-5 offre 5,5 kW de puissance et un débit d'air de 550 m³/h à 260 daPa de pression. Il dispose d'un nettoyage automatique et d'une surface de filtre de 7,5 m². Idéal pour les systèmes d'aspiration moyens nécessitant une purification fiable de l'air dans un format compact.</p>",
+        "en": "<p>The CE-5 filter unit delivers 5.5 kW power and an airflow of 550 m³/h at 260 daPa pressure. It features automatic cleaning and a filter area of 7.5 m². Ideal for medium-sized extraction systems requiring reliable air purification in a compact design.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Leistung", "wert": "5,5 KW" },
+          { "schluessel": "Spannung", "wert": "400V" },
+          { "schluessel": "Luftmenge (frei ansaugend)", "wert": "550 cbm/h" },
+          { "schluessel": "Druck", "wert": "260 daPa" },
+          { "schluessel": "max. Ansaugöffnung", "wert": "76 mm" },
+          { "schluessel": "Ausblasöffnung", "wert": "80 mm" },
+          { "schluessel": "Abreinigung", "wert": "automatisch" },
+          { "schluessel": "Filterfläche", "wert": "7,5 qm" }
+        ],
+        "nl": [
+          { "schluessel": "Vermogen", "wert": "5,5 kW" },
+          { "schluessel": "Spanning", "wert": "400V" },
+          { "schluessel": "Luchtvolume (vrije aanzuiging)", "wert": "550 m³/u" },
+          { "schluessel": "Druk", "wert": "260 daPa" },
+          { "schluessel": "Max. aanzuigopening", "wert": "76 mm" },
+          { "schluessel": "Uitblaasopening", "wert": "80 mm" },
+          { "schluessel": "Reiniging", "wert": "automatisch" },
+          { "schluessel": "Filteroppervlak", "wert": "7,5 m²" }
+        ],
+        "fr": [
+          { "schluessel": "Puissance", "wert": "5,5 kW" },
+          { "schluessel": "Tension", "wert": "400V" },
+          { "schluessel": "Débit d'air (aspiration libre)", "wert": "550 m³/h" },
+          { "schluessel": "Pression", "wert": "260 daPa" },
+          { "schluessel": "Ouverture d'aspiration max.", "wert": "76 mm" },
+          { "schluessel": "Ouverture de refoulement", "wert": "80 mm" },
+          { "schluessel": "Nettoyage", "wert": "automatique" },
+          { "schluessel": "Surface de filtre", "wert": "7,5 m²" }
+        ],
+        "en": [
+          { "schluessel": "Power", "wert": "5.5 kW" },
+          { "schluessel": "Voltage", "wert": "400V" },
+          { "schluessel": "Airflow (free suction)", "wert": "550 m³/h" },
+          { "schluessel": "Pressure", "wert": "260 daPa" },
+          { "schluessel": "Max. suction opening", "wert": "76 mm" },
+          { "schluessel": "Blow-out opening", "wert": "80 mm" },
+          { "schluessel": "Cleaning", "wert": "automatic" },
+          { "schluessel": "Filter area", "wert": "7.5 m²" }
+        ]
+      }
+    },
+    {
+      "sku": "CE-5F",
+      "artikelname": {
+        "de": "Filtergerät-CE-5F",
+        "nl": "Filterapparaat CE-5F",
+        "fr": "Appareil de filtration CE-5F",
+        "en": "Filter Unit CE-5F"
+      },
+      "einleitungstext": {
+        "de": "<p>Das Filtergerät CE-5F kombiniert 5,5 KW Leistung mit integriertem Frequenzumrichter für flexible Steuerung. Es bietet eine Luftmenge von 550 cbm/h bei 260 daPa Druck und automatische Abreinigung. Die 7,5 qm Filterfläche sorgt für effiziente und anpassbare Luftreinigung.</p>",
+        "nl": "<p>Het filterapparaat CE-5F combineert 5,5 kW vermogen met een geïntegreerde frequentieregelaar voor flexibele bediening. Het levert een luchtvolume van 550 m³/u bij 260 daPa druk en automatische reiniging. Het filteroppervlak van 7,5 m² zorgt voor efficiënte en aanpasbare luchtzuivering.</p>",
+        "fr": "<p>L'appareil de filtration CE-5F combine 5,5 kW de puissance avec un variateur intégré pour un contrôle flexible. Il offre un débit d'air de 550 m³/h à 260 daPa de pression et un nettoyage automatique. La surface de filtre de 7,5 m² assure une purification efficace et adaptable de l'air.</p>",
+        "en": "<p>The CE-5F filter unit combines 5.5 kW power with an integrated frequency converter for flexible control. It provides airflow of 550 m³/h at 260 daPa pressure and features automatic cleaning. The 7.5 m² filter area ensures efficient and adaptable air purification.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Leistung", "wert": "5,5 KW" },
+          { "schluessel": "Spannung", "wert": "400V" },
+          { "schluessel": "Frequenzumrichter", "wert": "inklusive" },
+          { "schluessel": "Luftmenge (frei ansaugend)", "wert": "550 cbm/h" },
+          { "schluessel": "Druck", "wert": "260 daPa" },
+          { "schluessel": "max. Ansaugöffnung", "wert": "76 mm" },
+          { "schluessel": "Ausblasöffnung", "wert": "80 mm" },
+          { "schluessel": "Abreinigung", "wert": "automatisch" },
+          { "schluessel": "Filterfläche", "wert": "7,5 qm" }
+        ],
+        "nl": [
+          { "schluessel": "Vermogen", "wert": "5,5 kW" },
+          { "schluessel": "Spanning", "wert": "400V" },
+          { "schluessel": "Frequentieregelaar", "wert": "inbegrepen" },
+          { "schluessel": "Luchtvolume (vrije aanzuiging)", "wert": "550 m³/u" },
+          { "schluessel": "Druk", "wert": "260 daPa" },
+          { "schluessel": "Max. aanzuigopening", "wert": "76 mm" },
+          { "schluessel": "Uitblaasopening", "wert": "80 mm" },
+          { "schluessel": "Reiniging", "wert": "automatisch" },
+          { "schluessel": "Filteroppervlak", "wert": "7,5 m²" }
+        ],
+        "fr": [
+          { "schluessel": "Puissance", "wert": "5,5 kW" },
+          { "schluessel": "Tension", "wert": "400V" },
+          { "schluessel": "Variateur de fréquence", "wert": "inclus" },
+          { "schluessel": "Débit d'air (aspiration libre)", "wert": "550 m³/h" },
+          { "schluessel": "Pression", "wert": "260 daPa" },
+          { "schluessel": "Ouverture d'aspiration max.", "wert": "76 mm" },
+          { "schluessel": "Ouverture de refoulement", "wert": "80 mm" },
+          { "schluessel": "Nettoyage", "wert": "automatique" },
+          { "schluessel": "Surface de filtre", "wert": "7,5 m²" }
+        ],
+        "en": [
+          { "schluessel": "Power", "wert": "5.5 kW" },
+          { "schluessel": "Voltage", "wert": "400V" },
+          { "schluessel": "Frequency converter", "wert": "included" },
+          { "schluessel": "Airflow (free suction)", "wert": "550 m³/h" },
+          { "schluessel": "Pressure", "wert": "260 daPa" },
+          { "schluessel": "Max. suction opening", "wert": "76 mm" },
+          { "schluessel": "Blow-out opening", "wert": "80 mm" },
+          { "schluessel": "Cleaning", "wert": "automatic" },
+          { "schluessel": "Filter area", "wert": "7.5 m²" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "artikelname": {
+    "de": "Handschieber ADWM mit Bord und Dichtung verzinkt",
+    "nl": "Handschuif ADWM met rand en afdichting verzinkt",
+    "fr": "Clapet manuel ADWM avec bord et joint galvanisé",
+    "en": "Manual slide valve ADWM with flange and gasket galvanized"
+  },
+  "werbetext": {
+    "de": "<p><strong>Robuste Handschieber ADWM – die perfekte Lösung für Ihre Absauganlage!</strong></p><p>Mit dem verzinkten Handschieber ADWM steuern Sie den Luftstrom in Ihrer Absauganlage präzise und zuverlässig. Die integrierte Dichtung sorgt für eine sichere Abdichtung, während das Einfachbord den Einbau erleichtert. So behalten Sie jederzeit die volle Kontrolle über Ihre industrielle Entstaubung.</p><p>Ideal für den Einsatz in verschiedensten industriellen Bereichen, wo saubere Luft und sichere Arbeitsbedingungen gefragt sind. Ob Erweiterung oder Neuinstallation – mit dem ADWM Handschieber setzen Sie auf Qualität und Langlebigkeit.</p><ul><li>Verzinktes Gehäuse für hohe Korrosionsbeständigkeit</li><li>Einfacher Einbau dank Bord mit Dichtung</li><li>Zuverlässige Steuerung des Luftstroms</li><li>Vielseitig einsetzbar in Absauganlagen</li></ul>"
+  },
+  "einleitungstext": {
+    "de": "<p>Der Handschieber ADWM mit verzinktem Gehäuse und integriertem Einfachbord ermöglicht eine sichere und flexible Steuerung des Luftstroms in Ihrer Absauganlage. Die Dichtung sorgt für eine zuverlässige Abdichtung, während das robuste Material eine lange Lebensdauer garantiert. Perfekt geeignet für industrielle Anwendungen, bei denen effiziente Luftabsaugung und einfache Montage gefragt sind.</p>",
+    "nl": "<p>De ADWM handschuif met verzinkt huis en geïntegreerde rand biedt een veilige en flexibele regeling van de luchtstroom in uw afzuigsysteem. De afdichting zorgt voor een betrouwbare afsluiting, terwijl het robuuste materiaal een lange levensduur garandeert. Ideaal voor industriële toepassingen waar efficiënte luchtafzuiging en eenvoudige montage vereist zijn.</p>",
+    "fr": "<p>Le clapet manuel ADWM avec boîtier galvanisé et bord intégré assure un contrôle sûr et flexible du débit d'air dans votre système d'aspiration. Le joint garantit une étanchéité fiable tandis que le matériau robuste assure une longue durée de vie. Parfait pour les applications industrielles nécessitant une aspiration d'air efficace et une installation facile.</p>",
+    "en": "<p>The ADWM manual slide valve with galvanized housing and integrated flange provides safe and flexible airflow control in your extraction system. The gasket ensures reliable sealing, while the sturdy material guarantees long-lasting durability. Ideal for industrial applications requiring efficient air extraction and easy installation.</p>"
+  },
+  "meta_title": {
+    "de": "Handschieber ADWM verzinkt mit Bord & Dichtung | Welafix",
+    "nl": "Handschuif ADWM verzinkt met rand & afdichting | Welafix",
+    "fr": "Clapet manuel ADWM galvanisé avec bord & joint | Welafix",
+    "en": "ADWM Manual Slide Valve Galvanized with Flange & Gasket | Welafix"
+  },
+  "meta_description": {
+    "de": "Handschieber ADWM verzinkt mit Bord und Dichtung – hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+    "nl": "Handschuif ADWM verzinkt met rand en afdichting – hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu kopen bij Welafix!",
+    "fr": "Clapet manuel ADWM galvanisé avec bord et joint – haute qualité ✅ livraison rapide ✅ durable ✅ Achetez maintenant chez Welafix!",
+    "en": "ADWM manual slide valve galvanized with flange and gasket – high quality ✅ fast delivery ✅ durable ✅ Buy now at Welafix!"
+  },
+  "varianten": [
+    {
+      "sku": "ADWM-080-verz",
+      "artikelname": {
+        "de": "Handschieber ADWM NW080 verzinkt mit Einfachbord und Dichtung",
+        "nl": "Handschuif ADWM NW080 verzinkt met enkele rand en afdichting",
+        "fr": "Clapet manuel ADWM NW080 galvanisé avec bord simple et joint",
+        "en": "ADWM NW080 manual slide valve galvanized with single flange and gasket"
+      },
+      "einleitungstext": {
+        "de": "<p>Der Handschieber ADWM NW080 verzinkt bietet Ihnen eine kompakte und zuverlässige Lösung zur Steuerung des Luftstroms. Mit Einfachbord und Dichtung ausgestattet, garantiert er eine dichte Verbindung und einfache Montage. Ideal für kleinere Rohrdurchmesser in industriellen Absauganlagen.</p>",
+        "nl": "<p>De ADWM NW080 handschuif verzinkt biedt een compacte en betrouwbare oplossing voor het regelen van de luchtstroom. Uitgerust met enkele rand en afdichting, garandeert het een dichte verbinding en eenvoudige montage. Ideaal voor kleinere buisdiameters in industriële afzuigsystemen.</p>",
+        "fr": "<p>Le clapet manuel ADWM NW080 galvanisé offre une solution compacte et fiable pour contrôler le débit d'air. Équipé d'un bord simple et d'un joint, il garantit une connexion étanche et une installation facile. Idéal pour les petits diamètres de tuyaux dans les systèmes d'aspiration industriels.</p>",
+        "en": "<p>The ADWM NW080 galvanized manual slide valve provides a compact and reliable solution for airflow control. Equipped with a single flange and gasket, it ensures a tight connection and easy installation. Ideal for smaller pipe diameters in industrial extraction systems.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "NW080" },
+          { "schluessel": "Material", "wert": "verzinkter Stahl" },
+          { "schluessel": "Bordtyp", "wert": "Einfachbord" },
+          { "schluessel": "Dichtung", "wert": "ja" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "NW080" },
+          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
+          { "schluessel": "Randtype", "wert": "enkele rand" },
+          { "schluessel": "Afdichting", "wert": "ja" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "NW080" },
+          { "schluessel": "Matériau", "wert": "acier galvanisé" },
+          { "schluessel": "Type de bord", "wert": "bord simple" },
+          { "schluessel": "Joint", "wert": "oui" }
+        ],
+        "en": [
+          { "schluessel": "Nominal size", "wert": "NW080" },
+          { "schluessel": "Material", "wert": "galvanized steel" },
+          { "schluessel": "Flange type", "wert": "single flange" },
+          { "schluessel": "Gasket", "wert": "yes" }
+        ]
+      }
+    },
+    {
+      "sku": "ADWM-100-verz",
+      "artikelname": {
+        "de": "Handschieber ADWM NW100 verzinkt mit Einfachbord und Dichtung",
+        "nl": "Handschuif ADWM NW100 verzinkt met enkele rand en afdichting",
+        "fr": "Clapet manuel ADWM NW100 galvanisé avec bord simple et joint",
+        "en": "ADWM NW100 manual slide valve galvanized with single flange and gasket"
+      },
+      "einleitungstext": {
+        "de": "<p>Der Handschieber ADWM NW100 verzinkt überzeugt mit robuster Bauweise und einfacher Montage dank Einfachbord und Dichtung. Er steuert den Luftstrom sicher und dicht in mittelgroßen Absauganlagen – perfekt für vielfältige industrielle Anwendungen.</p>",
+        "nl": "<p>De ADWM NW100 handschuif verzinkt overtuigt met robuuste constructie en eenvoudige montage dankzij enkele rand en afdichting. Het regelt de luchtstroom veilig en dicht in middelgrote afzuigsystemen – perfect voor diverse industriële toepassingen.</p>",
+        "fr": "<p>Le clapet manuel ADWM NW100 galvanisé séduit par sa construction robuste et sa facilité d'installation grâce au bord simple et au joint. Il contrôle le débit d'air de manière sûre et étanche dans les systèmes d'aspiration de taille moyenne – idéal pour diverses applications industrielles.</p>",
+        "en": "<p>The ADWM NW100 galvanized manual slide valve impresses with sturdy construction and easy installation thanks to the single flange and gasket. It controls airflow safely and tightly in medium-sized extraction systems – perfect for various industrial applications.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "NW100" },
+          { "schluessel": "Material", "wert": "verzinkter Stahl" },
+          { "schluessel": "Bordtyp", "wert": "Einfachbord" },
+          { "schluessel": "Dichtung", "wert": "ja" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "NW100" },
+          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
+          { "schluessel": "Randtype", "wert": "enkele rand" },
+          { "schluessel": "Afdichting", "wert": "ja" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "NW100" },
+          { "schluessel": "Matériau", "wert": "acier galvanisé" },
+          { "schluessel": "Type de bord", "wert": "bord simple" },
+          { "schluessel": "Joint", "wert": "oui" }
+        ],
+        "en": [
+          { "schluessel": "Nominal size", "wert": "NW100" },
+          { "schluessel": "Material", "wert": "galvanized steel" },
+          { "schluessel": "Flange type", "wert": "single flange" },
+          { "schluessel": "Gasket", "wert": "yes" }
+        ]
+      }
+    },
+    {
+      "sku": "ADWM-120-verz",
+      "artikelname": {
+        "de": "Handschieber ADWM NW120 verzinkt mit Einfachbord und Dichtung",
+        "nl": "Handschuif ADWM NW120 verzinkt met enkele rand en afdichting",
+        "fr": "Clapet manuel ADWM NW120 galvanisé avec bord simple et joint",
+        "en": "ADWM NW120 manual slide valve galvanized with single flange and gasket"
+      },
+      "einleitungstext": {
+        "de": "<p>Mit dem Handschieber ADWM NW120 verzinkt steuern Sie den Luftstrom in Ihrer Absauganlage effektiv und sicher. Das verzinkte Gehäuse mit Einfachbord und Dichtung sorgt für eine robuste und dichte Verbindung – ideal für den industriellen Einsatz.</p>",
+        "nl": "<p>Met de ADWM NW120 handschuif verzinkt regelt u de luchtstroom in uw afzuigsysteem effectief en veilig. Het verzinkte huis met enkele rand en afdichting zorgt voor een robuuste en dichte verbinding – ideaal voor industrieel gebruik.</p>",
+        "fr": "<p>Avec le clapet manuel ADWM NW120 galvanisé, vous contrôlez efficacement et en toute sécurité le débit d'air de votre système d'aspiration. Le boîtier galvanisé avec bord simple et joint assure une connexion robuste et étanche – idéal pour une utilisation industrielle.</p>",
+        "en": "<p>With the ADWM NW120 galvanized manual slide valve, you control the airflow in your extraction system effectively and safely. The galvanized housing with single flange and gasket ensures a sturdy and tight connection – ideal for industrial use.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Nennweite", "wert": "NW120" },
+          { "schluessel": "Material", "wert": "verzinkter Stahl" },
+          { "schluessel": "Bordtyp", "wert": "Einfachbord" },
+          { "schluessel": "Dichtung", "wert": "ja" }
+        ],
+        "nl": [
+          { "schluessel": "Nominale diameter", "wert": "NW120" },
+          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
+          { "schluessel": "Randtype", "wert": "enkele rand" },
+          { "schluessel": "Afdichting", "wert": "ja" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre nominal", "wert": "NW120" },
+          { "schluessel": "Matériau", "wert": "acier galvanisé" },
+          { "schluessel": "Type de bord", "wert": "bord simple" },
+          { "schluessel": "Joint", "wert": "oui" }
+        ],
+        "en": [
+          { "schluessel": "Nominal size", "wert": "NW120" },
+          { "schluessel": "Material", "wert": "galvanized steel" },
+          { "schluessel": "Flange type", "wert": "single flange" },
+          { "schluessel": "Gasket", "wert": "yes" }
+        ]
+      }
+    }
+  ]
+}

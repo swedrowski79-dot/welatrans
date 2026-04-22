@@ -1,0 +1,256 @@
+{
+  "artikelname": {
+    "de": "Spannschelle A-M mit Moosgummidichtung verzinkt",
+    "nl": "Spanbeugel A-M met schuimrubberafdichting verzinkt",
+    "fr": "Collier de serrage A-M avec joint en mousse caoutchouc galvanisé",
+    "en": "Clamp A-M with foam rubber gasket galvanized"
+  },
+  "werbetext": {
+    "de": "<p><strong>Robust, flexibel und zuverlässig – die Spannschelle A-M mit Moosgummidichtung verzinkt</strong></p><p>Mit dieser Spannschelle sichern Sie Ihre Rohrverbindungen schnell und dicht. Die verzinkte Oberfläche schützt vor Korrosion, während die integrierte Moosgummidichtung für eine zuverlässige Abdichtung sorgt. Dank des Hebelverschlusses mit Gelenk lässt sich die Schelle leicht öffnen und nachstellen – ideal für den flexiblen Einsatz in Ihrer Absauganlage.</p><p>Perfekt geeignet für industrielle Absaugsysteme, bei denen es auf eine sichere Verbindung und einfache Handhabung ankommt. Ob bei der Montage neuer Anlagen oder der Wartung bestehender Systeme – diese Spannschelle macht Ihre Arbeit leichter und sorgt für dauerhaften Halt.</p><ul><li>Korrosionsschutz durch verzinkte Oberfläche</li><li>Flexible Nachstellung dank Hebelverschluss</li><li>Effektive Abdichtung durch Moosgummidichtung</li><li>Einfaches Handling durch Gelenkmechanismus</li></ul>"
+  },
+  "einleitungstext": {
+    "de": "<p>Die Spannschelle A-M mit Moosgummidichtung verzinkt ist Ihr zuverlässiger Partner für sichere Rohrverbindungen. Mit einer Breite von 20 mm und dem praktischen Hebelverschluss mit Gelenk können Sie die Schelle einfach öffnen, schließen und nachstellen. Die verzinkte Oberfläche schützt vor Rost, während die Moosgummidichtung eine dichte Verbindung garantiert. Ideal für den Einsatz in industriellen Absaugsystemen, wo Sicherheit und Flexibilität gefragt sind.</p>",
+    "nl": "<p>De spanbeugel A-M met schuimrubberafdichting verzinkt is uw betrouwbare partner voor veilige buisverbindingen. Met een breedte van 20 mm en de praktische hendelsluiting met scharnier kunt u de beugel eenvoudig openen, sluiten en verstellen. Het verzinkte oppervlak beschermt tegen roest, terwijl de schuimrubberafdichting zorgt voor een dichte verbinding. Ideaal voor gebruik in industriële afzuigsystemen waar veiligheid en flexibiliteit belangrijk zijn.</p>",
+    "fr": "<p>Le collier de serrage A-M avec joint en mousse caoutchouc galvanisé est votre allié fiable pour des connexions de tuyaux sécurisées. Avec une largeur de 20 mm et une fermeture à levier articulée pratique, vous pouvez facilement ouvrir, fermer et ajuster le collier. La surface galvanisée protège contre la corrosion tandis que le joint en mousse assure une étanchéité parfaite. Idéal pour les systèmes d'aspiration industriels où sécurité et flexibilité sont essentielles.</p>",
+    "en": "<p>The A-M clamp with foam rubber gasket galvanized is your reliable partner for secure pipe connections. With a width of 20 mm and a practical hinged lever closure, you can easily open, close, and adjust the clamp. The galvanized surface protects against rust, while the foam rubber gasket ensures a tight seal. Ideal for use in industrial extraction systems where safety and flexibility are key.</p>"
+  },
+  "meta_title": {
+    "de": "Spannschelle A-M verzinkt mit Moosgummidichtung | Welafix",
+    "nl": "Spanbeugel A-M verzinkt met schuimrubberafdichting | Welafix",
+    "fr": "Collier de serrage A-M galvanisé avec joint mousse | Welafix",
+    "en": "A-M Clamp Galvanized with Foam Gasket | Welafix"
+  },
+  "meta_description": {
+    "de": "Spannschelle A-M verzinkt mit Moosgummidichtung – robust, flexibel und dicht. Jetzt bei Welafix kaufen für Ihre Absauganlage!",
+    "nl": "Spanbeugel A-M verzinkt met schuimrubberafdichting – robuust, flexibel en dicht. Nu kopen bij Welafix voor uw afzuigsysteem!",
+    "fr": "Collier de serrage A-M galvanisé avec joint mousse – robuste, flexible et étanche. Achetez maintenant chez Welafix pour votre système d'aspiration!",
+    "en": "A-M clamp galvanized with foam gasket – robust, flexible and tight. Buy now at Welafix for your extraction system!"
+  },
+  "varianten": [
+    {
+      "sku": "A-M-080",
+      "artikelname": {
+        "de": "Spannschelle A-M NW080 verzinkt",
+        "nl": "Spanbeugel A-M NW080 verzinkt",
+        "fr": "Collier de serrage A-M NW080 galvanisé",
+        "en": "Clamp A-M NW080 galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Spannschelle A-M NW080 verzinkt mit 20 mm Breite bietet eine sichere Abdichtung dank Moosgummidichtung und ist mit einem praktischen Hebelverschluss ausgestattet. Ideal für Rohrdurchmesser NW080 in industriellen Absaugsystemen.</p>",
+        "nl": "<p>De spanbeugel A-M NW080 verzinkt met een breedte van 20 mm biedt een veilige afdichting dankzij de schuimrubberafdichting en is uitgerust met een praktische hendelsluiting. Ideaal voor buisdiameter NW080 in industriële afzuigsystemen.</p>",
+        "fr": "<p>Le collier de serrage A-M NW080 galvanisé d'une largeur de 20 mm offre une étanchéité sûre grâce au joint en mousse et est équipé d'une fermeture à levier pratique. Idéal pour un diamètre de tuyau NW080 dans les systèmes d'aspiration industriels.</p>",
+        "en": "<p>The A-M NW080 galvanized clamp with 20 mm width provides a secure seal thanks to the foam gasket and features a practical lever closure. Ideal for pipe diameter NW080 in industrial extraction systems.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Rohrdurchmesser", "wert": "NW080" },
+          { "schluessel": "Breite", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "verzinkter Stahl" },
+          { "schluessel": "Dichtung", "wert": "Moosgummi" },
+          { "schluessel": "Verschluss", "wert": "Hebelverschluss mit Gelenk" }
+        ],
+        "nl": [
+          { "schluessel": "Buisdiameter", "wert": "NW080" },
+          { "schluessel": "Breedte", "wert": "20 mm" },
+          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
+          { "schluessel": "Afdichting", "wert": "schuimrubber" },
+          { "schluessel": "Sluiting", "wert": "hendelsluiting met scharnier" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre du tuyau", "wert": "NW080" },
+          { "schluessel": "Largeur", "wert": "20 mm" },
+          { "schluessel": "Matériau", "wert": "acier galvanisé" },
+          { "schluessel": "Joint", "wert": "mousse caoutchouc" },
+          { "schluessel": "Fermeture", "wert": "levier articulé" }
+        ],
+        "en": [
+          { "schluessel": "Pipe diameter", "wert": "NW080" },
+          { "schluessel": "Width", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "galvanized steel" },
+          { "schluessel": "Gasket", "wert": "foam rubber" },
+          { "schluessel": "Closure", "wert": "hinged lever" }
+        ]
+      }
+    },
+    {
+      "sku": "A-M-100",
+      "artikelname": {
+        "de": "Spannschelle A-M NW100 verzinkt",
+        "nl": "Spanbeugel A-M NW100 verzinkt",
+        "fr": "Collier de serrage A-M NW100 galvanisé",
+        "en": "Clamp A-M NW100 galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Spannschelle A-M NW100 verzinkt mit 20 mm Breite sorgt mit Moosgummidichtung und Hebelverschluss für eine sichere und flexible Verbindung bei Rohrdurchmesser NW100.</p>",
+        "nl": "<p>De spanbeugel A-M NW100 verzinkt met een breedte van 20 mm zorgt met schuimrubberafdichting en hendelsluiting voor een veilige en flexibele verbinding bij buisdiameter NW100.</p>",
+        "fr": "<p>Le collier de serrage A-M NW100 galvanisé d'une largeur de 20 mm assure une connexion sûre et flexible grâce au joint en mousse et à la fermeture à levier pour un diamètre de tuyau NW100.</p>",
+        "en": "<p>The A-M NW100 galvanized clamp with 20 mm width ensures a secure and flexible connection with foam gasket and lever closure for pipe diameter NW100.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Rohrdurchmesser", "wert": "NW100" },
+          { "schluessel": "Breite", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "verzinkter Stahl" },
+          { "schluessel": "Dichtung", "wert": "Moosgummi" },
+          { "schluessel": "Verschluss", "wert": "Hebelverschluss mit Gelenk" }
+        ],
+        "nl": [
+          { "schluessel": "Buisdiameter", "wert": "NW100" },
+          { "schluessel": "Breedte", "wert": "20 mm" },
+          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
+          { "schluessel": "Afdichting", "wert": "schuimrubber" },
+          { "schluessel": "Sluiting", "wert": "hendelsluiting met scharnier" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre du tuyau", "wert": "NW100" },
+          { "schluessel": "Largeur", "wert": "20 mm" },
+          { "schluessel": "Matériau", "wert": "acier galvanisé" },
+          { "schluessel": "Joint", "wert": "mousse caoutchouc" },
+          { "schluessel": "Fermeture", "wert": "levier articulé" }
+        ],
+        "en": [
+          { "schluessel": "Pipe diameter", "wert": "NW100" },
+          { "schluessel": "Width", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "galvanized steel" },
+          { "schluessel": "Gasket", "wert": "foam rubber" },
+          { "schluessel": "Closure", "wert": "hinged lever" }
+        ]
+      }
+    },
+    {
+      "sku": "A-M-125",
+      "artikelname": {
+        "de": "Spannschelle A-M NW125 verzinkt",
+        "nl": "Spanbeugel A-M NW125 verzinkt",
+        "fr": "Collier de serrage A-M NW125 galvanisé",
+        "en": "Clamp A-M NW125 galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Spannschelle A-M NW125 verzinkt mit 20 mm Breite bietet mit Moosgummidichtung und Hebelverschluss eine zuverlässige und einfach zu handhabende Lösung für Rohrdurchmesser NW125.</p>",
+        "nl": "<p>De spanbeugel A-M NW125 verzinkt met een breedte van 20 mm biedt met schuimrubberafdichting en hendelsluiting een betrouwbare en gebruiksvriendelijke oplossing voor buisdiameter NW125.</p>",
+        "fr": "<p>Le collier de serrage A-M NW125 galvanisé d'une largeur de 20 mm offre une solution fiable et facile à utiliser grâce au joint en mousse et à la fermeture à levier pour un diamètre de tuyau NW125.</p>",
+        "en": "<p>The A-M NW125 galvanized clamp with 20 mm width offers a reliable and easy-to-use solution with foam gasket and lever closure for pipe diameter NW125.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Rohrdurchmesser", "wert": "NW125" },
+          { "schluessel": "Breite", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "verzinkter Stahl" },
+          { "schluessel": "Dichtung", "wert": "Moosgummi" },
+          { "schluessel": "Verschluss", "wert": "Hebelverschluss mit Gelenk" }
+        ],
+        "nl": [
+          { "schluessel": "Buisdiameter", "wert": "NW125" },
+          { "schluessel": "Breedte", "wert": "20 mm" },
+          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
+          { "schluessel": "Afdichting", "wert": "schuimrubber" },
+          { "schluessel": "Sluiting", "wert": "hendelsluiting met scharnier" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre du tuyau", "wert": "NW125" },
+          { "schluessel": "Largeur", "wert": "20 mm" },
+          { "schluessel": "Matériau", "wert": "acier galvanisé" },
+          { "schluessel": "Joint", "wert": "mousse caoutchouc" },
+          { "schluessel": "Fermeture", "wert": "levier articulé" }
+        ],
+        "en": [
+          { "schluessel": "Pipe diameter", "wert": "NW125" },
+          { "schluessel": "Width", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "galvanized steel" },
+          { "schluessel": "Gasket", "wert": "foam rubber" },
+          { "schluessel": "Closure", "wert": "hinged lever" }
+        ]
+      }
+    },
+    {
+      "sku": "A-M-150",
+      "artikelname": {
+        "de": "Spannschelle A-M NW150 verzinkt",
+        "nl": "Spanbeugel A-M NW150 verzinkt",
+        "fr": "Collier de serrage A-M NW150 galvanisé",
+        "en": "Clamp A-M NW150 galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Spannschelle A-M NW150 verzinkt mit 20 mm Breite überzeugt mit einer Moosgummidichtung und einem Hebelverschluss für sichere und flexible Rohrverbindungen bei NW150.</p>",
+        "nl": "<p>De spanbeugel A-M NW150 verzinkt met een breedte van 20 mm overtuigt met schuimrubberafdichting en hendelsluiting voor veilige en flexibele buisverbindingen bij NW150.</p>",
+        "fr": "<p>Le collier de serrage A-M NW150 galvanisé d'une largeur de 20 mm séduit par son joint en mousse et sa fermeture à levier pour des connexions de tuyaux sûres et flexibles en NW150.</p>",
+        "en": "<p>The A-M NW150 galvanized clamp with 20 mm width impresses with foam gasket and lever closure for secure and flexible pipe connections at NW150.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Rohrdurchmesser", "wert": "NW150" },
+          { "schluessel": "Breite", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "verzinkter Stahl" },
+          { "schluessel": "Dichtung", "wert": "Moosgummi" },
+          { "schluessel": "Verschluss", "wert": "Hebelverschluss mit Gelenk" }
+        ],
+        "nl": [
+          { "schluessel": "Buisdiameter", "wert": "NW150" },
+          { "schluessel": "Breedte", "wert": "20 mm" },
+          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
+          { "schluessel": "Afdichting", "wert": "schuimrubber" },
+          { "schluessel": "Sluiting", "wert": "hendelsluiting met scharnier" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre du tuyau", "wert": "NW150" },
+          { "schluessel": "Largeur", "wert": "20 mm" },
+          { "schluessel": "Matériau", "wert": "acier galvanisé" },
+          { "schluessel": "Joint", "wert": "mousse caoutchouc" },
+          { "schluessel": "Fermeture", "wert": "levier articulé" }
+        ],
+        "en": [
+          { "schluessel": "Pipe diameter", "wert": "NW150" },
+          { "schluessel": "Width", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "galvanized steel" },
+          { "schluessel": "Gasket", "wert": "foam rubber" },
+          { "schluessel": "Closure", "wert": "hinged lever" }
+        ]
+      }
+    },
+    {
+      "sku": "A-M-200",
+      "artikelname": {
+        "de": "Spannschelle A-M NW200 verzinkt",
+        "nl": "Spanbeugel A-M NW200 verzinkt",
+        "fr": "Collier de serrage A-M NW200 galvanisé",
+        "en": "Clamp A-M NW200 galvanized"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Spannschelle A-M NW200 verzinkt mit 20 mm Breite und Moosgummidichtung bietet eine robuste und einfach zu handhabende Verbindungslösung für Rohrdurchmesser NW200.</p>",
+        "nl": "<p>De spanbeugel A-M NW200 verzinkt met een breedte van 20 mm en schuimrubberafdichting biedt een robuuste en gebruiksvriendelijke verbindingsoplossing voor buisdiameter NW200.</p>",
+        "fr": "<p>Le collier de serrage A-M NW200 galvanisé d'une largeur de 20 mm avec joint en mousse offre une solution de connexion robuste et facile à utiliser pour un diamètre de tuyau NW200.</p>",
+        "en": "<p>The A-M NW200 galvanized clamp with 20 mm width and foam gasket offers a robust and easy-to-use connection solution for pipe diameter NW200.</p>"
+      },
+      "daten": {
+        "de": [
+          { "schluessel": "Rohrdurchmesser", "wert": "NW200" },
+          { "schluessel": "Breite", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "verzinkter Stahl" },
+          { "schluessel": "Dichtung", "wert": "Moosgummi" },
+          { "schluessel": "Verschluss", "wert": "Hebelverschluss mit Gelenk" }
+        ],
+        "nl": [
+          { "schluessel": "Buisdiameter", "wert": "NW200" },
+          { "schluessel": "Breedte", "wert": "20 mm" },
+          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
+          { "schluessel": "Afdichting", "wert": "schuimrubber" },
+          { "schluessel": "Sluiting", "wert": "hendelsluiting met scharnier" }
+        ],
+        "fr": [
+          { "schluessel": "Diamètre du tuyau", "wert": "NW200" },
+          { "schluessel": "Largeur", "wert": "20 mm" },
+          { "schluessel": "Matériau", "wert": "acier galvanisé" },
+          { "schluessel": "Joint", "wert": "mousse caoutchouc" },
+          { "schluessel": "Fermeture", "wert": "levier articulé" }
+        ],
+        "en": [
+          { "schluessel": "Pipe diameter", "wert": "NW200" },
+          { "schluessel": "Width", "wert": "20 mm" },
+          { "schluessel": "Material", "wert": "galvanized steel" },
+          { "schluessel": "Gasket", "wert": "foam rubber" },
+          { "schluessel": "Closure", "wert": "hinged lever" }
+        ]
+      }
+    }
+  ]
+}
