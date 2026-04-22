@@ -94,6 +94,22 @@ Dann im Browser aufrufen:
 http://127.0.0.1:8000/index.php
 ```
 
+## Datenbank-Setup
+
+Die Datenbank und Tabellen können per CLI-Script angelegt werden. Das Script nutzt dieselben `DB_*`-Umgebungsvariablen wie die Web-App und importiert anschließend `schema.sql`.
+
+```bash
+php scripts/setup-database.php
+```
+
+Im Docker-Container:
+
+```bash
+docker compose exec translationtool php scripts/setup-database.php
+```
+
+Das Script erstellt `DB_NAME`, falls die Datenbank noch nicht existiert. Bestehende Tabellen bleiben erhalten, weil `schema.sql` mit `CREATE TABLE IF NOT EXISTS` arbeitet.
+
 ## Docker
 
 Container starten:
