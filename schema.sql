@@ -32,6 +32,7 @@ CREATE TABLE IF NOT EXISTS category_translations (
     original_name VARCHAR(255) DEFAULT NULL,
     language VARCHAR(10) DEFAULT NULL,
     translated_name VARCHAR(255) DEFAULT NULL,
+    description MEDIUMTEXT NULL,
     meta_description MEDIUMTEXT NULL,
     meta_title VARCHAR(255) DEFAULT NULL,
     PRIMARY KEY (id),
@@ -40,35 +41,37 @@ CREATE TABLE IF NOT EXISTS category_translations (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 CREATE TABLE IF NOT EXISTS attribute_translations (
-    id INT NOT NULL,
-    article_id INT DEFAULT NULL,
-    article_number VARCHAR(255) DEFAULT NULL,
-    sort_order INT DEFAULT NULL,
-    language VARCHAR(10) DEFAULT NULL,
-    attribute_name VARCHAR(255) DEFAULT NULL,
-    attribute_value VARCHAR(255) DEFAULT NULL,
+    id INT NOT NULL AUTO_INCREMENT,
+    source_text VARCHAR(255) NOT NULL,
+    normalized_key VARCHAR(255) NOT NULL,
+    de VARCHAR(255) DEFAULT NULL,
+    en VARCHAR(255) DEFAULT NULL,
+    fr VARCHAR(255) DEFAULT NULL,
+    nl VARCHAR(255) DEFAULT NULL,
     source_directory VARCHAR(255) DEFAULT NULL,
+    is_active TINYINT(1) NOT NULL DEFAULT 1,
     PRIMARY KEY (id),
-    UNIQUE KEY uniq_afs_extras_attribute_translation (article_id, sort_order, language),
-    KEY idx_afs_extras_attribute_translations_article_id (article_id),
-    KEY idx_afs_extras_attribute_translations_language (language),
-    KEY idx_afs_extras_attribute_translations_article_number (article_number)
+    UNIQUE KEY uniq_attribute_translations_normalized_key (normalized_key),
+    KEY idx_attribute_translations_is_active (is_active),
+    KEY idx_attribute_translations_source_text (source_text)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 CREATE TABLE IF NOT EXISTS attribute_name_translations (
     id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
     attribute_name VARCHAR(255) NOT NULL,
+    attribute_value VARCHAR(255) NOT NULL DEFAULT '',
     language VARCHAR(10) NOT NULL,
     translated_name VARCHAR(255) DEFAULT NULL,
+    translated_value VARCHAR(255) DEFAULT NULL,
     is_auto_generated TINYINT NOT NULL DEFAULT 1,
     translation_source VARCHAR(50) NOT NULL DEFAULT 'afs_auto',
     created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     last_seen_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (id),
-    UNIQUE KEY uniq_attribute_name_language (attribute_name, language),
+    UNIQUE KEY uniq_afs_extras_attribute_name_translation (attribute_name, attribute_value, language),
     KEY idx_attribute_translations_language (language),
-    KEY idx_attribute_translations_name (attribute_name)
+    KEY idx_attribute_translations_name (attribute_name, attribute_value)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 CREATE TABLE IF NOT EXISTS missing_article_translations (

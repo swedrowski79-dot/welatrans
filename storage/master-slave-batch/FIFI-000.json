@@ -1,154 +1,254 @@
 {
-  "artikelname": {
-    "de": "Ersatzfilter für Filterbox Typ FDI",
-    "nl": "Vervangingsfilter voor filterbox type FDI",
-    "fr": "Filtres de rechange pour boîte de filtre type FDI",
-    "en": "Replacement Filter for Filter Box Type FDI"
-  },
-  "werbetext": {
-    "de": "<p><strong>Frische Luft für Ihre Absauganlage – mit den Ersatzfiltern für Filterbox Typ FDI!</strong></p><p>Setzen Sie auf zuverlässige Filtertechnik, die Ihre Luftreinigung auf ein neues Level hebt. Unsere Ersatzfilter sind speziell für die Filterbox Typ FDI entwickelt und sorgen dafür, dass Staub, Rauch und Dämpfe effektiv aus der Luft entfernt werden. So schaffen Sie ein sicheres und sauberes Arbeitsumfeld.</p><p>Ideal für Industrie und Handwerk, wo saubere Luft und Gesundheit an erster Stelle stehen. Die Filter sind einfach zu wechseln und passen perfekt in Ihre bestehende Anlage – das spart Zeit und Geld.</p><ul><li>Optimale Filterleistung für saubere Luft</li><li>Langlebige Materialien für dauerhafte Nutzung</li><li>Passgenau für Filterbox Typ FDI</li><li>Einfacher Austausch für minimalen Aufwand</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Unsere Ersatzfilter für die Filterbox Typ FDI bieten Ihnen eine effektive Lösung zur Luftreinigung. Sie filtern zuverlässig Staub und Schadstoffe aus der Luft und sind in verschiedenen Filterklassen verfügbar. Die Filter sind robust und einfach zu wechseln, wodurch Sie Ihre Absauganlage stets optimal betreiben können.</p>",
-    "nl": "<p>Onze vervangingsfilters voor filterbox type FDI bieden een effectieve oplossing voor luchtzuivering. Ze filteren stof en verontreinigingen betrouwbaar uit de lucht en zijn verkrijgbaar in verschillende filterklassen. De filters zijn duurzaam en eenvoudig te vervangen, zodat uw afzuigsysteem altijd optimaal functioneert.</p>",
-    "fr": "<p>Nos filtres de rechange pour boîte de filtre type FDI offrent une solution efficace pour la purification de l'air. Ils filtrent efficacement la poussière et les polluants de l'air et sont disponibles en différentes classes de filtration. Les filtres sont robustes et faciles à remplacer, garantissant un fonctionnement optimal de votre système d'aspiration.</p>",
-    "en": "<p>Our replacement filters for filter box type FDI provide an effective air purification solution. They reliably filter dust and pollutants from the air and come in various filter classes. The filters are durable and easy to replace, ensuring your extraction system operates at peak performance.</p>"
-  },
-  "meta_title": {
-    "de": "Ersatzfilter für Filterbox Typ FDI – Welafix Industrietechnik",
-    "nl": "Vervangingsfilter voor filterbox type FDI – Welafix Industrietechniek",
-    "fr": "Filtres de rechange pour boîte de filtre type FDI – Welafix Industrie",
-    "en": "Replacement Filter for Filter Box Type FDI – Welafix Industrial Technology"
-  },
-  "meta_description": {
-    "de": "Ersatzfilter für Filterbox Typ FDI &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "Vervangingsfilter voor filterbox type FDI &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "Filtres de rechange pour boîte de filtre type FDI &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
-    "en": "Replacement filter for filter box type FDI &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "FIFI-100-F7",
-      "artikelname": {
-        "de": "Ersatzfilter-F7- FDI-100",
-        "nl": "Vervangingsfilter-F7- FDI-100",
-        "fr": "Filtre de rechange-F7- FDI-100",
-        "en": "Replacement Filter-F7- FDI-100"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter F7 für die Filterbox Typ FDI-100 bietet eine hohe Filtereffizienz für saubere Luft am Arbeitsplatz. Mit seiner robusten Bauweise und einfacher Handhabung ist er die perfekte Wahl für Ihre Absauganlage.</p>",
-        "nl": "<p>De vervangingsfilter F7 voor filterbox type FDI-100 biedt een hoge filterefficiëntie voor schone lucht op de werkplek. Met zijn robuuste ontwerp en eenvoudige bediening is het de perfecte keuze voor uw afzuigsysteem.</p>",
-        "fr": "<p>Le filtre de rechange F7 pour boîte de filtre type FDI-100 offre une haute efficacité de filtration pour un air propre sur le lieu de travail. Avec sa construction robuste et sa facilité d'utilisation, c'est le choix idéal pour votre système d'aspiration.</p>",
-        "en": "<p>The replacement filter F7 for filter box type FDI-100 offers high filtration efficiency for clean air at the workplace. Its robust design and easy handling make it the perfect choice for your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "F7" },
-          { "schluessel": "Passend für", "wert": "Filterbox Typ FDI-100" },
-          { "schluessel": "Material", "wert": "Hochwertiges Filtervlies" },
-          { "schluessel": "Austausch", "wert": "Einfach und schnell" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "F7" },
-          { "schluessel": "Geschikt voor", "wert": "Filterbox type FDI-100" },
-          { "schluessel": "Materiaal", "wert": "Hoogwaardig filtervlies" },
-          { "schluessel": "Vervanging", "wert": "Eenvoudig en snel" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "F7" },
-          { "schluessel": "Compatible avec", "wert": "Boîte de filtre type FDI-100" },
-          { "schluessel": "Matériau", "wert": "Média filtrant de haute qualité" },
-          { "schluessel": "Remplacement", "wert": "Simple et rapide" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "F7" },
-          { "schluessel": "Fits for", "wert": "Filter box type FDI-100" },
-          { "schluessel": "Material", "wert": "High-quality filter fleece" },
-          { "schluessel": "Replacement", "wert": "Easy and quick" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFI-100-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FDI-100",
-        "nl": "Vervangingsfilter-G4- FDI-100",
-        "fr": "Filtre de rechange-G4- FDI-100",
-        "en": "Replacement Filter-G4- FDI-100"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FDI-100 sorgt für eine zuverlässige Grobfilterung und schützt Ihre Absauganlage vor größeren Partikeln. Ideal für den ersten Filterabschnitt.</p>",
-        "nl": "<p>De vervangingsfilter G4 voor filterbox type FDI-100 zorgt voor betrouwbare grove filtratie en beschermt uw afzuigsysteem tegen grotere deeltjes. Ideaal voor de eerste filterfase.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte de filtre type FDI-100 assure une filtration grossière fiable et protège votre système d'aspiration contre les particules plus grosses. Idéal pour la première étape de filtration.</p>",
-        "en": "<p>The replacement filter G4 for filter box type FDI-100 provides reliable coarse filtration and protects your extraction system from larger particles. Ideal for the first filter stage.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für", "wert": "Filterbox Typ FDI-100" },
-          { "schluessel": "Material", "wert": "Robustes Filtervlies" },
-          { "schluessel": "Austausch", "wert": "Schnell und unkompliziert" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor", "wert": "Filterbox type FDI-100" },
-          { "schluessel": "Materiaal", "wert": "Stevig filtervlies" },
-          { "schluessel": "Vervanging", "wert": "Snel en eenvoudig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec", "wert": "Boîte de filtre type FDI-100" },
-          { "schluessel": "Matériau", "wert": "Média filtrant robuste" },
-          { "schluessel": "Remplacement", "wert": "Rapide et simple" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Fits for", "wert": "Filter box type FDI-100" },
-          { "schluessel": "Material", "wert": "Robust filter fleece" },
-          { "schluessel": "Replacement", "wert": "Quick and easy" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFI-100-M5",
-      "artikelname": {
-        "de": "Ersatzfilter-M5- FDI-100",
-        "nl": "Vervangingsfilter-M5- FDI-100",
-        "fr": "Filtre de rechange-M5- FDI-100",
-        "en": "Replacement Filter-M5- FDI-100"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter M5 für die Filterbox Typ FDI-100 bietet eine mittlere Filterleistung und ist ideal für Anwendungen, die eine ausgewogene Luftreinigung erfordern. Robust und leicht zu wechseln.</p>",
-        "nl": "<p>De vervangingsfilter M5 voor filterbox type FDI-100 biedt een gemiddelde filterprestatie en is ideaal voor toepassingen die een gebalanceerde luchtzuivering vereisen. Robuust en eenvoudig te vervangen.</p>",
-        "fr": "<p>Le filtre de rechange M5 pour boîte de filtre type FDI-100 offre une performance de filtration moyenne et est idéal pour les applications nécessitant une purification d'air équilibrée. Robuste et facile à remplacer.</p>",
-        "en": "<p>The replacement filter M5 for filter box type FDI-100 offers medium filtration performance and is ideal for applications requiring balanced air purification. Durable and easy to replace.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "M5" },
-          { "schluessel": "Passend für", "wert": "Filterbox Typ FDI-100" },
-          { "schluessel": "Material", "wert": "Hochwertiges Filtervlies" },
-          { "schluessel": "Austausch", "wert": "Einfach und schnell" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "M5" },
-          { "schluessel": "Geschikt voor", "wert": "Filterbox type FDI-100" },
-          { "schluessel": "Materiaal", "wert": "Hoogwaardig filtervlies" },
-          { "schluessel": "Vervanging", "wert": "Eenvoudig en snel" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "M5" },
-          { "schluessel": "Compatible avec", "wert": "Boîte de filtre type FDI-100" },
-          { "schluessel": "Matériau", "wert": "Média filtrant de haute qualité" },
-          { "schluessel": "Remplacement", "wert": "Simple et rapide" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "M5" },
-          { "schluessel": "Fits for", "wert": "Filter box type FDI-100" },
-          { "schluessel": "Material", "wert": "High-quality filter fleece" },
-          { "schluessel": "Replacement", "wert": "Easy and quick" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "FIFI-000",
+    "master": [
+        {
+            "artikelnummer": "FIFI-000",
+            "artikelname": "Ersatzfilter für Filterbox Typ FDI",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI",
+            "afs_artikel_id": 52886,
+            "meta_title": "Ersatzfilter für Filterbox Typ FDI",
+            "meta_description": "Ersatzfilter für Filterbox Typ FDI &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-100-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-100",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-100 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52907,
+            "meta_title": "Ersatzfilter-F7- FDI-100",
+            "meta_description": "Ersatzfilter-F7- FDI-100 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-100-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-100",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-100 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52885,
+            "meta_title": "Ersatzfilter-G4- FDI-100",
+            "meta_description": "Ersatzfilter-G4- FDI-100 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-100-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-100",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-100 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52891,
+            "meta_title": "Ersatzfilter-M5- FDI-100",
+            "meta_description": "Ersatzfilter-M5- FDI-100 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-125-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-125",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-125 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52908,
+            "meta_title": "Ersatzfilter-F7- FDI-125",
+            "meta_description": "Ersatzfilter-F7- FDI-125 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-125-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-125",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-125 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52887,
+            "meta_title": "Ersatzfilter-G4- FDI-125",
+            "meta_description": "Ersatzfilter-G4- FDI-125 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-125-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-125",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-125 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52892,
+            "meta_title": "Ersatzfilter-M5- FDI-125",
+            "meta_description": "Ersatzfilter-M5- FDI-125 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-160-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-160",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-160 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52909,
+            "meta_title": "Ersatzfilter-F7- FDI-160",
+            "meta_description": "Ersatzfilter-F7- FDI-160 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-160-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-160",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-160 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52888,
+            "meta_title": "Ersatzfilter-G4- FDI-160",
+            "meta_description": "Ersatzfilter-G4- FDI-160 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-160-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-160",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-160 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52893,
+            "meta_title": "Ersatzfilter-M5- FDI-160",
+            "meta_description": "Ersatzfilter-M5- FDI-160 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-200-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-200",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-200 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52910,
+            "meta_title": "Ersatzfilter-F7- FDI-200",
+            "meta_description": "Ersatzfilter-F7- FDI-200 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-200-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-200",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-200 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52889,
+            "meta_title": "Ersatzfilter-G4- FDI-200",
+            "meta_description": "Ersatzfilter-G4- FDI-200 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-200-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-200",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-200 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52894,
+            "meta_title": "Ersatzfilter-M5- FDI-200",
+            "meta_description": "Ersatzfilter-M5- FDI-200 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-250-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-250",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-250 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52911,
+            "meta_title": "Ersatzfilter-F7- FDI-250",
+            "meta_description": "Ersatzfilter-F7- FDI-250 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-250-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-250",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-250 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52890,
+            "meta_title": "Ersatzfilter-G4- FDI-250",
+            "meta_description": "Ersatzfilter-G4- FDI-250 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-250-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-250",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-250 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52901,
+            "meta_title": "Ersatzfilter-M5- FDI-250",
+            "meta_description": "Ersatzfilter-M5- FDI-250 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-315-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-315",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-315 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52912,
+            "meta_title": "Ersatzfilter-F7- FDI-315",
+            "meta_description": "Ersatzfilter-F7- FDI-315 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-315-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-315",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-315 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52896,
+            "meta_title": "Ersatzfilter-G4- FDI-315",
+            "meta_description": "Ersatzfilter-G4- FDI-315 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-315-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-315",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-315 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52902,
+            "meta_title": "Ersatzfilter-M5- FDI-315",
+            "meta_description": "Ersatzfilter-M5- FDI-315 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-355-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-355",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-355 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52913,
+            "meta_title": "Ersatzfilter-F7- FDI-355",
+            "meta_description": "Ersatzfilter-F7- FDI-355 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-355-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-355",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-355 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52897,
+            "meta_title": "Ersatzfilter-G4- FDI-355",
+            "meta_description": "Ersatzfilter-G4- FDI-355 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-355-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-355",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-355 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52903,
+            "meta_title": "Ersatzfilter-M5- FDI-355",
+            "meta_description": "Ersatzfilter-M5- FDI-355 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-400-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-400",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-400 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52914,
+            "meta_title": "Ersatzfilter-F7- FDI-400",
+            "meta_description": "Ersatzfilter-F7- FDI-400 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-400-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-400",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-400 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52898,
+            "meta_title": "Ersatzfilter-G4- FDI-400",
+            "meta_description": "Ersatzfilter-G4- FDI-400 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-400-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-400",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-400 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52904,
+            "meta_title": "Ersatzfilter-M5- FDI-400",
+            "meta_description": "Ersatzfilter-M5- FDI-400 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-500-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-500",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-500 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52915,
+            "meta_title": "Ersatzfilter-F7- FDI-500",
+            "meta_description": "Ersatzfilter-F7- FDI-500 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-500-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-500",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-500 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52899,
+            "meta_title": "Ersatzfilter-G4- FDI-500",
+            "meta_description": "Ersatzfilter-G4- FDI-500 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-500-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-500",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-500 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52905,
+            "meta_title": "Ersatzfilter-M5- FDI-500",
+            "meta_description": "Ersatzfilter-M5- FDI-500 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-630-F7",
+            "artikelname": "Ersatzfilter-F7- FDI-630",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-630 Material : Stahl Beschichtung : verzinkt Filterqualität : F7 (ePM1-55-DSG-4p)",
+            "afs_artikel_id": 52916,
+            "meta_title": "Ersatzfilter-F7- FDI-630",
+            "meta_description": "Ersatzfilter-F7- FDI-630 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-630-G4",
+            "artikelname": "Ersatzfilter-G4- FDI-630",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-630 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52900,
+            "meta_title": "Ersatzfilter-G4- FDI-630",
+            "meta_description": "Ersatzfilter-G4- FDI-630 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFI-630-M5",
+            "artikelname": "Ersatzfilter-M5- FDI-630",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FDI für Filterbox : FDI-630 Material : Stahl Beschichtung : verzinkt Filterqualität : M5 (ePM10-65-SE-2p)",
+            "afs_artikel_id": 52906,
+            "meta_title": "Ersatzfilter-M5- FDI-630",
+            "meta_description": "Ersatzfilter-M5- FDI-630 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

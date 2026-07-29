@@ -8,7 +8,6 @@ class MissingTranslationRepository
     private const REQUIRED_MISSING_TABLES = [
         'missing_article_translations',
         'missing_category_translations',
-        'missing_attribute_translations',
     ];
     private bool $attributeTrackingEnsured = false;
 
@@ -41,15 +40,11 @@ class MissingTranslationRepository
             return [];
         }
 
-        $this->ensureAttributeTrackingRows();
-
         $sql = "SELECT language
                 FROM (
                     SELECT language FROM missing_article_translations
                     UNION
                     SELECT language FROM missing_category_translations
-                    UNION
-                    SELECT language FROM missing_attribute_translations
                 ) AS languages
                 ORDER BY language";
 
@@ -67,15 +62,13 @@ class MissingTranslationRepository
             ];
         }
 
-        $this->ensureAttributeTrackingRows();
-
         return [
             'missing_articles' => $this->countByStatus('missing_article_translations', $language, false),
             'missing_categories' => $this->countByStatus('missing_category_translations', $language, false),
-            'missing_attributes' => $this->countByStatus('missing_attribute_translations', $language, false),
+            'missing_attributes' => $this->countAttributeStatuses($language, false),
             'done_total' => $this->countByStatus('missing_article_translations', $language, true)
                 + $this->countByStatus('missing_category_translations', $language, true)
-                + $this->countByStatus('missing_attribute_translations', $language, true),
+                + $this->countAttributeStatuses($language, true),
         ];
     }
 
@@ -180,10 +173,74 @@ class MissingTranslationRepository
         $items = [];
         foreach ($rows as $row) {
             $row['overall_status'] = $this->calculateOverallStatus($row['languages']);
+            if (!$this->matchesArticleOnlineFilter($row, $filters)) {
+                continue;
+            }
+
             $items[] = $row;
         }
 
         return $this->groupArticleOverviewItems($items, $filters);
+    }
+
+    public function findArticleOverviewItem(string $articleId): ?array
+    {
+        $articleId = trim($articleId);
+        if ($articleId === '') {
+            return null;
+        }
+
+        $stageProducts = $this->loadStageProductArticleMap();
+        $row = $this->createArticleOverviewRow($articleId);
+        $found = false;
+
+        $translationStatement = $this->pdo->prepare(
+            "SELECT artikel_id, article_number, master_article_number, is_master, article_name, language, updated_at
+             FROM article_translations
+             WHERE artikel_id = :article_id"
+        );
+        $translationStatement->execute(['article_id' => $articleId]);
+
+        foreach ($translationStatement->fetchAll() as $translation) {
+            $found = true;
+            $row['article_number'] = $row['article_number'] ?: (string) ($translation['article_number'] ?? '');
+            $row['master_article_number'] = $row['master_article_number'] ?: (string) ($translation['master_article_number'] ?? '');
+            $row['is_master'] = $row['is_master'] || $this->isTruthyValue($translation['is_master'] ?? null);
+            $row['article_name'] = $row['article_name'] ?: (string) ($translation['article_name'] ?? '');
+            $this->applyStageProductArticleMeta($row, $stageProducts);
+            $row['languages'][$translation['language']] = 'completed';
+            $row['edit_language'] ??= $translation['language'];
+            $row['last_edited_at'] = $this->maxDate($row['last_edited_at'], (string) ($translation['updated_at'] ?? ''));
+        }
+
+        if ($this->hasTrackingTables()) {
+            $missingStatement = $this->pdo->prepare(
+                "SELECT article_id, article_number, article_name, language, status, detected_at, last_checked_at
+                 FROM missing_article_translations
+                 WHERE article_id = :article_id"
+            );
+            $missingStatement->execute(['article_id' => $articleId]);
+
+            foreach ($missingStatement->fetchAll() as $missing) {
+                $found = true;
+                $row['article_number'] = $row['article_number'] ?: (string) ($missing['article_number'] ?? '');
+                $row['article_name'] = $row['article_name'] ?: (string) ($missing['article_name'] ?? '');
+                $this->applyStageProductArticleMeta($row, $stageProducts);
+                $row['detected_at'] = $this->minDate($row['detected_at'], (string) ($missing['detected_at'] ?? ''));
+                $row['last_checked_at'] = $this->maxDate($row['last_checked_at'], (string) ($missing['last_checked_at'] ?? ''));
+                $row['languages'][$missing['language']] = (string) ($missing['status'] ?? 'missing');
+                $row['edit_language'] ??= $missing['language'];
+            }
+        }
+
+        $this->applyStageProductArticleMeta($row, $stageProducts);
+        if (!$found && $row['article_number'] === '' && $row['article_name'] === '' && !$row['is_master']) {
+            return null;
+        }
+
+        $row['overall_status'] = $this->calculateOverallStatus($row['languages']);
+
+        return $row;
     }
 
     public function getMissingCategories(array $filters): array
@@ -336,24 +393,18 @@ class MissingTranslationRepository
             unset($row);
         }
 
-        foreach ($this->pdo->query(
-            "SELECT article_id, article_number, sort_order, language, attribute_name, attribute_value, source_directory
-             FROM attribute_translations"
-        )->fetchAll() as $translation) {
+        foreach ($this->loadSourceAttributeRows() as $translation) {
             $key = $this->buildAttributeRowKey((string) $translation['article_id'], (string) $translation['sort_order']);
             $row = &$rows[$key];
             if (!isset($row)) {
-                $row = $this->createAttributeOverviewRow((string) $translation['article_id'], (string) $translation['sort_order']);
+                continue;
             }
 
-            $row['article_number'] = $row['article_number'] ?: (string) ($translation['article_number'] ?? '');
-            $row['source_directory'] = $row['source_directory'] ?: (string) ($translation['source_directory'] ?? '');
-            if (
-                (string) ($translation['language'] ?? '') !== 'de'
-                && $this->hasAttributeContent($translation)
-            ) {
-                $row['languages'][(string) $translation['language']] = 'completed';
-                $row['edit_language'] ??= (string) $translation['language'];
+            foreach (['en', 'fr', 'nl'] as $language) {
+                if ($this->hasCompleteGlossaryTranslation($translation, $language)) {
+                    $row['languages'][$language] = 'completed';
+                    $row['edit_language'] ??= $language;
+                }
             }
             unset($row);
         }
@@ -392,10 +443,6 @@ class MissingTranslationRepository
             }
 
             if (($filters['attribute_name'] ?? '') !== '' && stripos($row['attribute_name'], (string) $filters['attribute_name']) === false) {
-                continue;
-            }
-
-            if (($filters['attribute_value'] ?? '') !== '' && stripos($row['attribute_value'], (string) $filters['attribute_value']) === false) {
                 continue;
             }
 
@@ -941,6 +988,39 @@ class MissingTranslationRepository
         return (int) $statement->fetchColumn();
     }
 
+    private function countAttributeStatuses(?string $language, bool $done): int
+    {
+        $statement = $this->pdo->query(
+            'SELECT de, en, fr, nl
+             FROM attribute_translations
+             WHERE is_active = 1'
+        );
+
+        $count = 0;
+        foreach ($statement->fetchAll() as $row) {
+            $statuses = [
+                'de' => trim((string) ($row['de'] ?? '')) !== '' ? 'completed' : 'missing',
+                'en' => trim((string) ($row['en'] ?? '')) !== '' ? 'completed' : 'missing',
+                'fr' => trim((string) ($row['fr'] ?? '')) !== '' ? 'completed' : 'missing',
+                'nl' => trim((string) ($row['nl'] ?? '')) !== '' ? 'completed' : 'missing',
+            ];
+
+            if ($language !== null && $language !== '') {
+                $isDone = ($statuses[$language] ?? 'missing') === 'completed';
+            } else {
+                $isDone = ($statuses['en'] ?? 'missing') === 'completed'
+                    && ($statuses['fr'] ?? 'missing') === 'completed'
+                    && ($statuses['nl'] ?? 'missing') === 'completed';
+            }
+
+            if ($done === $isDone) {
+                $count++;
+            }
+        }
+
+        return $count;
+    }
+
     private function guardTrackingTables(): void
     {
         $missingTables = $this->getMissingTableNames();
@@ -961,6 +1041,8 @@ class MissingTranslationRepository
             'article_number' => '',
             'master_article_number' => '',
             'is_master' => false,
+            'is_online' => false,
+            'exists_in_stage' => false,
             'article_name' => '',
             'languages' => array_fill_keys(self::SUPPORTED_LANGUAGES, 'missing'),
             'detected_at' => '',
@@ -1241,6 +1323,16 @@ class MissingTranslationRepository
         return true;
     }
 
+    private function matchesArticleOnlineFilter(array $row, array $filters): bool
+    {
+        return match ((string) ($filters['online_status'] ?? '')) {
+            'online' => !empty($row['exists_in_stage']) && !empty($row['is_online']),
+            'offline' => !empty($row['exists_in_stage']) && empty($row['is_online']),
+            'not_in_stage' => empty($row['exists_in_stage']),
+            default => true,
+        };
+    }
+
     private function articleGroupContainsValue(array $group, string $field, string $needle): bool
     {
         $rows = array_merge([$group['master']], $group['slaves']);
@@ -1319,7 +1411,8 @@ class MissingTranslationRepository
                     is_master,
                     is_slave,
                     master_sku,
-                    master_afs_artikel_id
+                    master_afs_artikel_id,
+                    online_flag
                  FROM stage_sync.stage_products"
             );
         } catch (Throwable) {
@@ -1342,6 +1435,7 @@ class MissingTranslationRepository
                 'is_slave' => $this->isTruthyValue($row['is_slave'] ?? null),
                 'master_article_number' => trim((string) ($row['master_sku'] ?? '')),
                 'master_article_id' => trim((string) ($row['master_afs_artikel_id'] ?? '')),
+                'is_online' => $this->isTruthyValue($row['online_flag'] ?? null),
             ];
 
             if ($id !== '') {
@@ -1359,11 +1453,13 @@ class MissingTranslationRepository
     private function applyStageProductArticleMeta(array &$row, array $stageProducts): void
     {
         $meta = null;
+        $existsInStage = false;
         $articleId = trim((string) ($row['article_id'] ?? ''));
         $articleNumber = trim((string) ($row['article_number'] ?? ''));
 
         if ($articleId !== '' && isset($stageProducts['by_id'][$articleId])) {
             $meta = $stageProducts['by_id'][$articleId];
+            $existsInStage = true;
         } elseif ($articleNumber !== '' && isset($stageProducts['by_sku'][$articleNumber])) {
             $meta = $stageProducts['by_sku'][$articleNumber];
         }
@@ -1376,6 +1472,8 @@ class MissingTranslationRepository
         $row['article_name'] = $row['article_name'] !== '' ? $row['article_name'] : $meta['article_name'];
         $row['master_article_number'] = $meta['master_article_number'] !== '' ? $meta['master_article_number'] : $row['master_article_number'];
         $row['is_master'] = $row['is_master'] || $meta['is_master'];
+        $row['is_online'] = $existsInStage && $meta['is_online'];
+        $row['exists_in_stage'] = $existsInStage;
     }
 
     private function ensureAttributeTrackingRows(): void
@@ -1409,17 +1507,16 @@ class MissingTranslationRepository
             $groups[$key]['languages']['de'] = true;
         }
 
-        foreach ($this->pdo->query(
-            "SELECT article_id, sort_order, language, attribute_name, attribute_value
-             FROM attribute_translations"
-        )->fetchAll() as $row) {
-            $key = $this->buildAttributeRowKey((string) $row['article_id'], (string) $row['sort_order']);
+        foreach ($this->loadSourceAttributeRows() as $row) {
+            $key = $this->buildAttributeRowKey((string) ($row['article_id'] ?? ''), (string) ($row['sort_order'] ?? ''));
             if (!isset($groups[$key])) {
                 continue;
             }
 
-            if ($this->hasAttributeContent($row)) {
-                $groups[$key]['languages'][(string) $row['language']] = true;
+            foreach (['en', 'fr', 'nl'] as $language) {
+                if ($this->hasCompleteGlossaryTranslation($row, $language)) {
+                    $groups[$key]['languages'][$language] = true;
+                }
             }
         }
 
@@ -1507,9 +1604,11 @@ class MissingTranslationRepository
                     continue;
                 }
 
+                [$articleId, $sortOrder] = explode('#', $key, 2) + ['', ''];
+
                 $delete->execute([
-                    'article_id' => $groups[$key]['article_id'] ?? '',
-                    'sort_order' => $groups[$key]['sort_order'] ?? '',
+                    'article_id' => $groups[$key]['article_id'] ?? $articleId,
+                    'sort_order' => $groups[$key]['sort_order'] ?? $sortOrder,
                     'language' => $language,
                 ]);
             }
@@ -1555,36 +1654,6 @@ class MissingTranslationRepository
             }
         }
 
-        foreach ($this->pdo->query(
-            "SELECT article_id, article_number, sort_order, attribute_name, attribute_value, source_directory
-             FROM attribute_translations
-             WHERE language = 'de'"
-        )->fetchAll() as $row) {
-            if (!$this->hasAttributeContent($row)) {
-                continue;
-            }
-
-            $articleId = trim((string) ($row['article_id'] ?? ''));
-            $sortOrder = trim((string) ($row['sort_order'] ?? ''));
-            if ($articleId === '' || $sortOrder === '') {
-                continue;
-            }
-
-            $key = $this->buildAttributeRowKey($articleId, $sortOrder);
-            if (isset($rows[$key])) {
-                continue;
-            }
-
-            $rows[$key] = [
-                'article_id' => $articleId,
-                'article_number' => trim((string) ($row['article_number'] ?? '')),
-                'sort_order' => $sortOrder,
-                'attribute_name' => trim((string) ($row['attribute_name'] ?? '')),
-                'attribute_value' => trim((string) ($row['attribute_value'] ?? '')),
-                'source_directory' => (string) ($row['source_directory'] ?? ''),
-            ];
-        }
-
         return array_values($rows);
     }
 
@@ -1597,5 +1666,58 @@ class MissingTranslationRepository
     {
         return trim((string) ($row['attribute_name'] ?? '')) !== ''
             || trim((string) ($row['attribute_value'] ?? '')) !== '';
+    }
+
+    private function hasCompleteGlossaryTranslation(array $sourceRow, string $language): bool
+    {
+        if ($language === 'de') {
+            return $this->hasAttributeContent($sourceRow);
+        }
+
+        $sourceName = trim((string) ($sourceRow['attribute_name'] ?? ''));
+        if ($sourceName !== '' && $this->findGlossaryTranslation($sourceName, $language) === '') {
+            return false;
+        }
+
+        return $sourceName !== '';
+    }
+
+    private function findGlossaryTranslation(string $sourceText, string $language): string
+    {
+        $sourceText = trim($sourceText);
+        if ($sourceText === '' || $language === 'de') {
+            return $sourceText;
+        }
+
+        $normalizedKey = $this->normalizeTextKey($sourceText);
+        if ($normalizedKey === '') {
+            return '';
+        }
+
+        $statement = $this->pdo->prepare(
+            'SELECT `' . $language . '`
+             FROM attribute_translations
+             WHERE normalized_key = :normalized_key
+               AND is_active = 1
+             LIMIT 1'
+        );
+        $statement->execute(['normalized_key' => $normalizedKey]);
+        $value = $statement->fetchColumn();
+
+        return $value === false ? '' : trim((string) $value);
+    }
+
+    private function normalizeTextKey(string $value): string
+    {
+        $value = trim(preg_replace('/\s+/u', ' ', $value) ?? $value);
+        if ($value === '') {
+            return '';
+        }
+
+        if (function_exists('mb_strtolower')) {
+            return mb_strtolower($value, 'UTF-8');
+        }
+
+        return strtolower($value);
     }
 }

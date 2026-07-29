@@ -1,0 +1,985 @@
+{
+    "artikelname": {
+        "de": "Absaugsammler SMER, rund oder eckig und verzinkt",
+        "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt",
+        "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé",
+        "en": "SMER extraction manifold, round or rectangular and galvanized"
+    },
+    "werbetext": {
+        "de": "<p><strong>Absaugsammler SMER, rund oder eckig und verzinkt</strong> bezeichnet eine Produktserie mit mehreren klar abgegrenzten Ausführungen. Die Varianten werden über ihre exakten Artikelnummern und individuellen technischen Daten ausgewählt. Verfügbar sind: SME-2-verz., SME-3-verz., SME-4-verz., SME-5-verz., SMR-3-verz., SMR-4-verz., SMR-5-verz.. Damit bleibt jede bestellbare Ausführung eindeutig identifizierbar.</p><p>Über die gesamte Serie sind folgende dokumentierte Auswahlwerte vorhanden: Nennweite: Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5; Bauform: eckig, rund; Material: Stahl, t=0,9mm; Beschichtung: verzinkt; Rohranschluss: oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch. Unterschiedliche Angaben werden auf Masterebene zusammengefasst; ein genannter Bereich beschreibt daher die Auswahl zwischen Varianten und nicht automatisch jeden einzelnen Artikel. Gemeinsam vorhandene Werte werden nur einmal ausgewiesen. Nicht dokumentierte Eigenschaften werden nicht ergänzt.</p><p>Für die Bestellung sollten zuerst Produktserie und gewünschte Ausführung bestimmt und anschließend die konkrete SKU mit ihren Variantendaten geprüft werden. Die einzelnen Einträge enthalten ausschließlich ihre jeweils gültigen Werte. So lassen sich Größen, Materialien, Leistungen, Anschlüsse oder Bauformen anhand der tatsächlich gelieferten Daten vergleichen, ohne Werte zwischen Modellen zu vermischen. Der Masterartikel bietet damit einen strukturierten Überblick, während jede Variante eigenständig und präzise beschrieben bleibt.</p>",
+        "nl": "<p><strong>SMER-afzuigcollector, rond of rechthoekig en verzinkt</strong> duidt een productserie met meerdere duidelijk afgebakende uitvoeringen aan. De varianten worden via hun exacte artikelnummers en individuele technische gegevens gekozen. Beschikbaar zijn: SME-2-verz., SME-3-verz., SME-4-verz., SME-5-verz., SMR-3-verz., SMR-4-verz., SMR-5-verz.. Iedere bestelbare uitvoering blijft daardoor eenduidig herkenbaar.</p><p>Over de volledige serie zijn de volgende gedocumenteerde selectiewaarden aanwezig: Nominale diameter: Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5; Vorm: rechthoekig, rond; Materiaal: Staal, t=0,9mm; Coating: verzinkt; Buisaansluiting: boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch. Verschillende gegevens worden op masterniveau samengevat; een genoemd bereik beschrijft dus de keuze tussen varianten en geldt niet automatisch volledig voor ieder afzonderlijk artikel. Gemeenschappelijke waarden worden slechts eenmaal vermeld. Niet gedocumenteerde eigenschappen worden niet toegevoegd.</p><p>Bepaal vóór bestelling eerst de productserie en gewenste uitvoering en controleer daarna de concrete SKU met haar variantgegevens. De afzonderlijke vermeldingen bevatten uitsluitend hun eigen geldige waarden. Zo kunnen maten, materialen, prestaties, aansluitingen of vormen volgens de werkelijk aangeleverde gegevens worden vergeleken, zonder waarden tussen modellen te vermengen. Het masterartikel biedt daarmee een gestructureerd overzicht, terwijl iedere variant zelfstandig en nauwkeurig beschreven blijft.</p>",
+        "fr": "<p><strong>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé</strong> désigne une série comprenant plusieurs versions distinctes. La sélection repose sur les références exactes et les données individuelles. Références disponibles: SME-2-verz., SME-3-verz., SME-4-verz., SME-5-verz., SMR-3-verz., SMR-4-verz., SMR-5-verz.. Chaque version reste ainsi identifiable clairement.</p><p>La série présente les valeurs documentées suivantes: Diamètre nominal: Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5; Forme: rectangulaire, rond; Matériau: Acier, t=0,9mm; Revêtement: galvanisé; Raccord de tube: en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch. Les indications différentes sont regroupées au niveau maître. Une plage décrit donc le choix entre variantes et ne s’applique pas entièrement à chaque article. Les valeurs communes sont indiquées une seule fois et aucune propriété absente n’est ajoutée.</p><p>Avant la commande, déterminez la version souhaitée, puis vérifiez sa SKU et ses propres données. Dimensions, matériaux, performances, raccordements ou formes peuvent être comparés sans mélanger les modèles. Le produit maître fournit une vue structurée, tandis que chaque variante conserve une description autonome, précise et limitée aux informations de la source.</p>",
+        "en": "<p><strong>SMER extraction manifold, round or rectangular and galvanized</strong> identifies a product series with several clearly separated versions. Variants are selected through their exact article numbers and individual technical data. Available references are: SME-2-verz., SME-3-verz., SME-4-verz., SME-5-verz., SMR-3-verz., SMR-4-verz., SMR-5-verz.. Every orderable version consequently remains unambiguous.</p><p>Across the series, the following documented selection values are available: Nominal diameter: Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5; Shape: rectangular, roand; Material: Steel, t=0,9mm; Coating: galvanized; Pipe connection: top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch. Differing specifications are summarized at master level; a stated range therefore describes choices between variants and does not automatically apply in full to every single article. Shared values are listed only once. Undocumented properties are not added.</p><p>Before ordering, first determine the product series and required version, then check the specific SKU with its variant data. Individual entries contain only their respective valid values. Dimensions, materials, performance figures, connections or shapes can therefore be compared from the information actually supplied without mixing values between models. The master product provides a structured overview, while each variant remains independently and precisely described.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Absaugsammler SMER, rund oder eckig und verzinkt umfasst mehrere eigenständig dokumentierte Varianten. Die Serie bietet folgende technische Auswahl: Nennweite: Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5; Bauform: eckig, rund; Material: Stahl, t=0,9mm. Diese Angaben fassen die gelieferten Variantendaten zusammen und stellen keine vollständige Eigenschaftsliste jedes Einzelartikels dar. Für eine genaue Bestellung ist deshalb stets die konkrete SKU mit ihren eigenen Werten zu prüfen.</p>",
+        "nl": "<p>SMER-afzuigcollector, rond of rechthoekig en verzinkt omvat meerdere zelfstandig gedocumenteerde varianten. De serie biedt de volgende technische keuze: Nominale diameter: Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5; Vorm: rechthoekig, rond; Materiaal: Staal, t=0,9mm. Deze informatie vat de aangeleverde variantgegevens samen en vormt geen volledige eigenschappenlijst van ieder afzonderlijk artikel. Controleer daarom voor een exacte bestelling steeds de concrete SKU met haar eigen waarden.</p>",
+        "fr": "<p>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé comprend plusieurs variantes documentées séparément. La sélection technique inclut: Diamètre nominal: Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5; Forme: rectangulaire, rond; Matériau: Acier, t=0,9mm. Ces indications résument les variantes et ne décrivent pas entièrement chaque article. Pour une commande précise, vérifiez toujours la SKU concrète avec ses propres valeurs. Les données manquantes ne sont pas ajoutées.</p>",
+        "en": "<p>SMER extraction manifold, round or rectangular and galvanized comprises several independently documented variants. The series offers the following technical selection: Nominal diameter: Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5; Shape: rectangular, roand; Material: Steel, t=0,9mm. This information summarizes the supplied variant data and is not a complete property list for every individual article. For accurate ordering, always check the specific SKU together with its own values.</p>"
+    },
+    "meta_title": {
+        "de": "Absaugsammler SMER, rund oder eckig und verzinkt",
+        "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt",
+        "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé",
+        "en": "SMER extraction manifold, round or rectangular and galvanized"
+    },
+    "meta_description": {
+        "de": "Absaugsammler SMER, rund oder eckig und verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+        "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+        "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+        "en": "SMER extraction manifold, round or rectangular and galvanized | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite",
+                "wert": "Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5"
+            },
+            {
+                "schluessel": "Bauform",
+                "wert": "eckig, rund"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl, t=0,9mm"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Rohranschluss",
+                "wert": "oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale diameter",
+                "wert": "Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5"
+            },
+            {
+                "schluessel": "Vorm",
+                "wert": "rechthoekig, rond"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Staal, t=0,9mm"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Buisaansluiting",
+                "wert": "boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal",
+                "wert": "Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5"
+            },
+            {
+                "schluessel": "Forme",
+                "wert": "rectangulaire, rond"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Acier, t=0,9mm"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "galvanisé"
+            },
+            {
+                "schluessel": "Raccord de tube",
+                "wert": "en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal diameter",
+                "wert": "Stutzenanzahl : 2, Stutzenanzahl : 3, Stutzenanzahl : 4, Stutzenanzahl : 5"
+            },
+            {
+                "schluessel": "Shape",
+                "wert": "rectangular, roand"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Steel, t=0,9mm"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanized"
+            },
+            {
+                "schluessel": "Pipe connection",
+                "wert": "top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "SME-2-verz.",
+            "artikelname": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-2-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-2-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-2-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-2-verz."
+            },
+            "werbetext": {
+                "de": "<p><strong>Absaugsammler SMER, rund oder eckig und verzinkt – SME-2-verz.</strong> ist die unter der SKU SME-2-verz. geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für SME-2-verz. folgende Angaben: Nennweite: Stutzenanzahl : 2; Bauform: eckig; Material: Stahl, t=0,9mm; Beschichtung: verzinkt; Rohranschluss: oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich SME-2-verz. sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-2-verz.</strong> is de concreet gedocumenteerde uitvoering die onder SKU SME-2-verz. wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor SME-2-verz. de volgende informatie: Nominale diameter: Stutzenanzahl : 2; Vorm: rechthoekig; Materiaal: Staal, t=0,9mm; Coating: verzinkt; Buisaansluiting: boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is SME-2-verz. betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-2-verz.</strong> est la version documentée sous la SKU SME-2-verz.. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour SME-2-verz.: Diamètre nominal: Stutzenanzahl : 2; Forme: rectangulaire; Matériau: Acier, t=0,9mm; Revêtement: galvanisé; Raccord de tube: en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi SME-2-verz. des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>SMER extraction manifold, round or rectangular and galvanized – SME-2-verz.</strong> is the specifically documented version listed under SKU SME-2-verz.. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For SME-2-verz., the source states the following information: Nominal diameter: Stutzenanzahl : 2; Shape: rectangular; Material: Steel, t=0,9mm; Coating: galvanized; Pipe connection: top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes SME-2-verz. from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Absaugsammler SMER, rund oder eckig und verzinkt – SME-2-verz. wird exakt unter der SKU SME-2-verz. geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: Stutzenanzahl : 2; Bauform: eckig; Material: Stahl, t=0,9mm. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-2-verz. wordt exact onder SKU SME-2-verz. gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: Stutzenanzahl : 2; Vorm: rechthoekig; Materiaal: Staal, t=0,9mm. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-2-verz. porte exactement la SKU SME-2-verz.. La source définit cette version ainsi: Diamètre nominal: Stutzenanzahl : 2; Forme: rectangulaire; Matériau: Acier, t=0,9mm. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>SMER extraction manifold, round or rectangular and galvanized – SME-2-verz. is listed exactly under SKU SME-2-verz.. Its specific version is defined by the following source data: Nominal diameter: Stutzenanzahl : 2; Shape: rectangular; Material: Steel, t=0,9mm. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-2-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-2-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-2-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-2-verz."
+            },
+            "meta_description": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-2-verz. | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-2-verz. | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-2-verz. | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-2-verz. | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "Stutzenanzahl : 2"
+                    },
+                    {
+                        "schluessel": "Bauform",
+                        "wert": "eckig"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "Stutzenanzahl : 2"
+                    },
+                    {
+                        "schluessel": "Vorm",
+                        "wert": "rechthoekig"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "Stutzenanzahl : 2"
+                    },
+                    {
+                        "schluessel": "Forme",
+                        "wert": "rectangulaire"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "Stutzenanzahl : 2"
+                    },
+                    {
+                        "schluessel": "Shape",
+                        "wert": "rectangular"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SME-3-verz.",
+            "artikelname": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-3-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-3-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-3-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-3-verz."
+            },
+            "werbetext": {
+                "de": "<p><strong>Absaugsammler SMER, rund oder eckig und verzinkt – SME-3-verz.</strong> ist die unter der SKU SME-3-verz. geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für SME-3-verz. folgende Angaben: Nennweite: Stutzenanzahl : 3; Bauform: eckig; Material: Stahl, t=0,9mm; Beschichtung: verzinkt; Rohranschluss: oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich SME-3-verz. sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-3-verz.</strong> is de concreet gedocumenteerde uitvoering die onder SKU SME-3-verz. wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor SME-3-verz. de volgende informatie: Nominale diameter: Stutzenanzahl : 3; Vorm: rechthoekig; Materiaal: Staal, t=0,9mm; Coating: verzinkt; Buisaansluiting: boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is SME-3-verz. betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-3-verz.</strong> est la version documentée sous la SKU SME-3-verz.. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour SME-3-verz.: Diamètre nominal: Stutzenanzahl : 3; Forme: rectangulaire; Matériau: Acier, t=0,9mm; Revêtement: galvanisé; Raccord de tube: en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi SME-3-verz. des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>SMER extraction manifold, round or rectangular and galvanized – SME-3-verz.</strong> is the specifically documented version listed under SKU SME-3-verz.. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For SME-3-verz., the source states the following information: Nominal diameter: Stutzenanzahl : 3; Shape: rectangular; Material: Steel, t=0,9mm; Coating: galvanized; Pipe connection: top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes SME-3-verz. from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Absaugsammler SMER, rund oder eckig und verzinkt – SME-3-verz. wird exakt unter der SKU SME-3-verz. geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: Stutzenanzahl : 3; Bauform: eckig; Material: Stahl, t=0,9mm. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-3-verz. wordt exact onder SKU SME-3-verz. gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: Stutzenanzahl : 3; Vorm: rechthoekig; Materiaal: Staal, t=0,9mm. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-3-verz. porte exactement la SKU SME-3-verz.. La source définit cette version ainsi: Diamètre nominal: Stutzenanzahl : 3; Forme: rectangulaire; Matériau: Acier, t=0,9mm. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>SMER extraction manifold, round or rectangular and galvanized – SME-3-verz. is listed exactly under SKU SME-3-verz.. Its specific version is defined by the following source data: Nominal diameter: Stutzenanzahl : 3; Shape: rectangular; Material: Steel, t=0,9mm. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-3-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-3-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-3-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-3-verz."
+            },
+            "meta_description": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-3-verz. | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-3-verz. | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-3-verz. | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-3-verz. | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "Stutzenanzahl : 3"
+                    },
+                    {
+                        "schluessel": "Bauform",
+                        "wert": "eckig"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "Stutzenanzahl : 3"
+                    },
+                    {
+                        "schluessel": "Vorm",
+                        "wert": "rechthoekig"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "Stutzenanzahl : 3"
+                    },
+                    {
+                        "schluessel": "Forme",
+                        "wert": "rectangulaire"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "Stutzenanzahl : 3"
+                    },
+                    {
+                        "schluessel": "Shape",
+                        "wert": "rectangular"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SME-4-verz.",
+            "artikelname": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-4-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-4-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-4-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-4-verz."
+            },
+            "werbetext": {
+                "de": "<p><strong>Absaugsammler SMER, rund oder eckig und verzinkt – SME-4-verz.</strong> ist die unter der SKU SME-4-verz. geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für SME-4-verz. folgende Angaben: Nennweite: Stutzenanzahl : 4; Bauform: eckig; Material: Stahl, t=0,9mm; Beschichtung: verzinkt; Rohranschluss: oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich SME-4-verz. sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-4-verz.</strong> is de concreet gedocumenteerde uitvoering die onder SKU SME-4-verz. wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor SME-4-verz. de volgende informatie: Nominale diameter: Stutzenanzahl : 4; Vorm: rechthoekig; Materiaal: Staal, t=0,9mm; Coating: verzinkt; Buisaansluiting: boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is SME-4-verz. betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-4-verz.</strong> est la version documentée sous la SKU SME-4-verz.. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour SME-4-verz.: Diamètre nominal: Stutzenanzahl : 4; Forme: rectangulaire; Matériau: Acier, t=0,9mm; Revêtement: galvanisé; Raccord de tube: en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi SME-4-verz. des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>SMER extraction manifold, round or rectangular and galvanized – SME-4-verz.</strong> is the specifically documented version listed under SKU SME-4-verz.. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For SME-4-verz., the source states the following information: Nominal diameter: Stutzenanzahl : 4; Shape: rectangular; Material: Steel, t=0,9mm; Coating: galvanized; Pipe connection: top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes SME-4-verz. from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Absaugsammler SMER, rund oder eckig und verzinkt – SME-4-verz. wird exakt unter der SKU SME-4-verz. geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: Stutzenanzahl : 4; Bauform: eckig; Material: Stahl, t=0,9mm. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-4-verz. wordt exact onder SKU SME-4-verz. gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: Stutzenanzahl : 4; Vorm: rechthoekig; Materiaal: Staal, t=0,9mm. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-4-verz. porte exactement la SKU SME-4-verz.. La source définit cette version ainsi: Diamètre nominal: Stutzenanzahl : 4; Forme: rectangulaire; Matériau: Acier, t=0,9mm. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>SMER extraction manifold, round or rectangular and galvanized – SME-4-verz. is listed exactly under SKU SME-4-verz.. Its specific version is defined by the following source data: Nominal diameter: Stutzenanzahl : 4; Shape: rectangular; Material: Steel, t=0,9mm. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-4-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-4-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-4-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-4-verz."
+            },
+            "meta_description": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-4-verz. | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-4-verz. | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-4-verz. | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-4-verz. | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "Stutzenanzahl : 4"
+                    },
+                    {
+                        "schluessel": "Bauform",
+                        "wert": "eckig"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "Stutzenanzahl : 4"
+                    },
+                    {
+                        "schluessel": "Vorm",
+                        "wert": "rechthoekig"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "Stutzenanzahl : 4"
+                    },
+                    {
+                        "schluessel": "Forme",
+                        "wert": "rectangulaire"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "Stutzenanzahl : 4"
+                    },
+                    {
+                        "schluessel": "Shape",
+                        "wert": "rectangular"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SME-5-verz.",
+            "artikelname": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-5-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-5-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-5-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-5-verz."
+            },
+            "werbetext": {
+                "de": "<p><strong>Absaugsammler SMER, rund oder eckig und verzinkt – SME-5-verz.</strong> ist die unter der SKU SME-5-verz. geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für SME-5-verz. folgende Angaben: Nennweite: Stutzenanzahl : 5; Bauform: eckig; Material: Stahl, t=0,9mm; Beschichtung: verzinkt; Rohranschluss: oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich SME-5-verz. sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-5-verz.</strong> is de concreet gedocumenteerde uitvoering die onder SKU SME-5-verz. wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor SME-5-verz. de volgende informatie: Nominale diameter: Stutzenanzahl : 5; Vorm: rechthoekig; Materiaal: Staal, t=0,9mm; Coating: verzinkt; Buisaansluiting: boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is SME-5-verz. betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-5-verz.</strong> est la version documentée sous la SKU SME-5-verz.. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour SME-5-verz.: Diamètre nominal: Stutzenanzahl : 5; Forme: rectangulaire; Matériau: Acier, t=0,9mm; Revêtement: galvanisé; Raccord de tube: en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi SME-5-verz. des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>SMER extraction manifold, round or rectangular and galvanized – SME-5-verz.</strong> is the specifically documented version listed under SKU SME-5-verz.. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For SME-5-verz., the source states the following information: Nominal diameter: Stutzenanzahl : 5; Shape: rectangular; Material: Steel, t=0,9mm; Coating: galvanized; Pipe connection: top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes SME-5-verz. from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Absaugsammler SMER, rund oder eckig und verzinkt – SME-5-verz. wird exakt unter der SKU SME-5-verz. geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: Stutzenanzahl : 5; Bauform: eckig; Material: Stahl, t=0,9mm. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-5-verz. wordt exact onder SKU SME-5-verz. gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: Stutzenanzahl : 5; Vorm: rechthoekig; Materiaal: Staal, t=0,9mm. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-5-verz. porte exactement la SKU SME-5-verz.. La source définit cette version ainsi: Diamètre nominal: Stutzenanzahl : 5; Forme: rectangulaire; Matériau: Acier, t=0,9mm. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>SMER extraction manifold, round or rectangular and galvanized – SME-5-verz. is listed exactly under SKU SME-5-verz.. Its specific version is defined by the following source data: Nominal diameter: Stutzenanzahl : 5; Shape: rectangular; Material: Steel, t=0,9mm. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-5-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-5-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-5-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-5-verz."
+            },
+            "meta_description": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SME-5-verz. | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SME-5-verz. | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SME-5-verz. | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SME-5-verz. | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "Stutzenanzahl : 5"
+                    },
+                    {
+                        "schluessel": "Bauform",
+                        "wert": "eckig"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "Stutzenanzahl : 5"
+                    },
+                    {
+                        "schluessel": "Vorm",
+                        "wert": "rechthoekig"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "Stutzenanzahl : 5"
+                    },
+                    {
+                        "schluessel": "Forme",
+                        "wert": "rectangulaire"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "Stutzenanzahl : 5"
+                    },
+                    {
+                        "schluessel": "Shape",
+                        "wert": "rectangular"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SMR-3-verz.",
+            "artikelname": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-3-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-3-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-3-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-3-verz."
+            },
+            "werbetext": {
+                "de": "<p><strong>Absaugsammler SMER, rund oder eckig und verzinkt – SMR-3-verz.</strong> ist die unter der SKU SMR-3-verz. geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für SMR-3-verz. folgende Angaben: Nennweite: Stutzenanzahl : 3; Bauform: rund; Material: Stahl, t=0,9mm; Beschichtung: verzinkt; Rohranschluss: oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich SMR-3-verz. sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-3-verz.</strong> is de concreet gedocumenteerde uitvoering die onder SKU SMR-3-verz. wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor SMR-3-verz. de volgende informatie: Nominale diameter: Stutzenanzahl : 3; Vorm: rond; Materiaal: Staal, t=0,9mm; Coating: verzinkt; Buisaansluiting: boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is SMR-3-verz. betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-3-verz.</strong> est la version documentée sous la SKU SMR-3-verz.. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour SMR-3-verz.: Diamètre nominal: Stutzenanzahl : 3; Forme: rond; Matériau: Acier, t=0,9mm; Revêtement: galvanisé; Raccord de tube: en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi SMR-3-verz. des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>SMER extraction manifold, round or rectangular and galvanized – SMR-3-verz.</strong> is the specifically documented version listed under SKU SMR-3-verz.. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For SMR-3-verz., the source states the following information: Nominal diameter: Stutzenanzahl : 3; Shape: roand; Material: Steel, t=0,9mm; Coating: galvanized; Pipe connection: top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes SMR-3-verz. from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Absaugsammler SMER, rund oder eckig und verzinkt – SMR-3-verz. wird exakt unter der SKU SMR-3-verz. geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: Stutzenanzahl : 3; Bauform: rund; Material: Stahl, t=0,9mm. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-3-verz. wordt exact onder SKU SMR-3-verz. gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: Stutzenanzahl : 3; Vorm: rond; Materiaal: Staal, t=0,9mm. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-3-verz. porte exactement la SKU SMR-3-verz.. La source définit cette version ainsi: Diamètre nominal: Stutzenanzahl : 3; Forme: rond; Matériau: Acier, t=0,9mm. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>SMER extraction manifold, round or rectangular and galvanized – SMR-3-verz. is listed exactly under SKU SMR-3-verz.. Its specific version is defined by the following source data: Nominal diameter: Stutzenanzahl : 3; Shape: roand; Material: Steel, t=0,9mm. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-3-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-3-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-3-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-3-verz."
+            },
+            "meta_description": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-3-verz. | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-3-verz. | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-3-verz. | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-3-verz. | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "Stutzenanzahl : 3"
+                    },
+                    {
+                        "schluessel": "Bauform",
+                        "wert": "rund"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "Stutzenanzahl : 3"
+                    },
+                    {
+                        "schluessel": "Vorm",
+                        "wert": "rond"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "Stutzenanzahl : 3"
+                    },
+                    {
+                        "schluessel": "Forme",
+                        "wert": "rond"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "Stutzenanzahl : 3"
+                    },
+                    {
+                        "schluessel": "Shape",
+                        "wert": "roand"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SMR-4-verz.",
+            "artikelname": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-4-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-4-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-4-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-4-verz."
+            },
+            "werbetext": {
+                "de": "<p><strong>Absaugsammler SMER, rund oder eckig und verzinkt – SMR-4-verz.</strong> ist die unter der SKU SMR-4-verz. geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für SMR-4-verz. folgende Angaben: Nennweite: Stutzenanzahl : 4; Bauform: rund; Material: Stahl, t=0,9mm; Beschichtung: verzinkt; Rohranschluss: oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich SMR-4-verz. sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-4-verz.</strong> is de concreet gedocumenteerde uitvoering die onder SKU SMR-4-verz. wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor SMR-4-verz. de volgende informatie: Nominale diameter: Stutzenanzahl : 4; Vorm: rond; Materiaal: Staal, t=0,9mm; Coating: verzinkt; Buisaansluiting: boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is SMR-4-verz. betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-4-verz.</strong> est la version documentée sous la SKU SMR-4-verz.. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour SMR-4-verz.: Diamètre nominal: Stutzenanzahl : 4; Forme: rond; Matériau: Acier, t=0,9mm; Revêtement: galvanisé; Raccord de tube: en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi SMR-4-verz. des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>SMER extraction manifold, round or rectangular and galvanized – SMR-4-verz.</strong> is the specifically documented version listed under SKU SMR-4-verz.. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For SMR-4-verz., the source states the following information: Nominal diameter: Stutzenanzahl : 4; Shape: roand; Material: Steel, t=0,9mm; Coating: galvanized; Pipe connection: top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes SMR-4-verz. from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Absaugsammler SMER, rund oder eckig und verzinkt – SMR-4-verz. wird exakt unter der SKU SMR-4-verz. geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: Stutzenanzahl : 4; Bauform: rund; Material: Stahl, t=0,9mm. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-4-verz. wordt exact onder SKU SMR-4-verz. gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: Stutzenanzahl : 4; Vorm: rond; Materiaal: Staal, t=0,9mm. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-4-verz. porte exactement la SKU SMR-4-verz.. La source définit cette version ainsi: Diamètre nominal: Stutzenanzahl : 4; Forme: rond; Matériau: Acier, t=0,9mm. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>SMER extraction manifold, round or rectangular and galvanized – SMR-4-verz. is listed exactly under SKU SMR-4-verz.. Its specific version is defined by the following source data: Nominal diameter: Stutzenanzahl : 4; Shape: roand; Material: Steel, t=0,9mm. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-4-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-4-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-4-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-4-verz."
+            },
+            "meta_description": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-4-verz. | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-4-verz. | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-4-verz. | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-4-verz. | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "Stutzenanzahl : 4"
+                    },
+                    {
+                        "schluessel": "Bauform",
+                        "wert": "rund"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "Stutzenanzahl : 4"
+                    },
+                    {
+                        "schluessel": "Vorm",
+                        "wert": "rond"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "Stutzenanzahl : 4"
+                    },
+                    {
+                        "schluessel": "Forme",
+                        "wert": "rond"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "Stutzenanzahl : 4"
+                    },
+                    {
+                        "schluessel": "Shape",
+                        "wert": "roand"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SMR-5-verz.",
+            "artikelname": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-5-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-5-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-5-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-5-verz."
+            },
+            "werbetext": {
+                "de": "<p><strong>Absaugsammler SMER, rund oder eckig und verzinkt – SMR-5-verz.</strong> ist die unter der SKU SMR-5-verz. geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für SMR-5-verz. folgende Angaben: Nennweite: Stutzenanzahl : 5; Bauform: rund; Material: Stahl, t=0,9mm; Beschichtung: verzinkt; Rohranschluss: oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich SMR-5-verz. sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-5-verz.</strong> is de concreet gedocumenteerde uitvoering die onder SKU SMR-5-verz. wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor SMR-5-verz. de volgende informatie: Nominale diameter: Stutzenanzahl : 5; Vorm: rond; Materiaal: Staal, t=0,9mm; Coating: verzinkt; Buisaansluiting: boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is SMR-5-verz. betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-5-verz.</strong> est la version documentée sous la SKU SMR-5-verz.. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour SMR-5-verz.: Diamètre nominal: Stutzenanzahl : 5; Forme: rond; Matériau: Acier, t=0,9mm; Revêtement: galvanisé; Raccord de tube: en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi SMR-5-verz. des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>SMER extraction manifold, round or rectangular and galvanized – SMR-5-verz.</strong> is the specifically documented version listed under SKU SMR-5-verz.. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For SMR-5-verz., the source states the following information: Nominal diameter: Stutzenanzahl : 5; Shape: roand; Material: Steel, t=0,9mm; Coating: galvanized; Pipe connection: top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes SMR-5-verz. from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Absaugsammler SMER, rund oder eckig und verzinkt – SMR-5-verz. wird exakt unter der SKU SMR-5-verz. geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: Stutzenanzahl : 5; Bauform: rund; Material: Stahl, t=0,9mm. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-5-verz. wordt exact onder SKU SMR-5-verz. gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: Stutzenanzahl : 5; Vorm: rond; Materiaal: Staal, t=0,9mm. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-5-verz. porte exactement la SKU SMR-5-verz.. La source définit cette version ainsi: Diamètre nominal: Stutzenanzahl : 5; Forme: rond; Matériau: Acier, t=0,9mm. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>SMER extraction manifold, round or rectangular and galvanized – SMR-5-verz. is listed exactly under SKU SMR-5-verz.. Its specific version is defined by the following source data: Nominal diameter: Stutzenanzahl : 5; Shape: roand; Material: Steel, t=0,9mm. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-5-verz.",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-5-verz.",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-5-verz.",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-5-verz."
+            },
+            "meta_description": {
+                "de": "Absaugsammler SMER, rund oder eckig und verzinkt – SMR-5-verz. | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "SMER-afzuigcollector, rond of rechthoekig en verzinkt – SMR-5-verz. | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Collecteur d’aspiration SMER, rond ou rectangulaire et galvanisé – SMR-5-verz. | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "SMER extraction manifold, round or rectangular and galvanized – SMR-5-verz. | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "Stutzenanzahl : 5"
+                    },
+                    {
+                        "schluessel": "Bauform",
+                        "wert": "rund"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "oben mit Bord für Spannschelle, unten Stutzen glatt für PU-Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "Stutzenanzahl : 5"
+                    },
+                    {
+                        "schluessel": "Vorm",
+                        "wert": "rond"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "boven mit Bord voor Spannschelle, onder Stutzen glatt voor PU-Schlauch"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "Stutzenanzahl : 5"
+                    },
+                    {
+                        "schluessel": "Forme",
+                        "wert": "rond"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "en haut mit Bord pour Spannschelle, en bas Stutzen glatt pour PU-Schlauch"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "Stutzenanzahl : 5"
+                    },
+                    {
+                        "schluessel": "Shape",
+                        "wert": "roand"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,9mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "top mit Bord for Spannschelle, bottom Stutzen glatt for PU-Schlauch"
+                    }
+                ]
+            }
+        }
+    ]
+}

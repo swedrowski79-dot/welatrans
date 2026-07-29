@@ -84,6 +84,7 @@ class CategoryTranslationRepository
                          original_name = :original_name,
                          language = :language,
                          translated_name = :translated_name,
+                         description = :description,
                          meta_description = :meta_description,
                          meta_title = :meta_title
                      WHERE id = :id"
@@ -98,6 +99,7 @@ class CategoryTranslationRepository
                         original_name,
                         language,
                         translated_name,
+                        description,
                         meta_description,
                         meta_title
                     ) VALUES (
@@ -106,6 +108,7 @@ class CategoryTranslationRepository
                         :original_name,
                         :language,
                         :translated_name,
+                        :description,
                         :meta_description,
                         :meta_title
                     )"
@@ -154,6 +157,7 @@ class CategoryTranslationRepository
             'original_name' => $data['original_name'] ?? ($data['category_name'] ?? null),
             'language' => $data['language'],
             'translated_name' => $data['translated_name'] ?? null,
+            'description' => $data['description'] ?? null,
             'meta_description' => $data['meta_description'] ?? null,
             'meta_title' => $data['meta_title'] ?? null,
         ];

@@ -2,6 +2,7 @@ services:
   translationtool:
     build:
       context: .
+      dockerfile: Dockerfile
     container_name: translationtool-app
     ports:
       - "0.0.0.0:8082:80"
@@ -10,17 +11,20 @@ services:
       APP_BASE_PATH: ""
       DB_HOST: mysql
       DB_PORT: 3306
-      DB_NAME: afs_extras
-      DB_USER: stage
-      DB_PASS: stage
+      DB_NAME: ${EXTRA_DB_NAME:-afs_extras}
+      DB_USER: ${STAGE_DB_USER:-stage}
+      DB_PASS: ${STAGE_DB_PASS:-stage}
       DB_CHARSET: utf8mb4
     volumes:
       - ./:/var/www/html
     networks:
       - default
       - welav2_default
+    entrypoint: ["/usr/local/bin/welatrans-entrypoint.sh"]
+    command: ["apache2-foreground"]
     restart: unless-stopped
 
 networks:
   welav2_default:
     external: true
+    name: welav2_default

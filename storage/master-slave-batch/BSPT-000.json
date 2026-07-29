@@ -1,608 +1,126 @@
 {
-  "artikelname": {
-    "de": "Teleskoprohr BSPT 2mm geschweißt mit Bord, RAL7032",
-    "nl": "Telescoopbuis BSPT 2mm gelast met rand, RAL7032",
-    "fr": "Tube télescopique BSPT 2mm soudé avec bord, RAL7032",
-    "en": "Telescopic Tube BSPT 2mm Welded with Flange, RAL7032"
-  },
-  "werbetext": {
-    "de": "<p>Entdecken Sie das robuste Teleskoprohr BSPT von Welafix – Ihr zuverlässiger Partner für flexible und sichere Absauganlagen. Das 2 mm starke, geschweißte Rohr mit Bord und in zeitlosem RAL7032 bietet Ihnen eine langlebige Lösung für den industriellen Einsatz.</p><p>Profitieren Sie von einfacher Montage dank Stecksystem und Spannschelle, die für festen Halt und schnelle Anpassung sorgen. Ideal geeignet für den Einsatz in Absauganlagen, bei denen es auf präzise Luftführung und Stabilität ankommt.</p><p>Ob Erweiterung oder Neubau – dieses Teleskoprohr überzeugt durch hohe Qualität, beständige Materialien und eine passgenaue Verarbeitung. Perfekt für Industrie und Handwerk, wo saubere Luft und sichere Arbeitsbedingungen zählen.</p><ul><li>Langlebig und robust dank 2 mm Wandstärke</li><li>Einfache Installation mit Stecksystem und Spannschelle</li><li>Korrosionsbeständiges RAL7032-Finish</li><li>Flexibel einsetzbar in verschiedenen Rohrdurchmessern</li></ul>",
-    "nl": "<p>Ontdek de robuuste BSPT telescoopbuis van Welafix – uw betrouwbare partner voor flexibele en veilige afzuigsystemen. De 2 mm dikke, gelaste buis met rand en in tijdloos RAL7032 biedt u een duurzame oplossing voor industrieel gebruik.</p><p>Profiteer van eenvoudige montage dankzij het steeksysteem en de spannklem, die zorgen voor een stevige bevestiging en snelle aanpassing. Ideaal voor gebruik in afzuigsystemen waar nauwkeurige luchtstroom en stabiliteit essentieel zijn.</p><p>Of het nu gaat om uitbreiding of nieuwbouw – deze telescoopbuis overtuigt met hoge kwaliteit, duurzame materialen en een nauwkeurige afwerking. Perfect voor industrie en ambacht, waar schone lucht en veilige werkomstandigheden belangrijk zijn.</p><ul><li>Duurzaam en robuust dankzij 2 mm wanddikte</li><li>Eenvoudige installatie met steeksysteem en spannklem</li><li>Corrosiebestendige RAL7032-afwerking</li><li>Flexibel inzetbaar in verschillende buisdiameters</li></ul>",
-    "fr": "<p>Découvrez le tube télescopique BSPT robuste de Welafix – votre partenaire fiable pour des systèmes d’aspiration flexibles et sûrs. Le tube soudé de 2 mm d’épaisseur avec bord et finition RAL7032 intemporelle vous offre une solution durable pour une utilisation industrielle.</p><p>Bénéficiez d’une installation simple grâce au système d’emboîtement et à la bride de serrage, assurant une fixation solide et un ajustement rapide. Idéal pour les systèmes d’aspiration nécessitant une circulation d’air précise et une grande stabilité.</p><p>Que ce soit pour une extension ou une nouvelle installation, ce tube télescopique séduit par sa haute qualité, ses matériaux durables et sa fabrication précise. Parfait pour l’industrie et l’artisanat, où la qualité de l’air et la sécurité au travail sont essentielles.</p><ul><li>Durable et robuste grâce à une épaisseur de paroi de 2 mm</li><li>Installation facile avec système d’emboîtement et bride de serrage</li><li>Finition résistante à la corrosion RAL7032</li><li>Utilisation flexible avec différents diamètres de tube</li></ul>",
-    "en": "<p>Discover the robust BSPT telescopic tube from Welafix – your reliable partner for flexible and safe extraction systems. The 2 mm thick welded tube with flange and timeless RAL7032 finish offers a durable solution for industrial use.</p><p>Enjoy easy installation thanks to the plug-in system and clamping collar, ensuring secure fastening and quick adjustment. Perfect for extraction systems requiring precise airflow and stability.</p><p>Whether expanding or building new, this telescopic tube impresses with high quality, durable materials, and precise workmanship. Ideal for industry and crafts where clean air and safe working conditions matter.</p><ul><li>Durable and sturdy with 2 mm wall thickness</li><li>Easy installation with plug-in system and clamping collar</li><li>Corrosion-resistant RAL7032 finish</li><li>Flexible use in various pipe diameters</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Das Teleskoprohr BSPT von Welafix ist die perfekte Wahl für Ihre Absauganlage. Mit 2 mm Wandstärke und geschweißter Konstruktion bietet es Stabilität und Langlebigkeit. Das RAL7032-Finish schützt vor Korrosion und sorgt für ein professionelles Erscheinungsbild. Dank Stecksystem und Spannschelle gelingt die Montage schnell und sicher – ideal für flexible Anpassungen vor Ort.</p>",
-    "nl": "<p>De BSPT telescoopbuis van Welafix is de perfecte keuze voor uw afzuigsysteem. Met een wanddikte van 2 mm en gelaste constructie biedt het stabiliteit en duurzaamheid. De RAL7032-afwerking beschermt tegen corrosie en zorgt voor een professionele uitstraling. Dankzij het steeksysteem en de spannklem is de montage snel en veilig – ideaal voor flexibele aanpassingen ter plaatse.</p>",
-    "fr": "<p>Le tube télescopique BSPT de Welafix est le choix idéal pour votre système d’aspiration. Avec une épaisseur de paroi de 2 mm et une construction soudée, il offre stabilité et durabilité. La finition RAL7032 protège contre la corrosion et assure un aspect professionnel. Grâce au système d’emboîtement et à la bride de serrage, le montage est rapide et sûr – parfait pour des ajustements flexibles sur site.</p>",
-    "en": "<p>The BSPT telescopic tube from Welafix is the perfect choice for your extraction system. With a 2 mm wall thickness and welded construction, it offers stability and durability. The RAL7032 finish protects against corrosion and provides a professional look. Thanks to the plug-in system and clamping collar, installation is quick and secure – ideal for flexible on-site adjustments.</p>"
-  },
-  "meta_title": {
-    "de": "Teleskoprohr BSPT 2mm geschweißt, RAL7032 | Welafix",
-    "nl": "Telescoopbuis BSPT 2mm gelast, RAL7032 | Welafix",
-    "fr": "Tube télescopique BSPT 2mm soudé, RAL7032 | Welafix",
-    "en": "Telescopic Tube BSPT 2mm Welded, RAL7032 | Welafix"
-  },
-  "meta_description": {
-    "de": "Teleskoprohr BSPT 2mm geschweißt mit Bord, RAL7032 – robust, langlebig und einfach zu montieren. Jetzt bei Welafix kaufen!",
-    "nl": "Telescoopbuis BSPT 2mm gelast met rand, RAL7032 – robuust, duurzaam en eenvoudig te monteren. Nu kopen bij Welafix!",
-    "fr": "Tube télescopique BSPT 2mm soudé avec bord, RAL7032 – robuste, durable et facile à monter. Achetez maintenant chez Welafix!",
-    "en": "Telescopic tube BSPT 2mm welded with flange, RAL7032 – sturdy, durable and easy to install. Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "BSPT-100",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW100",
-        "nl": "Telescoopbuis BSPT NW100",
-        "fr": "Tube télescopique BSPT NW100",
-        "en": "Telescopic Tube BSPT NW100"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW100 überzeugt mit 2 mm Wandstärke und geschweißter Ausführung für maximale Stabilität. Das RAL7032-Finish schützt zuverlässig vor Korrosion. Die Lieferung inklusive Spannschelle ermöglicht eine schnelle und sichere Montage im Stecksystem. Ideal für Absauganlagen mit einem Rohrdurchmesser von 100 mm.</p>",
-        "nl": "<p>De BSPT NW100 telescoopbuis biedt 2 mm wanddikte en gelaste uitvoering voor maximale stabiliteit. De RAL7032-afwerking beschermt betrouwbaar tegen corrosie. Inclusief spannklem voor snelle en veilige montage in het steeksysteem. Ideaal voor afzuigsystemen met een buisdiameter van 100 mm.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW100 offre une épaisseur de paroi de 2 mm et une construction soudée pour une stabilité maximale. La finition RAL7032 protège efficacement contre la corrosion. Livré avec bride de serrage pour un montage rapide et sûr dans le système d’emboîtement. Idéal pour les systèmes d’aspiration avec un diamètre de tube de 100 mm.</p>",
-        "en": "<p>The BSPT NW100 telescopic tube features 2 mm wall thickness and welded construction for maximum stability. The RAL7032 finish reliably protects against corrosion. Delivered with clamping collar for quick and secure installation in the plug-in system. Ideal for extraction systems with a pipe diameter of 100 mm.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "100 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "100 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "100 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "100 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-120",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW120",
-        "nl": "Telescoopbuis BSPT NW120",
-        "fr": "Tube télescopique BSPT NW120",
-        "en": "Telescopic Tube BSPT NW120"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW120 bietet Ihnen robuste 2 mm Wandstärke und eine geschweißte Konstruktion für hohe Belastbarkeit. Die RAL7032-Beschichtung sorgt für optimalen Korrosionsschutz. Inklusive Spannschelle für eine einfache Montage im Stecksystem. Perfekt für Rohrdurchmesser 120 mm in Absauganlagen.</p>",
-        "nl": "<p>De BSPT NW120 telescoopbuis heeft een robuuste wanddikte van 2 mm en een gelaste constructie voor hoge belastbaarheid. De RAL7032-coating biedt optimale corrosiebescherming. Inclusief spannklem voor eenvoudige montage in het steeksysteem. Perfect voor buisdiameter 120 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW120 vous offre une épaisseur de paroi robuste de 2 mm et une construction soudée pour une grande résistance. Le revêtement RAL7032 assure une protection optimale contre la corrosion. Livré avec bride de serrage pour un montage facile dans le système d’emboîtement. Parfait pour un diamètre de tube de 120 mm dans les systèmes d’aspiration.</p>",
-        "en": "<p>The BSPT NW120 telescopic tube provides sturdy 2 mm wall thickness and welded construction for high durability. The RAL7032 coating ensures optimal corrosion protection. Delivered with clamping collar for easy installation in the plug-in system. Perfect for 120 mm pipe diameter in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "120 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "120 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "120 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "120 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-125",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW125",
-        "nl": "Telescoopbuis BSPT NW125",
-        "fr": "Tube télescopique BSPT NW125",
-        "en": "Telescopic Tube BSPT NW125"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW125 zeichnet sich durch seine 2 mm starke, geschweißte Bauweise aus. Die RAL7032-Beschichtung schützt vor Korrosion und sorgt für Langlebigkeit. Mitgeliefert wird eine Spannschelle für eine einfache und sichere Montage im Stecksystem. Optimal für Rohrdurchmesser 125 mm.</p>",
-        "nl": "<p>De BSPT NW125 telescoopbuis kenmerkt zich door zijn 2 mm dikke, gelaste constructie. De RAL7032-coating beschermt tegen corrosie en zorgt voor duurzaamheid. Inclusief spannklem voor eenvoudige en veilige montage in het steeksysteem. Ideaal voor buisdiameter 125 mm.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW125 se distingue par sa construction soudée de 2 mm d’épaisseur. Le revêtement RAL7032 protège contre la corrosion et garantit la durabilité. Livré avec bride de serrage pour un montage facile et sûr dans le système d’emboîtement. Parfait pour un diamètre de tube de 125 mm.</p>",
-        "en": "<p>The BSPT NW125 telescopic tube features a 2 mm thick welded design. The RAL7032 coating protects against corrosion and ensures durability. Delivered with clamping collar for easy and secure installation in the plug-in system. Ideal for 125 mm pipe diameter.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "125 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "125 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "125 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "125 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-140",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW140",
-        "nl": "Telescoopbuis BSPT NW140",
-        "fr": "Tube télescopique BSPT NW140",
-        "en": "Telescopic Tube BSPT NW140"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW140 überzeugt mit 2 mm Wandstärke und geschweißter Bauweise für hohe Stabilität. Die RAL7032-Beschichtung schützt vor Korrosion. Die Spannschelle ermöglicht eine schnelle und sichere Montage im Stecksystem. Geeignet für Rohrdurchmesser 140 mm in Absauganlagen.</p>",
-        "nl": "<p>De BSPT NW140 telescoopbuis biedt 2 mm wanddikte en gelaste constructie voor hoge stabiliteit. De RAL7032-coating beschermt tegen corrosie. Spannklem maakt snelle en veilige montage in het steeksysteem mogelijk. Geschikt voor buisdiameter 140 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW140 offre une épaisseur de paroi de 2 mm et une construction soudée pour une grande stabilité. Le revêtement RAL7032 protège contre la corrosion. La bride de serrage permet un montage rapide et sûr dans le système d’emboîtement. Convient pour un diamètre de tube de 140 mm dans les systèmes d’aspiration.</p>",
-        "en": "<p>The BSPT NW140 telescopic tube features 2 mm wall thickness and welded construction for high stability. The RAL7032 coating protects against corrosion. The clamping collar allows quick and secure installation in the plug-in system. Suitable for 140 mm pipe diameter in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "140 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "140 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "140 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "140 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-150",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW150",
-        "nl": "Telescoopbuis BSPT NW150",
-        "fr": "Tube télescopique BSPT NW150",
-        "en": "Telescopic Tube BSPT NW150"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW150 bietet stabile 2 mm Wandstärke und geschweißte Verarbeitung für dauerhafte Robustheit. Die RAL7032-Beschichtung schützt vor Korrosion. Inklusive Spannschelle für einfache Montage im Stecksystem. Optimal für Rohrdurchmesser 150 mm in Absauganlagen.</p>",
-        "nl": "<p>De BSPT NW150 telescoopbuis heeft een stabiele wanddikte van 2 mm en gelaste afwerking voor duurzame robuustheid. De RAL7032-coating beschermt tegen corrosie. Inclusief spannklem voor eenvoudige montage in het steeksysteem. Ideaal voor buisdiameter 150 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW150 offre une épaisseur de paroi stable de 2 mm et une fabrication soudée pour une robustesse durable. Le revêtement RAL7032 protège contre la corrosion. Livré avec bride de serrage pour un montage facile dans le système d’emboîtement. Parfait pour un diamètre de tube de 150 mm.</p>",
-        "en": "<p>The BSPT NW150 telescopic tube features sturdy 2 mm wall thickness and welded workmanship for lasting robustness. The RAL7032 coating protects against corrosion. Delivered with clamping collar for easy installation in the plug-in system. Ideal for 150 mm pipe diameter in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "150 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "150 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "150 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "150 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-160",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW160",
-        "nl": "Telescoopbuis BSPT NW160",
-        "fr": "Tube télescopique BSPT NW160",
-        "en": "Telescopic Tube BSPT NW160"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW160 überzeugt mit 2 mm Wandstärke und geschweißter Ausführung für hohe Stabilität. Die RAL7032-Beschichtung schützt vor Korrosion. Die Spannschelle ermöglicht eine schnelle und sichere Montage im Stecksystem. Geeignet für Rohrdurchmesser 160 mm in Absauganlagen.</p>",
-        "nl": "<p>De BSPT NW160 telescoopbuis biedt 2 mm wanddikte en gelaste constructie voor hoge stabiliteit. De RAL7032-coating beschermt tegen corrosie. Spannklem maakt snelle en veilige montage in het steeksysteem mogelijk. Geschikt voor buisdiameter 160 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW160 offre une épaisseur de paroi de 2 mm et une construction soudée pour une grande stabilité. Le revêtement RAL7032 protège contre la corrosion. La bride de serrage permet un montage rapide et sûr dans le système d’emboîtement. Convient pour un diamètre de tube de 160 mm dans les systèmes d’aspiration.</p>",
-        "en": "<p>The BSPT NW160 telescopic tube features 2 mm wall thickness and welded construction for high stability. The RAL7032 coating protects against corrosion. The clamping collar allows quick and secure installation in the plug-in system. Suitable for 160 mm pipe diameter in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "160 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "160 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "160 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "160 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-180",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW180",
-        "nl": "Telescoopbuis BSPT NW180",
-        "fr": "Tube télescopique BSPT NW180",
-        "en": "Telescopic Tube BSPT NW180"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW180 bietet stabile 2 mm Wandstärke und geschweißte Konstruktion für dauerhafte Robustheit. Die RAL7032-Beschichtung schützt vor Korrosion. Die Montage erfolgt sicher und schnell mit der mitgelieferten Spannschelle im Stecksystem. Ideal für Rohrdurchmesser 180 mm.</p>",
-        "nl": "<p>De BSPT NW180 telescoopbuis heeft een stabiele wanddikte van 2 mm en gelaste constructie voor duurzame robuustheid. De RAL7032-coating beschermt tegen corrosie. Montage is veilig en snel met de meegeleverde spannklem in het steeksysteem. Ideaal voor buisdiameter 180 mm.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW180 offre une épaisseur de paroi stable de 2 mm et une construction soudée pour une robustesse durable. Le revêtement RAL7032 protège contre la corrosion. Le montage est sûr et rapide grâce à la bride de serrage fournie dans le système d’emboîtement. Parfait pour un diamètre de tube de 180 mm.</p>",
-        "en": "<p>The BSPT NW180 telescopic tube features sturdy 2 mm wall thickness and welded construction for lasting robustness. The RAL7032 coating protects against corrosion. Installation is safe and quick with the included clamping collar in the plug-in system. Ideal for 180 mm pipe diameter.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "180 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "180 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "180 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "180 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-200",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW200",
-        "nl": "Telescoopbuis BSPT NW200",
-        "fr": "Tube télescopique BSPT NW200",
-        "en": "Telescopic Tube BSPT NW200"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW200 überzeugt mit 2 mm Wandstärke und geschweißter Bauweise für hohe Stabilität. Die RAL7032-Beschichtung schützt vor Korrosion. Die Spannschelle ermöglicht eine schnelle und sichere Montage im Stecksystem. Geeignet für Rohrdurchmesser 200 mm in Absauganlagen.</p>",
-        "nl": "<p>De BSPT NW200 telescoopbuis biedt 2 mm wanddikte en gelaste constructie voor hoge stabiliteit. De RAL7032-coating beschermt tegen corrosie. Spannklem maakt snelle en veilige montage in het steeksysteem mogelijk. Geschikt voor buisdiameter 200 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW200 offre une épaisseur de paroi de 2 mm et une construction soudée pour une grande stabilité. Le revêtement RAL7032 protège contre la corrosion. La bride de serrage permet un montage rapide et sûr dans le système d’emboîtement. Convient pour un diamètre de tube de 200 mm dans les systèmes d’aspiration.</p>",
-        "en": "<p>The BSPT NW200 telescopic tube features 2 mm wall thickness and welded construction for high stability. The RAL7032 coating protects against corrosion. The clamping collar allows quick and secure installation in the plug-in system. Suitable for 200 mm pipe diameter in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "200 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "200 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "200 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "200 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-225",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW225",
-        "nl": "Telescoopbuis BSPT NW225",
-        "fr": "Tube télescopique BSPT NW225",
-        "en": "Telescopic Tube BSPT NW225"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW225 bietet 2 mm Wandstärke und geschweißte Verarbeitung für dauerhafte Robustheit. Die RAL7032-Beschichtung schützt vor Korrosion. Die Montage erfolgt sicher und schnell mit der mitgelieferten Spannschelle im Stecksystem. Ideal für Rohrdurchmesser 225 mm.</p>",
-        "nl": "<p>De BSPT NW225 telescoopbuis heeft een wanddikte van 2 mm en gelaste constructie voor duurzame robuustheid. De RAL7032-coating beschermt tegen corrosie. Montage is veilig en snel met de meegeleverde spannklem in het steeksysteem. Ideaal voor buisdiameter 225 mm.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW225 offre une épaisseur de paroi de 2 mm et une construction soudée pour une robustesse durable. Le revêtement RAL7032 protège contre la corrosion. Le montage est sûr et rapide grâce à la bride de serrage fournie dans le système d’emboîtement. Parfait pour un diamètre de tube de 225 mm.</p>",
-        "en": "<p>The BSPT NW225 telescopic tube features 2 mm wall thickness and welded construction for lasting robustness. The RAL7032 coating protects against corrosion. Installation is safe and quick with the included clamping collar in the plug-in system. Ideal for 225 mm pipe diameter.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "225 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "225 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "225 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "225 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-250",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW250",
-        "nl": "Telescoopbuis BSPT NW250",
-        "fr": "Tube télescopique BSPT NW250",
-        "en": "Telescopic Tube BSPT NW250"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW250 überzeugt mit 2 mm Wandstärke und geschweißter Bauweise für hohe Stabilität. Die RAL7032-Beschichtung schützt vor Korrosion. Die Spannschelle ermöglicht eine schnelle und sichere Montage im Stecksystem. Geeignet für Rohrdurchmesser 250 mm in Absauganlagen.</p>",
-        "nl": "<p>De BSPT NW250 telescoopbuis biedt 2 mm wanddikte en gelaste constructie voor hoge stabiliteit. De RAL7032-coating beschermt tegen corrosie. Spannklem maakt snelle en veilige montage in het steeksysteem mogelijk. Geschikt voor buisdiameter 250 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW250 offre une épaisseur de paroi de 2 mm et une construction soudée pour une grande stabilité. Le revêtement RAL7032 protège contre la corrosion. La bride de serrage permet un montage rapide et sûr dans le système d’emboîtement. Convient pour un diamètre de tube de 250 mm dans les systèmes d’aspiration.</p>",
-        "en": "<p>The BSPT NW250 telescopic tube features 2 mm wall thickness and welded construction for high stability. The RAL7032 coating protects against corrosion. The clamping collar allows quick and secure installation in the plug-in system. Suitable for 250 mm pipe diameter in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "250 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "250 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "250 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "250 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-300",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW300",
-        "nl": "Telescoopbuis BSPT NW300",
-        "fr": "Tube télescopique BSPT NW300",
-        "en": "Telescopic Tube BSPT NW300"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW300 bietet robuste 2 mm Wandstärke und geschweißte Verarbeitung für dauerhafte Stabilität. Die RAL7032-Beschichtung schützt vor Korrosion. Die Montage erfolgt sicher und schnell mit der mitgelieferten Spannschelle im Stecksystem. Ideal für Rohrdurchmesser 300 mm.</p>",
-        "nl": "<p>De BSPT NW300 telescoopbuis heeft een robuuste wanddikte van 2 mm en gelaste constructie voor duurzame stabiliteit. De RAL7032-coating beschermt tegen corrosie. Montage is veilig en snel met de meegeleverde spannklem in het steeksysteem. Ideaal voor buisdiameter 300 mm.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW300 offre une épaisseur de paroi robuste de 2 mm et une construction soudée pour une stabilité durable. Le revêtement RAL7032 protège contre la corrosion. Le montage est sûr et rapide grâce à la bride de serrage fournie dans le système d’emboîtement. Parfait pour un diamètre de tube de 300 mm.</p>",
-        "en": "<p>The BSPT NW300 telescopic tube features sturdy 2 mm wall thickness and welded construction for lasting stability. The RAL7032 coating protects against corrosion. Installation is safe and quick with the included clamping collar in the plug-in system. Ideal for 300 mm pipe diameter.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "300 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "300 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "300 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "300 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-315",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW315",
-        "nl": "Telescoopbuis BSPT NW315",
-        "fr": "Tube télescopique BSPT NW315",
-        "en": "Telescopic Tube BSPT NW315"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW315 überzeugt mit 2 mm Wandstärke und geschweißter Bauweise für hohe Stabilität. Die RAL7032-Beschichtung schützt vor Korrosion. Die Spannschelle ermöglicht eine schnelle und sichere Montage im Stecksystem. Geeignet für Rohrdurchmesser 315 mm in Absauganlagen.</p>",
-        "nl": "<p>De BSPT NW315 telescoopbuis biedt 2 mm wanddikte en gelaste constructie voor hoge stabiliteit. De RAL7032-coating beschermt tegen corrosie. Spannklem maakt snelle en veilige montage in het steeksysteem mogelijk. Geschikt voor buisdiameter 315 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW315 offre une épaisseur de paroi de 2 mm et une construction soudée pour une grande stabilité. Le revêtement RAL7032 protège contre la corrosion. La bride de serrage permet un montage rapide et sûr dans le système d’emboîtement. Convient pour un diamètre de tube de 315 mm dans les systèmes d’aspiration.</p>",
-        "en": "<p>The BSPT NW315 telescopic tube features 2 mm wall thickness and welded construction for high stability. The RAL7032 coating protects against corrosion. The clamping collar allows quick and secure installation in the plug-in system. Suitable for 315 mm pipe diameter in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "315 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "315 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "315 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "315 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-350",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW350",
-        "nl": "Telescoopbuis BSPT NW350",
-        "fr": "Tube télescopique BSPT NW350",
-        "en": "Telescopic Tube BSPT NW350"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW350 bietet robuste 2 mm Wandstärke und geschweißte Verarbeitung für dauerhafte Stabilität. Die RAL7032-Beschichtung schützt vor Korrosion. Die Montage erfolgt sicher und schnell mit der mitgelieferten Spannschelle im Stecksystem. Ideal für Rohrdurchmesser 350 mm.</p>",
-        "nl": "<p>De BSPT NW350 telescoopbuis heeft een robuuste wanddikte van 2 mm en gelaste constructie voor duurzame stabiliteit. De RAL7032-coating beschermt tegen corrosie. Montage is veilig en snel met de meegeleverde spannklem in het steeksysteem. Ideaal voor buisdiameter 350 mm.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW350 offre une épaisseur de paroi robuste de 2 mm et une construction soudée pour une stabilité durable. Le revêtement RAL7032 protège contre la corrosion. Le montage est sûr et rapide grâce à la bride de serrage fournie dans le système d’emboîtement. Parfait pour un diamètre de tube de 350 mm.</p>",
-        "en": "<p>The BSPT NW350 telescopic tube features sturdy 2 mm wall thickness and welded construction for lasting stability. The RAL7032 coating protects against corrosion. Installation is safe and quick with the included clamping collar in the plug-in system. Ideal for 350 mm pipe diameter.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "350 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "350 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "350 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "350 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    },
-    {
-      "sku": "BSPT-400",
-      "artikelname": {
-        "de": "Teleskoprohr BSPT NW400",
-        "nl": "Telescoopbuis BSPT NW400",
-        "fr": "Tube télescopique BSPT NW400",
-        "en": "Telescopic Tube BSPT NW400"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Teleskoprohr BSPT NW400 überzeugt mit 2 mm Wandstärke und geschweißter Bauweise für hohe Stabilität. Die RAL7032-Beschichtung schützt vor Korrosion. Die Spannschelle ermöglicht eine schnelle und sichere Montage im Stecksystem. Geeignet für Rohrdurchmesser 400 mm in Absauganlagen.</p>",
-        "nl": "<p>De BSPT NW400 telescoopbuis biedt 2 mm wanddikte en gelaste constructie voor hoge stabiliteit. De RAL7032-coating beschermt tegen corrosie. Spannklem maakt snelle en veilige montage in het steeksysteem mogelijk. Geschikt voor buisdiameter 400 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le tube télescopique BSPT NW400 offre une épaisseur de paroi de 2 mm et une construction soudée pour une grande stabilité. Le revêtement RAL7032 protège contre la corrosion. La bride de serrage permet un montage rapide et sûr dans le système d’emboîtement. Convient pour un diamètre de tube de 400 mm dans les systèmes d’aspiration.</p>",
-        "en": "<p>The BSPT NW400 telescopic tube features 2 mm wall thickness and welded construction for high stability. The RAL7032 coating protects against corrosion. The clamping collar allows quick and secure installation in the plug-in system. Suitable for 400 mm pipe diameter in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "400 mm" },
-          { "schluessel": "Wandstärke", "wert": "2 mm" },
-          { "schluessel": "Oberfläche", "wert": "RAL7032 beschichtet" },
-          { "schluessel": "Montagesystem", "wert": "Stecksystem mit Spannschelle" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "400 mm" },
-          { "schluessel": "Wanddikte", "wert": "2 mm" },
-          { "schluessel": "Oppervlakte", "wert": "RAL7032 gecoat" },
-          { "schluessel": "Montagesysteem", "wert": "Steeksysteem met spannklem" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tube", "wert": "400 mm" },
-          { "schluessel": "Épaisseur de paroi", "wert": "2 mm" },
-          { "schluessel": "Finition", "wert": "Revêtement RAL7032" },
-          { "schluessel": "Système de montage", "wert": "Système d’emboîtement avec bride de serrage" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "400 mm" },
-          { "schluessel": "Wall thickness", "wert": "2 mm" },
-          { "schluessel": "Surface finish", "wert": "RAL7032 coated" },
-          { "schluessel": "Mounting system", "wert": "Plug-in system with clamping collar" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "BSPT-000",
+    "master": [
+        {
+            "artikelnummer": "BSPT-000",
+            "artikelname": "Teleskoprohr BSPT 2mm geschweisst, mit Bord, RAL7032",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032",
+            "afs_artikel_id": 51429,
+            "meta_title": "Teleskoprohr BSPT 2mm geschweisst, mit Bord, RAL7032",
+            "meta_description": "Teleskoprohr BSPT 2mm geschweisst, mit Bord, RAL7032 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-100",
+            "artikelname": "Teleskoprohr BSPT NW100",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 100mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51302,
+            "meta_title": "Teleskoprohr BSPT NW100",
+            "meta_description": "Teleskoprohr BSPT NW100 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-120",
+            "artikelname": "Teleskoprohr BSPT NW120",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 120mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51303,
+            "meta_title": "Teleskoprohr BSPT NW120",
+            "meta_description": "Teleskoprohr BSPT NW120 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-125",
+            "artikelname": "Teleskoprohr BSPT NW125",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 125mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51304,
+            "meta_title": "Teleskoprohr BSPT NW125",
+            "meta_description": "Teleskoprohr BSPT NW125 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-140",
+            "artikelname": "Teleskoprohr BSPT NW140",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 140mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51305,
+            "meta_title": "Teleskoprohr BSPT NW140",
+            "meta_description": "Teleskoprohr BSPT NW140 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-150",
+            "artikelname": "Teleskoprohr BSPT NW150",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 150mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51306,
+            "meta_title": "Teleskoprohr BSPT NW150",
+            "meta_description": "Teleskoprohr BSPT NW150 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-160",
+            "artikelname": "Teleskoprohr BSPT NW160",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 160mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51307,
+            "meta_title": "Teleskoprohr BSPT NW160",
+            "meta_description": "Teleskoprohr BSPT NW160 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-180",
+            "artikelname": "Teleskoprohr BSPT NW180",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 180mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51308,
+            "meta_title": "Teleskoprohr BSPT NW180",
+            "meta_description": "Teleskoprohr BSPT NW180 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-200",
+            "artikelname": "Teleskoprohr BSPT NW200",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 200mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51309,
+            "meta_title": "Teleskoprohr BSPT NW200",
+            "meta_description": "Teleskoprohr BSPT NW200 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-225",
+            "artikelname": "Teleskoprohr BSPT NW225",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 225mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51310,
+            "meta_title": "Teleskoprohr BSPT NW225",
+            "meta_description": "Teleskoprohr BSPT NW225 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-250",
+            "artikelname": "Teleskoprohr BSPT NW250",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 250mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51311,
+            "meta_title": "Teleskoprohr BSPT NW250",
+            "meta_description": "Teleskoprohr BSPT NW250 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-300",
+            "artikelname": "Teleskoprohr BSPT NW300",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 300mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51312,
+            "meta_title": "Teleskoprohr BSPT NW300",
+            "meta_description": "Teleskoprohr BSPT NW300 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-315",
+            "artikelname": "Teleskoprohr BSPT NW315",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 315mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51313,
+            "meta_title": "Teleskoprohr BSPT NW315",
+            "meta_description": "Teleskoprohr BSPT NW315 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-350",
+            "artikelname": "Teleskoprohr BSPT NW350",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 350mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51314,
+            "meta_title": "Teleskoprohr BSPT NW350",
+            "meta_description": "Teleskoprohr BSPT NW350 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPT-400",
+            "artikelname": "Teleskoprohr BSPT NW400",
+            "kurzbeschreibung": "Absaug-Teleskoprohr Typ BSPT, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 400mm Länge : 490mm Ausführung : Rohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : einseitig Bord für Spannschelle 1 Stck. Rohr sowie 1 Stck. Dichtungs-Spannschelle :",
+            "afs_artikel_id": 51315,
+            "meta_title": "Teleskoprohr BSPT NW400",
+            "meta_description": "Teleskoprohr BSPT NW400 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

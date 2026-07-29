@@ -1,6 +1,7 @@
 <?php
 $fieldDefaults = [
     'translated_name' => '',
+    'description' => '',
     'meta_title' => '',
     'meta_description' => '',
 ];
@@ -78,6 +79,10 @@ $fieldDefaults = [
                                 <div class="mb-3">
                                     <label class="form-label" for="translated_name_<?= e($languageCode) ?>">Übersetzter Name</label>
                                     <input class="form-control" id="translated_name_<?= e($languageCode) ?>" name="translations[<?= e($languageCode) ?>][translated_name]" value="<?= e($values['translated_name']) ?>">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label" for="description_<?= e($languageCode) ?>">Beschreibung</label>
+                                    <textarea class="form-control font-monospace" id="description_<?= e($languageCode) ?>" name="translations[<?= e($languageCode) ?>][description]" rows="9"><?= e($values['description']) ?></textarea>
                                 </div>
                                 <div class="mb-3">
                                     <label class="form-label" for="meta_title_<?= e($languageCode) ?>">Meta Title</label>

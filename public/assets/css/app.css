@@ -731,6 +731,48 @@ textarea.form-control {
     font-size: 0.875rem;
 }
 
+.article-html-preview {
+    border: 1px solid var(--app-border);
+    border-radius: 1rem;
+    background: #fbfcfd;
+    overflow: hidden;
+}
+
+.article-html-preview__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--app-border);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.article-html-preview__title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--app-text);
+}
+
+.article-html-preview__body {
+    padding: 1rem;
+    color: var(--app-text);
+}
+
+.article-html-preview__body > :last-child {
+    margin-bottom: 0;
+}
+
+.article-html-preview__body table {
+    width: 100%;
+}
+
+.article-html-preview__empty {
+    margin: 0;
+    color: var(--app-text-muted);
+    font-style: italic;
+}
+
 @media (max-width: 1180px) {
     .app-frame {
         grid-template-columns: 232px minmax(0, 1fr);

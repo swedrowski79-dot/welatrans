@@ -197,13 +197,17 @@ TEXT;
         $importedRows = 0;
 
         foreach (self::SUPPORTED_LANGUAGES as $language) {
+            $hasTechnicalDataInput = is_array($decoded['daten'] ?? null)
+                && array_key_exists($language, $decoded['daten']);
             $importData = [
                 'article_name' => $this->readLocalizedString($decoded['artikelname'] ?? null, $language),
                 'intro_text' => $this->readLocalizedString($decoded['einleitungstext'] ?? null, $language),
                 'description' => $this->readLocalizedString($decoded['werbetext'] ?? null, $language),
                 'meta_title' => $this->readLocalizedString($decoded['meta_title'] ?? null, $language),
                 'meta_description' => $this->readLocalizedString($decoded['meta_description'] ?? null, $language),
-                'technical_data_html' => $this->buildTechnicalDataHtml($decoded['daten'][$language] ?? null),
+                'technical_data_html' => $hasTechnicalDataInput
+                    ? ($this->buildTechnicalDataHtml($decoded['daten'][$language] ?? null) ?? '')
+                    : null,
             ];
 
             if (!$this->hasImportableContent($importData)) {
@@ -211,6 +215,9 @@ TEXT;
             }
 
             foreach (['intro_text', 'description', 'technical_data_html'] as $htmlField) {
+                if ($htmlField === 'technical_data_html' && $importData[$htmlField] === '') {
+                    continue;
+                }
                 $importData[$htmlField] = $this->formatImportedHtml($importData[$htmlField] ?? null);
             }
 
@@ -236,7 +243,7 @@ TEXT;
                 'meta_description' => $existing['meta_description'] ?? null,
                 'is_master' => 0,
                 'source_directory' => $existing['source_directory'] ?? 'chatgpt_import',
-            ], array_filter($importData, static fn (mixed $value): bool => $value !== null && trim((string) $value) !== ''));
+            ], $this->filterImportPayload($importData));
 
             $this->articleRepository->save($merged);
             if ($this->missingRepository->findMissingArticle($context['article_id'], $language) !== null) {
@@ -364,7 +371,17 @@ TEXT;
             }
         }
 
-        return false;
+        return array_key_exists('technical_data_html', $payload) && $payload['technical_data_html'] === '';
+    }
+
+    private function filterImportPayload(array $payload): array
+    {
+        return array_filter(
+            $payload,
+            static fn (mixed $value, string $key): bool => $value !== null
+                && ($key === 'technical_data_html' || trim((string) $value) !== ''),
+            ARRAY_FILTER_USE_BOTH
+        );
     }
 
     private function resolveMetaValue(string $ownValue, string $template, array $context): string
@@ -482,7 +499,10 @@ TEXT;
         if ($node instanceof DOMText) {
             $text = trim(preg_replace('/\s+/u', ' ', $node->nodeValue ?? ''));
 
-            return $text === '' ? '' : str_repeat('    ', $indentLevel) . $text;
+            return $text === ''
+                ? ''
+                : str_repeat('    ', $indentLevel)
+                    . htmlspecialchars($text, ENT_NOQUOTES | ENT_SUBSTITUTE, 'UTF-8');
         }
 
         if (!$node instanceof DOMElement) {

@@ -1,0 +1,878 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GABR-000",
+    "master": [
+        {
+            "artikelnummer": "GABR-000",
+            "artikelname": "Anschraubabzweig GABR mit Bord verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt",
+            "afs_artikel_id": 51364,
+            "meta_title": "Anschraubabzweig GABR mit Bord verzinkt",
+            "meta_description": "Anschraubabzweig GABR mit Bord verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-080-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW080 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 080mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52650,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW080 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW080 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-100-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW100 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 100mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52651,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW100 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW100 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-120-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW120 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 120mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52652,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW120 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW120 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-125-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW125 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 125mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52653,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW125 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW125 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-140-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW140 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 140mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52654,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW140 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW140 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-150-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW150 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 150mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52655,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW150 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-160-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW160 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 160mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52656,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW160 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-180-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW180 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 180mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52657,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW180 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-200-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW200 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 200mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52658,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW200 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-080-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW080 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 080mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52659,
+            "meta_title": "Anschraubabzweig GABR NW080 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW080 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-100-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW100 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 100mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52667,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW100 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW100 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-120-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW120 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 120mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52668,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW120 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW120 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-125-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW125 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 125mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52669,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW125 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW125 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-140-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW140 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 140mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52670,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW140 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW140 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-150-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW150 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 150mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52671,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW150 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-160-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW160 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 160mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52672,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW160 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-180-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW180 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 180mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52673,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW180 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-200-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW200 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 200mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52674,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW200 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-225-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW225 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 225mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52675,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW225 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW250verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52676,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW250verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW250verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-280-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW280verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 280mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52677,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW280verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW280verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52678,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-350-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW350 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 350mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52679,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW350 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-355verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW355 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 355mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52680,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW355 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW355 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-100-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW100 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 100mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52681,
+            "meta_title": "Anschraubabzweig GABR NW100 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW100 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-120-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW120 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 120mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52682,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW120 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW120 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-140-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW140 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 140mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52683,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW140 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW140 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-150-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW150 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 150mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52684,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW150 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-160-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW160 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 160mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52685,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW160 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-180-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW180 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 180mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52686,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW180 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-200-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW200 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 200mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52687,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW200 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-220-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW220 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 220mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52688,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW220 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW220 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-225-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW225 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 225mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52689,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW225 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52690,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52691,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-355-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW355 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 355mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52692,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW355 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW355 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 63771,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-120-450-verz",
+            "artikelname": "Anschraubabzweig GABR NW120 45° an NW450 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 120mm Nennweite an Rohr : 450mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52693,
+            "meta_title": "Anschraubabzweig GABR NW120 45° an NW450 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW120 45° an NW450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-125-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW125 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 125mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52694,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW125 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW125 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-150-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW150 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 150mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52695,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW150 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-160-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW160 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 160mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52696,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW160 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-200-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW200 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 200mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52697,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW200 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-225-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW225 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 225mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52698,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW225 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52699,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52700,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-315-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW315 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 315mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52701,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW315 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-350-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW350 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 350mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52702,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW350 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-125-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW125 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 125mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52703,
+            "meta_title": "Anschraubabzweig GABR NW125 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW125 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-140-verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW140 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 140mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52704,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW140 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW140 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-150-verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW150 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 150mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52705,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW150 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-160-verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW160 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 160mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52706,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW160 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-180-verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW180 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 180mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 63962,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW180 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-225verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW225 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 225mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52707,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW225 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52708,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52709,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-350-verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW350 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 350mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52710,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW350 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-140-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW140 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 140mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52711,
+            "meta_title": "Anschraubabzweig GABR NW140 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW140 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-150-150-verz",
+            "artikelname": "Anschraubabzweig GABR NW150 45° an NW150 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 150mm Nennweite an Rohr : 150mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52712,
+            "meta_title": "Anschraubabzweig GABR NW150 45° an NW150 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW150 45° an NW150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-150-200-verz",
+            "artikelname": "Anschraubabzweig GABR NW150 45° an NW200 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 150mm Nennweite an Rohr : 200mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52713,
+            "meta_title": "Anschraubabzweig GABR NW150 45° an NW200 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW150 45° an NW200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-150-225-verz",
+            "artikelname": "Anschraubabzweig GABR NW150 45° an NW225 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 150mm Nennweite an Rohr : 225mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52714,
+            "meta_title": "Anschraubabzweig GABR NW150 45° an NW225 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW150 45° an NW225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-150-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW150 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 150mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52715,
+            "meta_title": "Anschraubabzweig GABR NW150 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW150 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-150-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW150 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 150mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52716,
+            "meta_title": "Anschraubabzweig GABR NW150 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW150 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-150-450-verz",
+            "artikelname": "Anschraubabzweig GABR NW150 45° an NW450 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 150mm Nennweite an Rohr : 450mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52717,
+            "meta_title": "Anschraubabzweig GABR NW150 45° an NW450 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW150 45° an NW450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-160-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW160 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 160mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52718,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW160 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-180-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW180 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 180mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 60889,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW180 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-200-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW200 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 200mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52719,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW200 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-225-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW225 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 225mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52720,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW225 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52721,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52722,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-315-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW315 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 315mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52723,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW315 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-350-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW350 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 350mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52724,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW350 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52725,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-450-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW450 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 450mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52727,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW450 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-160-500-verz",
+            "artikelname": "Anschraubabzweig GABR NW160 45° an NW500 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 160mm Nennweite an Rohr : 500mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52728,
+            "meta_title": "Anschraubabzweig GABR NW160 45° an NW500 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW160 45° an NW500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-180-180-verz",
+            "artikelname": "Anschraubabzweig GABR NW180 45° an NW180 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 180mm Nennweite an Rohr : 180mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52732,
+            "meta_title": "Anschraubabzweig GABR NW180 45° an NW180 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW180 45° an NW180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-180-200-verz",
+            "artikelname": "Anschraubabzweig GABR NW180 45° an NW200 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 180mm Nennweite an Rohr : 200mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52733,
+            "meta_title": "Anschraubabzweig GABR NW180 45° an NW200 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW180 45° an NW200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-180-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW180 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 180mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52734,
+            "meta_title": "Anschraubabzweig GABR NW180 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW180 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-180-280-verz",
+            "artikelname": "Anschraubabzweig GABR NW180 45° an NW280 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 180mm Nennweite an Rohr : 280mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52735,
+            "meta_title": "Anschraubabzweig GABR NW180 45° an NW280 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW180 45° an NW280 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-180-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW180 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 180mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52736,
+            "meta_title": "Anschraubabzweig GABR NW180 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW180 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-200-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW200 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 200mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52737,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW200 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-220-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW220 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 220mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 60474,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW220 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW220 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-225-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW225 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 225mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52738,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW225 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52739,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-280-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW280 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 280mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52740,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW280 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW280 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52741,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-315-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW315 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 315mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52742,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW315 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-350-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW350 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 350mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52743,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW350 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52744,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-450-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW450 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 450mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52745,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW450 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-200-500-verz",
+            "artikelname": "Anschraubabzweig GABR NW200 45° an NW500 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 200mm Nennweite an Rohr : 500mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52746,
+            "meta_title": "Anschraubabzweig GABR NW200 45° an NW500 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW200 45° an NW500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-250-250-verz",
+            "artikelname": "Anschraubabzweig GABR NW250 45° an NW250 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 250mm Nennweite an Rohr : 250mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52747,
+            "meta_title": "Anschraubabzweig GABR NW250 45° an NW250 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW250 45° an NW250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-250-280-verz",
+            "artikelname": "Anschraubabzweig GABR NW250 45° an NW280 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 250mm Nennweite an Rohr : 280mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 59125,
+            "meta_title": "Anschraubabzweig GABR NW250 45° an NW280 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW250 45° an NW280 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-250-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW250 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 250mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52748,
+            "meta_title": "Anschraubabzweig GABR NW250 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW250 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-250-315-verz",
+            "artikelname": "Anschraubabzweig GABR NW250 45° an NW315 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 250mm Nennweite an Rohr : 315mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52749,
+            "meta_title": "Anschraubabzweig GABR NW250 45° an NW315 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW250 45° an NW315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-250-350-verz",
+            "artikelname": "Anschraubabzweig GABR NW250 45° an NW350 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 250mm Nennweite an Rohr : 350mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52750,
+            "meta_title": "Anschraubabzweig GABR NW250 45° an NW350 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW250 45° an NW350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-250-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW250 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 250mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52751,
+            "meta_title": "Anschraubabzweig GABR NW250 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW250 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-250-500-verz",
+            "artikelname": "Anschraubabzweig GABR NW250 45° an NW500 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 250mm Nennweite an Rohr : 500mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52752,
+            "meta_title": "Anschraubabzweig GABR NW250 45° an NW500 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW250 45° an NW500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-300-300-verz",
+            "artikelname": "Anschraubabzweig GABR NW300 45° an NW300 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 300mm Nennweite an Rohr : 300mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52755,
+            "meta_title": "Anschraubabzweig GABR NW300 45° an NW300 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW300 45° an NW300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-300-350-verz",
+            "artikelname": "Anschraubabzweig GABR NW300 45° an NW350 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 300mm Nennweite an Rohr : 350mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52756,
+            "meta_title": "Anschraubabzweig GABR NW300 45° an NW350 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW300 45° an NW350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-300-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW300 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 300mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 59419,
+            "meta_title": "Anschraubabzweig GABR NW300 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW300 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-300-450-verz",
+            "artikelname": "Anschraubabzweig GABR NW300 45° an NW450 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 300mm Nennweite an Rohr : 450mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52757,
+            "meta_title": "Anschraubabzweig GABR NW300 45° an NW450 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW300 45° an NW450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-300-630-verz",
+            "artikelname": "Anschraubabzweig GABR NW300 45° an NW630 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 300mm Nennweite an Rohr : 630mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52758,
+            "meta_title": "Anschraubabzweig GABR NW300 45° an NW630 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW300 45° an NW630 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-315-315-verz",
+            "artikelname": "Anschraubabzweig GABR NW315 45° an NW315 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 315mm Nennweite an Rohr : 315mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52759,
+            "meta_title": "Anschraubabzweig GABR NW315 45° an NW315 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW315 45° an NW315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-315-500-verz",
+            "artikelname": "Anschraubabzweig GABR NW315 45° an NW500 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 315mm Nennweite an Rohr : 500mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52760,
+            "meta_title": "Anschraubabzweig GABR NW315 45° an NW500 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW315 45° an NW500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-350-350-verz",
+            "artikelname": "Anschraubabzweig GABR NW350 45° an NW350 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 350mm Nennweite an Rohr : 350mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52761,
+            "meta_title": "Anschraubabzweig GABR NW350 45° an NW350 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW350 45° an NW350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-350-400-verz",
+            "artikelname": "Anschraubabzweig GABR NW350 45° an NW400 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 350mm Nennweite an Rohr : 400mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52762,
+            "meta_title": "Anschraubabzweig GABR NW350 45° an NW400 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW350 45° an NW400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-350-500-verz",
+            "artikelname": "Anschraubabzweig GABR NW350 45° an NW500 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 350mm Nennweite an Rohr : 500mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52763,
+            "meta_title": "Anschraubabzweig GABR NW350 45° an NW500 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW350 45° an NW500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABR-45-350-560-verz",
+            "artikelname": "Anschraubabzweig GABR NW350 45° an NW560 verzinkt",
+            "kurzbeschreibung": "Anschraubabzweig Typ GABR 45° mit Bord für Spannschelle, verzinkt Nennweite 45° Abgang : 350mm Nennweite an Rohr : 560mm Ausführung : Rollennaht geschweißt, inkl. Verkleidungsblech Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss Abgang 45° : Bord für Spannschelle",
+            "afs_artikel_id": 52764,
+            "meta_title": "Anschraubabzweig GABR NW350 45° an NW560 verzinkt",
+            "meta_description": "Anschraubabzweig GABR NW350 45° an NW560 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

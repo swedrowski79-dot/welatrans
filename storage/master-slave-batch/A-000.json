@@ -1,214 +1,174 @@
 {
-  "artikelname": {
-    "de": "Spannschelle A verzinkt ohne Dichtung",
-    "nl": "Spanbeugel A verzinkt zonder afdichting",
-    "fr": "Collier de serrage A galvanisé sans joint",
-    "en": "Clamping Band A galvanized without gasket"
-  },
-  "werbetext": {
-    "de": "<p><strong>Robust und flexibel – Ihre Lösung für sichere Verbindungen!</strong> Die Spannschelle A verzinkt ohne Dichtung ist der perfekte Partner für Ihre Absauganlagen. Sie sorgt für festen Halt und einfache Montage, damit Ihre Rohrverbindungen zuverlässig und langlebig bleiben.</p><p>Profitieren Sie von der hochwertigen Verzinkung, die optimalen Schutz vor Korrosion bietet. Die Spannschelle ist nachstellbar und ermöglicht so eine flexible Anpassung an unterschiedliche Rohrdurchmesser.</p><p>Ideal geeignet für den Einsatz in der Industrie und im Handwerk, wo es auf Sicherheit und saubere Luft ankommt. Ob bei der Montage neuer Anlagen oder der Erweiterung bestehender Systeme – mit dieser Spannschelle setzen Sie auf Qualität und Komfort.</p><ul><li>Hohe Stabilität durch verzinktes Material</li><li>Einfache Handhabung dank Hebelverschluss und Gelenk (bei Varianten)</li><li>Nachstellbar für optimale Passform</li><li>Vielseitig einsetzbar in Absaug- und Entstaubungssystemen</li></ul>",
-    "nl": "<p><strong>Stevig en flexibel – uw oplossing voor veilige verbindingen!</strong> De spanbeugel A verzinkt zonder afdichting is de perfecte partner voor uw afzuigsystemen. Hij zorgt voor een stevige grip en eenvoudige montage, zodat uw buisverbindingen betrouwbaar en duurzaam blijven.</p><p>Profiteer van de hoogwaardige verzinking die optimale bescherming tegen corrosie biedt. De spanbeugel is verstelbaar en past zich zo flexibel aan verschillende buisdiameters aan.</p><p>Ideaal voor gebruik in industrie en ambacht, waar veiligheid en schone lucht belangrijk zijn. Of u nu nieuwe installaties monteert of bestaande systemen uitbreidt – met deze spanbeugel kiest u voor kwaliteit en gemak.</p><ul><li>Hoge stabiliteit door verzinkt materiaal</li><li>Eenvoudige bediening dankzij hefboomsluiting en scharnier (bij varianten)</li><li>Verstelbaar voor optimale pasvorm</li><li>Veelzijdig inzetbaar in afzuig- en stofafzuigingssystemen</li></ul>",
-    "fr": "<p><strong>Robuste et flexible – votre solution pour des connexions sûres !</strong> La collier de serrage A galvanisé sans joint est le partenaire idéal pour vos systèmes d’aspiration. Il assure une fixation solide et un montage facile, garantissant des connexions durables et fiables.</p><p>Bénéficiez d’une galvanisation de haute qualité offrant une excellente protection contre la corrosion. Le collier est réglable pour s’adapter parfaitement à différents diamètres de tuyaux.</p><p>Parfait pour une utilisation dans l’industrie et l’artisanat, où la sécurité et l’air propre sont essentiels. Que ce soit pour l’installation de nouveaux systèmes ou l’extension de systèmes existants – avec ce collier, vous misez sur la qualité et la simplicité.</p><ul><li>Grande stabilité grâce au matériau galvanisé</li><li>Manipulation facile grâce à la fermeture à levier et à l’articulation (selon variantes)</li><li>Réglable pour un ajustement optimal</li><li>Polyvalent dans les systèmes d’aspiration et de dépoussiérage</li></ul>",
-    "en": "<p><strong>Strong and flexible – your solution for secure connections!</strong> The galvanized Clamping Band A without gasket is the perfect partner for your extraction systems. It provides firm hold and easy installation, ensuring your pipe connections remain reliable and durable.</p><p>Benefit from high-quality galvanization that offers optimal corrosion protection. The clamp is adjustable, allowing flexible adaptation to different pipe diameters.</p><p>Ideal for use in industry and crafts where safety and clean air matter. Whether installing new systems or expanding existing ones – with this clamp, you choose quality and convenience.</p><ul><li>High stability thanks to galvanized material</li><li>Easy handling with lever closure and joint (in variants)</li><li>Adjustable for optimal fit</li><li>Versatile use in extraction and dust removal systems</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die Spannschelle A verzinkt ohne Dichtung bietet Ihnen eine robuste und zuverlässige Verbindungslösung für Ihre Absauganlagen. Dank der hochwertigen Verzinkung ist sie optimal gegen Korrosion geschützt. Die nachstellbare Bauweise sorgt für eine flexible Anpassung an verschiedene Rohrdurchmesser und erleichtert die Montage.</p><p>Perfekt geeignet für den Einsatz in Industrie und Handwerk, wo sichere und langlebige Verbindungen gefragt sind.</p>",
-    "nl": "<p>De spanbeugel A verzinkt zonder afdichting biedt u een stevige en betrouwbare verbindingsoplossing voor uw afzuigsystemen. Dankzij de hoogwaardige verzinking is hij optimaal beschermd tegen corrosie. Het verstelbare ontwerp zorgt voor een flexibele aanpassing aan verschillende buisdiameters en maakt montage eenvoudig.</p><p>Perfect geschikt voor gebruik in industrie en ambacht, waar veilige en duurzame verbindingen belangrijk zijn.</p>",
-    "fr": "<p>Le collier de serrage A galvanisé sans joint vous offre une solution de connexion robuste et fiable pour vos systèmes d’aspiration. Grâce à sa galvanisation de haute qualité, il est parfaitement protégé contre la corrosion. Sa conception réglable permet une adaptation flexible à différents diamètres de tuyaux et facilite l’installation.</p><p>Idéal pour une utilisation dans l’industrie et l’artisanat, où des connexions sûres et durables sont indispensables.</p>",
-    "en": "<p>The galvanized Clamping Band A without gasket provides you with a robust and reliable connection solution for your extraction systems. Thanks to high-quality galvanization, it is optimally protected against corrosion. The adjustable design allows flexible adaptation to different pipe diameters and simplifies installation.</p><p>Perfectly suited for use in industry and crafts where secure and durable connections are essential.</p>"
-  },
-  "meta_title": {
-    "de": "Spannschelle A verzinkt ohne Dichtung | Welafix Industrietechnik",
-    "nl": "Spanbeugel A verzinkt zonder afdichting | Welafix Industrietechniek",
-    "fr": "Collier de serrage A galvanisé sans joint | Welafix Industrie",
-    "en": "Clamping Band A galvanized without gasket | Welafix Industrial Technology"
-  },
-  "meta_description": {
-    "de": "Spannschelle A verzinkt ohne Dichtung – hohe Qualität, schnelle Lieferung und langlebig. Jetzt bei Welafix kaufen!",
-    "nl": "Spanbeugel A verzinkt zonder afdichting – hoge kwaliteit, snelle levering en duurzaam. Nu kopen bij Welafix!",
-    "fr": "Collier de serrage A galvanisé sans joint – haute qualité, livraison rapide et durable. Achetez maintenant chez Welafix!",
-    "en": "Clamping Band A galvanized without gasket – high quality, fast delivery, and durable. Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "A-080-verz.",
-      "artikelname": {
-        "de": "Spannschelle mit Gelenk A-NW080-verzinkt",
-        "nl": "Spanbeugel met scharnier A-NW080 verzinkt",
-        "fr": "Collier de serrage avec articulation A-NW080 galvanisé",
-        "en": "Clamping Band with joint A-NW080 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle mit Gelenk A-NW080 verzinkt überzeugt durch ihre nachstellbare Bauweise und den praktischen Hebelverschluss. Ideal für Rohrdurchmesser NW080, bietet sie eine sichere und flexible Verbindung ohne Dichtung. Die Verzinkung schützt effektiv vor Korrosion und sorgt für eine lange Lebensdauer.</p>",
-        "nl": "<p>De spanbeugel met scharnier A-NW080 verzinkt overtuigt met zijn verstelbare ontwerp en praktische hefboomsluiting. Ideaal voor buisdiameter NW080, biedt hij een veilige en flexibele verbinding zonder afdichting. De verzinking beschermt effectief tegen corrosie en zorgt voor een lange levensduur.</p>",
-        "fr": "<p>Le collier de serrage avec articulation A-NW080 galvanisé séduit par sa conception réglable et sa fermeture à levier pratique. Idéal pour un diamètre de tuyau NW080, il offre une connexion sûre et flexible sans joint. La galvanisation protège efficacement contre la corrosion et assure une longue durée de vie.</p>",
-        "en": "<p>The clamping band with joint A-NW080 galvanized impresses with its adjustable design and practical lever closure. Ideal for pipe diameter NW080, it provides a secure and flexible connection without gasket. The galvanization effectively protects against corrosion and ensures long service life.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW080" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verschluss", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "ohne" },
-          { "schluessel": "Nachstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW080" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Sluiting", "wert": "hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "zonder" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW080" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Fermeture", "wert": "fermeture à levier" },
-          { "schluessel": "Joint", "wert": "sans" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW080" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Closure", "wert": "lever closure" },
-          { "schluessel": "Gasket", "wert": "none" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "A-100-verz.",
-      "artikelname": {
-        "de": "Spannschelle mit Gelenk A-NW100-verzinkt",
-        "nl": "Spanbeugel met scharnier A-NW100 verzinkt",
-        "fr": "Collier de serrage avec articulation A-NW100 galvanisé",
-        "en": "Clamping Band with joint A-NW100 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle mit Gelenk A-NW100 verzinkt bietet eine sichere Verbindung für Rohrdurchmesser NW100. Mit Hebelverschluss und nachstellbarer Funktion garantiert sie flexible Montage ohne Dichtung. Die Verzinkung schützt vor Rost und verlängert die Lebensdauer.</p>",
-        "nl": "<p>De spanbeugel met scharnier A-NW100 verzinkt biedt een veilige verbinding voor buisdiameter NW100. Met hefboomsluiting en verstelbare functie garandeert hij flexibele montage zonder afdichting. De verzinking beschermt tegen roest en verlengt de levensduur.</p>",
-        "fr": "<p>Le collier de serrage avec articulation A-NW100 galvanisé assure une connexion sûre pour un diamètre de tuyau NW100. Avec fermeture à levier et fonction réglable, il garantit un montage flexible sans joint. La galvanisation protège contre la rouille et prolonge la durée de vie.</p>",
-        "en": "<p>The clamping band with joint A-NW100 galvanized provides a secure connection for pipe diameter NW100. With lever closure and adjustable function, it ensures flexible installation without gasket. The galvanization protects against rust and extends service life.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW100" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verschluss", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "ohne" },
-          { "schluessel": "Nachstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW100" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Sluiting", "wert": "hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "zonder" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW100" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Fermeture", "wert": "fermeture à levier" },
-          { "schluessel": "Joint", "wert": "sans" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW100" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Closure", "wert": "lever closure" },
-          { "schluessel": "Gasket", "wert": "none" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "A-120-verz.",
-      "artikelname": {
-        "de": "Spannschelle-A-NW120-verzinkt",
-        "nl": "Spanbeugel A-NW120 verzinkt",
-        "fr": "Collier de serrage A-NW120 galvanisé",
-        "en": "Clamping Band A-NW120 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle A-NW120 verzinkt ist mit Hebelverschluss und nachstellbarer Funktion ausgestattet. Sie bietet eine robuste Verbindung für Rohrdurchmesser NW120 ohne Dichtung. Die Verzinkung schützt zuverlässig vor Korrosion und sorgt für eine lange Einsatzdauer.</p>",
-        "nl": "<p>De spanbeugel A-NW120 verzinkt is uitgerust met hefboomsluiting en verstelbare functie. Hij biedt een stevige verbinding voor buisdiameter NW120 zonder afdichting. De verzinking beschermt betrouwbaar tegen corrosie en zorgt voor een lange levensduur.</p>",
-        "fr": "<p>Le collier de serrage A-NW120 galvanisé est équipé d’une fermeture à levier et d’une fonction réglable. Il offre une connexion robuste pour un diamètre de tuyau NW120 sans joint. La galvanisation protège efficacement contre la corrosion et assure une longue durée d’utilisation.</p>",
-        "en": "<p>The clamping band A-NW120 galvanized features a lever closure and adjustable function. It provides a robust connection for pipe diameter NW120 without gasket. The galvanization reliably protects against corrosion and ensures long service life.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW120" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verschluss", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "ohne" },
-          { "schluessel": "Nachstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW120" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Sluiting", "wert": "hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "zonder" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW120" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Fermeture", "wert": "fermeture à levier" },
-          { "schluessel": "Joint", "wert": "sans" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW120" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Closure", "wert": "lever closure" },
-          { "schluessel": "Gasket", "wert": "none" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "A-125-verz.",
-      "artikelname": {
-        "de": "Spannschelle-A-NW125-verzinkt",
-        "nl": "Spanbeugel A-NW125 verzinkt",
-        "fr": "Collier de serrage A-NW125 galvanisé",
-        "en": "Clamping Band A-NW125 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle A-NW125 verzinkt mit Hebelverschluss ist nachstellbar und bietet eine sichere Verbindung ohne Dichtung. Sie ist optimal für Rohrdurchmesser NW125 geeignet und besticht durch ihre langlebige Verzinkung gegen Rost.</p>",
-        "nl": "<p>De spanbeugel A-NW125 verzinkt met hefboomsluiting is verstelbaar en biedt een veilige verbinding zonder afdichting. Hij is ideaal voor buisdiameter NW125 en overtuigt door zijn duurzame verzinking tegen roest.</p>",
-        "fr": "<p>Le collier de serrage A-NW125 galvanisé avec fermeture à levier est réglable et offre une connexion sûre sans joint. Il est idéal pour un diamètre de tuyau NW125 et se distingue par sa galvanisation durable contre la rouille.</p>",
-        "en": "<p>The clamping band A-NW125 galvanized with lever closure is adjustable and provides a secure connection without gasket. It is ideal for pipe diameter NW125 and features durable galvanization against rust.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW125" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verschluss", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "ohne" },
-          { "schluessel": "Nachstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW125" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Sluiting", "wert": "hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "zonder" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW125" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Fermeture", "wert": "fermeture à levier" },
-          { "schluessel": "Joint", "wert": "sans" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW125" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Closure", "wert": "lever closure" },
-          { "schluessel": "Gasket", "wert": "none" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "A-000",
+    "master": [
+        {
+            "artikelnummer": "A-000",
+            "artikelname": "Spannschelle A ohne Dichtung verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt",
+            "afs_artikel_id": 51583,
+            "meta_title": "Spannschelle A ohne Dichtung verzinkt",
+            "meta_description": "Spannschelle A ohne Dichtung verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-080-verz.",
+            "artikelname": "Spannschelle mit Gelenk A-NW080-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 80mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 605,
+            "meta_title": "Spannschelle mit Gelenk A-NW080-verzinkt",
+            "meta_description": "Spannschelle mit Gelenk A-NW080-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-100-verz.",
+            "artikelname": "Spannschelle mit Gelenk A-NW100-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 100mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 606,
+            "meta_title": "Spannschelle mit Gelenk A-NW100-verzinkt",
+            "meta_description": "Spannschelle mit Gelenk A-NW100-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-120-verz.",
+            "artikelname": "Spannschelle-A-NW120-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 120mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 607,
+            "meta_title": "Spannschelle-A-NW120-verzinkt",
+            "meta_description": "Spannschelle-A-NW120-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-125-verz.",
+            "artikelname": "Spannschelle-A-NW125-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 125mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 632,
+            "meta_title": "Spannschelle-A-NW125-verzinkt",
+            "meta_description": "Spannschelle-A-NW125-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-140-verz.",
+            "artikelname": "Spannschelle-A-NW140-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 140mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 633,
+            "meta_title": "Spannschelle-A-NW140-verzinkt",
+            "meta_description": "Spannschelle-A-NW140-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-150-verz.",
+            "artikelname": "Spannschelle-A-NW150-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 150mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 634,
+            "meta_title": "Spannschelle-A-NW150-verzinkt",
+            "meta_description": "Spannschelle-A-NW150-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-160-verz.",
+            "artikelname": "Spannschelle-A-NW160-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 160mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 635,
+            "meta_title": "Spannschelle-A-NW160-verzinkt",
+            "meta_description": "Spannschelle-A-NW160-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-180-verz.",
+            "artikelname": "Spannschelle-A-NW180-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 180mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 636,
+            "meta_title": "Spannschelle-A-NW180-verzinkt",
+            "meta_description": "Spannschelle-A-NW180-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-200-verz.",
+            "artikelname": "Spannschelle-A-NW200-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 200mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 637,
+            "meta_title": "Spannschelle-A-NW200-verzinkt",
+            "meta_description": "Spannschelle-A-NW200-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-220-verz.",
+            "artikelname": "Spannschelle-A-NW220-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 220mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 638,
+            "meta_title": "Spannschelle-A-NW220-verzinkt",
+            "meta_description": "Spannschelle-A-NW220-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-225-verz.",
+            "artikelname": "Spannschelle-A-NW225-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 225mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1336,
+            "meta_title": "Spannschelle-A-NW225-verzinkt",
+            "meta_description": "Spannschelle-A-NW225-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-250-verz.",
+            "artikelname": "Spannschelle-A-NW250-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 250mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 639,
+            "meta_title": "Spannschelle-A-NW250-verzinkt",
+            "meta_description": "Spannschelle-A-NW250-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-280-verz.",
+            "artikelname": "Spannschelle-A-NW280-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 280mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1337,
+            "meta_title": "Spannschelle-A-NW280-verzinkt",
+            "meta_description": "Spannschelle-A-NW280-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-300-verz.",
+            "artikelname": "Spannschelle-A-NW300-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 300mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 640,
+            "meta_title": "Spannschelle-A-NW300-verzinkt",
+            "meta_description": "Spannschelle-A-NW300-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-315-verz.",
+            "artikelname": "Spannschelle-A-NW315-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 315mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 641,
+            "meta_title": "Spannschelle-A-NW315-verzinkt",
+            "meta_description": "Spannschelle-A-NW315-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-350-verz.",
+            "artikelname": "Spannschelle-A-NW350-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 350mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 642,
+            "meta_title": "Spannschelle-A-NW350-verzinkt",
+            "meta_description": "Spannschelle-A-NW350-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-355-verz.",
+            "artikelname": "Spannschelle-A-NW355-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 355mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 643,
+            "meta_title": "Spannschelle-A-NW355-verzinkt",
+            "meta_description": "Spannschelle-A-NW355-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-400-verz.",
+            "artikelname": "Spannschelle-A-NW400-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 400mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 644,
+            "meta_title": "Spannschelle-A-NW400-verzinkt",
+            "meta_description": "Spannschelle-A-NW400-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-450-verz.",
+            "artikelname": "Spannschelle-A-NW450-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 450mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 645,
+            "meta_title": "Spannschelle-A-NW450-verzinkt",
+            "meta_description": "Spannschelle-A-NW450-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-500-verz.",
+            "artikelname": "Spannschelle-A-NW500-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ A ohne Dichtung, verzinkt Nennweite : 500mm Dichtung : ohne Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 646,
+            "meta_title": "Spannschelle-A-NW500-verzinkt",
+            "meta_description": "Spannschelle-A-NW500-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

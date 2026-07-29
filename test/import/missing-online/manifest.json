@@ -1,0 +1,1253 @@
+{
+  "created_at": "2026-07-26T18:59:44+00:00",
+  "group_count": 94,
+  "entries": [
+    {
+      "type": "master",
+      "article_id": "65040",
+      "group_number": "SER-000",
+      "source_file": "SER-000.json",
+      "result_file": "SER-000-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "65040",
+          "article_number": "10169"
+        },
+        {
+          "article_id": "61149",
+          "article_number": "SER-4L"
+        },
+        {
+          "article_id": "65036",
+          "article_number": "SER-5L"
+        },
+        {
+          "article_id": "65037",
+          "article_number": "SER-10L"
+        },
+        {
+          "article_id": "65038",
+          "article_number": "SER-15L"
+        },
+        {
+          "article_id": "65039",
+          "article_number": "SER-25L"
+        },
+        {
+          "article_id": "65041",
+          "article_number": "SER-50L"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "1453",
+      "group_number": "AD-Dichtschnur",
+      "source_file": "AD-Dichtschnur.json",
+      "result_file": "AD-Dichtschnur-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "1453",
+          "article_number": "AD-Dichtschnur"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "64807",
+      "group_number": "BBL-PS480",
+      "source_file": "BBL-PS480.json",
+      "result_file": "BBL-PS480-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "64807",
+          "article_number": "BBL-PS480"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59672",
+      "group_number": "BBM-PS370",
+      "source_file": "BBM-PS370.json",
+      "result_file": "BBM-PS370-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59672",
+          "article_number": "BBM-PS370"
+        }
+      ]
+    },
+    {
+      "type": "master",
+      "article_id": "51424",
+      "group_number": "BSPI-000",
+      "source_file": "BSPI-000.json",
+      "result_file": "BSPI-000-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60293",
+          "article_number": "S-BSPI-650 1,0m "
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "1212",
+      "group_number": "CLBR-038-050",
+      "source_file": "CLBR-038-050.json",
+      "result_file": "CLBR-038-050-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "1212",
+          "article_number": "CLBR-038-050"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "53058",
+      "group_number": "CLBT-038-050-EX",
+      "source_file": "CLBT-038-050-EX.json",
+      "result_file": "CLBT-038-050-EX-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "53058",
+          "article_number": "CLBT-038-050-EX"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "53057",
+      "group_number": "CLBZ-038-050-EX",
+      "source_file": "CLBZ-038-050-EX.json",
+      "result_file": "CLBZ-038-050-EX-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "53057",
+          "article_number": "CLBZ-038-050-EX"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "2849",
+      "group_number": "CLBZ-38",
+      "source_file": "CLBZ-38.json",
+      "result_file": "CLBZ-38-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "2849",
+          "article_number": "CLBZ-38"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "2629",
+      "group_number": "CLBZ-50",
+      "source_file": "CLBZ-50.json",
+      "result_file": "CLBZ-50-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "2629",
+          "article_number": "CLBZ-50"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "1211",
+      "group_number": "CLNO-038-050",
+      "source_file": "CLNO-038-050.json",
+      "result_file": "CLNO-038-050-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "1211",
+          "article_number": "CLNO-038-050"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59281",
+      "group_number": "CLPH-076",
+      "source_file": "CLPH-076.json",
+      "result_file": "CLPH-076-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59281",
+          "article_number": "CLPH-076"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "51617",
+      "group_number": "CLPH-100",
+      "source_file": "CLPH-100.json",
+      "result_file": "CLPH-100-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "51617",
+          "article_number": "CLPH-100"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "51615",
+      "group_number": "CLPT-038",
+      "source_file": "CLPT-038.json",
+      "result_file": "CLPT-038-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "51615",
+          "article_number": "CLPT-038"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "63361",
+      "group_number": "ERBO-01",
+      "source_file": "ERBO-01.json",
+      "result_file": "ERBO-01-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "63361",
+          "article_number": "ERBO-01"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "63364",
+      "group_number": "ERKA-01",
+      "source_file": "ERKA-01.json",
+      "result_file": "ERKA-01-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "63364",
+          "article_number": "ERKA-01"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60468",
+      "group_number": "FC-01",
+      "source_file": "FC-01.json",
+      "result_file": "FC-01-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60468",
+          "article_number": "FC-01"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "1661",
+      "group_number": "GACO-250-150-verz",
+      "source_file": "GACO-250-150-verz.json",
+      "result_file": "GACO-250-150-verz-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "1661",
+          "article_number": "GACO-250-150-verz"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "366",
+      "group_number": "GAPT-160-verz",
+      "source_file": "GAPT-160-verz.json",
+      "result_file": "GAPT-160-verz-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "366",
+          "article_number": "GAPT-160-verz"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "53210",
+      "group_number": "HOHC",
+      "source_file": "HOHC.json",
+      "result_file": "HOHC-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "53210",
+          "article_number": "HOHC"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59282",
+      "group_number": "HOHO-03",
+      "source_file": "HOHO-03.json",
+      "result_file": "HOHO-03-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59282",
+          "article_number": "HOHO-03"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60039",
+      "group_number": "HOTR-038 Schlauchverbinder",
+      "source_file": "HOTR-038-Schlauchverbinder.json",
+      "result_file": "HOTR-038-Schlauchverbinder-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60039",
+          "article_number": "HOTR-038 Schlauchverbinder"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60040",
+      "group_number": "HOTR-050 Schlauchverbinder",
+      "source_file": "HOTR-050-Schlauchverbinder.json",
+      "result_file": "HOTR-050-Schlauchverbinder-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60040",
+          "article_number": "HOTR-050 Schlauchverbinder"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "36481",
+      "group_number": "HSD-202",
+      "source_file": "HSD-202.json",
+      "result_file": "HSD-202-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "36481",
+          "article_number": "HSD-202"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "4319",
+      "group_number": "Katalog",
+      "source_file": "Katalog.json",
+      "result_file": "Katalog-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "4319",
+          "article_number": "Katalog"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "62404",
+      "group_number": "KITT-grau",
+      "source_file": "KITT-grau.json",
+      "result_file": "KITT-grau-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "62404",
+          "article_number": "KITT-grau"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "57777",
+      "group_number": "MAAB-250-verzinkt",
+      "source_file": "MAAB-250-verzinkt.json",
+      "result_file": "MAAB-250-verzinkt-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "57777",
+          "article_number": "MAAB-250-verzinkt"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "63866",
+      "group_number": "MANI-V-VE-1/8",
+      "source_file": "MANI-V-VE-1-8.json",
+      "result_file": "MANI-V-VE-1-8-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "63866",
+          "article_number": "MANI-V-VE-1/8"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "56768",
+      "group_number": "MANO-060",
+      "source_file": "MANO-060.json",
+      "result_file": "MANO-060-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "56768",
+          "article_number": "MANO-060"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "51370",
+      "group_number": "MIC1",
+      "source_file": "MIC1.json",
+      "result_file": "MIC1-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "51370",
+          "article_number": "MIC1"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59671",
+      "group_number": "MIC1-SS",
+      "source_file": "MIC1-SS.json",
+      "result_file": "MIC1-SS-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59671",
+          "article_number": "MIC1-SS"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60724",
+      "group_number": "MIC1Q",
+      "source_file": "MIC1Q.json",
+      "result_file": "MIC1Q-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60724",
+          "article_number": "MIC1Q"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59793",
+      "group_number": "MIC1Q21",
+      "source_file": "MIC1Q21.json",
+      "result_file": "MIC1Q21-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59793",
+          "article_number": "MIC1Q21"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "4843",
+      "group_number": "Mindermengenzuschlag",
+      "source_file": "Mindermengenzuschlag.json",
+      "result_file": "Mindermengenzuschlag-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "4843",
+          "article_number": "Mindermengenzuschlag"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "38595",
+      "group_number": "P02-80-0010",
+      "source_file": "P02-80-0010.json",
+      "result_file": "P02-80-0010-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "38595",
+          "article_number": "P02-80-0010"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "14986",
+      "group_number": "P07-01-0013",
+      "source_file": "P07-01-0013.json",
+      "result_file": "P07-01-0013-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "14986",
+          "article_number": "P07-01-0013"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "2955",
+      "group_number": "PE-95-200",
+      "source_file": "PE-95-200.json",
+      "result_file": "PE-95-200-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "2955",
+          "article_number": "PE-95-200"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60494",
+      "group_number": "PEFA-B-CLAMP",
+      "source_file": "PEFA-B-CLAMP.json",
+      "result_file": "PEFA-B-CLAMP-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60494",
+          "article_number": "PEFA-B-CLAMP"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60603",
+      "group_number": "PEFA-BAN-R2-41",
+      "source_file": "PEFA-BAN-R2-41.json",
+      "result_file": "PEFA-BAN-R2-41-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60603",
+          "article_number": "PEFA-BAN-R2-41"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60514",
+      "group_number": "PEFA-BTRA-41-3",
+      "source_file": "PEFA-BTRA-41-3.json",
+      "result_file": "PEFA-BTRA-41-3-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60514",
+          "article_number": "PEFA-BTRA-41-3"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60515",
+      "group_number": "PEFA-CHTB-41-6-2",
+      "source_file": "PEFA-CHTB-41-6-2.json",
+      "result_file": "PEFA-CHTB-41-6-2-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60515",
+          "article_number": "PEFA-CHTB-41-6-2"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60518",
+      "group_number": "PEFA-DCB-41-4",
+      "source_file": "PEFA-DCB-41-4.json",
+      "result_file": "PEFA-DCB-41-4-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60518",
+          "article_number": "PEFA-DCB-41-4"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60480",
+      "group_number": "PEFA-GPK-41",
+      "source_file": "PEFA-GPK-41.json",
+      "result_file": "PEFA-GPK-41-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60480",
+          "article_number": "PEFA-GPK-41"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60531",
+      "group_number": "PEFA-PBTR-41-5",
+      "source_file": "PEFA-PBTR-41-5.json",
+      "result_file": "PEFA-PBTR-41-5-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60531",
+          "article_number": "PEFA-PBTR-41-5"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60536",
+      "group_number": "PEFA-PFIX-41-4-TOP",
+      "source_file": "PEFA-PFIX-41-4-TOP.json",
+      "result_file": "PEFA-PFIX-41-4-TOP-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60536",
+          "article_number": "PEFA-PFIX-41-4-TOP"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60572",
+      "group_number": "PEFA-ST-P-40",
+      "source_file": "PEFA-ST-P-40.json",
+      "result_file": "PEFA-ST-P-40-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60572",
+          "article_number": "PEFA-ST-P-40"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60542",
+      "group_number": "PEFA-STP-AN-41-3",
+      "source_file": "PEFA-STP-AN-41-3.json",
+      "result_file": "PEFA-STP-AN-41-3-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60542",
+          "article_number": "PEFA-STP-AN-41-3"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60550",
+      "group_number": "PEFA-WP-41",
+      "source_file": "PEFA-WP-41.json",
+      "result_file": "PEFA-WP-41-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60550",
+          "article_number": "PEFA-WP-41"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60551",
+      "group_number": "PEFA-Z-41-3",
+      "source_file": "PEFA-Z-41-3.json",
+      "result_file": "PEFA-Z-41-3-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60551",
+          "article_number": "PEFA-Z-41-3"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59485",
+      "group_number": "PIIC",
+      "source_file": "PIIC.json",
+      "result_file": "PIIC-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59485",
+          "article_number": "PIIC"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "58264",
+      "group_number": "PLBA-01",
+      "source_file": "PLBA-01.json",
+      "result_file": "PLBA-01-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "58264",
+          "article_number": "PLBA-01"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "63275",
+      "group_number": "PLBA-02",
+      "source_file": "PLBA-02.json",
+      "result_file": "PLBA-02-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "63275",
+          "article_number": "PLBA-02"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "2523",
+      "group_number": "PU-038-0,4-4102B1 10m",
+      "source_file": "PU-038-0-4-4102B1-10m.json",
+      "result_file": "PU-038-0-4-4102B1-10m-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "2523",
+          "article_number": "PU-038-0,4-4102B1 10m"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "53150",
+      "group_number": "ROVA-RVA",
+      "source_file": "ROVA-RVA.json",
+      "result_file": "ROVA-RVA-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "53150",
+          "article_number": "ROVA-RVA"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "56813",
+      "group_number": "RVLB-500",
+      "source_file": "RVLB-500.json",
+      "result_file": "RVLB-500-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "56813",
+          "article_number": "RVLB-500"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "60909",
+      "group_number": "S-BSBE-355-90",
+      "source_file": "S-BSBE-355-90.json",
+      "result_file": "S-BSBE-355-90-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "60909",
+          "article_number": "S-BSBE-355-90"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50896",
+      "group_number": "Sonderposten GABD-45-NW080-080-080-080",
+      "source_file": "Sonderposten-GABD-45-NW080-080-080-080.json",
+      "result_file": "Sonderposten-GABD-45-NW080-080-080-080-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50896",
+          "article_number": "Sonderposten GABD-45-NW080-080-080-080"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59097",
+      "group_number": "Sonderposten GABD-45-NW120-080-080-100",
+      "source_file": "Sonderposten-GABD-45-NW120-080-080-100.json",
+      "result_file": "Sonderposten-GABD-45-NW120-080-080-100-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59097",
+          "article_number": "Sonderposten GABD-45-NW120-080-080-100"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59096",
+      "group_number": "Sonderposten GABD-45-NW200-080-080-160",
+      "source_file": "Sonderposten-GABD-45-NW200-080-080-160.json",
+      "result_file": "Sonderposten-GABD-45-NW200-080-080-160-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59096",
+          "article_number": "Sonderposten GABD-45-NW200-080-080-160"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59095",
+      "group_number": "Sonderposten GABD-45-NW200-100-100-140",
+      "source_file": "Sonderposten-GABD-45-NW200-100-100-140.json",
+      "result_file": "Sonderposten-GABD-45-NW200-100-100-140-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59095",
+          "article_number": "Sonderposten GABD-45-NW200-100-100-140"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50895",
+      "group_number": "Sonderposten GABD-45-NW200-120-100-200",
+      "source_file": "Sonderposten-GABD-45-NW200-120-100-200.json",
+      "result_file": "Sonderposten-GABD-45-NW200-120-100-200-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50895",
+          "article_number": "Sonderposten GABD-45-NW200-120-100-200"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50894",
+      "group_number": "Sonderposten GABD-45-NW200-200-200-200",
+      "source_file": "Sonderposten-GABD-45-NW200-200-200-200.json",
+      "result_file": "Sonderposten-GABD-45-NW200-200-200-200-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50894",
+          "article_number": "Sonderposten GABD-45-NW200-200-200-200"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59094",
+      "group_number": "Sonderposten GABD-45-NW250-100-100-200",
+      "source_file": "Sonderposten-GABD-45-NW250-100-100-200.json",
+      "result_file": "Sonderposten-GABD-45-NW250-100-100-200-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59094",
+          "article_number": "Sonderposten GABD-45-NW250-100-100-200"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "52322",
+      "group_number": "Sonderposten GABE-300-45-3D-verz",
+      "source_file": "Sonderposten-GABE-300-45-3D-verz.json",
+      "result_file": "Sonderposten-GABE-300-45-3D-verz-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "52322",
+          "article_number": "Sonderposten GABE-300-45-3D-verz"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "53230",
+      "group_number": "Sonderposten GABE-315-90-2D",
+      "source_file": "Sonderposten-GABE-315-90-2D.json",
+      "result_file": "Sonderposten-GABE-315-90-2D-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "53230",
+          "article_number": "Sonderposten GABE-315-90-2D"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "63545",
+      "group_number": "Sonderposten GAPL-560-1,5m",
+      "source_file": "Sonderposten-GAPL-560-1-5m.json",
+      "result_file": "Sonderposten-GAPL-560-1-5m-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "63545",
+          "article_number": "Sonderposten GAPL-560-1,5m"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50904",
+      "group_number": "Sonderposten GATR-300-verzkinkt",
+      "source_file": "Sonderposten-GATR-300-verzkinkt.json",
+      "result_file": "Sonderposten-GATR-300-verzkinkt-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50904",
+          "article_number": "Sonderposten GATR-300-verzkinkt"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50922",
+      "group_number": "Sonderposten MS-180-V2A",
+      "source_file": "Sonderposten-MS-180-V2A.json",
+      "result_file": "Sonderposten-MS-180-V2A-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50922",
+          "article_number": "Sonderposten MS-180-V2A"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "56434",
+      "group_number": "Sonderposten PGST-300",
+      "source_file": "Sonderposten-PGST-300.json",
+      "result_file": "Sonderposten-PGST-300-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "56434",
+          "article_number": "Sonderposten PGST-300"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "59092",
+      "group_number": "Sonderposten Schlauch PU-500-0,4-5m",
+      "source_file": "Sonderposten-Schlauch-PU-500-0-4-5m.json",
+      "result_file": "Sonderposten-Schlauch-PU-500-0-4-5m-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "59092",
+          "article_number": "Sonderposten Schlauch PU-500-0,4-5m"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "57125",
+      "group_number": "Sonderposten Schlauch PU-500-0,4-10m",
+      "source_file": "Sonderposten-Schlauch-PU-500-0-4-10m.json",
+      "result_file": "Sonderposten-Schlauch-PU-500-0-4-10m-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "57125",
+          "article_number": "Sonderposten Schlauch PU-500-0,4-10m"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50907",
+      "group_number": "Sonderposten SME-120, verzinkt",
+      "source_file": "Sonderposten-SME-120-verzinkt.json",
+      "result_file": "Sonderposten-SME-120-verzinkt-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50907",
+          "article_number": "Sonderposten SME-120, verzinkt"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "53229",
+      "group_number": "Sonderposten SMR-100,verzinkt",
+      "source_file": "Sonderposten-SMR-100-verzinkt.json",
+      "result_file": "Sonderposten-SMR-100-verzinkt-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "53229",
+          "article_number": "Sonderposten SMR-100,verzinkt"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50918",
+      "group_number": "Sonderposten SSBE-080-45 Edestahl",
+      "source_file": "Sonderposten-SSBE-080-45-Edestahl.json",
+      "result_file": "Sonderposten-SSBE-080-45-Edestahl-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50918",
+          "article_number": "Sonderposten SSBE-080-45 Edestahl"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50917",
+      "group_number": "Sonderposten SSBE-100-30 Edestahl",
+      "source_file": "Sonderposten-SSBE-100-30-Edestahl.json",
+      "result_file": "Sonderposten-SSBE-100-30-Edestahl-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50917",
+          "article_number": "Sonderposten SSBE-100-30 Edestahl"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50915",
+      "group_number": "Sonderposten SSBE-150-15 Edestahl",
+      "source_file": "Sonderposten-SSBE-150-15-Edestahl.json",
+      "result_file": "Sonderposten-SSBE-150-15-Edestahl-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50915",
+          "article_number": "Sonderposten SSBE-150-15 Edestahl"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50914",
+      "group_number": "Sonderposten SSBP NW200-120-200, 1.4301",
+      "source_file": "Sonderposten-SSBP-NW200-120-200-1.4301.json",
+      "result_file": "Sonderposten-SSBP-NW200-120-200-1.4301-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50914",
+          "article_number": "Sonderposten SSBP NW200-120-200, 1.4301"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50920",
+      "group_number": "Sonderposten SSCO-160-100-V2A",
+      "source_file": "Sonderposten-SSCO-160-100-V2A.json",
+      "result_file": "Sonderposten-SSCO-160-100-V2A-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50920",
+          "article_number": "Sonderposten SSCO-160-100-V2A"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "50912",
+      "group_number": "Sonderposten SSPI-160-2.0-1.4301",
+      "source_file": "Sonderposten-SSPI-160-2.0-1.4301.json",
+      "result_file": "Sonderposten-SSPI-160-2.0-1.4301-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "50912",
+          "article_number": "Sonderposten SSPI-160-2.0-1.4301"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "2654",
+      "group_number": "SPDA-06",
+      "source_file": "SPDA-06.json",
+      "result_file": "SPDA-06-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "2654",
+          "article_number": "SPDA-06"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "1401",
+      "group_number": "SPDA-08",
+      "source_file": "SPDA-08.json",
+      "result_file": "SPDA-08-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "1401",
+          "article_number": "SPDA-08"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "1482",
+      "group_number": "SPDA-09",
+      "source_file": "SPDA-09.json",
+      "result_file": "SPDA-09-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "1482",
+          "article_number": "SPDA-09"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "56441",
+      "group_number": "SPDA-13",
+      "source_file": "SPDA-13.json",
+      "result_file": "SPDA-13-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "56441",
+          "article_number": "SPDA-13"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "1704",
+      "group_number": "SPLV-01",
+      "source_file": "SPLV-01.json",
+      "result_file": "SPLV-01-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "1704",
+          "article_number": "SPLV-01"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "48140",
+      "group_number": "SPLV-01-EX",
+      "source_file": "SPLV-01-EX.json",
+      "result_file": "SPLV-01-EX-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "48140",
+          "article_number": "SPLV-01-EX"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "63507",
+      "group_number": "SPLV-02",
+      "source_file": "SPLV-02.json",
+      "result_file": "SPLV-02-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "63507",
+          "article_number": "SPLV-02"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "38759",
+      "group_number": "SSPI-560-1.0-Edelstahl",
+      "source_file": "SSPI-560-1.0-Edelstahl.json",
+      "result_file": "SSPI-560-1.0-Edelstahl-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "38759",
+          "article_number": "SSPI-560-1.0-Edelstahl"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "61386",
+      "group_number": "Stan-1000",
+      "source_file": "Stan-1000.json",
+      "result_file": "Stan-1000-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "61386",
+          "article_number": "Stan-1000"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "64423",
+      "group_number": "STW81V",
+      "source_file": "STW81V.json",
+      "result_file": "STW81V-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "64423",
+          "article_number": "STW81V"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "64470",
+      "group_number": "STW84V",
+      "source_file": "STW84V.json",
+      "result_file": "STW84V-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "64470",
+          "article_number": "STW84V"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "64475",
+      "group_number": "STWA1",
+      "source_file": "STWA1.json",
+      "result_file": "STWA1-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "64475",
+          "article_number": "STWA1"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "53072",
+      "group_number": "TFNO-038-EX",
+      "source_file": "TFNO-038-EX.json",
+      "result_file": "TFNO-038-EX-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "53072",
+          "article_number": "TFNO-038-EX"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "1502",
+      "group_number": "V-VE-1/8\"",
+      "source_file": "V-VE-1-8.json",
+      "result_file": "V-VE-1-8-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "1502",
+          "article_number": "V-VE-1/8\""
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "article_id": "14998",
+      "group_number": "WHS-02",
+      "source_file": "WHS-02.json",
+      "result_file": "WHS-02-ergebnis.json",
+      "missing_articles": [
+        {
+          "article_id": "14998",
+          "article_number": "WHS-02"
+        }
+      ]
+    }
+  ],
+  "missing_article_count": 100
+}

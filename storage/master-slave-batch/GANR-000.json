@@ -1,589 +1,134 @@
 {
-  "artikelname": {
-    "de": "Rückschlagklappe leichte Ausführung",
-    "nl": "Terugslagklep lichte uitvoering",
-    "fr": "Clapet anti-retour version légère",
-    "en": "Check Valve Light Version"
-  },
-  "werbetext": {
-    "de": "<p><strong>Setzen Sie auf zuverlässigen Schutz mit der Rückschlagklappe leichte Ausführung!</strong> Diese hochwertige Klappe verhindert effektiv Rückströmungen in Ihrer Absauganlage und sorgt so für einen sicheren und störungsfreien Betrieb. Dank der leichten Bauweise ist sie einfach zu montieren und passt sich flexibel in verschiedene Systeme ein.</p><p>Ideal geeignet für industrielle Absaug- und Entstaubungsanlagen, schützt sie Ihre Technik vor unerwünschtem Luft- und Materialrückfluss. Ob in Werkstätten, Produktionshallen oder Handwerksbetrieben – diese Rückschlagklappe ist Ihr zuverlässiger Partner für saubere Luft und sichere Abläufe.</p><ul><li>Effizienter Rückfluss-Schutz</li><li>Leichtes, verzinktes Material für Langlebigkeit</li><li>Einfache Montage dank beidseitigem E-Bord</li><li>Vielseitig einsetzbar in verschiedenen Rohrsystemen</li></ul>",
-    "nl": "<p><strong>Vertrouw op betrouwbare bescherming met de terugslagklep lichte uitvoering!</strong> Deze hoogwaardige klep voorkomt effectief terugstroming in uw afzuigsysteem en zorgt voor een veilige en storingsvrije werking. Dankzij het lichte ontwerp is hij eenvoudig te monteren en flexibel in verschillende systemen te integreren.</p><p>Perfect geschikt voor industriële afzuig- en stofafzuigingsinstallaties, beschermt hij uw techniek tegen ongewenste lucht- en materiaalterugvoer. Of het nu in werkplaatsen, productiezalen of ambachtelijke bedrijven is – deze terugslagklep is uw betrouwbare partner voor schone lucht en veilige processen.</p><ul><li>Efficiënte terugstroombeveiliging</li><li>Licht, verzinkt materiaal voor duurzaamheid</li><li>Eenvoudige montage dankzij dubbele E-rand</li><li>Veelzijdig toepasbaar in diverse buissystemen</li></ul>",
-    "fr": "<p><strong>Optez pour une protection fiable avec le clapet anti-retour version légère !</strong> Ce clapet de haute qualité empêche efficacement les retours d'air dans votre système d'aspiration, garantissant ainsi un fonctionnement sûr et sans interruption. Sa conception légère facilite l'installation et s'adapte facilement à différents systèmes.</p><p>Idéal pour les installations industrielles d'aspiration et de dépoussiérage, il protège votre équipement contre les retours d'air et de matériaux indésirables. Que ce soit dans des ateliers, des halls de production ou des entreprises artisanales, ce clapet anti-retour est votre partenaire fiable pour un air pur et des opérations sécurisées.</p><ul><li>Protection efficace contre les retours</li><li>Matériau léger galvanisé pour une longue durée de vie</li><li>Installation facile grâce aux bords en E des deux côtés</li><li>Polyvalent pour différents systèmes de tuyauterie</li></ul>",
-    "en": "<p><strong>Rely on dependable protection with the Check Valve Light Version!</strong> This high-quality valve effectively prevents backflow in your extraction system, ensuring safe and uninterrupted operation. Its lightweight design allows easy installation and flexible integration into various systems.</p><p>Perfectly suited for industrial extraction and dust removal systems, it protects your equipment from unwanted air and material backflow. Whether in workshops, production halls, or craft businesses – this check valve is your reliable partner for clean air and safe processes.</p><ul><li>Efficient backflow protection</li><li>Lightweight galvanized material for durability</li><li>Easy installation with double E-edge on both sides</li><li>Versatile use in various piping systems</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Unsere Rückschlagklappe leichte Ausführung schützt Ihre Absauganlage zuverlässig vor Rückströmungen. Die robuste, verzinkte Konstruktion mit beidseitigem E-Bord sorgt für eine sichere Verbindung und einfache Montage. Mit einer Länge von ca. 450 bis 610 mm je nach Typ ist sie flexibel einsetzbar und passt sich Ihren Anforderungen optimal an.</p>",
-    "nl": "<p>Onze terugslagklep lichte uitvoering beschermt uw afzuigsysteem betrouwbaar tegen terugstroming. De robuuste, verzinkte constructie met dubbele E-rand zorgt voor een veilige verbinding en eenvoudige montage. Met een lengte van ca. 450 tot 610 mm, afhankelijk van het type, is hij flexibel inzetbaar en past hij perfect bij uw wensen.</p>",
-    "fr": "<p>Notre clapet anti-retour version légère protège efficacement votre système d'aspiration contre les retours d'air. La construction robuste galvanisée avec bords en E des deux côtés assure une connexion sûre et une installation facile. Avec une longueur d'environ 450 à 610 mm selon le type, il s'adapte parfaitement à vos besoins.</p>",
-    "en": "<p>Our Check Valve Light Version reliably protects your extraction system from backflow. The sturdy galvanized construction with double E-edge on both sides ensures a secure connection and easy installation. With a length of approximately 450 to 610 mm depending on the type, it offers flexible use and adapts perfectly to your requirements.</p>"
-  },
-  "meta_title": {
-    "de": "Rückschlagklappe leichte Ausführung | Welafix",
-    "nl": "Terugslagklep lichte uitvoering | Welafix",
-    "fr": "Clapet anti-retour version légère | Welafix",
-    "en": "Check Valve Light Version | Welafix"
-  },
-  "meta_description": {
-    "de": "Rückschlagklappe leichte Ausführung",
-    "nl": "Terugslagklep lichte uitvoering",
-    "fr": "Clapet anti-retour version légère",
-    "en": "Check Valve Light Version"
-  },
-  "varianten": [
-    {
-      "sku": "GANR-100",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-100 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-100 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-100 version légère",
-        "en": "Check Valve Type GANR-100 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-100 bietet mit 450 mm Länge und beidseitigem E-Bord eine einfache Montage und sicheren Halt. Verzinkt für langanhaltenden Schutz, verhindert sie zuverlässig Rückströmungen in Ihrem Absaugsystem.</p>",
-        "nl": "<p>De terugslagklep type GANR-100 heeft een lengte van 450 mm en dubbele E-rand voor eenvoudige montage en stevige bevestiging. Verzinkt voor langdurige bescherming, voorkomt hij effectief terugstroming in uw afzuigsysteem.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-100 mesure 450 mm de longueur et possède des bords en E des deux côtés pour une installation facile et une fixation solide. Galvanisé pour une protection durable, il empêche efficacement les retours dans votre système d'aspiration.</p>",
-        "en": "<p>The Check Valve Type GANR-100 features a length of 450 mm and double E-edge for easy installation and secure hold. Galvanized for long-lasting protection, it reliably prevents backflow in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "450 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "450 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "450 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "450 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-120",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-120 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-120 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-120 version légère",
-        "en": "Check Valve Type GANR-120 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 450 mm Länge und verzinkter Oberfläche ist die Rückschlagklappe Typ GANR-120 robust und langlebig. Das beidseitige E-Bord erleichtert die Montage und sorgt für eine sichere Verbindung im Rohrsystem.</p>",
-        "nl": "<p>Met een lengte van 450 mm en een verzinkte afwerking is de terugslagklep type GANR-120 robuust en duurzaam. De dubbele E-rand maakt montage eenvoudig en zorgt voor een veilige verbinding in het buissysteem.</p>",
-        "fr": "<p>Avec une longueur de 450 mm et une surface galvanisée, le clapet anti-retour type GANR-120 est robuste et durable. Les bords en E des deux côtés facilitent l'installation et assurent une connexion sûre dans le système de tuyauterie.</p>",
-        "en": "<p>With a length of 450 mm and galvanized surface, the Check Valve Type GANR-120 is robust and durable. The double E-edge simplifies installation and ensures a secure connection in the piping system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "450 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "450 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "450 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "450 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-125",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-125 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-125 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-125 version légère",
-        "en": "Check Valve Type GANR-125 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-125 überzeugt mit 450 mm Länge und verzinktem Material. Das beidseitige E-Bord garantiert eine sichere und einfache Montage in Ihrem Absaugsystem.</p>",
-        "nl": "<p>De terugslagklep type GANR-125 overtuigt met een lengte van 450 mm en verzinkt materiaal. De dubbele E-rand garandeert een veilige en eenvoudige montage in uw afzuigsysteem.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-125 séduit par sa longueur de 450 mm et son matériau galvanisé. Les bords en E des deux côtés garantissent une installation sûre et facile dans votre système d'aspiration.</p>",
-        "en": "<p>The Check Valve Type GANR-125 impresses with a length of 450 mm and galvanized material. The double E-edge ensures secure and easy installation in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "450 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "450 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "450 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "450 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-140",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-140 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-140 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-140 version légère",
-        "en": "Check Valve Type GANR-140 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 470 mm Länge bietet die Rückschlagklappe Typ GANR-140 eine robuste und verzinkte Bauweise. Das beidseitige E-Bord ermöglicht eine einfache und sichere Montage in Ihrem Rohrsystem.</p>",
-        "nl": "<p>Met een lengte van 470 mm biedt de terugslagklep type GANR-140 een robuuste en verzinkte constructie. De dubbele E-rand zorgt voor een eenvoudige en veilige montage in uw buissysteem.</p>",
-        "fr": "<p>Avec une longueur de 470 mm, le clapet anti-retour type GANR-140 offre une construction robuste et galvanisée. Les bords en E des deux côtés permettent une installation facile et sûre dans votre système de tuyauterie.</p>",
-        "en": "<p>With a length of 470 mm, the Check Valve Type GANR-140 offers a robust and galvanized design. The double E-edge enables easy and secure installation in your piping system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "470 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "470 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "470 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "470 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-150",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-150 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-150 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-150 version légère",
-        "en": "Check Valve Type GANR-150 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-150 überzeugt mit 470 mm Länge und verzinktem Material. Das beidseitige E-Bord sorgt für eine einfache Montage und sicheren Halt in Ihrem Absaugsystem.</p>",
-        "nl": "<p>De terugslagklep type GANR-150 overtuigt met een lengte van 470 mm en verzinkt materiaal. De dubbele E-rand zorgt voor eenvoudige montage en stevige bevestiging in uw afzuigsysteem.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-150 séduit par sa longueur de 470 mm et son matériau galvanisé. Les bords en E des deux côtés assurent une installation facile et une fixation sûre dans votre système d'aspiration.</p>",
-        "en": "<p>The Check Valve Type GANR-150 impresses with a length of 470 mm and galvanized material. The double E-edge ensures easy installation and secure hold in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "470 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "470 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "470 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "470 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-160",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-160 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-160 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-160 version légère",
-        "en": "Check Valve Type GANR-160 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 470 mm Länge und verzinktem Material ist die Rückschlagklappe Typ GANR-160 robust und langlebig. Das beidseitige E-Bord erleichtert die Montage und sorgt für eine sichere Verbindung.</p>",
-        "nl": "<p>Met een lengte van 470 mm en verzinkt materiaal is de terugslagklep type GANR-160 robuust en duurzaam. De dubbele E-rand maakt montage eenvoudig en zorgt voor een veilige verbinding.</p>",
-        "fr": "<p>Avec une longueur de 470 mm et un matériau galvanisé, le clapet anti-retour type GANR-160 est robuste et durable. Les bords en E des deux côtés facilitent l'installation et assurent une connexion sûre.</p>",
-        "en": "<p>With a length of 470 mm and galvanized material, the Check Valve Type GANR-160 is robust and durable. The double E-edge simplifies installation and ensures a secure connection.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "470 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "470 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "470 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "470 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-180",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-180 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-180 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-180 version légère",
-        "en": "Check Valve Type GANR-180 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-180 mit 490 mm Länge und verzinktem Material bietet zuverlässigen Schutz vor Rückströmungen. Das beidseitige E-Bord sorgt für eine einfache Montage in Ihrem Rohrsystem.</p>",
-        "nl": "<p>De terugslagklep type GANR-180 met een lengte van 490 mm en verzinkt materiaal biedt betrouwbare bescherming tegen terugstroming. De dubbele E-rand zorgt voor eenvoudige montage in uw buissysteem.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-180, d'une longueur de 490 mm et en matériau galvanisé, offre une protection fiable contre les retours. Les bords en E des deux côtés facilitent l'installation dans votre système de tuyauterie.</p>",
-        "en": "<p>The Check Valve Type GANR-180 with a length of 490 mm and galvanized material offers reliable backflow protection. The double E-edge enables easy installation in your piping system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "490 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "490 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "490 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "490 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-200",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-200 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-200 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-200 version légère",
-        "en": "Check Valve Type GANR-200 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-200 bietet mit 490 mm Länge und verzinktem Material eine robuste Lösung gegen Rückströmungen. Das beidseitige E-Bord erleichtert die Montage in Ihrem Absaugsystem.</p>",
-        "nl": "<p>De terugslagklep type GANR-200 biedt met een lengte van 490 mm en verzinkt materiaal een robuuste oplossing tegen terugstroming. De dubbele E-rand vergemakkelijkt de montage in uw afzuigsysteem.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-200, d'une longueur de 490 mm et en matériau galvanisé, offre une solution robuste contre les retours. Les bords en E des deux côtés facilitent l'installation dans votre système d'aspiration.</p>",
-        "en": "<p>The Check Valve Type GANR-200 offers a robust solution against backflow with a length of 490 mm and galvanized material. The double E-edge simplifies installation in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "490 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "490 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "490 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "490 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-225",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-225 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-225 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-225 version légère",
-        "en": "Check Valve Type GANR-225 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 490 mm Länge und verzinktem Material ist die Rückschlagklappe Typ GANR-225 eine langlebige und sichere Wahl. Das beidseitige E-Bord erleichtert die Montage in Ihrem Rohrsystem.</p>",
-        "nl": "<p>Met een lengte van 490 mm en verzinkt materiaal is de terugslagklep type GANR-225 een duurzame en veilige keuze. De dubbele E-rand maakt montage in uw buissysteem eenvoudig.</p>",
-        "fr": "<p>Avec une longueur de 490 mm et un matériau galvanisé, le clapet anti-retour type GANR-225 est un choix durable et sûr. Les bords en E des deux côtés facilitent l'installation dans votre système de tuyauterie.</p>",
-        "en": "<p>With a length of 490 mm and galvanized material, the Check Valve Type GANR-225 is a durable and safe choice. The double E-edge simplifies installation in your piping system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "490 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "490 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "490 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "490 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-250",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-250 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-250 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-250 version légère",
-        "en": "Check Valve Type GANR-250 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-250 mit 550 mm Länge und verzinktem Material bietet zuverlässigen Schutz vor Rückströmungen. Das beidseitige E-Bord sorgt für eine sichere und einfache Montage.</p>",
-        "nl": "<p>De terugslagklep type GANR-250 met een lengte van 550 mm en verzinkt materiaal biedt betrouwbare bescherming tegen terugstroming. De dubbele E-rand zorgt voor een veilige en eenvoudige montage.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-250, d'une longueur de 550 mm et en matériau galvanisé, offre une protection fiable contre les retours. Les bords en E des deux côtés assurent une installation sûre et facile.</p>",
-        "en": "<p>The Check Valve Type GANR-250 with a length of 550 mm and galvanized material offers reliable backflow protection. The double E-edge ensures secure and easy installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "550 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "550 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "550 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "550 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-300",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-300 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-300 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-300 version légère",
-        "en": "Check Valve Type GANR-300 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-300 überzeugt mit 550 mm Länge und verzinktem Material. Das beidseitige E-Bord sorgt für eine einfache Montage und sicheren Halt in Ihrem Absaugsystem.</p>",
-        "nl": "<p>De terugslagklep type GANR-300 overtuigt met een lengte van 550 mm en verzinkt materiaal. De dubbele E-rand zorgt voor eenvoudige montage en stevige bevestiging in uw afzuigsysteem.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-300 séduit par sa longueur de 550 mm et son matériau galvanisé. Les bords en E des deux côtés assurent une installation facile et une fixation sûre dans votre système d'aspiration.</p>",
-        "en": "<p>The Check Valve Type GANR-300 impresses with a length of 550 mm and galvanized material. The double E-edge ensures easy installation and secure hold in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "550 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "550 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "550 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "550 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-315",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-315 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-315 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-315 version légère",
-        "en": "Check Valve Type GANR-315 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 610 mm Länge und verzinktem Material ist die Rückschlagklappe Typ GANR-315 robust und langlebig. Das beidseitige E-Bord erleichtert die Montage und sorgt für eine sichere Verbindung.</p>",
-        "nl": "<p>Met een lengte van 610 mm en verzinkt materiaal is de terugslagklep type GANR-315 robuust en duurzaam. De dubbele E-rand maakt montage eenvoudig en zorgt voor een veilige verbinding.</p>",
-        "fr": "<p>Avec une longueur de 610 mm et un matériau galvanisé, le clapet anti-retour type GANR-315 est robuste et durable. Les bords en E des deux côtés facilitent l'installation et assurent une connexion sûre.</p>",
-        "en": "<p>With a length of 610 mm and galvanized material, the Check Valve Type GANR-315 is robust and durable. The double E-edge simplifies installation and ensures a secure connection.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "610 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "610 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "610 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "610 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-350",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-350 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-350 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-350 version légère",
-        "en": "Check Valve Type GANR-350 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-350 mit 610 mm Länge und verzinktem Material bietet zuverlässigen Schutz vor Rückströmungen. Das beidseitige E-Bord sorgt für eine sichere und einfache Montage.</p>",
-        "nl": "<p>De terugslagklep type GANR-350 met een lengte van 610 mm en verzinkt materiaal biedt betrouwbare bescherming tegen terugstroming. De dubbele E-rand zorgt voor een veilige en eenvoudige montage.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-350, d'une longueur de 610 mm et en matériau galvanisé, offre une protection fiable contre les retours. Les bords en E des deux côtés assurent une installation sûre et facile.</p>",
-        "en": "<p>The Check Valve Type GANR-350 with a length of 610 mm and galvanized material offers reliable backflow protection. The double E-edge ensures secure and easy installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "610 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "610 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "610 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "610 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-400",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-400 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-400 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-400 version légère",
-        "en": "Check Valve Type GANR-400 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 610 mm Länge und verzinktem Material ist die Rückschlagklappe Typ GANR-400 robust und langlebig. Das beidseitige E-Bord erleichtert die Montage und sorgt für eine sichere Verbindung.</p>",
-        "nl": "<p>Met een lengte van 610 mm en verzinkt materiaal is de terugslagklep type GANR-400 robuust en duurzaam. De dubbele E-rand maakt montage eenvoudig en zorgt voor een veilige verbinding.</p>",
-        "fr": "<p>Avec une longueur de 610 mm et un matériau galvanisé, le clapet anti-retour type GANR-400 est robuste et durable. Les bords en E des deux côtés facilitent l'installation et assurent une connexion sûre.</p>",
-        "en": "<p>With a length of 610 mm and galvanized material, the Check Valve Type GANR-400 is robust and durable. The double E-edge simplifies installation and ensures a secure connection.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "610 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "610 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "610 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "610 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    },
-    {
-      "sku": "GANR-450",
-      "artikelname": {
-        "de": "Rückschlagklappe Typ GANR-450 leichte Ausführung",
-        "nl": "Terugslagklep type GANR-450 lichte uitvoering",
-        "fr": "Clapet anti-retour type GANR-450 version légère",
-        "en": "Check Valve Type GANR-450 Light Version"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Rückschlagklappe Typ GANR-450 mit 610 mm Länge und verzinktem Material bietet zuverlässigen Schutz vor Rückströmungen. Das beidseitige E-Bord sorgt für eine sichere und einfache Montage.</p>",
-        "nl": "<p>De terugslagklep type GANR-450 met een lengte van 610 mm en verzinkt materiaal biedt betrouwbare bescherming tegen terugstroming. De dubbele E-rand zorgt voor een veilige en eenvoudige montage.</p>",
-        "fr": "<p>Le clapet anti-retour type GANR-450, d'une longueur de 610 mm et en matériau galvanisé, offre une protection fiable contre les retours. Les bords en E des deux côtés assurent une installation sûre et facile.</p>",
-        "en": "<p>The Check Valve Type GANR-450 with a length of 610 mm and galvanized material offers reliable backflow protection. The double E-edge ensures secure and easy installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "610 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "610 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "610 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Installation", "wert": "bords en E des deux côtés" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "610 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Installation", "wert": "double E-edge both sides" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GANR-000",
+    "master": [
+        {
+            "artikelnummer": "GANR-000",
+            "artikelname": "Rückschlagklappe leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung",
+            "afs_artikel_id": 56602,
+            "meta_title": "Rückschlagklappe leichte Ausführung",
+            "meta_description": "Rückschlagklappe leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-100",
+            "artikelname": "Rückschlagklappe Typ GANR-100 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 100mm Einbaulänge : 450mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56604,
+            "meta_title": "Rückschlagklappe Typ GANR-100 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-100 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-120",
+            "artikelname": "Rückschlagklappe Typ GANR-120 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 120mm Einbaulänge : 450mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56606,
+            "meta_title": "Rückschlagklappe Typ GANR-120 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-120 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-125",
+            "artikelname": "Rückschlagklappe Typ GANR-125 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 125mm Einbaulänge : 450mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56613,
+            "meta_title": "Rückschlagklappe Typ GANR-125 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-125 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-140",
+            "artikelname": "Rückschlagklappe Typ GANR-140 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 140mm Einbaulänge : 470mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56623,
+            "meta_title": "Rückschlagklappe Typ GANR-140 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-140 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-150",
+            "artikelname": "Rückschlagklappe Typ GANR-150 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 150mm Einbaulänge : 470mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56624,
+            "meta_title": "Rückschlagklappe Typ GANR-150 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-150 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-160",
+            "artikelname": "Rückschlagklappe Typ GANR-160 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 160mm Einbaulänge : 470mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56625,
+            "meta_title": "Rückschlagklappe Typ GANR-160 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-160 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-180",
+            "artikelname": "Rückschlagklappe Typ GANR-180 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 180mm Einbaulänge : 490mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56626,
+            "meta_title": "Rückschlagklappe Typ GANR-180 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-180 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-200",
+            "artikelname": "Rückschlagklappe Typ GANR-200 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 200mm Einbaulänge : 490mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56627,
+            "meta_title": "Rückschlagklappe Typ GANR-200 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-200 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-225",
+            "artikelname": "Rückschlagklappe Typ GANR-225 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 225mm Einbaulänge : 490mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56628,
+            "meta_title": "Rückschlagklappe Typ GANR-225 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-225 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-250",
+            "artikelname": "Rückschlagklappe Typ GANR-250 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 250mm Einbaulänge : 550mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56629,
+            "meta_title": "Rückschlagklappe Typ GANR-250 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-250 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-300",
+            "artikelname": "Rückschlagklappe Typ GANR-300 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 300mm Einbaulänge : 550mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56630,
+            "meta_title": "Rückschlagklappe Typ GANR-300 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-300 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-315",
+            "artikelname": "Rückschlagklappe Typ GANR-315 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 315mm Einbaulänge : 610mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56631,
+            "meta_title": "Rückschlagklappe Typ GANR-315 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-315 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-350",
+            "artikelname": "Rückschlagklappe Typ GANR-350 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 350mm Einbaulänge : 610mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56632,
+            "meta_title": "Rückschlagklappe Typ GANR-350 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-350 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-400",
+            "artikelname": "Rückschlagklappe Typ GANR-400 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 400mm Einbaulänge : 610mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56633,
+            "meta_title": "Rückschlagklappe Typ GANR-400 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-400 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANR-450",
+            "artikelname": "Rückschlagklappe Typ GANR-450 leichte Ausführung",
+            "kurzbeschreibung": "Rückschlagklappe leichte Ausführung Nennweite : 450mm Einbaulänge : 610mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : rund, Klappe mit Kunstoffhülsen gelagert inkl. Kontergewicht (einstellbar) Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56634,
+            "meta_title": "Rückschlagklappe Typ GANR-450 leichte Ausführung",
+            "meta_description": "Rückschlagklappe Typ GANR-450 leichte Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

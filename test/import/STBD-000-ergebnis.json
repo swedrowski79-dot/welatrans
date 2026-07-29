@@ -1,0 +1,840 @@
+{
+    "artikelname": {
+        "de": "Hochvakuum-Doppelabzweig STBD 45° verzinkt",
+        "nl": "Hoogvacuüm dubbele aftakking STBD 45° verzinkt",
+        "fr": "Double dérivation haute dépression STBD 45° galvanisée",
+        "en": "STBD 45° galvanized high-vacuum double branch"
+    },
+    "werbetext": {
+        "de": "<p>Hochvakuum-Doppelabzweig STBD 45° verzinkt bündelt die Ausführungen STBD-050-050-verzinkt, STBD-063-063-verzinkt, STBD-076-076-verzinkt, STBD-102-102-verzinkt in einer klar gegliederten Produktserie. Gemeinsame Eigenschaften und konkrete Unterschiede werden getrennt ausgewiesen. Jede Variante behält ihre exakte Artikelnummer und wird ausschließlich mit ihren eigenen technischen Werten beschrieben.</p><p>Der Master berücksichtigt sämtliche gelieferten Variantendaten. Gleiche Angaben werden zusammengefasst, während unterschiedliche Größen, Materialien, Längen oder Ausführungen als tatsächliche Auswahlmöglichkeiten erscheinen. Der gesamte Bereich wird nicht einer einzelnen Variante zugeschrieben. Nicht dokumentierte Eigenschaften werden nicht ergänzt.</p><p>Technische Übersicht:</p><ul><li><strong>Produkttyp:</strong> Doppelabzweig 45°</li><li><strong>Typ:</strong> STBD</li><li><strong>Verfügbare Nennweiten:</strong> 50 mm, 63 mm, 76 mm und 102 mm</li><li><strong>Material:</strong> Stahl, t=1,5 mm</li><li><strong>Ausführung:</strong> inklusive Rohrbogen auf 90°</li><li><strong>Beschichtung:</strong> verzinkt</li><li><strong>Rohranschluss:</strong> glatt für PICO oder PICH</li></ul><p>Die strukturierte Darstellung erleichtert Vergleich und Auswahl. Über die technischen Merkmale und die SKU lässt sich der benötigte Artikel eindeutig bestimmen. Das unterstützt Bestellung, Lagerzuordnung und spätere Nachbeschaffung. Eigenständige Variantentexte verhindern, dass Werte anderer Ausführungen übernommen werden. So bleibt die Entscheidung auch bei mehreren ähnlichen Serienartikeln dauerhaft sachlich nachvollziehbar.</p>",
+        "nl": "<p>Hoogvacuüm dubbele aftakking STBD 45° verzinkt bundelt de uitvoeringen STBD-050-050-verzinkt, STBD-063-063-verzinkt, STBD-076-076-verzinkt, STBD-102-102-verzinkt in een duidelijk opgebouwde productserie. Gemeenschappelijke eigenschappen en concrete verschillen worden afzonderlijk weergegeven. Elke variant behoudt haar exacte artikelnummer en wordt uitsluitend met de eigen technische waarden beschreven.</p><p>Het masterartikel verwerkt alle aangeleverde variantgegevens. Gelijke informatie wordt samengevat, terwijl verschillende maten, materialen, lengtes of uitvoeringen als werkelijke keuzemogelijkheden verschijnen. Het volledige bereik wordt niet aan één variant toegeschreven. Niet gedocumenteerde eigenschappen worden niet toegevoegd.</p><p>Technisch overzicht:</p><ul><li><strong>Producttype:</strong> Dubbele aftakking 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Beschikbare nominale maten:</strong> 50 mm, 63 mm, 76 mm en 102 mm</li><li><strong>Materiaal:</strong> Staal, t=1,5 mm</li><li><strong>Uitvoering:</strong> inclusief buisbocht naar 90°</li><li><strong>Coating:</strong> verzinkt</li><li><strong>Buisaansluiting:</strong> glad voor PICO of PICH</li></ul><p>De gestructureerde weergave vereenvoudigt vergelijking en selectie. Via technische kenmerken en SKU kan het benodigde artikel eenduidig worden bepaald. Dit ondersteunt bestelling, voorraadtoewijzing en latere nabestelling. Zelfstandige variantteksten voorkomen dat waarden van andere uitvoeringen worden overgenomen. De beslissing blijft daardoor ook bij vergelijkbare serieartikelen duurzaam en zakelijk traceerbaar.</p>",
+        "fr": "<p>Double dérivation haute dépression STBD 45° galvanisée regroupe les versions STBD-050-050-verzinkt, STBD-063-063-verzinkt, STBD-076-076-verzinkt, STBD-102-102-verzinkt dans une gamme structurée. Les caractéristiques communes et les différences précises sont présentées séparément. Chaque variante conserve sa référence exacte et uniquement ses propres valeurs techniques.</p><p>L’article maître prend en compte toutes les données fournies. Les informations identiques sont regroupées, tandis que les dimensions, matériaux, longueurs ou versions différents apparaissent comme des choix réels. Toute la plage n’est pas attribuée à une seule variante. Aucune propriété non documentée n’est ajoutée.</p><p>Vue d’ensemble technique :</p><ul><li><strong>Type de produit:</strong> Double dérivation 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Dimensions nominales disponibles:</strong> 50 mm, 63 mm, 76 mm et 102 mm</li><li><strong>Matériau:</strong> Acier, t=1,5 mm</li><li><strong>Version:</strong> avec coude de tube jusqu’à 90°</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Raccord de tube:</strong> lisse pour PICO ou PICH</li></ul><p>La présentation facilite la comparaison et la sélection. Les caractéristiques et la référence identifient clairement l’article requis. Cela sécurise commande, stockage et réapprovisionnement. Les textes indépendants empêchent la reprise des valeurs d’une autre version. La décision reste ainsi durablement traçable entre plusieurs articles similaires.</p>",
+        "en": "<p>STBD 45° galvanized high-vacuum double branch brings versions STBD-050-050-verzinkt, STBD-063-063-verzinkt, STBD-076-076-verzinkt, STBD-102-102-verzinkt together in a clearly structured product range. Shared properties and specific differences are presented separately. Each variant retains its exact item number and is described only with its own technical values.</p><p>The master includes all supplied variant data. Identical information is combined, while differing sizes, materials, lengths or versions appear as actual choices. The complete range is not assigned to one variant. Undocumented properties are not added.</p><p>Technical overview:</p><ul><li><strong>Product type:</strong> 45° double branch</li><li><strong>Type:</strong> STBD</li><li><strong>Available nominal sizes:</strong> 50 mm, 63 mm, 76 mm and 102 mm</li><li><strong>Material:</strong> Steel, t=1.5 mm</li><li><strong>Version:</strong> including pipe bend to 90°</li><li><strong>Coating:</strong> galvanized</li><li><strong>Pipe connection:</strong> smooth for PICO or PICH</li></ul><p>The structured presentation simplifies comparison and selection. Technical characteristics and SKU identify the required item unambiguously. This supports ordering, inventory assignment and later replenishment. Independent variant texts prevent values from another version being adopted. The decision therefore remains clearly traceable where several range items are similar.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Hochvakuum-Doppelabzweig STBD 45° verzinkt umfasst STBD-050-050-verzinkt, STBD-063-063-verzinkt, STBD-076-076-verzinkt, STBD-102-102-verzinkt. Die wichtigsten Quelldaten lauten Produkttyp: Doppelabzweig 45°; Typ: STBD; Verfügbare Nennweiten: 50 mm, 63 mm, 76 mm und 102 mm; Material: Stahl, t=1,5 mm; Ausführung: inklusive Rohrbogen auf 90°. Jede Ausführung wird separat mit ihren konkreten Merkmalen beschrieben. Dadurch lassen sich die Artikel technisch vergleichen, gezielt auswählen und über ihre unveränderte SKU eindeutig bestellen sowie dem richtigen Bestand zuordnen.</p>",
+        "nl": "<p>Hoogvacuüm dubbele aftakking STBD 45° verzinkt omvat STBD-050-050-verzinkt, STBD-063-063-verzinkt, STBD-076-076-verzinkt, STBD-102-102-verzinkt. De belangrijkste brongegevens zijn Producttype: Dubbele aftakking 45°; Type: STBD; Beschikbare nominale maten: 50 mm, 63 mm, 76 mm en 102 mm; Materiaal: Staal, t=1,5 mm; Uitvoering: inclusief buisbocht naar 90°. Elke uitvoering wordt afzonderlijk met haar concrete kenmerken beschreven. Daardoor kunnen artikelen technisch worden vergeleken, gericht worden geselecteerd en via hun ongewijzigde SKU eenduidig worden besteld en aan de juiste voorraad gekoppeld.</p>",
+        "fr": "<p>Double dérivation haute dépression STBD 45° galvanisée comprend STBD-050-050-verzinkt, STBD-063-063-verzinkt, STBD-076-076-verzinkt, STBD-102-102-verzinkt. Les données principales sont Type de produit: Double dérivation 45°; Type: STBD; Dimensions nominales disponibles: 50 mm, 63 mm, 76 mm et 102 mm; Matériau: Acier, t=1,5 mm; Version: avec coude de tube jusqu’à 90°. Chaque version est décrite séparément avec ses caractéristiques. Les articles peuvent ainsi être comparés, sélectionnés, commandés par leur référence inchangée et affectés sans ambiguïté au bon stock.</p>",
+        "en": "<p>STBD 45° galvanized high-vacuum double branch includes STBD-050-050-verzinkt, STBD-063-063-verzinkt, STBD-076-076-verzinkt, STBD-102-102-verzinkt. Principal source details are Product type: 45° double branch; Type: STBD; Available nominal sizes: 50 mm, 63 mm, 76 mm and 102 mm; Material: Steel, t=1.5 mm; Version: including pipe bend to 90°. Each version is described separately with its specific characteristics. Items can therefore be compared technically, selected directly, ordered through their unchanged SKU and assigned unambiguously to the correct inventory.</p>"
+    },
+    "meta_title": {
+        "de": "Hochvakuum-Doppelabzweig STBD 45° verzinkt",
+        "nl": "Hoogvacuüm dubbele aftakking STBD 45° verzinkt",
+        "fr": "Double dérivation haute dépression STBD 45° galvanisée",
+        "en": "STBD 45° galvanized high-vacuum double branch"
+    },
+    "meta_description": {
+        "de": "Hochvakuum-Doppelabzweig STBD 45° verzinkt | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+        "nl": "Hoogvacuüm dubbele aftakking STBD 45° verzinkt | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+        "fr": "Double dérivation haute dépression STBD 45° galvanisée | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+        "en": "STBD 45° galvanized high-vacuum double branch | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Produkttyp",
+                "wert": "Doppelabzweig 45°"
+            },
+            {
+                "schluessel": "Typ",
+                "wert": "STBD"
+            },
+            {
+                "schluessel": "Verfügbare Nennweiten",
+                "wert": "50 mm, 63 mm, 76 mm und 102 mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl, t=1,5 mm"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "inklusive Rohrbogen auf 90°"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Rohranschluss",
+                "wert": "glatt für PICO oder PICH"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Producttype",
+                "wert": "Dubbele aftakking 45°"
+            },
+            {
+                "schluessel": "Type",
+                "wert": "STBD"
+            },
+            {
+                "schluessel": "Beschikbare nominale maten",
+                "wert": "50 mm, 63 mm, 76 mm en 102 mm"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Staal, t=1,5 mm"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "inclusief buisbocht naar 90°"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Buisaansluiting",
+                "wert": "glad voor PICO of PICH"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Type de produit",
+                "wert": "Double dérivation 45°"
+            },
+            {
+                "schluessel": "Type",
+                "wert": "STBD"
+            },
+            {
+                "schluessel": "Dimensions nominales disponibles",
+                "wert": "50 mm, 63 mm, 76 mm et 102 mm"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Acier, t=1,5 mm"
+            },
+            {
+                "schluessel": "Version",
+                "wert": "avec coude de tube jusqu’à 90°"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "galvanisé"
+            },
+            {
+                "schluessel": "Raccord de tube",
+                "wert": "lisse pour PICO ou PICH"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Product type",
+                "wert": "45° double branch"
+            },
+            {
+                "schluessel": "Type",
+                "wert": "STBD"
+            },
+            {
+                "schluessel": "Available nominal sizes",
+                "wert": "50 mm, 63 mm, 76 mm and 102 mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Steel, t=1.5 mm"
+            },
+            {
+                "schluessel": "Version",
+                "wert": "including pipe bend to 90°"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanized"
+            },
+            {
+                "schluessel": "Pipe connection",
+                "wert": "smooth for PICO or PICH"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "STBD-050-050-verzinkt",
+            "artikelname": {
+                "de": "Doppelabzweig STBD 50 mm verzinkt",
+                "nl": "Dubbele aftakking STBD 50 mm verzinkt",
+                "fr": "Double dérivation STBD 50 mm galvanisée",
+                "en": "STBD 50 mm galvanized double branch"
+            },
+            "werbetext": {
+                "de": "<p>Doppelabzweig STBD 50 mm verzinkt ist die konkrete Ausführung mit der exakten SKU STBD-050-050-verzinkt. Dieser Datensatz gilt ausschließlich für diesen Artikel und ordnet ihm alle vorhandenen Maße, Materialien, Anschlussangaben und Ausführungsmerkmale direkt zu. Werte anderer Varianten werden nicht übernommen oder als zusätzlicher Bereich dargestellt.</p><p>Alle Aussagen beruhen auf den gelieferten Quelldaten. Nicht genannte Leistungen, Funktionen oder Einsatzbereiche werden nicht erfunden. Artikelname, SKU und technische Merkmale bilden gemeinsam eine verlässliche Grundlage für den Abgleich vor der Bestellung und für die spätere Bestandsführung.</p><p>Technische Angaben:</p><ul><li><strong>Produkttyp:</strong> Hochvakuum-Doppelabzweig 45°</li><li><strong>Typ:</strong> STBD</li><li><strong>Nennweite:</strong> 50 mm</li><li><strong>Einbaulänge:</strong> 300 mm</li><li><strong>Material:</strong> Stahl, t=1,5 mm</li><li><strong>Ausführung:</strong> inklusive Rohrbogen auf 90°</li><li><strong>Beschichtung:</strong> verzinkt</li><li><strong>Rohranschluss:</strong> glatt für Rohrkupplung PICO oder PICH</li></ul><p>Der eigenständige Inhalt macht STBD-050-050-verzinkt ohne Mastertext verständlich. Die konkreten Daten helfen, Verwechslungen mit einer anderen Größe, Bauform oder Materialausführung zu vermeiden. Bei Lagerkontrolle, Rückfrage oder Nachbestellung bleibt die Artikelnummer das eindeutige Kennzeichen. Technische Auswahl und Warenzuordnung lassen sich dadurch dauerhaft klar und zuverlässig nachvollziehen.</p>",
+                "nl": "<p>Dubbele aftakking STBD 50 mm verzinkt is de concrete uitvoering met de exacte SKU STBD-050-050-verzinkt. Dit record geldt uitsluitend voor dit artikel en koppelt alle beschikbare maten, materialen, aansluitgegevens en uitvoeringskenmerken rechtstreeks aan deze versie. Waarden van andere varianten worden niet overgenomen of als extra bereik weergegeven.</p><p>Alle uitspraken zijn gebaseerd op de aangeleverde brongegevens. Niet genoemde prestaties, functies of toepassingsgebieden worden niet verzonnen. Productnaam, SKU en technische kenmerken vormen samen een betrouwbare basis voor controle vóór bestelling en voor later voorraadbeheer.</p><p>Technische gegevens:</p><ul><li><strong>Producttype:</strong> Hoogvacuüm dubbele aftakking 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Nominale maat:</strong> 50 mm</li><li><strong>Inbouwlengte:</strong> 300 mm</li><li><strong>Materiaal:</strong> Staal, t=1,5 mm</li><li><strong>Uitvoering:</strong> inclusief buisbocht naar 90°</li><li><strong>Coating:</strong> verzinkt</li><li><strong>Buisaansluiting:</strong> glad voor buiskoppeling PICO of PICH</li></ul><p>De zelfstandige inhoud maakt STBD-050-050-verzinkt zonder mastertekst begrijpelijk. Concrete gegevens voorkomen verwarring met een andere maat, constructie of materiaaluitvoering. Bij voorraadcontrole, navraag of nabestelling blijft het artikelnummer het eenduidige kenmerk. Technische selectie en goederenindeling blijven zo duurzaam, duidelijk en betrouwbaar traceerbaar.</p>",
+                "fr": "<p>Double dérivation STBD 50 mm galvanisée est la version précise portant la référence STBD-050-050-verzinkt. Cette fiche concerne uniquement cet article et lui attribue directement toutes les dimensions, les matériaux, les raccordements et les caractéristiques disponibles. Les valeurs d’une autre variante ne sont pas reprises ni présentées comme une plage supplémentaire.</p><p>Toutes les affirmations reposent sur les données fournies. Aucune performance, fonction ou application absente n’est inventée. Le nom, la référence et les caractéristiques constituent une base fiable pour la vérification avant commande et la gestion ultérieure du stock.</p><p>Données techniques :</p><ul><li><strong>Type de produit:</strong> Double dérivation haute dépression 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Dimension nominale:</strong> 50 mm</li><li><strong>Longueur de montage:</strong> 300 mm</li><li><strong>Matériau:</strong> Acier, t=1,5 mm</li><li><strong>Version:</strong> avec coude de tube jusqu’à 90°</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Raccord de tube:</strong> lisse pour raccord PICO ou PICH</li></ul><p>Le contenu indépendant rend STBD-050-050-verzinkt compréhensible sans texte maître. Les données précises évitent toute confusion avec une autre dimension, construction ou matière. Lors d’un contrôle, d’une demande ou d’un réapprovisionnement, la référence demeure l’identifiant clair. Sélection technique et affectation des marchandises restent ainsi durablement traçables.</p>",
+                "en": "<p>STBD 50 mm galvanized double branch is the specific version with the exact SKU STBD-050-050-verzinkt. This record applies only to this item and assigns every available dimension, material, connection detail and version characteristic directly to it. Values from other variants are neither adopted nor presented as an additional range.</p><p>Every statement is based on supplied source data. Unstated performance, functions or applications are not invented. Product name, SKU and technical characteristics together provide a dependable basis for checking before ordering and for subsequent inventory management.</p><p>Technical details:</p><ul><li><strong>Product type:</strong> 45° high-vacuum double branch</li><li><strong>Type:</strong> STBD</li><li><strong>Nominal size:</strong> 50 mm</li><li><strong>Installation length:</strong> 300 mm</li><li><strong>Material:</strong> Steel, t=1.5 mm</li><li><strong>Version:</strong> including pipe bend to 90°</li><li><strong>Coating:</strong> galvanized</li><li><strong>Pipe connection:</strong> smooth for PICO or PICH pipe coupling</li></ul><p>The independent content makes STBD-050-050-verzinkt understandable without the master text. Specific data prevents confusion with another size, construction or material version. During an inventory check, enquiry or reorder, the item number remains the unambiguous identifier. Technical selection and inventory assignment therefore remain clearly and reliably traceable over time.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Doppelabzweig STBD 50 mm verzinkt wird eindeutig über STBD-050-050-verzinkt identifiziert. Die wichtigsten Quelldaten lauten Produkttyp: Hochvakuum-Doppelabzweig 45°; Typ: STBD; Nennweite: 50 mm; Einbaulänge: 300 mm; Material: Stahl, t=1,5 mm. Alle Angaben gelten ausschließlich für diese Ausführung und bleiben von anderen Varianten getrennt. Das unterstützt technische Prüfung, gezielte Auswahl, sichere Bestellung und spätere Lagerzuordnung.</p>",
+                "nl": "<p>Dubbele aftakking STBD 50 mm verzinkt wordt eenduidig via STBD-050-050-verzinkt geïdentificeerd. De belangrijkste brongegevens zijn Producttype: Hoogvacuüm dubbele aftakking 45°; Type: STBD; Nominale maat: 50 mm; Inbouwlengte: 300 mm; Materiaal: Staal, t=1,5 mm. Alle informatie geldt uitsluitend voor deze uitvoering en blijft van andere varianten gescheiden. Dit ondersteunt technische controle, gerichte selectie, betrouwbare bestelling en latere voorraadtoewijzing.</p>",
+                "fr": "<p>Double dérivation STBD 50 mm galvanisée est identifié sans ambiguïté par STBD-050-050-verzinkt. Les principales données sont Type de produit: Double dérivation haute dépression 45°; Type: STBD; Dimension nominale: 50 mm; Longueur de montage: 300 mm; Matériau: Acier, t=1,5 mm. Toutes les informations concernent uniquement cette version et restent séparées des autres variantes. Cela facilite vérification technique, sélection ciblée, commande fiable et classement ultérieur en stock.</p>",
+                "en": "<p>STBD 50 mm galvanized double branch is identified unambiguously through STBD-050-050-verzinkt. Principal source details are Product type: 45° high-vacuum double branch; Type: STBD; Nominal size: 50 mm; Installation length: 300 mm; Material: Steel, t=1.5 mm. Every statement applies only to this version and remains separate from other variants. This supports technical checking, targeted selection, dependable ordering and subsequent inventory assignment.</p>"
+            },
+            "meta_title": {
+                "de": "Doppelabzweig STBD 50 mm verzinkt",
+                "nl": "Dubbele aftakking STBD 50 mm verzinkt",
+                "fr": "Double dérivation STBD 50 mm galvanisée",
+                "en": "STBD 50 mm galvanized double branch"
+            },
+            "meta_description": {
+                "de": "Doppelabzweig STBD 50 mm verzinkt | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+                "nl": "Dubbele aftakking STBD 50 mm verzinkt | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+                "fr": "Double dérivation STBD 50 mm galvanisée | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+                "en": "STBD 50 mm galvanized double branch | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Produkttyp",
+                        "wert": "Hochvakuum-Doppelabzweig 45°"
+                    },
+                    {
+                        "schluessel": "Typ",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "300 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "inklusive Rohrbogen auf 90°"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "glatt für Rohrkupplung PICO oder PICH"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Producttype",
+                        "wert": "Hoogvacuüm dubbele aftakking 45°"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "300 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "inclusief buisbocht naar 90°"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "glad voor buiskoppeling PICO of PICH"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type de produit",
+                        "wert": "Double dérivation haute dépression 45°"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Dimension nominale",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "300 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec coude de tube jusqu’à 90°"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "lisse pour raccord PICO ou PICH"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Product type",
+                        "wert": "45° high-vacuum double branch"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "300 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=1.5 mm"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "including pipe bend to 90°"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "smooth for PICO or PICH pipe coupling"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "STBD-063-063-verzinkt",
+            "artikelname": {
+                "de": "Doppelabzweig STBD 63 mm verzinkt",
+                "nl": "Dubbele aftakking STBD 63 mm verzinkt",
+                "fr": "Double dérivation STBD 63 mm galvanisée",
+                "en": "STBD 63 mm galvanized double branch"
+            },
+            "werbetext": {
+                "de": "<p>Doppelabzweig STBD 63 mm verzinkt ist die konkrete Ausführung mit der exakten SKU STBD-063-063-verzinkt. Dieser Datensatz gilt ausschließlich für diesen Artikel und ordnet ihm alle vorhandenen Maße, Materialien, Anschlussangaben und Ausführungsmerkmale direkt zu. Werte anderer Varianten werden nicht übernommen oder als zusätzlicher Bereich dargestellt.</p><p>Alle Aussagen beruhen auf den gelieferten Quelldaten. Nicht genannte Leistungen, Funktionen oder Einsatzbereiche werden nicht erfunden. Artikelname, SKU und technische Merkmale bilden gemeinsam eine verlässliche Grundlage für den Abgleich vor der Bestellung und für die spätere Bestandsführung.</p><p>Technische Angaben:</p><ul><li><strong>Produkttyp:</strong> Hochvakuum-Doppelabzweig 45°</li><li><strong>Typ:</strong> STBD</li><li><strong>Nennweite:</strong> 63 mm</li><li><strong>Einbaulänge:</strong> 270 mm</li><li><strong>Material:</strong> Stahl, t=1,5 mm</li><li><strong>Ausführung:</strong> inklusive Rohrbogen auf 90°</li><li><strong>Beschichtung:</strong> verzinkt</li><li><strong>Rohranschluss:</strong> glatt für Rohrkupplung PICO oder PICH</li></ul><p>Der eigenständige Inhalt macht STBD-063-063-verzinkt ohne Mastertext verständlich. Die konkreten Daten helfen, Verwechslungen mit einer anderen Größe, Bauform oder Materialausführung zu vermeiden. Bei Lagerkontrolle, Rückfrage oder Nachbestellung bleibt die Artikelnummer das eindeutige Kennzeichen. Technische Auswahl und Warenzuordnung lassen sich dadurch dauerhaft klar und zuverlässig nachvollziehen.</p>",
+                "nl": "<p>Dubbele aftakking STBD 63 mm verzinkt is de concrete uitvoering met de exacte SKU STBD-063-063-verzinkt. Dit record geldt uitsluitend voor dit artikel en koppelt alle beschikbare maten, materialen, aansluitgegevens en uitvoeringskenmerken rechtstreeks aan deze versie. Waarden van andere varianten worden niet overgenomen of als extra bereik weergegeven.</p><p>Alle uitspraken zijn gebaseerd op de aangeleverde brongegevens. Niet genoemde prestaties, functies of toepassingsgebieden worden niet verzonnen. Productnaam, SKU en technische kenmerken vormen samen een betrouwbare basis voor controle vóór bestelling en voor later voorraadbeheer.</p><p>Technische gegevens:</p><ul><li><strong>Producttype:</strong> Hoogvacuüm dubbele aftakking 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Nominale maat:</strong> 63 mm</li><li><strong>Inbouwlengte:</strong> 270 mm</li><li><strong>Materiaal:</strong> Staal, t=1,5 mm</li><li><strong>Uitvoering:</strong> inclusief buisbocht naar 90°</li><li><strong>Coating:</strong> verzinkt</li><li><strong>Buisaansluiting:</strong> glad voor buiskoppeling PICO of PICH</li></ul><p>De zelfstandige inhoud maakt STBD-063-063-verzinkt zonder mastertekst begrijpelijk. Concrete gegevens voorkomen verwarring met een andere maat, constructie of materiaaluitvoering. Bij voorraadcontrole, navraag of nabestelling blijft het artikelnummer het eenduidige kenmerk. Technische selectie en goederenindeling blijven zo duurzaam, duidelijk en betrouwbaar traceerbaar.</p>",
+                "fr": "<p>Double dérivation STBD 63 mm galvanisée est la version précise portant la référence STBD-063-063-verzinkt. Cette fiche concerne uniquement cet article et lui attribue directement toutes les dimensions, les matériaux, les raccordements et les caractéristiques disponibles. Les valeurs d’une autre variante ne sont pas reprises ni présentées comme une plage supplémentaire.</p><p>Toutes les affirmations reposent sur les données fournies. Aucune performance, fonction ou application absente n’est inventée. Le nom, la référence et les caractéristiques constituent une base fiable pour la vérification avant commande et la gestion ultérieure du stock.</p><p>Données techniques :</p><ul><li><strong>Type de produit:</strong> Double dérivation haute dépression 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Dimension nominale:</strong> 63 mm</li><li><strong>Longueur de montage:</strong> 270 mm</li><li><strong>Matériau:</strong> Acier, t=1,5 mm</li><li><strong>Version:</strong> avec coude de tube jusqu’à 90°</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Raccord de tube:</strong> lisse pour raccord PICO ou PICH</li></ul><p>Le contenu indépendant rend STBD-063-063-verzinkt compréhensible sans texte maître. Les données précises évitent toute confusion avec une autre dimension, construction ou matière. Lors d’un contrôle, d’une demande ou d’un réapprovisionnement, la référence demeure l’identifiant clair. Sélection technique et affectation des marchandises restent ainsi durablement traçables.</p>",
+                "en": "<p>STBD 63 mm galvanized double branch is the specific version with the exact SKU STBD-063-063-verzinkt. This record applies only to this item and assigns every available dimension, material, connection detail and version characteristic directly to it. Values from other variants are neither adopted nor presented as an additional range.</p><p>Every statement is based on supplied source data. Unstated performance, functions or applications are not invented. Product name, SKU and technical characteristics together provide a dependable basis for checking before ordering and for subsequent inventory management.</p><p>Technical details:</p><ul><li><strong>Product type:</strong> 45° high-vacuum double branch</li><li><strong>Type:</strong> STBD</li><li><strong>Nominal size:</strong> 63 mm</li><li><strong>Installation length:</strong> 270 mm</li><li><strong>Material:</strong> Steel, t=1.5 mm</li><li><strong>Version:</strong> including pipe bend to 90°</li><li><strong>Coating:</strong> galvanized</li><li><strong>Pipe connection:</strong> smooth for PICO or PICH pipe coupling</li></ul><p>The independent content makes STBD-063-063-verzinkt understandable without the master text. Specific data prevents confusion with another size, construction or material version. During an inventory check, enquiry or reorder, the item number remains the unambiguous identifier. Technical selection and inventory assignment therefore remain clearly and reliably traceable over time.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Doppelabzweig STBD 63 mm verzinkt wird eindeutig über STBD-063-063-verzinkt identifiziert. Die wichtigsten Quelldaten lauten Produkttyp: Hochvakuum-Doppelabzweig 45°; Typ: STBD; Nennweite: 63 mm; Einbaulänge: 270 mm; Material: Stahl, t=1,5 mm. Alle Angaben gelten ausschließlich für diese Ausführung und bleiben von anderen Varianten getrennt. Das unterstützt technische Prüfung, gezielte Auswahl, sichere Bestellung und spätere Lagerzuordnung.</p>",
+                "nl": "<p>Dubbele aftakking STBD 63 mm verzinkt wordt eenduidig via STBD-063-063-verzinkt geïdentificeerd. De belangrijkste brongegevens zijn Producttype: Hoogvacuüm dubbele aftakking 45°; Type: STBD; Nominale maat: 63 mm; Inbouwlengte: 270 mm; Materiaal: Staal, t=1,5 mm. Alle informatie geldt uitsluitend voor deze uitvoering en blijft van andere varianten gescheiden. Dit ondersteunt technische controle, gerichte selectie, betrouwbare bestelling en latere voorraadtoewijzing.</p>",
+                "fr": "<p>Double dérivation STBD 63 mm galvanisée est identifié sans ambiguïté par STBD-063-063-verzinkt. Les principales données sont Type de produit: Double dérivation haute dépression 45°; Type: STBD; Dimension nominale: 63 mm; Longueur de montage: 270 mm; Matériau: Acier, t=1,5 mm. Toutes les informations concernent uniquement cette version et restent séparées des autres variantes. Cela facilite vérification technique, sélection ciblée, commande fiable et classement ultérieur en stock.</p>",
+                "en": "<p>STBD 63 mm galvanized double branch is identified unambiguously through STBD-063-063-verzinkt. Principal source details are Product type: 45° high-vacuum double branch; Type: STBD; Nominal size: 63 mm; Installation length: 270 mm; Material: Steel, t=1.5 mm. Every statement applies only to this version and remains separate from other variants. This supports technical checking, targeted selection, dependable ordering and subsequent inventory assignment.</p>"
+            },
+            "meta_title": {
+                "de": "Doppelabzweig STBD 63 mm verzinkt",
+                "nl": "Dubbele aftakking STBD 63 mm verzinkt",
+                "fr": "Double dérivation STBD 63 mm galvanisée",
+                "en": "STBD 63 mm galvanized double branch"
+            },
+            "meta_description": {
+                "de": "Doppelabzweig STBD 63 mm verzinkt | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+                "nl": "Dubbele aftakking STBD 63 mm verzinkt | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+                "fr": "Double dérivation STBD 63 mm galvanisée | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+                "en": "STBD 63 mm galvanized double branch | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Produkttyp",
+                        "wert": "Hochvakuum-Doppelabzweig 45°"
+                    },
+                    {
+                        "schluessel": "Typ",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "270 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "inklusive Rohrbogen auf 90°"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "glatt für Rohrkupplung PICO oder PICH"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Producttype",
+                        "wert": "Hoogvacuüm dubbele aftakking 45°"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "270 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "inclusief buisbocht naar 90°"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "glad voor buiskoppeling PICO of PICH"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type de produit",
+                        "wert": "Double dérivation haute dépression 45°"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Dimension nominale",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "270 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec coude de tube jusqu’à 90°"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "lisse pour raccord PICO ou PICH"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Product type",
+                        "wert": "45° high-vacuum double branch"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "270 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=1.5 mm"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "including pipe bend to 90°"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "smooth for PICO or PICH pipe coupling"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "STBD-076-076-verzinkt",
+            "artikelname": {
+                "de": "Doppelabzweig STBD 76 mm verzinkt",
+                "nl": "Dubbele aftakking STBD 76 mm verzinkt",
+                "fr": "Double dérivation STBD 76 mm galvanisée",
+                "en": "STBD 76 mm galvanized double branch"
+            },
+            "werbetext": {
+                "de": "<p>Doppelabzweig STBD 76 mm verzinkt ist die konkrete Ausführung mit der exakten SKU STBD-076-076-verzinkt. Dieser Datensatz gilt ausschließlich für diesen Artikel und ordnet ihm alle vorhandenen Maße, Materialien, Anschlussangaben und Ausführungsmerkmale direkt zu. Werte anderer Varianten werden nicht übernommen oder als zusätzlicher Bereich dargestellt.</p><p>Alle Aussagen beruhen auf den gelieferten Quelldaten. Nicht genannte Leistungen, Funktionen oder Einsatzbereiche werden nicht erfunden. Artikelname, SKU und technische Merkmale bilden gemeinsam eine verlässliche Grundlage für den Abgleich vor der Bestellung und für die spätere Bestandsführung.</p><p>Technische Angaben:</p><ul><li><strong>Produkttyp:</strong> Hochvakuum-Doppelabzweig 45°</li><li><strong>Typ:</strong> STBD</li><li><strong>Nennweite:</strong> 76 mm</li><li><strong>Einbaulänge:</strong> 293 mm</li><li><strong>Material:</strong> Stahl, t=1,5 mm</li><li><strong>Ausführung:</strong> inklusive Rohrbogen auf 90°</li><li><strong>Beschichtung:</strong> verzinkt</li><li><strong>Rohranschluss:</strong> glatt für Rohrkupplung PICO oder PICH</li></ul><p>Der eigenständige Inhalt macht STBD-076-076-verzinkt ohne Mastertext verständlich. Die konkreten Daten helfen, Verwechslungen mit einer anderen Größe, Bauform oder Materialausführung zu vermeiden. Bei Lagerkontrolle, Rückfrage oder Nachbestellung bleibt die Artikelnummer das eindeutige Kennzeichen. Technische Auswahl und Warenzuordnung lassen sich dadurch dauerhaft klar und zuverlässig nachvollziehen.</p>",
+                "nl": "<p>Dubbele aftakking STBD 76 mm verzinkt is de concrete uitvoering met de exacte SKU STBD-076-076-verzinkt. Dit record geldt uitsluitend voor dit artikel en koppelt alle beschikbare maten, materialen, aansluitgegevens en uitvoeringskenmerken rechtstreeks aan deze versie. Waarden van andere varianten worden niet overgenomen of als extra bereik weergegeven.</p><p>Alle uitspraken zijn gebaseerd op de aangeleverde brongegevens. Niet genoemde prestaties, functies of toepassingsgebieden worden niet verzonnen. Productnaam, SKU en technische kenmerken vormen samen een betrouwbare basis voor controle vóór bestelling en voor later voorraadbeheer.</p><p>Technische gegevens:</p><ul><li><strong>Producttype:</strong> Hoogvacuüm dubbele aftakking 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Nominale maat:</strong> 76 mm</li><li><strong>Inbouwlengte:</strong> 293 mm</li><li><strong>Materiaal:</strong> Staal, t=1,5 mm</li><li><strong>Uitvoering:</strong> inclusief buisbocht naar 90°</li><li><strong>Coating:</strong> verzinkt</li><li><strong>Buisaansluiting:</strong> glad voor buiskoppeling PICO of PICH</li></ul><p>De zelfstandige inhoud maakt STBD-076-076-verzinkt zonder mastertekst begrijpelijk. Concrete gegevens voorkomen verwarring met een andere maat, constructie of materiaaluitvoering. Bij voorraadcontrole, navraag of nabestelling blijft het artikelnummer het eenduidige kenmerk. Technische selectie en goederenindeling blijven zo duurzaam, duidelijk en betrouwbaar traceerbaar.</p>",
+                "fr": "<p>Double dérivation STBD 76 mm galvanisée est la version précise portant la référence STBD-076-076-verzinkt. Cette fiche concerne uniquement cet article et lui attribue directement toutes les dimensions, les matériaux, les raccordements et les caractéristiques disponibles. Les valeurs d’une autre variante ne sont pas reprises ni présentées comme une plage supplémentaire.</p><p>Toutes les affirmations reposent sur les données fournies. Aucune performance, fonction ou application absente n’est inventée. Le nom, la référence et les caractéristiques constituent une base fiable pour la vérification avant commande et la gestion ultérieure du stock.</p><p>Données techniques :</p><ul><li><strong>Type de produit:</strong> Double dérivation haute dépression 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Dimension nominale:</strong> 76 mm</li><li><strong>Longueur de montage:</strong> 293 mm</li><li><strong>Matériau:</strong> Acier, t=1,5 mm</li><li><strong>Version:</strong> avec coude de tube jusqu’à 90°</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Raccord de tube:</strong> lisse pour raccord PICO ou PICH</li></ul><p>Le contenu indépendant rend STBD-076-076-verzinkt compréhensible sans texte maître. Les données précises évitent toute confusion avec une autre dimension, construction ou matière. Lors d’un contrôle, d’une demande ou d’un réapprovisionnement, la référence demeure l’identifiant clair. Sélection technique et affectation des marchandises restent ainsi durablement traçables.</p>",
+                "en": "<p>STBD 76 mm galvanized double branch is the specific version with the exact SKU STBD-076-076-verzinkt. This record applies only to this item and assigns every available dimension, material, connection detail and version characteristic directly to it. Values from other variants are neither adopted nor presented as an additional range.</p><p>Every statement is based on supplied source data. Unstated performance, functions or applications are not invented. Product name, SKU and technical characteristics together provide a dependable basis for checking before ordering and for subsequent inventory management.</p><p>Technical details:</p><ul><li><strong>Product type:</strong> 45° high-vacuum double branch</li><li><strong>Type:</strong> STBD</li><li><strong>Nominal size:</strong> 76 mm</li><li><strong>Installation length:</strong> 293 mm</li><li><strong>Material:</strong> Steel, t=1.5 mm</li><li><strong>Version:</strong> including pipe bend to 90°</li><li><strong>Coating:</strong> galvanized</li><li><strong>Pipe connection:</strong> smooth for PICO or PICH pipe coupling</li></ul><p>The independent content makes STBD-076-076-verzinkt understandable without the master text. Specific data prevents confusion with another size, construction or material version. During an inventory check, enquiry or reorder, the item number remains the unambiguous identifier. Technical selection and inventory assignment therefore remain clearly and reliably traceable over time.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Doppelabzweig STBD 76 mm verzinkt wird eindeutig über STBD-076-076-verzinkt identifiziert. Die wichtigsten Quelldaten lauten Produkttyp: Hochvakuum-Doppelabzweig 45°; Typ: STBD; Nennweite: 76 mm; Einbaulänge: 293 mm; Material: Stahl, t=1,5 mm. Alle Angaben gelten ausschließlich für diese Ausführung und bleiben von anderen Varianten getrennt. Das unterstützt technische Prüfung, gezielte Auswahl, sichere Bestellung und spätere Lagerzuordnung.</p>",
+                "nl": "<p>Dubbele aftakking STBD 76 mm verzinkt wordt eenduidig via STBD-076-076-verzinkt geïdentificeerd. De belangrijkste brongegevens zijn Producttype: Hoogvacuüm dubbele aftakking 45°; Type: STBD; Nominale maat: 76 mm; Inbouwlengte: 293 mm; Materiaal: Staal, t=1,5 mm. Alle informatie geldt uitsluitend voor deze uitvoering en blijft van andere varianten gescheiden. Dit ondersteunt technische controle, gerichte selectie, betrouwbare bestelling en latere voorraadtoewijzing.</p>",
+                "fr": "<p>Double dérivation STBD 76 mm galvanisée est identifié sans ambiguïté par STBD-076-076-verzinkt. Les principales données sont Type de produit: Double dérivation haute dépression 45°; Type: STBD; Dimension nominale: 76 mm; Longueur de montage: 293 mm; Matériau: Acier, t=1,5 mm. Toutes les informations concernent uniquement cette version et restent séparées des autres variantes. Cela facilite vérification technique, sélection ciblée, commande fiable et classement ultérieur en stock.</p>",
+                "en": "<p>STBD 76 mm galvanized double branch is identified unambiguously through STBD-076-076-verzinkt. Principal source details are Product type: 45° high-vacuum double branch; Type: STBD; Nominal size: 76 mm; Installation length: 293 mm; Material: Steel, t=1.5 mm. Every statement applies only to this version and remains separate from other variants. This supports technical checking, targeted selection, dependable ordering and subsequent inventory assignment.</p>"
+            },
+            "meta_title": {
+                "de": "Doppelabzweig STBD 76 mm verzinkt",
+                "nl": "Dubbele aftakking STBD 76 mm verzinkt",
+                "fr": "Double dérivation STBD 76 mm galvanisée",
+                "en": "STBD 76 mm galvanized double branch"
+            },
+            "meta_description": {
+                "de": "Doppelabzweig STBD 76 mm verzinkt | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+                "nl": "Dubbele aftakking STBD 76 mm verzinkt | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+                "fr": "Double dérivation STBD 76 mm galvanisée | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+                "en": "STBD 76 mm galvanized double branch | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Produkttyp",
+                        "wert": "Hochvakuum-Doppelabzweig 45°"
+                    },
+                    {
+                        "schluessel": "Typ",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "293 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "inklusive Rohrbogen auf 90°"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "glatt für Rohrkupplung PICO oder PICH"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Producttype",
+                        "wert": "Hoogvacuüm dubbele aftakking 45°"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "293 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "inclusief buisbocht naar 90°"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "glad voor buiskoppeling PICO of PICH"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type de produit",
+                        "wert": "Double dérivation haute dépression 45°"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Dimension nominale",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "293 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec coude de tube jusqu’à 90°"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "lisse pour raccord PICO ou PICH"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Product type",
+                        "wert": "45° high-vacuum double branch"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "293 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=1.5 mm"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "including pipe bend to 90°"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "smooth for PICO or PICH pipe coupling"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "STBD-102-102-verzinkt",
+            "artikelname": {
+                "de": "Doppelabzweig STBD 102 mm verzinkt",
+                "nl": "Dubbele aftakking STBD 102 mm verzinkt",
+                "fr": "Double dérivation STBD 102 mm galvanisée",
+                "en": "STBD 102 mm galvanized double branch"
+            },
+            "werbetext": {
+                "de": "<p>Doppelabzweig STBD 102 mm verzinkt ist die konkrete Ausführung mit der exakten SKU STBD-102-102-verzinkt. Dieser Datensatz gilt ausschließlich für diesen Artikel und ordnet ihm alle vorhandenen Maße, Materialien, Anschlussangaben und Ausführungsmerkmale direkt zu. Werte anderer Varianten werden nicht übernommen oder als zusätzlicher Bereich dargestellt.</p><p>Alle Aussagen beruhen auf den gelieferten Quelldaten. Nicht genannte Leistungen, Funktionen oder Einsatzbereiche werden nicht erfunden. Artikelname, SKU und technische Merkmale bilden gemeinsam eine verlässliche Grundlage für den Abgleich vor der Bestellung und für die spätere Bestandsführung.</p><p>Technische Angaben:</p><ul><li><strong>Produkttyp:</strong> Hochvakuum-Doppelabzweig 45°</li><li><strong>Typ:</strong> STBD</li><li><strong>Nennweite:</strong> 102 mm</li><li><strong>Einbaulänge:</strong> 394 mm</li><li><strong>Material:</strong> Stahl, t=1,5 mm</li><li><strong>Ausführung:</strong> inklusive Rohrbogen auf 90°</li><li><strong>Beschichtung:</strong> verzinkt</li><li><strong>Rohranschluss:</strong> glatt für Rohrkupplung PICO oder PICH</li></ul><p>Der eigenständige Inhalt macht STBD-102-102-verzinkt ohne Mastertext verständlich. Die konkreten Daten helfen, Verwechslungen mit einer anderen Größe, Bauform oder Materialausführung zu vermeiden. Bei Lagerkontrolle, Rückfrage oder Nachbestellung bleibt die Artikelnummer das eindeutige Kennzeichen. Technische Auswahl und Warenzuordnung lassen sich dadurch dauerhaft klar und zuverlässig nachvollziehen.</p>",
+                "nl": "<p>Dubbele aftakking STBD 102 mm verzinkt is de concrete uitvoering met de exacte SKU STBD-102-102-verzinkt. Dit record geldt uitsluitend voor dit artikel en koppelt alle beschikbare maten, materialen, aansluitgegevens en uitvoeringskenmerken rechtstreeks aan deze versie. Waarden van andere varianten worden niet overgenomen of als extra bereik weergegeven.</p><p>Alle uitspraken zijn gebaseerd op de aangeleverde brongegevens. Niet genoemde prestaties, functies of toepassingsgebieden worden niet verzonnen. Productnaam, SKU en technische kenmerken vormen samen een betrouwbare basis voor controle vóór bestelling en voor later voorraadbeheer.</p><p>Technische gegevens:</p><ul><li><strong>Producttype:</strong> Hoogvacuüm dubbele aftakking 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Nominale maat:</strong> 102 mm</li><li><strong>Inbouwlengte:</strong> 394 mm</li><li><strong>Materiaal:</strong> Staal, t=1,5 mm</li><li><strong>Uitvoering:</strong> inclusief buisbocht naar 90°</li><li><strong>Coating:</strong> verzinkt</li><li><strong>Buisaansluiting:</strong> glad voor buiskoppeling PICO of PICH</li></ul><p>De zelfstandige inhoud maakt STBD-102-102-verzinkt zonder mastertekst begrijpelijk. Concrete gegevens voorkomen verwarring met een andere maat, constructie of materiaaluitvoering. Bij voorraadcontrole, navraag of nabestelling blijft het artikelnummer het eenduidige kenmerk. Technische selectie en goederenindeling blijven zo duurzaam, duidelijk en betrouwbaar traceerbaar.</p>",
+                "fr": "<p>Double dérivation STBD 102 mm galvanisée est la version précise portant la référence STBD-102-102-verzinkt. Cette fiche concerne uniquement cet article et lui attribue directement toutes les dimensions, les matériaux, les raccordements et les caractéristiques disponibles. Les valeurs d’une autre variante ne sont pas reprises ni présentées comme une plage supplémentaire.</p><p>Toutes les affirmations reposent sur les données fournies. Aucune performance, fonction ou application absente n’est inventée. Le nom, la référence et les caractéristiques constituent une base fiable pour la vérification avant commande et la gestion ultérieure du stock.</p><p>Données techniques :</p><ul><li><strong>Type de produit:</strong> Double dérivation haute dépression 45°</li><li><strong>Type:</strong> STBD</li><li><strong>Dimension nominale:</strong> 102 mm</li><li><strong>Longueur de montage:</strong> 394 mm</li><li><strong>Matériau:</strong> Acier, t=1,5 mm</li><li><strong>Version:</strong> avec coude de tube jusqu’à 90°</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Raccord de tube:</strong> lisse pour raccord PICO ou PICH</li></ul><p>Le contenu indépendant rend STBD-102-102-verzinkt compréhensible sans texte maître. Les données précises évitent toute confusion avec une autre dimension, construction ou matière. Lors d’un contrôle, d’une demande ou d’un réapprovisionnement, la référence demeure l’identifiant clair. Sélection technique et affectation des marchandises restent ainsi durablement traçables.</p>",
+                "en": "<p>STBD 102 mm galvanized double branch is the specific version with the exact SKU STBD-102-102-verzinkt. This record applies only to this item and assigns every available dimension, material, connection detail and version characteristic directly to it. Values from other variants are neither adopted nor presented as an additional range.</p><p>Every statement is based on supplied source data. Unstated performance, functions or applications are not invented. Product name, SKU and technical characteristics together provide a dependable basis for checking before ordering and for subsequent inventory management.</p><p>Technical details:</p><ul><li><strong>Product type:</strong> 45° high-vacuum double branch</li><li><strong>Type:</strong> STBD</li><li><strong>Nominal size:</strong> 102 mm</li><li><strong>Installation length:</strong> 394 mm</li><li><strong>Material:</strong> Steel, t=1.5 mm</li><li><strong>Version:</strong> including pipe bend to 90°</li><li><strong>Coating:</strong> galvanized</li><li><strong>Pipe connection:</strong> smooth for PICO or PICH pipe coupling</li></ul><p>The independent content makes STBD-102-102-verzinkt understandable without the master text. Specific data prevents confusion with another size, construction or material version. During an inventory check, enquiry or reorder, the item number remains the unambiguous identifier. Technical selection and inventory assignment therefore remain clearly and reliably traceable over time.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Doppelabzweig STBD 102 mm verzinkt wird eindeutig über STBD-102-102-verzinkt identifiziert. Die wichtigsten Quelldaten lauten Produkttyp: Hochvakuum-Doppelabzweig 45°; Typ: STBD; Nennweite: 102 mm; Einbaulänge: 394 mm; Material: Stahl, t=1,5 mm. Alle Angaben gelten ausschließlich für diese Ausführung und bleiben von anderen Varianten getrennt. Das unterstützt technische Prüfung, gezielte Auswahl, sichere Bestellung und spätere Lagerzuordnung.</p>",
+                "nl": "<p>Dubbele aftakking STBD 102 mm verzinkt wordt eenduidig via STBD-102-102-verzinkt geïdentificeerd. De belangrijkste brongegevens zijn Producttype: Hoogvacuüm dubbele aftakking 45°; Type: STBD; Nominale maat: 102 mm; Inbouwlengte: 394 mm; Materiaal: Staal, t=1,5 mm. Alle informatie geldt uitsluitend voor deze uitvoering en blijft van andere varianten gescheiden. Dit ondersteunt technische controle, gerichte selectie, betrouwbare bestelling en latere voorraadtoewijzing.</p>",
+                "fr": "<p>Double dérivation STBD 102 mm galvanisée est identifié sans ambiguïté par STBD-102-102-verzinkt. Les principales données sont Type de produit: Double dérivation haute dépression 45°; Type: STBD; Dimension nominale: 102 mm; Longueur de montage: 394 mm; Matériau: Acier, t=1,5 mm. Toutes les informations concernent uniquement cette version et restent séparées des autres variantes. Cela facilite vérification technique, sélection ciblée, commande fiable et classement ultérieur en stock.</p>",
+                "en": "<p>STBD 102 mm galvanized double branch is identified unambiguously through STBD-102-102-verzinkt. Principal source details are Product type: 45° high-vacuum double branch; Type: STBD; Nominal size: 102 mm; Installation length: 394 mm; Material: Steel, t=1.5 mm. Every statement applies only to this version and remains separate from other variants. This supports technical checking, targeted selection, dependable ordering and subsequent inventory assignment.</p>"
+            },
+            "meta_title": {
+                "de": "Doppelabzweig STBD 102 mm verzinkt",
+                "nl": "Dubbele aftakking STBD 102 mm verzinkt",
+                "fr": "Double dérivation STBD 102 mm galvanisée",
+                "en": "STBD 102 mm galvanized double branch"
+            },
+            "meta_description": {
+                "de": "Doppelabzweig STBD 102 mm verzinkt | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+                "nl": "Dubbele aftakking STBD 102 mm verzinkt | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+                "fr": "Double dérivation STBD 102 mm galvanisée | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+                "en": "STBD 102 mm galvanized double branch | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Produkttyp",
+                        "wert": "Hochvakuum-Doppelabzweig 45°"
+                    },
+                    {
+                        "schluessel": "Typ",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "102 mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "394 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "inklusive Rohrbogen auf 90°"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "glatt für Rohrkupplung PICO oder PICH"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Producttype",
+                        "wert": "Hoogvacuüm dubbele aftakking 45°"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "102 mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "394 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "inclusief buisbocht naar 90°"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "glad voor buiskoppeling PICO of PICH"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type de produit",
+                        "wert": "Double dérivation haute dépression 45°"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Dimension nominale",
+                        "wert": "102 mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "394 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=1,5 mm"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec coude de tube jusqu’à 90°"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "lisse pour raccord PICO ou PICH"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Product type",
+                        "wert": "45° high-vacuum double branch"
+                    },
+                    {
+                        "schluessel": "Type",
+                        "wert": "STBD"
+                    },
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "102 mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "394 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=1.5 mm"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "including pipe bend to 90°"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "smooth for PICO or PICH pipe coupling"
+                    }
+                ]
+            }
+        }
+    ]
+}

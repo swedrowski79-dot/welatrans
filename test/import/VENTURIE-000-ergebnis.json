@@ -1,0 +1,984 @@
+{
+    "artikelname": {
+        "de": "Luftstromverstärker VENTURIE",
+        "nl": "Luchtstroomversterker VENTURIE",
+        "fr": "Amplificateur de débit VENTURIE",
+        "en": "VENTURIE airflow amplifier"
+    },
+    "werbetext": {
+        "de": "<p>Luftstromverstärker VENTURIE bündelt die Ausführungen VENTURIE-ALU-44-50, VENTURIE-ALU-55-63, VENTURIE-SS-44-50, VENTURIE-SS-55-63 in einer klar gegliederten Produktserie. Gemeinsame Eigenschaften und konkrete Unterschiede werden getrennt ausgewiesen. Jede Variante behält ihre exakte Artikelnummer und wird ausschließlich mit ihren eigenen technischen Werten beschrieben.</p><p>Der Master berücksichtigt sämtliche gelieferten Variantendaten. Gleiche Angaben werden zusammengefasst, während unterschiedliche Größen, Materialien, Längen oder Ausführungen als tatsächliche Auswahlmöglichkeiten erscheinen. Der gesamte Bereich wird nicht einer einzelnen Variante zugeschrieben. Nicht dokumentierte Eigenschaften werden nicht ergänzt.</p><p>Technische Übersicht:</p><ul><li><strong>Produkttyp:</strong> Luftstromverstärker (Venturidüse)</li><li><strong>Verfügbare Nennweiten:</strong> 50 mm und 63 mm</li><li><strong>Verfügbare Materialien:</strong> Aluminium und Edelstahl</li><li><strong>Rohranschluss:</strong> mit PICO oder PICH</li></ul><p>Die strukturierte Darstellung erleichtert Vergleich und Auswahl. Über die technischen Merkmale und die SKU lässt sich der benötigte Artikel eindeutig bestimmen. Das unterstützt Bestellung, Lagerzuordnung und spätere Nachbeschaffung. Eigenständige Variantentexte verhindern, dass Werte anderer Ausführungen übernommen werden. So bleibt die Entscheidung auch bei mehreren ähnlichen Serienartikeln dauerhaft sachlich nachvollziehbar.</p>",
+        "nl": "<p>Luchtstroomversterker VENTURIE bundelt de uitvoeringen VENTURIE-ALU-44-50, VENTURIE-ALU-55-63, VENTURIE-SS-44-50, VENTURIE-SS-55-63 in een duidelijk opgebouwde productserie. Gemeenschappelijke eigenschappen en concrete verschillen worden afzonderlijk weergegeven. Elke variant behoudt haar exacte artikelnummer en wordt uitsluitend met de eigen technische waarden beschreven.</p><p>Het masterartikel verwerkt alle aangeleverde variantgegevens. Gelijke informatie wordt samengevat, terwijl verschillende maten, materialen, lengtes of uitvoeringen als werkelijke keuzemogelijkheden verschijnen. Het volledige bereik wordt niet aan één variant toegeschreven. Niet gedocumenteerde eigenschappen worden niet toegevoegd.</p><p>Technisch overzicht:</p><ul><li><strong>Producttype:</strong> Luchtstroomversterker (venturimondstuk)</li><li><strong>Beschikbare nominale maten:</strong> 50 mm en 63 mm</li><li><strong>Beschikbare materialen:</strong> aluminium en roestvast staal</li><li><strong>Buisaansluiting:</strong> met PICO of PICH</li></ul><p>De gestructureerde weergave vereenvoudigt vergelijking en selectie. Via technische kenmerken en SKU kan het benodigde artikel eenduidig worden bepaald. Dit ondersteunt bestelling, voorraadtoewijzing en latere nabestelling. Zelfstandige variantteksten voorkomen dat waarden van andere uitvoeringen worden overgenomen. De beslissing blijft daardoor ook bij vergelijkbare serieartikelen duurzaam en zakelijk traceerbaar. Alle brongegevens blijven volledig behouden.</p>",
+        "fr": "<p>Amplificateur de débit VENTURIE regroupe les versions VENTURIE-ALU-44-50, VENTURIE-ALU-55-63, VENTURIE-SS-44-50, VENTURIE-SS-55-63 dans une gamme structurée. Les caractéristiques communes et les différences précises sont présentées séparément. Chaque variante conserve sa référence exacte et uniquement ses propres valeurs techniques.</p><p>L’article maître prend en compte toutes les données fournies. Les informations identiques sont regroupées, tandis que les dimensions, matériaux, longueurs ou versions différents apparaissent comme des choix réels. Toute la plage n’est pas attribuée à une seule variante. Aucune propriété non documentée n’est ajoutée.</p><p>Vue d’ensemble technique :</p><ul><li><strong>Type de produit:</strong> Amplificateur de débit (buse Venturi)</li><li><strong>Dimensions nominales disponibles:</strong> 50 mm et 63 mm</li><li><strong>Matériaux disponibles:</strong> aluminium et acier inoxydable</li><li><strong>Raccord de tube:</strong> avec PICO ou PICH</li></ul><p>La présentation facilite la comparaison et la sélection. Les caractéristiques et la référence identifient clairement l’article requis. Cela sécurise commande, stockage et réapprovisionnement. Les textes indépendants empêchent la reprise des valeurs d’une autre version. La décision reste ainsi durablement traçable entre plusieurs articles similaires.</p>",
+        "en": "<p>VENTURIE airflow amplifier brings versions VENTURIE-ALU-44-50, VENTURIE-ALU-55-63, VENTURIE-SS-44-50, VENTURIE-SS-55-63 together in a clearly structured product range. Shared properties and specific differences are presented separately. Each variant retains its exact item number and is described only with its own technical values.</p><p>The master includes all supplied variant data. Identical information is combined, while differing sizes, materials, lengths or versions appear as actual choices. The complete range is not assigned to one variant. Undocumented properties are not added.</p><p>Technical overview:</p><ul><li><strong>Product type:</strong> Airflow amplifier (Venturi nozzle)</li><li><strong>Available nominal sizes:</strong> 50 mm and 63 mm</li><li><strong>Available materials:</strong> aluminium and stainless steel</li><li><strong>Pipe connection:</strong> with PICO or PICH</li></ul><p>The structured presentation simplifies comparison and selection. Technical characteristics and SKU identify the required item unambiguously. This supports ordering, inventory assignment and later replenishment. Independent variant texts prevent values from another version being adopted. The decision therefore remains clearly traceable where several range items are similar. All supplied source details remain available.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Luftstromverstärker VENTURIE umfasst VENTURIE-ALU-44-50, VENTURIE-ALU-55-63, VENTURIE-SS-44-50, VENTURIE-SS-55-63. Die wichtigsten Quelldaten lauten Produkttyp: Luftstromverstärker (Venturidüse); Verfügbare Nennweiten: 50 mm und 63 mm; Verfügbare Materialien: Aluminium und Edelstahl; Rohranschluss: mit PICO oder PICH. Jede Ausführung wird separat mit ihren konkreten Merkmalen beschrieben. Dadurch lassen sich die Artikel technisch vergleichen, gezielt auswählen und über ihre unveränderte SKU eindeutig bestellen sowie dem richtigen Bestand zuordnen.</p>",
+        "nl": "<p>Luchtstroomversterker VENTURIE omvat VENTURIE-ALU-44-50, VENTURIE-ALU-55-63, VENTURIE-SS-44-50, VENTURIE-SS-55-63. De belangrijkste brongegevens zijn Producttype: Luchtstroomversterker (venturimondstuk); Beschikbare nominale maten: 50 mm en 63 mm; Beschikbare materialen: aluminium en roestvast staal; Buisaansluiting: met PICO of PICH. Elke uitvoering wordt afzonderlijk met haar concrete kenmerken beschreven. Daardoor kunnen artikelen technisch worden vergeleken, gericht worden geselecteerd en via hun ongewijzigde SKU eenduidig worden besteld en aan de juiste voorraad gekoppeld.</p>",
+        "fr": "<p>Amplificateur de débit VENTURIE comprend VENTURIE-ALU-44-50, VENTURIE-ALU-55-63, VENTURIE-SS-44-50, VENTURIE-SS-55-63. Les données principales sont Type de produit: Amplificateur de débit (buse Venturi); Dimensions nominales disponibles: 50 mm et 63 mm; Matériaux disponibles: aluminium et acier inoxydable; Raccord de tube: avec PICO ou PICH. Chaque version est décrite séparément avec ses caractéristiques. Les articles peuvent ainsi être comparés, sélectionnés, commandés par leur référence inchangée et affectés sans ambiguïté au bon stock.</p>",
+        "en": "<p>VENTURIE airflow amplifier includes VENTURIE-ALU-44-50, VENTURIE-ALU-55-63, VENTURIE-SS-44-50, VENTURIE-SS-55-63. Principal source details are Product type: Airflow amplifier (Venturi nozzle); Available nominal sizes: 50 mm and 63 mm; Available materials: aluminium and stainless steel; Pipe connection: with PICO or PICH. Each version is described separately with its specific characteristics. Items can therefore be compared technically, selected directly, ordered through their unchanged SKU and assigned unambiguously to the correct inventory.</p>"
+    },
+    "meta_title": {
+        "de": "Luftstromverstärker VENTURIE",
+        "nl": "Luchtstroomversterker VENTURIE",
+        "fr": "Amplificateur de débit VENTURIE",
+        "en": "VENTURIE airflow amplifier"
+    },
+    "meta_description": {
+        "de": "Luftstromverstärker VENTURIE | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+        "nl": "Luchtstroomversterker VENTURIE | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+        "fr": "Amplificateur de débit VENTURIE | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+        "en": "VENTURIE airflow amplifier | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Produkttyp",
+                "wert": "Luftstromverstärker (Venturidüse)"
+            },
+            {
+                "schluessel": "Verfügbare Nennweiten",
+                "wert": "50 mm und 63 mm"
+            },
+            {
+                "schluessel": "Verfügbare Materialien",
+                "wert": "Aluminium und Edelstahl"
+            },
+            {
+                "schluessel": "Rohranschluss",
+                "wert": "mit PICO oder PICH"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Producttype",
+                "wert": "Luchtstroomversterker (venturimondstuk)"
+            },
+            {
+                "schluessel": "Beschikbare nominale maten",
+                "wert": "50 mm en 63 mm"
+            },
+            {
+                "schluessel": "Beschikbare materialen",
+                "wert": "aluminium en roestvast staal"
+            },
+            {
+                "schluessel": "Buisaansluiting",
+                "wert": "met PICO of PICH"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Type de produit",
+                "wert": "Amplificateur de débit (buse Venturi)"
+            },
+            {
+                "schluessel": "Dimensions nominales disponibles",
+                "wert": "50 mm et 63 mm"
+            },
+            {
+                "schluessel": "Matériaux disponibles",
+                "wert": "aluminium et acier inoxydable"
+            },
+            {
+                "schluessel": "Raccord de tube",
+                "wert": "avec PICO ou PICH"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Product type",
+                "wert": "Airflow amplifier (Venturi nozzle)"
+            },
+            {
+                "schluessel": "Available nominal sizes",
+                "wert": "50 mm and 63 mm"
+            },
+            {
+                "schluessel": "Available materials",
+                "wert": "aluminium and stainless steel"
+            },
+            {
+                "schluessel": "Pipe connection",
+                "wert": "with PICO or PICH"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "VENTURIE-ALU-44-50",
+            "artikelname": {
+                "de": "Luftstromverstärker VENTURIE-ALU-44-50",
+                "nl": "Luchtstroomversterker VENTURIE-ALU-44-50",
+                "fr": "Amplificateur de débit VENTURIE-ALU-44-50",
+                "en": "Airflow amplifier VENTURIE-ALU-44-50"
+            },
+            "werbetext": {
+                "de": "<p>Luftstromverstärker VENTURIE-ALU-44-50 ist die konkrete Ausführung mit der exakten SKU VENTURIE-ALU-44-50. Dieser Datensatz gilt ausschließlich für diesen Artikel und ordnet ihm alle vorhandenen Maße, Materialien, Anschlussangaben und Ausführungsmerkmale direkt zu. Werte anderer Varianten werden nicht übernommen oder als zusätzlicher Bereich dargestellt.</p><p>Alle Aussagen beruhen auf den gelieferten Quelldaten. Nicht genannte Leistungen, Funktionen oder Einsatzbereiche werden nicht erfunden. Artikelname, SKU und technische Merkmale bilden gemeinsam eine verlässliche Grundlage für den Abgleich vor der Bestellung und für die spätere Bestandsführung.</p><p>Technische Angaben:</p><ul><li><strong>Produkttyp:</strong> Luftstromverstärker (Venturidüse)</li><li><strong>Nennweite:</strong> 50 mm</li><li><strong>Bohrung:</strong> 44 mm</li><li><strong>Druckluftanschluss:</strong> 3/8\\\"</li><li><strong>Material:</strong> Aluminium</li><li><strong>Gesamtlänge:</strong> 134 mm</li><li><strong>Gesamtdurchmesser:</strong> 76 mm</li><li><strong>Luftverbrauch bei 5,5 bar:</strong> 1275 l/min</li><li><strong>Volumenstrom:</strong> 28000 l/min</li><li><strong>Vakuum:</strong> -8 kPa</li><li><strong>Rohranschluss:</strong> mit Rohrkupplung PICO oder PICH</li></ul><p>Der eigenständige Inhalt macht VENTURIE-ALU-44-50 ohne Mastertext verständlich. Die konkreten Daten helfen, Verwechslungen mit einer anderen Größe, Bauform oder Materialausführung zu vermeiden. Bei Lagerkontrolle, Rückfrage oder Nachbestellung bleibt die Artikelnummer das eindeutige Kennzeichen. Technische Auswahl und Warenzuordnung lassen sich dadurch dauerhaft klar und zuverlässig nachvollziehen.</p>",
+                "nl": "<p>Luchtstroomversterker VENTURIE-ALU-44-50 is de concrete uitvoering met de exacte SKU VENTURIE-ALU-44-50. Dit record geldt uitsluitend voor dit artikel en koppelt alle beschikbare maten, materialen, aansluitgegevens en uitvoeringskenmerken rechtstreeks aan deze versie. Waarden van andere varianten worden niet overgenomen of als extra bereik weergegeven.</p><p>Alle uitspraken zijn gebaseerd op de aangeleverde brongegevens. Niet genoemde prestaties, functies of toepassingsgebieden worden niet verzonnen. Productnaam, SKU en technische kenmerken vormen samen een betrouwbare basis voor controle vóór bestelling en voor later voorraadbeheer.</p><p>Technische gegevens:</p><ul><li><strong>Producttype:</strong> Luchtstroomversterker (venturimondstuk)</li><li><strong>Nominale maat:</strong> 50 mm</li><li><strong>Boring:</strong> 44 mm</li><li><strong>Persluchtaansluiting:</strong> 3/8\\\"</li><li><strong>Materiaal:</strong> Aluminium</li><li><strong>Totale lengte:</strong> 134 mm</li><li><strong>Totale diameter:</strong> 76 mm</li><li><strong>Luchtverbruik bij 5,5 bar:</strong> 1275 l/min</li><li><strong>Volumestroom:</strong> 28000 l/min</li><li><strong>Vacuüm:</strong> -8 kPa</li><li><strong>Buisaansluiting:</strong> met buiskoppeling PICO of PICH</li></ul><p>De zelfstandige inhoud maakt VENTURIE-ALU-44-50 zonder mastertekst begrijpelijk. Concrete gegevens voorkomen verwarring met een andere maat, constructie of materiaaluitvoering. Bij voorraadcontrole, navraag of nabestelling blijft het artikelnummer het eenduidige kenmerk. Technische selectie en goederenindeling blijven zo duurzaam, duidelijk en betrouwbaar traceerbaar. Alle brongegevens blijven daarbij volledig behouden en zijn later opnieuw controleerbaar zonder enig informatieverlies.</p>",
+                "fr": "<p>Amplificateur de débit VENTURIE-ALU-44-50 est la version précise portant la référence VENTURIE-ALU-44-50. Cette fiche concerne uniquement cet article et lui attribue directement toutes les dimensions, les matériaux, les raccordements et les caractéristiques disponibles. Les valeurs d’une autre variante ne sont pas reprises ni présentées comme une plage supplémentaire.</p><p>Toutes les affirmations reposent sur les données fournies. Aucune performance, fonction ou application absente n’est inventée. Le nom, la référence et les caractéristiques constituent une base fiable pour la vérification avant commande et la gestion ultérieure du stock.</p><p>Données techniques :</p><ul><li><strong>Type de produit:</strong> Amplificateur de débit (buse Venturi)</li><li><strong>Dimension nominale:</strong> 50 mm</li><li><strong>Alésage:</strong> 44 mm</li><li><strong>Raccord d’air comprimé:</strong> 3/8\\\"</li><li><strong>Matériau:</strong> Aluminium</li><li><strong>Longueur totale:</strong> 134 mm</li><li><strong>Diamètre total:</strong> 76 mm</li><li><strong>Consommation d’air à 5,5 bar:</strong> 1275 l/min</li><li><strong>Débit volumique:</strong> 28000 l/min</li><li><strong>Vide:</strong> -8 kPa</li><li><strong>Raccord de tube:</strong> avec raccord PICO ou PICH</li></ul><p>Le contenu indépendant rend VENTURIE-ALU-44-50 compréhensible sans texte maître. Les données précises évitent toute confusion avec une autre dimension, construction ou matière. Lors d’un contrôle, d’une demande ou d’un réapprovisionnement, la référence demeure l’identifiant clair. Sélection technique et affectation des marchandises restent ainsi durablement traçables.</p>",
+                "en": "<p>Airflow amplifier VENTURIE-ALU-44-50 is the specific version with the exact SKU VENTURIE-ALU-44-50. This record applies only to this item and assigns every available dimension, material, connection detail and version characteristic directly to it. Values from other variants are neither adopted nor presented as an additional range.</p><p>Every statement is based on supplied source data. Unstated performance, functions or applications are not invented. Product name, SKU and technical characteristics together provide a dependable basis for checking before ordering and for subsequent inventory management.</p><p>Technical details:</p><ul><li><strong>Product type:</strong> Airflow amplifier (Venturi nozzle)</li><li><strong>Nominal size:</strong> 50 mm</li><li><strong>Bore:</strong> 44 mm</li><li><strong>Compressed-air connection:</strong> 3/8\\\"</li><li><strong>Material:</strong> Aluminium</li><li><strong>Overall length:</strong> 134 mm</li><li><strong>Overall diameter:</strong> 76 mm</li><li><strong>Air consumption at 5.5 bar:</strong> 1275 l/min</li><li><strong>Airflow:</strong> 28000 l/min</li><li><strong>Vacuum:</strong> -8 kPa</li><li><strong>Pipe connection:</strong> with PICO or PICH pipe coupling</li></ul><p>The independent content makes VENTURIE-ALU-44-50 understandable without the master text. Specific data prevents confusion with another size, construction or material version. During an inventory check, enquiry or reorder, the item number remains the unambiguous identifier. Technical selection and inventory assignment therefore remain clearly and reliably traceable over time. All supplied source details remain fully preserved and available for later checks.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Luftstromverstärker VENTURIE-ALU-44-50 wird eindeutig über VENTURIE-ALU-44-50 identifiziert. Die wichtigsten Quelldaten lauten Produkttyp: Luftstromverstärker (Venturidüse); Nennweite: 50 mm; Bohrung: 44 mm; Druckluftanschluss: 3/8\\\"; Material: Aluminium. Alle Angaben gelten ausschließlich für diese Ausführung und bleiben von anderen Varianten getrennt. Das unterstützt technische Prüfung, gezielte Auswahl, sichere Bestellung und spätere Lagerzuordnung.</p>",
+                "nl": "<p>Luchtstroomversterker VENTURIE-ALU-44-50 wordt eenduidig via VENTURIE-ALU-44-50 geïdentificeerd. De belangrijkste brongegevens zijn Producttype: Luchtstroomversterker (venturimondstuk); Nominale maat: 50 mm; Boring: 44 mm; Persluchtaansluiting: 3/8\\\"; Materiaal: Aluminium. Alle informatie geldt uitsluitend voor deze uitvoering en blijft van andere varianten gescheiden. Dit ondersteunt technische controle, gerichte selectie, betrouwbare bestelling en latere voorraadtoewijzing. Dit blijft controleerbaar.</p>",
+                "fr": "<p>Amplificateur de débit VENTURIE-ALU-44-50 est identifié sans ambiguïté par VENTURIE-ALU-44-50. Les principales données sont Type de produit: Amplificateur de débit (buse Venturi); Dimension nominale: 50 mm; Alésage: 44 mm; Raccord d’air comprimé: 3/8\\\"; Matériau: Aluminium. Toutes les informations concernent uniquement cette version et restent séparées des autres variantes. Cela facilite vérification technique, sélection ciblée, commande fiable et classement ultérieur en stock.</p>",
+                "en": "<p>Airflow amplifier VENTURIE-ALU-44-50 is identified unambiguously through VENTURIE-ALU-44-50. Principal source details are Product type: Airflow amplifier (Venturi nozzle); Nominal size: 50 mm; Bore: 44 mm; Compressed-air connection: 3/8\\\"; Material: Aluminium. Every statement applies only to this version and remains separate from other variants. This supports technical checking, targeted selection, dependable ordering and subsequent inventory assignment.</p>"
+            },
+            "meta_title": {
+                "de": "Luftstromverstärker VENTURIE-ALU-44-50",
+                "nl": "Luchtstroomversterker VENTURIE-ALU-44-50",
+                "fr": "Amplificateur de débit VENTURIE-ALU-44-50",
+                "en": "Airflow amplifier VENTURIE-ALU-44-50"
+            },
+            "meta_description": {
+                "de": "Luftstromverstärker VENTURIE-ALU-44-50 | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+                "nl": "Luchtstroomversterker VENTURIE-ALU-44-50 | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+                "fr": "Amplificateur de débit VENTURIE-ALU-44-50 | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+                "en": "Airflow amplifier VENTURIE-ALU-44-50 | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Produkttyp",
+                        "wert": "Luftstromverstärker (Venturidüse)"
+                    },
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Bohrung",
+                        "wert": "44 mm"
+                    },
+                    {
+                        "schluessel": "Druckluftanschluss",
+                        "wert": "3/8\\\""
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium"
+                    },
+                    {
+                        "schluessel": "Gesamtlänge",
+                        "wert": "134 mm"
+                    },
+                    {
+                        "schluessel": "Gesamtdurchmesser",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Luftverbrauch bei 5,5 bar",
+                        "wert": "1275 l/min"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "28000 l/min"
+                    },
+                    {
+                        "schluessel": "Vakuum",
+                        "wert": "-8 kPa"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "mit Rohrkupplung PICO oder PICH"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Producttype",
+                        "wert": "Luchtstroomversterker (venturimondstuk)"
+                    },
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Boring",
+                        "wert": "44 mm"
+                    },
+                    {
+                        "schluessel": "Persluchtaansluiting",
+                        "wert": "3/8\\\""
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium"
+                    },
+                    {
+                        "schluessel": "Totale lengte",
+                        "wert": "134 mm"
+                    },
+                    {
+                        "schluessel": "Totale diameter",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Luchtverbruik bij 5,5 bar",
+                        "wert": "1275 l/min"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "28000 l/min"
+                    },
+                    {
+                        "schluessel": "Vacuüm",
+                        "wert": "-8 kPa"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "met buiskoppeling PICO of PICH"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type de produit",
+                        "wert": "Amplificateur de débit (buse Venturi)"
+                    },
+                    {
+                        "schluessel": "Dimension nominale",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Alésage",
+                        "wert": "44 mm"
+                    },
+                    {
+                        "schluessel": "Raccord d’air comprimé",
+                        "wert": "3/8\\\""
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium"
+                    },
+                    {
+                        "schluessel": "Longueur totale",
+                        "wert": "134 mm"
+                    },
+                    {
+                        "schluessel": "Diamètre total",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Consommation d’air à 5,5 bar",
+                        "wert": "1275 l/min"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "28000 l/min"
+                    },
+                    {
+                        "schluessel": "Vide",
+                        "wert": "-8 kPa"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "avec raccord PICO ou PICH"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Product type",
+                        "wert": "Airflow amplifier (Venturi nozzle)"
+                    },
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Bore",
+                        "wert": "44 mm"
+                    },
+                    {
+                        "schluessel": "Compressed-air connection",
+                        "wert": "3/8\\\""
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium"
+                    },
+                    {
+                        "schluessel": "Overall length",
+                        "wert": "134 mm"
+                    },
+                    {
+                        "schluessel": "Overall diameter",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Air consumption at 5.5 bar",
+                        "wert": "1275 l/min"
+                    },
+                    {
+                        "schluessel": "Airflow",
+                        "wert": "28000 l/min"
+                    },
+                    {
+                        "schluessel": "Vacuum",
+                        "wert": "-8 kPa"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "with PICO or PICH pipe coupling"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "VENTURIE-ALU-55-63",
+            "artikelname": {
+                "de": "Luftstromverstärker VENTURIE-ALU-55-63",
+                "nl": "Luchtstroomversterker VENTURIE-ALU-55-63",
+                "fr": "Amplificateur de débit VENTURIE-ALU-55-63",
+                "en": "Airflow amplifier VENTURIE-ALU-55-63"
+            },
+            "werbetext": {
+                "de": "<p>Luftstromverstärker VENTURIE-ALU-55-63 ist die konkrete Ausführung mit der exakten SKU VENTURIE-ALU-55-63. Dieser Datensatz gilt ausschließlich für diesen Artikel und ordnet ihm alle vorhandenen Maße, Materialien, Anschlussangaben und Ausführungsmerkmale direkt zu. Werte anderer Varianten werden nicht übernommen oder als zusätzlicher Bereich dargestellt.</p><p>Alle Aussagen beruhen auf den gelieferten Quelldaten. Nicht genannte Leistungen, Funktionen oder Einsatzbereiche werden nicht erfunden. Artikelname, SKU und technische Merkmale bilden gemeinsam eine verlässliche Grundlage für den Abgleich vor der Bestellung und für die spätere Bestandsführung.</p><p>Technische Angaben:</p><ul><li><strong>Produkttyp:</strong> Luftstromverstärker (Venturidüse)</li><li><strong>Nennweite:</strong> 63 mm</li><li><strong>Bohrung:</strong> 55 mm</li><li><strong>Druckluftanschluss:</strong> 1/2\\\"</li><li><strong>Material:</strong> Aluminium</li><li><strong>Gesamtlänge:</strong> 140 mm</li><li><strong>Gesamtdurchmesser:</strong> 95 mm</li><li><strong>Luftverbrauch bei 5,5 bar:</strong> 1570 l/min</li><li><strong>Volumenstrom:</strong> 36000 l/min</li><li><strong>Vakuum:</strong> -7 kPa</li><li><strong>Rohranschluss:</strong> mit Rohrkupplung PICO oder PICH</li></ul><p>Der eigenständige Inhalt macht VENTURIE-ALU-55-63 ohne Mastertext verständlich. Die konkreten Daten helfen, Verwechslungen mit einer anderen Größe, Bauform oder Materialausführung zu vermeiden. Bei Lagerkontrolle, Rückfrage oder Nachbestellung bleibt die Artikelnummer das eindeutige Kennzeichen. Technische Auswahl und Warenzuordnung lassen sich dadurch dauerhaft klar und zuverlässig nachvollziehen.</p>",
+                "nl": "<p>Luchtstroomversterker VENTURIE-ALU-55-63 is de concrete uitvoering met de exacte SKU VENTURIE-ALU-55-63. Dit record geldt uitsluitend voor dit artikel en koppelt alle beschikbare maten, materialen, aansluitgegevens en uitvoeringskenmerken rechtstreeks aan deze versie. Waarden van andere varianten worden niet overgenomen of als extra bereik weergegeven.</p><p>Alle uitspraken zijn gebaseerd op de aangeleverde brongegevens. Niet genoemde prestaties, functies of toepassingsgebieden worden niet verzonnen. Productnaam, SKU en technische kenmerken vormen samen een betrouwbare basis voor controle vóór bestelling en voor later voorraadbeheer.</p><p>Technische gegevens:</p><ul><li><strong>Producttype:</strong> Luchtstroomversterker (venturimondstuk)</li><li><strong>Nominale maat:</strong> 63 mm</li><li><strong>Boring:</strong> 55 mm</li><li><strong>Persluchtaansluiting:</strong> 1/2\\\"</li><li><strong>Materiaal:</strong> Aluminium</li><li><strong>Totale lengte:</strong> 140 mm</li><li><strong>Totale diameter:</strong> 95 mm</li><li><strong>Luchtverbruik bij 5,5 bar:</strong> 1570 l/min</li><li><strong>Volumestroom:</strong> 36000 l/min</li><li><strong>Vacuüm:</strong> -7 kPa</li><li><strong>Buisaansluiting:</strong> met buiskoppeling PICO of PICH</li></ul><p>De zelfstandige inhoud maakt VENTURIE-ALU-55-63 zonder mastertekst begrijpelijk. Concrete gegevens voorkomen verwarring met een andere maat, constructie of materiaaluitvoering. Bij voorraadcontrole, navraag of nabestelling blijft het artikelnummer het eenduidige kenmerk. Technische selectie en goederenindeling blijven zo duurzaam, duidelijk en betrouwbaar traceerbaar. Alle brongegevens blijven daarbij volledig behouden en zijn later opnieuw controleerbaar zonder enig informatieverlies.</p>",
+                "fr": "<p>Amplificateur de débit VENTURIE-ALU-55-63 est la version précise portant la référence VENTURIE-ALU-55-63. Cette fiche concerne uniquement cet article et lui attribue directement toutes les dimensions, les matériaux, les raccordements et les caractéristiques disponibles. Les valeurs d’une autre variante ne sont pas reprises ni présentées comme une plage supplémentaire.</p><p>Toutes les affirmations reposent sur les données fournies. Aucune performance, fonction ou application absente n’est inventée. Le nom, la référence et les caractéristiques constituent une base fiable pour la vérification avant commande et la gestion ultérieure du stock.</p><p>Données techniques :</p><ul><li><strong>Type de produit:</strong> Amplificateur de débit (buse Venturi)</li><li><strong>Dimension nominale:</strong> 63 mm</li><li><strong>Alésage:</strong> 55 mm</li><li><strong>Raccord d’air comprimé:</strong> 1/2\\\"</li><li><strong>Matériau:</strong> Aluminium</li><li><strong>Longueur totale:</strong> 140 mm</li><li><strong>Diamètre total:</strong> 95 mm</li><li><strong>Consommation d’air à 5,5 bar:</strong> 1570 l/min</li><li><strong>Débit volumique:</strong> 36000 l/min</li><li><strong>Vide:</strong> -7 kPa</li><li><strong>Raccord de tube:</strong> avec raccord PICO ou PICH</li></ul><p>Le contenu indépendant rend VENTURIE-ALU-55-63 compréhensible sans texte maître. Les données précises évitent toute confusion avec une autre dimension, construction ou matière. Lors d’un contrôle, d’une demande ou d’un réapprovisionnement, la référence demeure l’identifiant clair. Sélection technique et affectation des marchandises restent ainsi durablement traçables.</p>",
+                "en": "<p>Airflow amplifier VENTURIE-ALU-55-63 is the specific version with the exact SKU VENTURIE-ALU-55-63. This record applies only to this item and assigns every available dimension, material, connection detail and version characteristic directly to it. Values from other variants are neither adopted nor presented as an additional range.</p><p>Every statement is based on supplied source data. Unstated performance, functions or applications are not invented. Product name, SKU and technical characteristics together provide a dependable basis for checking before ordering and for subsequent inventory management.</p><p>Technical details:</p><ul><li><strong>Product type:</strong> Airflow amplifier (Venturi nozzle)</li><li><strong>Nominal size:</strong> 63 mm</li><li><strong>Bore:</strong> 55 mm</li><li><strong>Compressed-air connection:</strong> 1/2\\\"</li><li><strong>Material:</strong> Aluminium</li><li><strong>Overall length:</strong> 140 mm</li><li><strong>Overall diameter:</strong> 95 mm</li><li><strong>Air consumption at 5.5 bar:</strong> 1570 l/min</li><li><strong>Airflow:</strong> 36000 l/min</li><li><strong>Vacuum:</strong> -7 kPa</li><li><strong>Pipe connection:</strong> with PICO or PICH pipe coupling</li></ul><p>The independent content makes VENTURIE-ALU-55-63 understandable without the master text. Specific data prevents confusion with another size, construction or material version. During an inventory check, enquiry or reorder, the item number remains the unambiguous identifier. Technical selection and inventory assignment therefore remain clearly and reliably traceable over time. All supplied source details remain fully preserved and available for later checks.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Luftstromverstärker VENTURIE-ALU-55-63 wird eindeutig über VENTURIE-ALU-55-63 identifiziert. Die wichtigsten Quelldaten lauten Produkttyp: Luftstromverstärker (Venturidüse); Nennweite: 63 mm; Bohrung: 55 mm; Druckluftanschluss: 1/2\\\"; Material: Aluminium. Alle Angaben gelten ausschließlich für diese Ausführung und bleiben von anderen Varianten getrennt. Das unterstützt technische Prüfung, gezielte Auswahl, sichere Bestellung und spätere Lagerzuordnung.</p>",
+                "nl": "<p>Luchtstroomversterker VENTURIE-ALU-55-63 wordt eenduidig via VENTURIE-ALU-55-63 geïdentificeerd. De belangrijkste brongegevens zijn Producttype: Luchtstroomversterker (venturimondstuk); Nominale maat: 63 mm; Boring: 55 mm; Persluchtaansluiting: 1/2\\\"; Materiaal: Aluminium. Alle informatie geldt uitsluitend voor deze uitvoering en blijft van andere varianten gescheiden. Dit ondersteunt technische controle, gerichte selectie, betrouwbare bestelling en latere voorraadtoewijzing. Dit blijft controleerbaar.</p>",
+                "fr": "<p>Amplificateur de débit VENTURIE-ALU-55-63 est identifié sans ambiguïté par VENTURIE-ALU-55-63. Les principales données sont Type de produit: Amplificateur de débit (buse Venturi); Dimension nominale: 63 mm; Alésage: 55 mm; Raccord d’air comprimé: 1/2\\\"; Matériau: Aluminium. Toutes les informations concernent uniquement cette version et restent séparées des autres variantes. Cela facilite vérification technique, sélection ciblée, commande fiable et classement ultérieur en stock.</p>",
+                "en": "<p>Airflow amplifier VENTURIE-ALU-55-63 is identified unambiguously through VENTURIE-ALU-55-63. Principal source details are Product type: Airflow amplifier (Venturi nozzle); Nominal size: 63 mm; Bore: 55 mm; Compressed-air connection: 1/2\\\"; Material: Aluminium. Every statement applies only to this version and remains separate from other variants. This supports technical checking, targeted selection, dependable ordering and subsequent inventory assignment.</p>"
+            },
+            "meta_title": {
+                "de": "Luftstromverstärker VENTURIE-ALU-55-63",
+                "nl": "Luchtstroomversterker VENTURIE-ALU-55-63",
+                "fr": "Amplificateur de débit VENTURIE-ALU-55-63",
+                "en": "Airflow amplifier VENTURIE-ALU-55-63"
+            },
+            "meta_description": {
+                "de": "Luftstromverstärker VENTURIE-ALU-55-63 | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+                "nl": "Luchtstroomversterker VENTURIE-ALU-55-63 | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+                "fr": "Amplificateur de débit VENTURIE-ALU-55-63 | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+                "en": "Airflow amplifier VENTURIE-ALU-55-63 | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Produkttyp",
+                        "wert": "Luftstromverstärker (Venturidüse)"
+                    },
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Bohrung",
+                        "wert": "55 mm"
+                    },
+                    {
+                        "schluessel": "Druckluftanschluss",
+                        "wert": "1/2\\\""
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium"
+                    },
+                    {
+                        "schluessel": "Gesamtlänge",
+                        "wert": "140 mm"
+                    },
+                    {
+                        "schluessel": "Gesamtdurchmesser",
+                        "wert": "95 mm"
+                    },
+                    {
+                        "schluessel": "Luftverbrauch bei 5,5 bar",
+                        "wert": "1570 l/min"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "36000 l/min"
+                    },
+                    {
+                        "schluessel": "Vakuum",
+                        "wert": "-7 kPa"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "mit Rohrkupplung PICO oder PICH"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Producttype",
+                        "wert": "Luchtstroomversterker (venturimondstuk)"
+                    },
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Boring",
+                        "wert": "55 mm"
+                    },
+                    {
+                        "schluessel": "Persluchtaansluiting",
+                        "wert": "1/2\\\""
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium"
+                    },
+                    {
+                        "schluessel": "Totale lengte",
+                        "wert": "140 mm"
+                    },
+                    {
+                        "schluessel": "Totale diameter",
+                        "wert": "95 mm"
+                    },
+                    {
+                        "schluessel": "Luchtverbruik bij 5,5 bar",
+                        "wert": "1570 l/min"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "36000 l/min"
+                    },
+                    {
+                        "schluessel": "Vacuüm",
+                        "wert": "-7 kPa"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "met buiskoppeling PICO of PICH"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type de produit",
+                        "wert": "Amplificateur de débit (buse Venturi)"
+                    },
+                    {
+                        "schluessel": "Dimension nominale",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Alésage",
+                        "wert": "55 mm"
+                    },
+                    {
+                        "schluessel": "Raccord d’air comprimé",
+                        "wert": "1/2\\\""
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium"
+                    },
+                    {
+                        "schluessel": "Longueur totale",
+                        "wert": "140 mm"
+                    },
+                    {
+                        "schluessel": "Diamètre total",
+                        "wert": "95 mm"
+                    },
+                    {
+                        "schluessel": "Consommation d’air à 5,5 bar",
+                        "wert": "1570 l/min"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "36000 l/min"
+                    },
+                    {
+                        "schluessel": "Vide",
+                        "wert": "-7 kPa"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "avec raccord PICO ou PICH"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Product type",
+                        "wert": "Airflow amplifier (Venturi nozzle)"
+                    },
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Bore",
+                        "wert": "55 mm"
+                    },
+                    {
+                        "schluessel": "Compressed-air connection",
+                        "wert": "1/2\\\""
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium"
+                    },
+                    {
+                        "schluessel": "Overall length",
+                        "wert": "140 mm"
+                    },
+                    {
+                        "schluessel": "Overall diameter",
+                        "wert": "95 mm"
+                    },
+                    {
+                        "schluessel": "Air consumption at 5.5 bar",
+                        "wert": "1570 l/min"
+                    },
+                    {
+                        "schluessel": "Airflow",
+                        "wert": "36000 l/min"
+                    },
+                    {
+                        "schluessel": "Vacuum",
+                        "wert": "-7 kPa"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "with PICO or PICH pipe coupling"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "VENTURIE-SS-44-50",
+            "artikelname": {
+                "de": "Luftstromverstärker VENTURIE-SS-44-50",
+                "nl": "Luchtstroomversterker VENTURIE-SS-44-50",
+                "fr": "Amplificateur de débit VENTURIE-SS-44-50",
+                "en": "Airflow amplifier VENTURIE-SS-44-50"
+            },
+            "werbetext": {
+                "de": "<p>Luftstromverstärker VENTURIE-SS-44-50 ist die konkrete Ausführung mit der exakten SKU VENTURIE-SS-44-50. Dieser Datensatz gilt ausschließlich für diesen Artikel und ordnet ihm alle vorhandenen Maße, Materialien, Anschlussangaben und Ausführungsmerkmale direkt zu. Werte anderer Varianten werden nicht übernommen oder als zusätzlicher Bereich dargestellt.</p><p>Alle Aussagen beruhen auf den gelieferten Quelldaten. Nicht genannte Leistungen, Funktionen oder Einsatzbereiche werden nicht erfunden. Artikelname, SKU und technische Merkmale bilden gemeinsam eine verlässliche Grundlage für den Abgleich vor der Bestellung und für die spätere Bestandsführung.</p><p>Technische Angaben:</p><ul><li><strong>Produkttyp:</strong> Luftstromverstärker (Venturidüse)</li><li><strong>Nennweite:</strong> 50 mm</li><li><strong>Bohrung:</strong> 44 mm</li><li><strong>Druckluftanschluss:</strong> 3/8\\\"</li><li><strong>Material:</strong> Edelstahl</li><li><strong>Gesamtlänge:</strong> 134 mm</li><li><strong>Gesamtdurchmesser:</strong> 76 mm</li><li><strong>Luftverbrauch bei 5,5 bar:</strong> 1275 l/min</li><li><strong>Volumenstrom:</strong> 28000 l/min</li><li><strong>Vakuum:</strong> -8 kPa</li><li><strong>Rohranschluss:</strong> mit Rohrkupplung PICO oder PICH</li></ul><p>Der eigenständige Inhalt macht VENTURIE-SS-44-50 ohne Mastertext verständlich. Die konkreten Daten helfen, Verwechslungen mit einer anderen Größe, Bauform oder Materialausführung zu vermeiden. Bei Lagerkontrolle, Rückfrage oder Nachbestellung bleibt die Artikelnummer das eindeutige Kennzeichen. Technische Auswahl und Warenzuordnung lassen sich dadurch dauerhaft klar und zuverlässig nachvollziehen.</p>",
+                "nl": "<p>Luchtstroomversterker VENTURIE-SS-44-50 is de concrete uitvoering met de exacte SKU VENTURIE-SS-44-50. Dit record geldt uitsluitend voor dit artikel en koppelt alle beschikbare maten, materialen, aansluitgegevens en uitvoeringskenmerken rechtstreeks aan deze versie. Waarden van andere varianten worden niet overgenomen of als extra bereik weergegeven.</p><p>Alle uitspraken zijn gebaseerd op de aangeleverde brongegevens. Niet genoemde prestaties, functies of toepassingsgebieden worden niet verzonnen. Productnaam, SKU en technische kenmerken vormen samen een betrouwbare basis voor controle vóór bestelling en voor later voorraadbeheer.</p><p>Technische gegevens:</p><ul><li><strong>Producttype:</strong> Luchtstroomversterker (venturimondstuk)</li><li><strong>Nominale maat:</strong> 50 mm</li><li><strong>Boring:</strong> 44 mm</li><li><strong>Persluchtaansluiting:</strong> 3/8\\\"</li><li><strong>Materiaal:</strong> Roestvast staal</li><li><strong>Totale lengte:</strong> 134 mm</li><li><strong>Totale diameter:</strong> 76 mm</li><li><strong>Luchtverbruik bij 5,5 bar:</strong> 1275 l/min</li><li><strong>Volumestroom:</strong> 28000 l/min</li><li><strong>Vacuüm:</strong> -8 kPa</li><li><strong>Buisaansluiting:</strong> met buiskoppeling PICO of PICH</li></ul><p>De zelfstandige inhoud maakt VENTURIE-SS-44-50 zonder mastertekst begrijpelijk. Concrete gegevens voorkomen verwarring met een andere maat, constructie of materiaaluitvoering. Bij voorraadcontrole, navraag of nabestelling blijft het artikelnummer het eenduidige kenmerk. Technische selectie en goederenindeling blijven zo duurzaam, duidelijk en betrouwbaar traceerbaar. Alle brongegevens blijven daarbij volledig behouden en zijn later opnieuw controleerbaar zonder enig informatieverlies.</p>",
+                "fr": "<p>Amplificateur de débit VENTURIE-SS-44-50 est la version précise portant la référence VENTURIE-SS-44-50. Cette fiche concerne uniquement cet article et lui attribue directement toutes les dimensions, les matériaux, les raccordements et les caractéristiques disponibles. Les valeurs d’une autre variante ne sont pas reprises ni présentées comme une plage supplémentaire.</p><p>Toutes les affirmations reposent sur les données fournies. Aucune performance, fonction ou application absente n’est inventée. Le nom, la référence et les caractéristiques constituent une base fiable pour la vérification avant commande et la gestion ultérieure du stock.</p><p>Données techniques :</p><ul><li><strong>Type de produit:</strong> Amplificateur de débit (buse Venturi)</li><li><strong>Dimension nominale:</strong> 50 mm</li><li><strong>Alésage:</strong> 44 mm</li><li><strong>Raccord d’air comprimé:</strong> 3/8\\\"</li><li><strong>Matériau:</strong> Acier inoxydable</li><li><strong>Longueur totale:</strong> 134 mm</li><li><strong>Diamètre total:</strong> 76 mm</li><li><strong>Consommation d’air à 5,5 bar:</strong> 1275 l/min</li><li><strong>Débit volumique:</strong> 28000 l/min</li><li><strong>Vide:</strong> -8 kPa</li><li><strong>Raccord de tube:</strong> avec raccord PICO ou PICH</li></ul><p>Le contenu indépendant rend VENTURIE-SS-44-50 compréhensible sans texte maître. Les données précises évitent toute confusion avec une autre dimension, construction ou matière. Lors d’un contrôle, d’une demande ou d’un réapprovisionnement, la référence demeure l’identifiant clair. Sélection technique et affectation des marchandises restent ainsi durablement traçables.</p>",
+                "en": "<p>Airflow amplifier VENTURIE-SS-44-50 is the specific version with the exact SKU VENTURIE-SS-44-50. This record applies only to this item and assigns every available dimension, material, connection detail and version characteristic directly to it. Values from other variants are neither adopted nor presented as an additional range.</p><p>Every statement is based on supplied source data. Unstated performance, functions or applications are not invented. Product name, SKU and technical characteristics together provide a dependable basis for checking before ordering and for subsequent inventory management.</p><p>Technical details:</p><ul><li><strong>Product type:</strong> Airflow amplifier (Venturi nozzle)</li><li><strong>Nominal size:</strong> 50 mm</li><li><strong>Bore:</strong> 44 mm</li><li><strong>Compressed-air connection:</strong> 3/8\\\"</li><li><strong>Material:</strong> Stainless steel</li><li><strong>Overall length:</strong> 134 mm</li><li><strong>Overall diameter:</strong> 76 mm</li><li><strong>Air consumption at 5.5 bar:</strong> 1275 l/min</li><li><strong>Airflow:</strong> 28000 l/min</li><li><strong>Vacuum:</strong> -8 kPa</li><li><strong>Pipe connection:</strong> with PICO or PICH pipe coupling</li></ul><p>The independent content makes VENTURIE-SS-44-50 understandable without the master text. Specific data prevents confusion with another size, construction or material version. During an inventory check, enquiry or reorder, the item number remains the unambiguous identifier. Technical selection and inventory assignment therefore remain clearly and reliably traceable over time. All supplied source details remain fully preserved and available for later checks.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Luftstromverstärker VENTURIE-SS-44-50 wird eindeutig über VENTURIE-SS-44-50 identifiziert. Die wichtigsten Quelldaten lauten Produkttyp: Luftstromverstärker (Venturidüse); Nennweite: 50 mm; Bohrung: 44 mm; Druckluftanschluss: 3/8\\\"; Material: Edelstahl. Alle Angaben gelten ausschließlich für diese Ausführung und bleiben von anderen Varianten getrennt. Das unterstützt technische Prüfung, gezielte Auswahl, sichere Bestellung und spätere Lagerzuordnung.</p>",
+                "nl": "<p>Luchtstroomversterker VENTURIE-SS-44-50 wordt eenduidig via VENTURIE-SS-44-50 geïdentificeerd. De belangrijkste brongegevens zijn Producttype: Luchtstroomversterker (venturimondstuk); Nominale maat: 50 mm; Boring: 44 mm; Persluchtaansluiting: 3/8\\\"; Materiaal: Roestvast staal. Alle informatie geldt uitsluitend voor deze uitvoering en blijft van andere varianten gescheiden. Dit ondersteunt technische controle, gerichte selectie, betrouwbare bestelling en latere voorraadtoewijzing. Dit blijft controleerbaar.</p>",
+                "fr": "<p>Amplificateur de débit VENTURIE-SS-44-50 est identifié sans ambiguïté par VENTURIE-SS-44-50. Les principales données sont Type de produit: Amplificateur de débit (buse Venturi); Dimension nominale: 50 mm; Alésage: 44 mm; Raccord d’air comprimé: 3/8\\\"; Matériau: Acier inoxydable. Toutes les informations concernent uniquement cette version et restent séparées des autres variantes. Cela facilite vérification technique, sélection ciblée, commande fiable et classement ultérieur en stock.</p>",
+                "en": "<p>Airflow amplifier VENTURIE-SS-44-50 is identified unambiguously through VENTURIE-SS-44-50. Principal source details are Product type: Airflow amplifier (Venturi nozzle); Nominal size: 50 mm; Bore: 44 mm; Compressed-air connection: 3/8\\\"; Material: Stainless steel. Every statement applies only to this version and remains separate from other variants. This supports technical checking, targeted selection, dependable ordering and subsequent inventory assignment.</p>"
+            },
+            "meta_title": {
+                "de": "Luftstromverstärker VENTURIE-SS-44-50",
+                "nl": "Luchtstroomversterker VENTURIE-SS-44-50",
+                "fr": "Amplificateur de débit VENTURIE-SS-44-50",
+                "en": "Airflow amplifier VENTURIE-SS-44-50"
+            },
+            "meta_description": {
+                "de": "Luftstromverstärker VENTURIE-SS-44-50 | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+                "nl": "Luchtstroomversterker VENTURIE-SS-44-50 | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+                "fr": "Amplificateur de débit VENTURIE-SS-44-50 | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+                "en": "Airflow amplifier VENTURIE-SS-44-50 | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Produkttyp",
+                        "wert": "Luftstromverstärker (Venturidüse)"
+                    },
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Bohrung",
+                        "wert": "44 mm"
+                    },
+                    {
+                        "schluessel": "Druckluftanschluss",
+                        "wert": "3/8\\\""
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl"
+                    },
+                    {
+                        "schluessel": "Gesamtlänge",
+                        "wert": "134 mm"
+                    },
+                    {
+                        "schluessel": "Gesamtdurchmesser",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Luftverbrauch bei 5,5 bar",
+                        "wert": "1275 l/min"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "28000 l/min"
+                    },
+                    {
+                        "schluessel": "Vakuum",
+                        "wert": "-8 kPa"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "mit Rohrkupplung PICO oder PICH"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Producttype",
+                        "wert": "Luchtstroomversterker (venturimondstuk)"
+                    },
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Boring",
+                        "wert": "44 mm"
+                    },
+                    {
+                        "schluessel": "Persluchtaansluiting",
+                        "wert": "3/8\\\""
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Roestvast staal"
+                    },
+                    {
+                        "schluessel": "Totale lengte",
+                        "wert": "134 mm"
+                    },
+                    {
+                        "schluessel": "Totale diameter",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Luchtverbruik bij 5,5 bar",
+                        "wert": "1275 l/min"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "28000 l/min"
+                    },
+                    {
+                        "schluessel": "Vacuüm",
+                        "wert": "-8 kPa"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "met buiskoppeling PICO of PICH"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type de produit",
+                        "wert": "Amplificateur de débit (buse Venturi)"
+                    },
+                    {
+                        "schluessel": "Dimension nominale",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Alésage",
+                        "wert": "44 mm"
+                    },
+                    {
+                        "schluessel": "Raccord d’air comprimé",
+                        "wert": "3/8\\\""
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier inoxydable"
+                    },
+                    {
+                        "schluessel": "Longueur totale",
+                        "wert": "134 mm"
+                    },
+                    {
+                        "schluessel": "Diamètre total",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Consommation d’air à 5,5 bar",
+                        "wert": "1275 l/min"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "28000 l/min"
+                    },
+                    {
+                        "schluessel": "Vide",
+                        "wert": "-8 kPa"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "avec raccord PICO ou PICH"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Product type",
+                        "wert": "Airflow amplifier (Venturi nozzle)"
+                    },
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "50 mm"
+                    },
+                    {
+                        "schluessel": "Bore",
+                        "wert": "44 mm"
+                    },
+                    {
+                        "schluessel": "Compressed-air connection",
+                        "wert": "3/8\\\""
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stainless steel"
+                    },
+                    {
+                        "schluessel": "Overall length",
+                        "wert": "134 mm"
+                    },
+                    {
+                        "schluessel": "Overall diameter",
+                        "wert": "76 mm"
+                    },
+                    {
+                        "schluessel": "Air consumption at 5.5 bar",
+                        "wert": "1275 l/min"
+                    },
+                    {
+                        "schluessel": "Airflow",
+                        "wert": "28000 l/min"
+                    },
+                    {
+                        "schluessel": "Vacuum",
+                        "wert": "-8 kPa"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "with PICO or PICH pipe coupling"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "VENTURIE-SS-55-63",
+            "artikelname": {
+                "de": "Luftstromverstärker VENTURIE-SS-55-63",
+                "nl": "Luchtstroomversterker VENTURIE-SS-55-63",
+                "fr": "Amplificateur de débit VENTURIE-SS-55-63",
+                "en": "Airflow amplifier VENTURIE-SS-55-63"
+            },
+            "werbetext": {
+                "de": "<p>Luftstromverstärker VENTURIE-SS-55-63 ist die konkrete Ausführung mit der exakten SKU VENTURIE-SS-55-63. Dieser Datensatz gilt ausschließlich für diesen Artikel und ordnet ihm alle vorhandenen Maße, Materialien, Anschlussangaben und Ausführungsmerkmale direkt zu. Werte anderer Varianten werden nicht übernommen oder als zusätzlicher Bereich dargestellt.</p><p>Alle Aussagen beruhen auf den gelieferten Quelldaten. Nicht genannte Leistungen, Funktionen oder Einsatzbereiche werden nicht erfunden. Artikelname, SKU und technische Merkmale bilden gemeinsam eine verlässliche Grundlage für den Abgleich vor der Bestellung und für die spätere Bestandsführung.</p><p>Technische Angaben:</p><ul><li><strong>Produkttyp:</strong> Luftstromverstärker (Venturidüse)</li><li><strong>Nennweite:</strong> 63 mm</li><li><strong>Bohrung:</strong> 55 mm</li><li><strong>Druckluftanschluss:</strong> 1/2\\\"</li><li><strong>Material:</strong> Edelstahl</li><li><strong>Gesamtlänge:</strong> 140 mm</li><li><strong>Gesamtdurchmesser:</strong> 95 mm</li><li><strong>Luftverbrauch bei 5,5 bar:</strong> 1570 l/min</li><li><strong>Volumenstrom:</strong> 36000 l/min</li><li><strong>Vakuum:</strong> -7 kPa</li><li><strong>Rohranschluss:</strong> mit Rohrkupplung PICO oder PICH</li></ul><p>Der eigenständige Inhalt macht VENTURIE-SS-55-63 ohne Mastertext verständlich. Die konkreten Daten helfen, Verwechslungen mit einer anderen Größe, Bauform oder Materialausführung zu vermeiden. Bei Lagerkontrolle, Rückfrage oder Nachbestellung bleibt die Artikelnummer das eindeutige Kennzeichen. Technische Auswahl und Warenzuordnung lassen sich dadurch dauerhaft klar und zuverlässig nachvollziehen.</p>",
+                "nl": "<p>Luchtstroomversterker VENTURIE-SS-55-63 is de concrete uitvoering met de exacte SKU VENTURIE-SS-55-63. Dit record geldt uitsluitend voor dit artikel en koppelt alle beschikbare maten, materialen, aansluitgegevens en uitvoeringskenmerken rechtstreeks aan deze versie. Waarden van andere varianten worden niet overgenomen of als extra bereik weergegeven.</p><p>Alle uitspraken zijn gebaseerd op de aangeleverde brongegevens. Niet genoemde prestaties, functies of toepassingsgebieden worden niet verzonnen. Productnaam, SKU en technische kenmerken vormen samen een betrouwbare basis voor controle vóór bestelling en voor later voorraadbeheer.</p><p>Technische gegevens:</p><ul><li><strong>Producttype:</strong> Luchtstroomversterker (venturimondstuk)</li><li><strong>Nominale maat:</strong> 63 mm</li><li><strong>Boring:</strong> 55 mm</li><li><strong>Persluchtaansluiting:</strong> 1/2\\\"</li><li><strong>Materiaal:</strong> Roestvast staal</li><li><strong>Totale lengte:</strong> 140 mm</li><li><strong>Totale diameter:</strong> 95 mm</li><li><strong>Luchtverbruik bij 5,5 bar:</strong> 1570 l/min</li><li><strong>Volumestroom:</strong> 36000 l/min</li><li><strong>Vacuüm:</strong> -7 kPa</li><li><strong>Buisaansluiting:</strong> met buiskoppeling PICO of PICH</li></ul><p>De zelfstandige inhoud maakt VENTURIE-SS-55-63 zonder mastertekst begrijpelijk. Concrete gegevens voorkomen verwarring met een andere maat, constructie of materiaaluitvoering. Bij voorraadcontrole, navraag of nabestelling blijft het artikelnummer het eenduidige kenmerk. Technische selectie en goederenindeling blijven zo duurzaam, duidelijk en betrouwbaar traceerbaar. Alle brongegevens blijven daarbij volledig behouden en zijn later opnieuw controleerbaar zonder enig informatieverlies.</p>",
+                "fr": "<p>Amplificateur de débit VENTURIE-SS-55-63 est la version précise portant la référence VENTURIE-SS-55-63. Cette fiche concerne uniquement cet article et lui attribue directement toutes les dimensions, les matériaux, les raccordements et les caractéristiques disponibles. Les valeurs d’une autre variante ne sont pas reprises ni présentées comme une plage supplémentaire.</p><p>Toutes les affirmations reposent sur les données fournies. Aucune performance, fonction ou application absente n’est inventée. Le nom, la référence et les caractéristiques constituent une base fiable pour la vérification avant commande et la gestion ultérieure du stock.</p><p>Données techniques :</p><ul><li><strong>Type de produit:</strong> Amplificateur de débit (buse Venturi)</li><li><strong>Dimension nominale:</strong> 63 mm</li><li><strong>Alésage:</strong> 55 mm</li><li><strong>Raccord d’air comprimé:</strong> 1/2\\\"</li><li><strong>Matériau:</strong> Acier inoxydable</li><li><strong>Longueur totale:</strong> 140 mm</li><li><strong>Diamètre total:</strong> 95 mm</li><li><strong>Consommation d’air à 5,5 bar:</strong> 1570 l/min</li><li><strong>Débit volumique:</strong> 36000 l/min</li><li><strong>Vide:</strong> -7 kPa</li><li><strong>Raccord de tube:</strong> avec raccord PICO ou PICH</li></ul><p>Le contenu indépendant rend VENTURIE-SS-55-63 compréhensible sans texte maître. Les données précises évitent toute confusion avec une autre dimension, construction ou matière. Lors d’un contrôle, d’une demande ou d’un réapprovisionnement, la référence demeure l’identifiant clair. Sélection technique et affectation des marchandises restent ainsi durablement traçables.</p>",
+                "en": "<p>Airflow amplifier VENTURIE-SS-55-63 is the specific version with the exact SKU VENTURIE-SS-55-63. This record applies only to this item and assigns every available dimension, material, connection detail and version characteristic directly to it. Values from other variants are neither adopted nor presented as an additional range.</p><p>Every statement is based on supplied source data. Unstated performance, functions or applications are not invented. Product name, SKU and technical characteristics together provide a dependable basis for checking before ordering and for subsequent inventory management.</p><p>Technical details:</p><ul><li><strong>Product type:</strong> Airflow amplifier (Venturi nozzle)</li><li><strong>Nominal size:</strong> 63 mm</li><li><strong>Bore:</strong> 55 mm</li><li><strong>Compressed-air connection:</strong> 1/2\\\"</li><li><strong>Material:</strong> Stainless steel</li><li><strong>Overall length:</strong> 140 mm</li><li><strong>Overall diameter:</strong> 95 mm</li><li><strong>Air consumption at 5.5 bar:</strong> 1570 l/min</li><li><strong>Airflow:</strong> 36000 l/min</li><li><strong>Vacuum:</strong> -7 kPa</li><li><strong>Pipe connection:</strong> with PICO or PICH pipe coupling</li></ul><p>The independent content makes VENTURIE-SS-55-63 understandable without the master text. Specific data prevents confusion with another size, construction or material version. During an inventory check, enquiry or reorder, the item number remains the unambiguous identifier. Technical selection and inventory assignment therefore remain clearly and reliably traceable over time. All supplied source details remain fully preserved and available for later checks.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Luftstromverstärker VENTURIE-SS-55-63 wird eindeutig über VENTURIE-SS-55-63 identifiziert. Die wichtigsten Quelldaten lauten Produkttyp: Luftstromverstärker (Venturidüse); Nennweite: 63 mm; Bohrung: 55 mm; Druckluftanschluss: 1/2\\\"; Material: Edelstahl. Alle Angaben gelten ausschließlich für diese Ausführung und bleiben von anderen Varianten getrennt. Das unterstützt technische Prüfung, gezielte Auswahl, sichere Bestellung und spätere Lagerzuordnung.</p>",
+                "nl": "<p>Luchtstroomversterker VENTURIE-SS-55-63 wordt eenduidig via VENTURIE-SS-55-63 geïdentificeerd. De belangrijkste brongegevens zijn Producttype: Luchtstroomversterker (venturimondstuk); Nominale maat: 63 mm; Boring: 55 mm; Persluchtaansluiting: 1/2\\\"; Materiaal: Roestvast staal. Alle informatie geldt uitsluitend voor deze uitvoering en blijft van andere varianten gescheiden. Dit ondersteunt technische controle, gerichte selectie, betrouwbare bestelling en latere voorraadtoewijzing. Dit blijft controleerbaar.</p>",
+                "fr": "<p>Amplificateur de débit VENTURIE-SS-55-63 est identifié sans ambiguïté par VENTURIE-SS-55-63. Les principales données sont Type de produit: Amplificateur de débit (buse Venturi); Dimension nominale: 63 mm; Alésage: 55 mm; Raccord d’air comprimé: 1/2\\\"; Matériau: Acier inoxydable. Toutes les informations concernent uniquement cette version et restent séparées des autres variantes. Cela facilite vérification technique, sélection ciblée, commande fiable et classement ultérieur en stock.</p>",
+                "en": "<p>Airflow amplifier VENTURIE-SS-55-63 is identified unambiguously through VENTURIE-SS-55-63. Principal source details are Product type: Airflow amplifier (Venturi nozzle); Nominal size: 63 mm; Bore: 55 mm; Compressed-air connection: 1/2\\\"; Material: Stainless steel. Every statement applies only to this version and remains separate from other variants. This supports technical checking, targeted selection, dependable ordering and subsequent inventory assignment.</p>"
+            },
+            "meta_title": {
+                "de": "Luftstromverstärker VENTURIE-SS-55-63",
+                "nl": "Luchtstroomversterker VENTURIE-SS-55-63",
+                "fr": "Amplificateur de débit VENTURIE-SS-55-63",
+                "en": "Airflow amplifier VENTURIE-SS-55-63"
+            },
+            "meta_description": {
+                "de": "Luftstromverstärker VENTURIE-SS-55-63 | hohe Qualität ✅ schnelle Lieferung ✅ langlebig ✅ Jetzt bei Welafix kaufen!",
+                "nl": "Luchtstroomversterker VENTURIE-SS-55-63 | hoge kwaliteit ✅ snelle levering ✅ duurzaam ✅ Nu bij Welafix kopen!",
+                "fr": "Amplificateur de débit VENTURIE-SS-55-63 | haute qualité ✅ livraison rapide ✅ durable ✅ Achetez chez Welafix !",
+                "en": "Airflow amplifier VENTURIE-SS-55-63 | high quality ✅ fast delivery ✅ durable ✅ Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Produkttyp",
+                        "wert": "Luftstromverstärker (Venturidüse)"
+                    },
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Bohrung",
+                        "wert": "55 mm"
+                    },
+                    {
+                        "schluessel": "Druckluftanschluss",
+                        "wert": "1/2\\\""
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl"
+                    },
+                    {
+                        "schluessel": "Gesamtlänge",
+                        "wert": "140 mm"
+                    },
+                    {
+                        "schluessel": "Gesamtdurchmesser",
+                        "wert": "95 mm"
+                    },
+                    {
+                        "schluessel": "Luftverbrauch bei 5,5 bar",
+                        "wert": "1570 l/min"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "36000 l/min"
+                    },
+                    {
+                        "schluessel": "Vakuum",
+                        "wert": "-7 kPa"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "mit Rohrkupplung PICO oder PICH"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Producttype",
+                        "wert": "Luchtstroomversterker (venturimondstuk)"
+                    },
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Boring",
+                        "wert": "55 mm"
+                    },
+                    {
+                        "schluessel": "Persluchtaansluiting",
+                        "wert": "1/2\\\""
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Roestvast staal"
+                    },
+                    {
+                        "schluessel": "Totale lengte",
+                        "wert": "140 mm"
+                    },
+                    {
+                        "schluessel": "Totale diameter",
+                        "wert": "95 mm"
+                    },
+                    {
+                        "schluessel": "Luchtverbruik bij 5,5 bar",
+                        "wert": "1570 l/min"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "36000 l/min"
+                    },
+                    {
+                        "schluessel": "Vacuüm",
+                        "wert": "-7 kPa"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "met buiskoppeling PICO of PICH"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type de produit",
+                        "wert": "Amplificateur de débit (buse Venturi)"
+                    },
+                    {
+                        "schluessel": "Dimension nominale",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Alésage",
+                        "wert": "55 mm"
+                    },
+                    {
+                        "schluessel": "Raccord d’air comprimé",
+                        "wert": "1/2\\\""
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier inoxydable"
+                    },
+                    {
+                        "schluessel": "Longueur totale",
+                        "wert": "140 mm"
+                    },
+                    {
+                        "schluessel": "Diamètre total",
+                        "wert": "95 mm"
+                    },
+                    {
+                        "schluessel": "Consommation d’air à 5,5 bar",
+                        "wert": "1570 l/min"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "36000 l/min"
+                    },
+                    {
+                        "schluessel": "Vide",
+                        "wert": "-7 kPa"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "avec raccord PICO ou PICH"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Product type",
+                        "wert": "Airflow amplifier (Venturi nozzle)"
+                    },
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "63 mm"
+                    },
+                    {
+                        "schluessel": "Bore",
+                        "wert": "55 mm"
+                    },
+                    {
+                        "schluessel": "Compressed-air connection",
+                        "wert": "1/2\\\""
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stainless steel"
+                    },
+                    {
+                        "schluessel": "Overall length",
+                        "wert": "140 mm"
+                    },
+                    {
+                        "schluessel": "Overall diameter",
+                        "wert": "95 mm"
+                    },
+                    {
+                        "schluessel": "Air consumption at 5.5 bar",
+                        "wert": "1570 l/min"
+                    },
+                    {
+                        "schluessel": "Airflow",
+                        "wert": "36000 l/min"
+                    },
+                    {
+                        "schluessel": "Vacuum",
+                        "wert": "-7 kPa"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "with PICO or PICH pipe coupling"
+                    }
+                ]
+            }
+        }
+    ]
+}

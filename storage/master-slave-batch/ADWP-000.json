@@ -1,0 +1,774 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "ADWP-000",
+    "master": [
+        {
+            "artikelnummer": "ADWP-000",
+            "artikelname": "Pneumatik Schieber ADWP mit Bord verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt",
+            "afs_artikel_id": 51561,
+            "meta_title": "Pneumatik Schieber ADWP mit Bord verzinkt",
+            "meta_description": "Pneumatik Schieber ADWP mit Bord verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-080-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW080-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 80mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 431,
+            "meta_title": "Pneum.-Schieber-ADWP-NW080-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW080-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-080-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW080-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 80mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 443,
+            "meta_title": "Pneum.-Schieber-ADWP-NW080-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW080-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-080-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW080-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 80mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 716,
+            "meta_title": "Pneum.-Schieber-ADWP-NW080-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW080-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-080-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW080-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 80mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1225,
+            "meta_title": "Pneum.-Schieber-ADWP-NW080-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW080-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-100-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW100-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 100mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 532,
+            "meta_title": "Pneum.-Schieber-ADWP-NW100-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW100-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-100-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW100-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 100mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1508,
+            "meta_title": "Pneum.-Schieber-ADWP-NW100-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW100-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-100-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW100-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 100mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 718,
+            "meta_title": "Pneum.-Schieber-ADWP-NW100-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW100-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-100-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW100-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 100mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1227,
+            "meta_title": "Pneum.-Schieber-ADWP-NW100-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW100-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-120-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW120-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 120mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 468,
+            "meta_title": "Pneum.-Schieber-ADWP-NW120-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW120-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-120-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW120-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 120mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 470,
+            "meta_title": "Pneum.-Schieber-ADWP-NW120-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW120-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-120-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW120-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 120mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 724,
+            "meta_title": "Pneum.-Schieber-ADWP-NW120-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW120-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-120-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW120-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 120mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1233,
+            "meta_title": "Pneum.-Schieber-ADWP-NW120-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW120-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-125-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW125-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 125mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 472,
+            "meta_title": "Pneum.-Schieber-ADWP-NW125-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW125-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-125-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW125-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 125mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 474,
+            "meta_title": "Pneum.-Schieber-ADWP-NW125-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW125-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-125-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW125-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 125mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 726,
+            "meta_title": "Pneum.-Schieber-ADWP-NW125-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW125-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-125-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW125-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 125mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1235,
+            "meta_title": "Pneum.-Schieber-ADWP-NW125-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW125-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-140-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW140-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 140mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 476,
+            "meta_title": "Pneum.-Schieber-ADWP-NW140-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW140-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-140-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW140-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 140mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 478,
+            "meta_title": "Pneum.-Schieber-ADWP-NW140-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW140-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-140-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW140-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 140mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 730,
+            "meta_title": "Pneum.-Schieber-ADWP-NW140-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW140-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-140-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW140-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 140mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1239,
+            "meta_title": "Pneum.-Schieber-ADWP-NW140-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW140-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-150-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW150-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 150mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 480,
+            "meta_title": "Pneum.-Schieber-ADWP-NW150-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW150-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-150-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW150-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 150mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 482,
+            "meta_title": "Pneum.-Schieber-ADWP-NW150-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW150-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-150-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW150-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 150mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 732,
+            "meta_title": "Pneum.-Schieber-ADWP-NW150-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW150-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-150-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW150-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 150mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1241,
+            "meta_title": "Pneum.-Schieber-ADWP-NW150-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW150-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-160-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW160-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 160mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 484,
+            "meta_title": "Pneum.-Schieber-ADWP-NW160-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW160-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-160-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW160-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 160mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 486,
+            "meta_title": "Pneum.-Schieber-ADWP-NW160-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW160-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-160-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW160-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 160mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 734,
+            "meta_title": "Pneum.-Schieber-ADWP-NW160-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW160-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-160-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW160-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 160mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1243,
+            "meta_title": "Pneum.-Schieber-ADWP-NW160-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW160-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-180-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW180-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 180mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 488,
+            "meta_title": "Pneum.-Schieber-ADWP-NW180-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW180-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-180-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW180-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 180mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 490,
+            "meta_title": "Pneum.-Schieber-ADWP-NW180-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW180-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-180-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW180-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 180mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 736,
+            "meta_title": "Pneum.-Schieber-ADWP-NW180-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW180-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-180-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW180-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 180mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1245,
+            "meta_title": "Pneum.-Schieber-ADWP-NW180-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW180-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-200-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW200-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 200mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 492,
+            "meta_title": "Pneum.-Schieber-ADWP-NW200-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW200-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-200-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW200-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 200mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 494,
+            "meta_title": "Pneum.-Schieber-ADWP-NW200-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW200-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-200-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW200-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 200mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 738,
+            "meta_title": "Pneum.-Schieber-ADWP-NW200-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW200-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-200-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW200-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 200mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1247,
+            "meta_title": "Pneum.-Schieber-ADWP-NW200-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW200-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-220-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW220-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 220mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 496,
+            "meta_title": "Pneum.-Schieber-ADWP-NW220-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW220-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-220-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW220-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 220mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 498,
+            "meta_title": "Pneum.-Schieber-ADWP-NW220-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW220-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-220-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW220-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 220mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 740,
+            "meta_title": "Pneum.-Schieber-ADWP-NW220-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW220-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-220-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW220-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 220mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1249,
+            "meta_title": "Pneum.-Schieber-ADWP-NW220-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW220-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-225-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW225-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 225mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 500,
+            "meta_title": "Pneum.-Schieber-ADWP-NW225-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW225-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-225-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW225-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 225mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 502,
+            "meta_title": "Pneum.-Schieber-ADWP-NW225-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW225-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-225-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW225-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 225mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 742,
+            "meta_title": "Pneum.-Schieber-ADWP-NW225-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW225-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-225-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW225-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 225mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1251,
+            "meta_title": "Pneum.-Schieber-ADWP-NW225-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW225-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-250-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW250-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 250mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 504,
+            "meta_title": "Pneum.-Schieber-ADWP-NW250-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW250-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-250-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW250-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 250mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 506,
+            "meta_title": "Pneum.-Schieber-ADWP-NW250-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW250-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-250-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW250-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 250mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 744,
+            "meta_title": "Pneum.-Schieber-ADWP-NW250-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW250-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-250-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW250-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 250mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1253,
+            "meta_title": "Pneum.-Schieber-ADWP-NW250-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW250-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-280-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW280-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 280mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 508,
+            "meta_title": "Pneum.-Schieber-ADWP-NW280-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW280-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-280-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW280-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 280mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 510,
+            "meta_title": "Pneum.-Schieber-ADWP-NW280-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW280-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-280-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW280-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 280mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 746,
+            "meta_title": "Pneum.-Schieber-ADWP-NW280-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW280-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-280-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW280-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 280mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1255,
+            "meta_title": "Pneum.-Schieber-ADWP-NW280-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW280-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-300-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW300-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 300mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 512,
+            "meta_title": "Pneum.-Schieber-ADWP-NW300-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW300-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-300-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW300-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 300mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 514,
+            "meta_title": "Pneum.-Schieber-ADWP-NW300-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW300-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-300-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW300-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 300mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 748,
+            "meta_title": "Pneum.-Schieber-ADWP-NW300-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW300-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-300-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW300-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 300mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1257,
+            "meta_title": "Pneum.-Schieber-ADWP-NW300-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW300-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-315-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW315-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 315mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 516,
+            "meta_title": "Pneum.-Schieber-ADWP-NW315-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW315-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-315-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW315-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 315mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 518,
+            "meta_title": "Pneum.-Schieber-ADWP-NW315-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW315-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-315-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW315-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 315mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 750,
+            "meta_title": "Pneum.-Schieber-ADWP-NW315-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW315-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-315-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW315-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 315mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1259,
+            "meta_title": "Pneum.-Schieber-ADWP-NW315-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW315-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-350-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW350-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 350mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 520,
+            "meta_title": "Pneum.-Schieber-ADWP-NW350-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW350-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-350-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW350-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 350mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 522,
+            "meta_title": "Pneum.-Schieber-ADWP-NW350-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW350-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-350-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW350-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 350mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 752,
+            "meta_title": "Pneum.-Schieber-ADWP-NW350-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW350-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-350-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW350-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 350mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1261,
+            "meta_title": "Pneum.-Schieber-ADWP-NW350-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW350-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-355-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW355-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 355mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 524,
+            "meta_title": "Pneum.-Schieber-ADWP-NW355-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW355-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-355-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW355-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 355mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 526,
+            "meta_title": "Pneum.-Schieber-ADWP-NW355-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW355-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-355-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW355-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 355mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 754,
+            "meta_title": "Pneum.-Schieber-ADWP-NW355-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW355-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-355-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW355-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 355mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1263,
+            "meta_title": "Pneum.-Schieber-ADWP-NW355-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW355-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-400-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW400-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 400mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 528,
+            "meta_title": "Pneum.-Schieber-ADWP-NW400-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW400-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-400-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW400-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 400mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 530,
+            "meta_title": "Pneum.-Schieber-ADWP-NW400-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW400-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-400-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW400-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 400mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 756,
+            "meta_title": "Pneum.-Schieber-ADWP-NW400-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW400-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-400-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW400-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 400mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1265,
+            "meta_title": "Pneum.-Schieber-ADWP-NW400-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW400-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-450-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW450-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 450mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 537,
+            "meta_title": "Pneum.-Schieber-ADWP-NW450-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW450-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-450-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW450-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 450mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 538,
+            "meta_title": "Pneum.-Schieber-ADWP-NW450-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW450-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-450-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW450-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 450mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 758,
+            "meta_title": "Pneum.-Schieber-ADWP-NW450-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW450-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-450-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW450-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 450mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1267,
+            "meta_title": "Pneum.-Schieber-ADWP-NW450-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW450-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-500-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW500-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 500mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 540,
+            "meta_title": "Pneum.-Schieber-ADWP-NW500-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW500-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-500-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW500-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 500mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 542,
+            "meta_title": "Pneum.-Schieber-ADWP-NW500-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW500-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-500-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW500-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 500mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 760,
+            "meta_title": "Pneum.-Schieber-ADWP-NW500-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW500-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-500-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW500-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 500mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1269,
+            "meta_title": "Pneum.-Schieber-ADWP-NW500-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW500-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-560-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW560-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 560mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 544,
+            "meta_title": "Pneum.-Schieber-ADWP-NW560-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW560-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-560-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW560-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 560mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 546,
+            "meta_title": "Pneum.-Schieber-ADWP-NW560-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW560-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-560-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW560-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 560mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 762,
+            "meta_title": "Pneum.-Schieber-ADWP-NW560-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW560-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-560-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW560-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 560mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1271,
+            "meta_title": "Pneum.-Schieber-ADWP-NW560-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW560-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-630-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW630-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 630mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 548,
+            "meta_title": "Pneum.-Schieber-ADWP-NW630-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW630-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-630-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW630-24V-DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 630mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 550,
+            "meta_title": "Pneum.-Schieber-ADWP-NW630-24V-DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW630-24V-DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-630-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW630-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 630mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 764,
+            "meta_title": "Pneum.-Schieber-ADWP-NW630-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW630-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-630-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW630-ohne-Ventil-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 630mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1273,
+            "meta_title": "Pneum.-Schieber-ADWP-NW630-ohne-Ventil-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW630-ohne-Ventil-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-710-230-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW710-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 710mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 552,
+            "meta_title": "Pneum.-Schieber-ADWP-NW710-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW710-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-710-24-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW710-24V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 710mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 554,
+            "meta_title": "Pneum.-Schieber-ADWP-NW710-24V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW710-24V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-710-24AC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW710-24V-AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 710mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 766,
+            "meta_title": "Pneum.-Schieber-ADWP-NW710-24V-AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW710-24V-AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-710-OV-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW710-OV-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 710mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch ohne Ventil (Ansteuerung extern) Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 1275,
+            "meta_title": "Pneum.-Schieber-ADWP-NW710-OV-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW710-OV-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-800-230V-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW800-230V-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 800mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 230V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 42384,
+            "meta_title": "Pneum.-Schieber-ADWP-NW800-230V-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW800-230V-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-800-24VAC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW800-24V AC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 800mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V AC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 42386,
+            "meta_title": "Pneum.-Schieber-ADWP-NW800-24V AC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW800-24V AC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWP-800-24VDC-verz",
+            "artikelname": "Pneum.-Schieber-ADWP-NW800-24V DC-verzinkt",
+            "kurzbeschreibung": "Pneumatik Schieber Typ ADWP mit Bord für Spannschelle, verzinkt Nennweite : 800mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : pneumatisch mit 5/2-Wege Magnetventil Spannung : 24V DC Rohranschluss : Bord für Spanneschelle",
+            "afs_artikel_id": 42385,
+            "meta_title": "Pneum.-Schieber-ADWP-NW800-24V DC-verzinkt",
+            "meta_description": "Pneum.-Schieber-ADWP-NW800-24V DC-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

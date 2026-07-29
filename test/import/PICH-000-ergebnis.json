@@ -1,0 +1,985 @@
+{
+    "artikelname": {
+        "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband",
+        "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband",
+        "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre",
+        "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap"
+    },
+    "werbetext": {
+        "de": "<p><strong>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband</strong> bezeichnet eine Produktserie mit mehreren klar abgegrenzten Ausführungen. Die Varianten werden über ihre exakten Artikelnummern und individuellen technischen Daten ausgewählt. Verfügbar sind: PICH-038, PICH-102, PICH-108, PICH-127, PICH-50, PICH-63, PICH-76. Damit bleibt jede bestellbare Ausführung eindeutig identifizierbar.</p><p>Über die gesamte Serie sind folgende dokumentierte Auswahlwerte vorhanden: Nennweite: 38–127 mm; Länge: 100–150 mm; Material: Aluminium mit Naturgummi Dichtung; Ausführung: mit Erdungsband, Schrauben verzinkt; Einsatztemperatur: bis 60°C. Unterschiedliche Angaben werden auf Masterebene zusammengefasst; ein genannter Bereich beschreibt daher die Auswahl zwischen Varianten und nicht automatisch jeden einzelnen Artikel. Gemeinsam vorhandene Werte werden nur einmal ausgewiesen. Nicht dokumentierte Eigenschaften werden nicht ergänzt.</p><p>Für die Bestellung sollten zuerst Produktserie und gewünschte Ausführung bestimmt und anschließend die konkrete SKU mit ihren Variantendaten geprüft werden. Die einzelnen Einträge enthalten ausschließlich ihre jeweils gültigen Werte. So lassen sich Größen, Materialien, Leistungen, Anschlüsse oder Bauformen anhand der tatsächlich gelieferten Daten vergleichen, ohne Werte zwischen Modellen zu vermischen. Der Masterartikel bietet damit einen strukturierten Überblick, während jede Variante eigenständig und präzise beschrieben bleibt.</p>",
+        "nl": "<p><strong>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband</strong> duidt een productserie met meerdere duidelijk afgebakende uitvoeringen aan. De varianten worden via hun exacte artikelnummers en individuele technische gegevens gekozen. Beschikbaar zijn: PICH-038, PICH-102, PICH-108, PICH-127, PICH-50, PICH-63, PICH-76. Iedere bestelbare uitvoering blijft daardoor eenduidig herkenbaar.</p><p>Over de volledige serie zijn de volgende gedocumenteerde selectiewaarden aanwezig: Nominale diameter: 38–127 mm; Lengte: 100–150 mm; Materiaal: Aluminium mit natuurrubber afdichting; Uitvoering: met aardingsband, schroeven verzinkt; Gebruikstemperatuur: bis 60°C. Verschillende gegevens worden op masterniveau samengevat; een genoemd bereik beschrijft dus de keuze tussen varianten en geldt niet automatisch volledig voor ieder afzonderlijk artikel. Gemeenschappelijke waarden worden slechts eenmaal vermeld. Niet gedocumenteerde eigenschappen worden niet toegevoegd.</p><p>Bepaal vóór bestelling eerst de productserie en gewenste uitvoering en controleer daarna de concrete SKU met haar variantgegevens. De afzonderlijke vermeldingen bevatten uitsluitend hun eigen geldige waarden. Zo kunnen maten, materialen, prestaties, aansluitingen of vormen volgens de werkelijk aangeleverde gegevens worden vergeleken, zonder waarden tussen modellen te vermengen. Het masterartikel biedt daarmee een gestructureerd overzicht, terwijl iedere variant zelfstandig en nauwkeurig beschreven blijft.</p>",
+        "fr": "<p><strong>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre</strong> désigne une série comprenant plusieurs versions distinctes. La sélection repose sur les références exactes et les données individuelles. Références disponibles: PICH-038, PICH-102, PICH-108, PICH-127, PICH-50, PICH-63, PICH-76. Chaque version reste ainsi identifiable clairement.</p><p>La série présente les valeurs documentées suivantes: Diamètre nominal: 38–127 mm; Longueur: 100–150 mm; Matériau: Aluminium mit joint en caoutchouc naturel; Exécution: avec bande de mise à la terre, vis galvanisées; Température d’utilisation: bis 60°C. Les indications différentes sont regroupées au niveau maître. Une plage décrit donc le choix entre variantes et ne s’applique pas entièrement à chaque article. Les valeurs communes sont indiquées une seule fois et aucune propriété absente n’est ajoutée.</p><p>Avant la commande, déterminez la version souhaitée, puis vérifiez sa SKU et ses propres données. Dimensions, matériaux, performances, raccordements ou formes peuvent être comparés sans mélanger les modèles. Le produit maître fournit une vue structurée, tandis que chaque variante conserve une description autonome, précise et limitée aux informations de la source.</p>",
+        "en": "<p><strong>PICH aluminium pipe coupling with natural-rubber seal and grounding strap</strong> identifies a product series with several clearly separated versions. Variants are selected through their exact article numbers and individual technical data. Available references are: PICH-038, PICH-102, PICH-108, PICH-127, PICH-50, PICH-63, PICH-76. Every orderable version consequently remains unambiguous.</p><p>Across the series, the following documented selection values are available: Nominal diameter: 38–127 mm; Length: 100–150 mm; Material: Aluminium mit natural-rubber seal; Design: with groanding strap, galvanized screws; Operating temperature: bis 60°C. Differing specifications are summarized at master level; a stated range therefore describes choices between variants and does not automatically apply in full to every single article. Shared values are listed only once. Undocumented properties are not added.</p><p>Before ordering, first determine the product series and required version, then check the specific SKU with its variant data. Individual entries contain only their respective valid values. Dimensions, materials, performance figures, connections or shapes can therefore be compared from the information actually supplied without mixing values between models. The master product provides a structured overview, while each variant remains independently and precisely described.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband umfasst mehrere eigenständig dokumentierte Varianten. Die Serie bietet folgende technische Auswahl: Nennweite: 38–127 mm; Länge: 100–150 mm; Material: Aluminium mit Naturgummi Dichtung. Diese Angaben fassen die gelieferten Variantendaten zusammen und stellen keine vollständige Eigenschaftsliste jedes Einzelartikels dar. Für eine genaue Bestellung ist deshalb stets die konkrete SKU mit ihren eigenen Werten zu prüfen.</p>",
+        "nl": "<p>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband omvat meerdere zelfstandig gedocumenteerde varianten. De serie biedt de volgende technische keuze: Nominale diameter: 38–127 mm; Lengte: 100–150 mm; Materiaal: Aluminium mit natuurrubber afdichting. Deze informatie vat de aangeleverde variantgegevens samen en vormt geen volledige eigenschappenlijst van ieder afzonderlijk artikel. Controleer daarom voor een exacte bestelling steeds de concrete SKU met haar eigen waarden.</p>",
+        "fr": "<p>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre comprend plusieurs variantes documentées séparément. La sélection technique inclut: Diamètre nominal: 38–127 mm; Longueur: 100–150 mm; Matériau: Aluminium mit joint en caoutchouc naturel. Ces indications résument les variantes et ne décrivent pas entièrement chaque article. Pour une commande précise, vérifiez toujours la SKU concrète avec ses propres valeurs. Les données manquantes ne sont pas ajoutées.</p>",
+        "en": "<p>PICH aluminium pipe coupling with natural-rubber seal and grounding strap comprises several independently documented variants. The series offers the following technical selection: Nominal diameter: 38–127 mm; Length: 100–150 mm; Material: Aluminium mit natural-rubber seal. This information summarizes the supplied variant data and is not a complete property list for every individual article. For accurate ordering, always check the specific SKU together with its own values.</p>"
+    },
+    "meta_title": {
+        "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband",
+        "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband",
+        "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre",
+        "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap"
+    },
+    "meta_description": {
+        "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+        "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+        "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+        "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite",
+                "wert": "38–127 mm"
+            },
+            {
+                "schluessel": "Länge",
+                "wert": "100–150 mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Aluminium mit Naturgummi Dichtung"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "mit Erdungsband, Schrauben verzinkt"
+            },
+            {
+                "schluessel": "Einsatztemperatur",
+                "wert": "bis 60°C"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale diameter",
+                "wert": "38–127 mm"
+            },
+            {
+                "schluessel": "Lengte",
+                "wert": "100–150 mm"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Aluminium mit natuurrubber afdichting"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "met aardingsband, schroeven verzinkt"
+            },
+            {
+                "schluessel": "Gebruikstemperatuur",
+                "wert": "bis 60°C"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal",
+                "wert": "38–127 mm"
+            },
+            {
+                "schluessel": "Longueur",
+                "wert": "100–150 mm"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Aluminium mit joint en caoutchouc naturel"
+            },
+            {
+                "schluessel": "Exécution",
+                "wert": "avec bande de mise à la terre, vis galvanisées"
+            },
+            {
+                "schluessel": "Température d’utilisation",
+                "wert": "bis 60°C"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal diameter",
+                "wert": "38–127 mm"
+            },
+            {
+                "schluessel": "Length",
+                "wert": "100–150 mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Aluminium mit natural-rubber seal"
+            },
+            {
+                "schluessel": "Design",
+                "wert": "with groanding strap, galvanized screws"
+            },
+            {
+                "schluessel": "Operating temperature",
+                "wert": "bis 60°C"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "PICH-038",
+            "artikelname": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-038",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-038",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-038",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-038"
+            },
+            "werbetext": {
+                "de": "<p><strong>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-038</strong> ist die unter der SKU PICH-038 geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für PICH-038 folgende Angaben: Nennweite: 38mm; Länge: 100mm; Material: Aluminium mit Naturgummi Dichtung; Ausführung: mit Erdungsband, Schrauben verzinkt; Einsatztemperatur: bis 60°C. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich PICH-038 sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-038</strong> is de concreet gedocumenteerde uitvoering die onder SKU PICH-038 wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor PICH-038 de volgende informatie: Nominale diameter: 38mm; Lengte: 100mm; Materiaal: Aluminium mit natuurrubber afdichting; Uitvoering: met aardingsband, schroeven verzinkt; Gebruikstemperatuur: bis 60°C. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is PICH-038 betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-038</strong> est la version documentée sous la SKU PICH-038. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour PICH-038: Diamètre nominal: 38mm; Longueur: 100mm; Matériau: Aluminium mit joint en caoutchouc naturel; Exécution: avec bande de mise à la terre, vis galvanisées; Température d’utilisation: bis 60°C. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi PICH-038 des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-038</strong> is the specifically documented version listed under SKU PICH-038. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For PICH-038, the source states the following information: Nominal diameter: 38mm; Length: 100mm; Material: Aluminium mit natural-rubber seal; Design: with groanding strap, galvanized screws; Operating temperature: bis 60°C. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes PICH-038 from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-038 wird exakt unter der SKU PICH-038 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 38mm; Länge: 100mm; Material: Aluminium mit Naturgummi Dichtung. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-038 wordt exact onder SKU PICH-038 gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: 38mm; Lengte: 100mm; Materiaal: Aluminium mit natuurrubber afdichting. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-038 porte exactement la SKU PICH-038. La source définit cette version ainsi: Diamètre nominal: 38mm; Longueur: 100mm; Matériau: Aluminium mit joint en caoutchouc naturel. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-038 is listed exactly under SKU PICH-038. Its specific version is defined by the following source data: Nominal diameter: 38mm; Length: 100mm; Material: Aluminium mit natural-rubber seal. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-038",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-038",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-038",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-038"
+            },
+            "meta_description": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-038 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-038 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-038 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-038 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "38mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit Naturgummi Dichtung"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit Erdungsband, Schrauben verzinkt"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "38mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium mit natuurrubber afdichting"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "met aardingsband, schroeven verzinkt"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "38mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium mit joint en caoutchouc naturel"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "avec bande de mise à la terre, vis galvanisées"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "38mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit natural-rubber seal"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "with groanding strap, galvanized screws"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "bis 60°C"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PICH-102",
+            "artikelname": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-102",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-102",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-102",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-102"
+            },
+            "werbetext": {
+                "de": "<p><strong>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-102</strong> ist die unter der SKU PICH-102 geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für PICH-102 folgende Angaben: Nennweite: 102mm; Länge: 100mm; Material: Aluminium mit Naturgummi Dichtung; Ausführung: mit Erdungsband, Schrauben verzinkt; Einsatztemperatur: bis 60°C. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich PICH-102 sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-102</strong> is de concreet gedocumenteerde uitvoering die onder SKU PICH-102 wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor PICH-102 de volgende informatie: Nominale diameter: 102mm; Lengte: 100mm; Materiaal: Aluminium mit natuurrubber afdichting; Uitvoering: met aardingsband, schroeven verzinkt; Gebruikstemperatuur: bis 60°C. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is PICH-102 betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-102</strong> est la version documentée sous la SKU PICH-102. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour PICH-102: Diamètre nominal: 102mm; Longueur: 100mm; Matériau: Aluminium mit joint en caoutchouc naturel; Exécution: avec bande de mise à la terre, vis galvanisées; Température d’utilisation: bis 60°C. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi PICH-102 des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-102</strong> is the specifically documented version listed under SKU PICH-102. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For PICH-102, the source states the following information: Nominal diameter: 102mm; Length: 100mm; Material: Aluminium mit natural-rubber seal; Design: with groanding strap, galvanized screws; Operating temperature: bis 60°C. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes PICH-102 from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-102 wird exakt unter der SKU PICH-102 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 102mm; Länge: 100mm; Material: Aluminium mit Naturgummi Dichtung. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-102 wordt exact onder SKU PICH-102 gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: 102mm; Lengte: 100mm; Materiaal: Aluminium mit natuurrubber afdichting. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-102 porte exactement la SKU PICH-102. La source définit cette version ainsi: Diamètre nominal: 102mm; Longueur: 100mm; Matériau: Aluminium mit joint en caoutchouc naturel. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-102 is listed exactly under SKU PICH-102. Its specific version is defined by the following source data: Nominal diameter: 102mm; Length: 100mm; Material: Aluminium mit natural-rubber seal. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-102",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-102",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-102",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-102"
+            },
+            "meta_description": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-102 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-102 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-102 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-102 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "102mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit Naturgummi Dichtung"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit Erdungsband, Schrauben verzinkt"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "102mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium mit natuurrubber afdichting"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "met aardingsband, schroeven verzinkt"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "102mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium mit joint en caoutchouc naturel"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "avec bande de mise à la terre, vis galvanisées"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "102mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit natural-rubber seal"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "with groanding strap, galvanized screws"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "bis 60°C"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PICH-108",
+            "artikelname": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-108",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-108",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-108",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-108"
+            },
+            "werbetext": {
+                "de": "<p><strong>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-108</strong> ist die unter der SKU PICH-108 geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für PICH-108 folgende Angaben: Nennweite: 108mm; Länge: 100mm; Material: Aluminium mit Naturgummi Dichtung; Ausführung: mit Erdungsband, Schrauben verzinkt; Einsatztemperatur: bis 60°C. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich PICH-108 sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-108</strong> is de concreet gedocumenteerde uitvoering die onder SKU PICH-108 wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor PICH-108 de volgende informatie: Nominale diameter: 108mm; Lengte: 100mm; Materiaal: Aluminium mit natuurrubber afdichting; Uitvoering: met aardingsband, schroeven verzinkt; Gebruikstemperatuur: bis 60°C. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is PICH-108 betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-108</strong> est la version documentée sous la SKU PICH-108. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour PICH-108: Diamètre nominal: 108mm; Longueur: 100mm; Matériau: Aluminium mit joint en caoutchouc naturel; Exécution: avec bande de mise à la terre, vis galvanisées; Température d’utilisation: bis 60°C. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi PICH-108 des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-108</strong> is the specifically documented version listed under SKU PICH-108. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For PICH-108, the source states the following information: Nominal diameter: 108mm; Length: 100mm; Material: Aluminium mit natural-rubber seal; Design: with groanding strap, galvanized screws; Operating temperature: bis 60°C. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes PICH-108 from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-108 wird exakt unter der SKU PICH-108 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 108mm; Länge: 100mm; Material: Aluminium mit Naturgummi Dichtung. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-108 wordt exact onder SKU PICH-108 gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: 108mm; Lengte: 100mm; Materiaal: Aluminium mit natuurrubber afdichting. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-108 porte exactement la SKU PICH-108. La source définit cette version ainsi: Diamètre nominal: 108mm; Longueur: 100mm; Matériau: Aluminium mit joint en caoutchouc naturel. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-108 is listed exactly under SKU PICH-108. Its specific version is defined by the following source data: Nominal diameter: 108mm; Length: 100mm; Material: Aluminium mit natural-rubber seal. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-108",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-108",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-108",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-108"
+            },
+            "meta_description": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-108 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-108 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-108 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-108 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "108mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit Naturgummi Dichtung"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit Erdungsband, Schrauben verzinkt"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "108mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium mit natuurrubber afdichting"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "met aardingsband, schroeven verzinkt"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "108mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium mit joint en caoutchouc naturel"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "avec bande de mise à la terre, vis galvanisées"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "108mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit natural-rubber seal"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "with groanding strap, galvanized screws"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "bis 60°C"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PICH-127",
+            "artikelname": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-127",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-127",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-127",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-127"
+            },
+            "werbetext": {
+                "de": "<p><strong>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-127</strong> ist die unter der SKU PICH-127 geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für PICH-127 folgende Angaben: Nennweite: 127mm; Länge: 150mm; Material: Aluminium mit Naturgummi Dichtung; Ausführung: mit Erdungsband, Schrauben verzinkt; Einsatztemperatur: bis 60°C. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich PICH-127 sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-127</strong> is de concreet gedocumenteerde uitvoering die onder SKU PICH-127 wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor PICH-127 de volgende informatie: Nominale diameter: 127mm; Lengte: 150mm; Materiaal: Aluminium mit natuurrubber afdichting; Uitvoering: met aardingsband, schroeven verzinkt; Gebruikstemperatuur: bis 60°C. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is PICH-127 betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-127</strong> est la version documentée sous la SKU PICH-127. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour PICH-127: Diamètre nominal: 127mm; Longueur: 150mm; Matériau: Aluminium mit joint en caoutchouc naturel; Exécution: avec bande de mise à la terre, vis galvanisées; Température d’utilisation: bis 60°C. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi PICH-127 des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-127</strong> is the specifically documented version listed under SKU PICH-127. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For PICH-127, the source states the following information: Nominal diameter: 127mm; Length: 150mm; Material: Aluminium mit natural-rubber seal; Design: with groanding strap, galvanized screws; Operating temperature: bis 60°C. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes PICH-127 from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-127 wird exakt unter der SKU PICH-127 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 127mm; Länge: 150mm; Material: Aluminium mit Naturgummi Dichtung. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-127 wordt exact onder SKU PICH-127 gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: 127mm; Lengte: 150mm; Materiaal: Aluminium mit natuurrubber afdichting. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-127 porte exactement la SKU PICH-127. La source définit cette version ainsi: Diamètre nominal: 127mm; Longueur: 150mm; Matériau: Aluminium mit joint en caoutchouc naturel. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-127 is listed exactly under SKU PICH-127. Its specific version is defined by the following source data: Nominal diameter: 127mm; Length: 150mm; Material: Aluminium mit natural-rubber seal. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-127",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-127",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-127",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-127"
+            },
+            "meta_description": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-127 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-127 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-127 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-127 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "127mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit Naturgummi Dichtung"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit Erdungsband, Schrauben verzinkt"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "127mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium mit natuurrubber afdichting"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "met aardingsband, schroeven verzinkt"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "127mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium mit joint en caoutchouc naturel"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "avec bande de mise à la terre, vis galvanisées"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "127mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit natural-rubber seal"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "with groanding strap, galvanized screws"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "bis 60°C"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PICH-50",
+            "artikelname": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-50",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-50",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-50",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-50"
+            },
+            "werbetext": {
+                "de": "<p><strong>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-50</strong> ist die unter der SKU PICH-50 geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für PICH-50 folgende Angaben: Nennweite: 50mm; Länge: 150mm; Material: Aluminium mit Naturgummi Dichtung; Ausführung: mit Erdungsband, Schrauben verzinkt; Einsatztemperatur: bis 60°C. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich PICH-50 sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-50</strong> is de concreet gedocumenteerde uitvoering die onder SKU PICH-50 wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor PICH-50 de volgende informatie: Nominale diameter: 50mm; Lengte: 150mm; Materiaal: Aluminium mit natuurrubber afdichting; Uitvoering: met aardingsband, schroeven verzinkt; Gebruikstemperatuur: bis 60°C. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is PICH-50 betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-50</strong> est la version documentée sous la SKU PICH-50. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour PICH-50: Diamètre nominal: 50mm; Longueur: 150mm; Matériau: Aluminium mit joint en caoutchouc naturel; Exécution: avec bande de mise à la terre, vis galvanisées; Température d’utilisation: bis 60°C. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi PICH-50 des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-50</strong> is the specifically documented version listed under SKU PICH-50. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For PICH-50, the source states the following information: Nominal diameter: 50mm; Length: 150mm; Material: Aluminium mit natural-rubber seal; Design: with groanding strap, galvanized screws; Operating temperature: bis 60°C. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes PICH-50 from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-50 wird exakt unter der SKU PICH-50 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 50mm; Länge: 150mm; Material: Aluminium mit Naturgummi Dichtung. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-50 wordt exact onder SKU PICH-50 gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: 50mm; Lengte: 150mm; Materiaal: Aluminium mit natuurrubber afdichting. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-50 porte exactement la SKU PICH-50. La source définit cette version ainsi: Diamètre nominal: 50mm; Longueur: 150mm; Matériau: Aluminium mit joint en caoutchouc naturel. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-50 is listed exactly under SKU PICH-50. Its specific version is defined by the following source data: Nominal diameter: 50mm; Length: 150mm; Material: Aluminium mit natural-rubber seal. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-50",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-50",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-50",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-50"
+            },
+            "meta_description": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-50 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-50 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-50 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-50 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit Naturgummi Dichtung"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit Erdungsband, Schrauben verzinkt"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium mit natuurrubber afdichting"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "met aardingsband, schroeven verzinkt"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium mit joint en caoutchouc naturel"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "avec bande de mise à la terre, vis galvanisées"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit natural-rubber seal"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "with groanding strap, galvanized screws"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "bis 60°C"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PICH-63",
+            "artikelname": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-63",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-63",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-63",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-63"
+            },
+            "werbetext": {
+                "de": "<p><strong>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-63</strong> ist die unter der SKU PICH-63 geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für PICH-63 folgende Angaben: Nennweite: 63mm; Länge: 150mm; Material: Aluminium mit Naturgummi Dichtung; Ausführung: mit Erdungsband, Schrauben verzinkt; Einsatztemperatur: bis 60°C. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich PICH-63 sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-63</strong> is de concreet gedocumenteerde uitvoering die onder SKU PICH-63 wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor PICH-63 de volgende informatie: Nominale diameter: 63mm; Lengte: 150mm; Materiaal: Aluminium mit natuurrubber afdichting; Uitvoering: met aardingsband, schroeven verzinkt; Gebruikstemperatuur: bis 60°C. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is PICH-63 betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-63</strong> est la version documentée sous la SKU PICH-63. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour PICH-63: Diamètre nominal: 63mm; Longueur: 150mm; Matériau: Aluminium mit joint en caoutchouc naturel; Exécution: avec bande de mise à la terre, vis galvanisées; Température d’utilisation: bis 60°C. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi PICH-63 des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-63</strong> is the specifically documented version listed under SKU PICH-63. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For PICH-63, the source states the following information: Nominal diameter: 63mm; Length: 150mm; Material: Aluminium mit natural-rubber seal; Design: with groanding strap, galvanized screws; Operating temperature: bis 60°C. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes PICH-63 from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-63 wird exakt unter der SKU PICH-63 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 63mm; Länge: 150mm; Material: Aluminium mit Naturgummi Dichtung. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-63 wordt exact onder SKU PICH-63 gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: 63mm; Lengte: 150mm; Materiaal: Aluminium mit natuurrubber afdichting. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-63 porte exactement la SKU PICH-63. La source définit cette version ainsi: Diamètre nominal: 63mm; Longueur: 150mm; Matériau: Aluminium mit joint en caoutchouc naturel. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-63 is listed exactly under SKU PICH-63. Its specific version is defined by the following source data: Nominal diameter: 63mm; Length: 150mm; Material: Aluminium mit natural-rubber seal. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-63",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-63",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-63",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-63"
+            },
+            "meta_description": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-63 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-63 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-63 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-63 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit Naturgummi Dichtung"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit Erdungsband, Schrauben verzinkt"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium mit natuurrubber afdichting"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "met aardingsband, schroeven verzinkt"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium mit joint en caoutchouc naturel"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "avec bande de mise à la terre, vis galvanisées"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit natural-rubber seal"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "with groanding strap, galvanized screws"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "bis 60°C"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PICH-76",
+            "artikelname": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-76",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-76",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-76",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-76"
+            },
+            "werbetext": {
+                "de": "<p><strong>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-76</strong> ist die unter der SKU PICH-76 geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für PICH-76 folgende Angaben: Nennweite: 76mm; Länge: 150mm; Material: Aluminium mit Naturgummi Dichtung; Ausführung: mit Erdungsband, Schrauben verzinkt; Einsatztemperatur: bis 60°C. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich PICH-76 sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-76</strong> is de concreet gedocumenteerde uitvoering die onder SKU PICH-76 wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor PICH-76 de volgende informatie: Nominale diameter: 76mm; Lengte: 150mm; Materiaal: Aluminium mit natuurrubber afdichting; Uitvoering: met aardingsband, schroeven verzinkt; Gebruikstemperatuur: bis 60°C. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is PICH-76 betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-76</strong> est la version documentée sous la SKU PICH-76. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour PICH-76: Diamètre nominal: 76mm; Longueur: 150mm; Matériau: Aluminium mit joint en caoutchouc naturel; Exécution: avec bande de mise à la terre, vis galvanisées; Température d’utilisation: bis 60°C. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi PICH-76 des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-76</strong> is the specifically documented version listed under SKU PICH-76. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For PICH-76, the source states the following information: Nominal diameter: 76mm; Length: 150mm; Material: Aluminium mit natural-rubber seal; Design: with groanding strap, galvanized screws; Operating temperature: bis 60°C. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes PICH-76 from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-76 wird exakt unter der SKU PICH-76 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 76mm; Länge: 150mm; Material: Aluminium mit Naturgummi Dichtung. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-76 wordt exact onder SKU PICH-76 gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale diameter: 76mm; Lengte: 150mm; Materiaal: Aluminium mit natuurrubber afdichting. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-76 porte exactement la SKU PICH-76. La source définit cette version ainsi: Diamètre nominal: 76mm; Longueur: 150mm; Matériau: Aluminium mit joint en caoutchouc naturel. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-76 is listed exactly under SKU PICH-76. Its specific version is defined by the following source data: Nominal diameter: 76mm; Length: 150mm; Material: Aluminium mit natural-rubber seal. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-76",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-76",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-76",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-76"
+            },
+            "meta_description": {
+                "de": "Rohrkupplung PICH aus Aluminium mit Naturgummidichtung und Erdungsband – PICH-76 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "PICH buiskoppeling van aluminium met natuurrubber afdichting en aardingsband – PICH-76 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Raccord de tube PICH en aluminium avec joint en caoutchouc naturel et bande de mise à la terre – PICH-76 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "PICH aluminium pipe coupling with natural-rubber seal and grounding strap – PICH-76 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit Naturgummi Dichtung"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit Erdungsband, Schrauben verzinkt"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Aluminium mit natuurrubber afdichting"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "met aardingsband, schroeven verzinkt"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Aluminium mit joint en caoutchouc naturel"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "avec bande de mise à la terre, vis galvanisées"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "bis 60°C"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Aluminium mit natural-rubber seal"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "with groanding strap, galvanized screws"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "bis 60°C"
+                    }
+                ]
+            }
+        }
+    ]
+}

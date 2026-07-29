@@ -1,279 +1,54 @@
 {
-  "artikelname": {
-    "de": "Zyklon/Abscheider CYLA, Stahl lackiert",
-    "nl": "Cycloon/afscheider CYLA, gecoat staal",
-    "fr": "Cyclone/séparateur CYLA, acier peint",
-    "en": "Cyclone/Separator CYLA, coated steel"
-  },
-  "werbetext": {
-    "de": "<p><strong>Effiziente Luftreinigung mit dem Zyklon/Abscheider CYLA</strong></p><p>Setzen Sie auf bewährte Technik, die Ihre Absauganlage optimal ergänzt. Der Zyklon/Abscheider CYLA trennt zuverlässig Staub und Partikel aus der Luft – für saubere Arbeitsumgebungen und weniger Wartungsaufwand.</p><p>Ideal geeignet für industrielle Anwendungen, bei denen hohe Luftreinheit und Sicherheit gefragt sind. Ob in der Metallverarbeitung, Holzindustrie oder bei staubintensiven Prozessen – CYLA sorgt für klare Luft und schützt Ihre Anlagen.</p><ul><li>Robuste Stahlkonstruktion mit langlebiger Lackierung</li><li>Effiziente Tangentialeintritt-Technik für optimale Abscheidung</li><li>Flexible Einbaulösungen dank verschiedener Größen und Anschlussvarianten</li></ul>",
-    "nl": "<p><strong>Efficiënte luchtzuivering met de cycloon/afscheider CYLA</strong></p><p>Vertrouw op beproefde technologie die uw afzuigsysteem perfect aanvult. De cycloon/afscheider CYLA scheidt stof en deeltjes betrouwbaar uit de lucht – voor schone werkplekken en minder onderhoud.</p><p>Uitstekend geschikt voor industriële toepassingen waar hoge luchtkwaliteit en veiligheid essentieel zijn. Of het nu gaat om metaalbewerking, houtindustrie of stoffige processen – CYLA zorgt voor schone lucht en beschermt uw installaties.</p><ul><li>Stevige stalen constructie met duurzame coating</li><li>Efficiënte tangentiële inlaattechniek voor optimale afscheiding</li><li>Flexibele installatie dankzij verschillende maten en aansluitopties</li></ul>",
-    "fr": "<p><strong>Purification d'air efficace avec le cyclone/séparateur CYLA</strong></p><p>Faites confiance à une technologie éprouvée qui complète parfaitement votre système d'aspiration. Le cyclone/séparateur CYLA sépare efficacement la poussière et les particules de l'air – pour un environnement de travail propre et un entretien réduit.</p><p>Idéal pour les applications industrielles nécessitant une haute qualité d'air et sécurité. Que ce soit pour le travail des métaux, l'industrie du bois ou les processus poussiéreux – CYLA assure un air pur et protège vos installations.</p><ul><li>Construction robuste en acier avec peinture durable</li><li>Technique d'entrée tangentielle efficace pour une séparation optimale</li><li>Solutions d'installation flexibles grâce à différentes tailles et options de raccordement</li></ul>",
-    "en": "<p><strong>Efficient air purification with the CYLA cyclone/separator</strong></p><p>Rely on proven technology that perfectly complements your extraction system. The CYLA cyclone/separator reliably separates dust and particles from the air – ensuring clean workplaces and reduced maintenance.</p><p>Ideal for industrial applications where high air quality and safety are essential. Whether in metalworking, woodworking, or dusty processes – CYLA delivers clean air and protects your equipment.</p><ul><li>Robust steel construction with durable coating</li><li>Efficient tangential inlet technology for optimal separation</li><li>Flexible installation options with various sizes and connections</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Der Zyklon/Abscheider CYLA sorgt für eine zuverlässige Trennung von Staub und Partikeln in Ihrer Absauganlage. Mit seiner robusten Stahlkonstruktion und der hochwertigen Lackierung ist er besonders langlebig. Die tangentiale Eintrittsführung ermöglicht eine effiziente Abscheidung, während verschiedene Größen und Anschlussoptionen flexible Einsatzmöglichkeiten bieten.</p>",
-    "nl": "<p>De cycloon/afscheider CYLA zorgt voor een betrouwbare scheiding van stof en deeltjes in uw afzuigsysteem. Met zijn robuuste stalen constructie en hoogwaardige coating is hij bijzonder duurzaam. De tangentiële inlaat zorgt voor een efficiënte afscheiding, terwijl verschillende maten en aansluitopties flexibele toepassingen mogelijk maken.</p>",
-    "fr": "<p>Le cyclone/séparateur CYLA assure une séparation fiable des poussières et particules dans votre système d'aspiration. Sa construction robuste en acier et sa peinture de haute qualité garantissent une grande durabilité. L'entrée tangentielle permet une séparation efficace, tandis que différentes tailles et options de raccordement offrent une grande flexibilité d'utilisation.</p>",
-    "en": "<p>The CYLA cyclone/separator ensures reliable separation of dust and particles in your extraction system. Its robust steel construction and high-quality coating provide long-lasting durability. The tangential inlet allows efficient separation, while various sizes and connection options offer flexible applications.</p>"
-  },
-  "meta_title": {
-    "de": "Zyklon/Abscheider CYLA - langlebige Absaugtechnik | Welafix",
-    "nl": "Cycloon/afscheider CYLA - duurzame afzuigtechniek | Welafix",
-    "fr": "Cyclone/séparateur CYLA - technologie d'aspiration durable | Welafix",
-    "en": "CYLA Cyclone/Separator - Durable Extraction Technology | Welafix"
-  },
-  "meta_description": {
-    "de": "Zyklon/Abscheider CYLA von Welafix – robuste Stahlkonstruktion, effiziente Staubabscheidung und flexible Einsatzmöglichkeiten. Jetzt entdecken!",
-    "nl": "Cycloon/afscheider CYLA van Welafix – robuuste stalen constructie, efficiënte stofafscheiding en flexibele toepassingen. Ontdek nu!",
-    "fr": "Cyclone/séparateur CYLA de Welafix – construction en acier robuste, séparation efficace des poussières et utilisations flexibles. Découvrez-le maintenant!",
-    "en": "CYLA cyclone/separator from Welafix – robust steel construction, efficient dust separation, and flexible applications. Discover now!"
-  },
-  "varianten": [
-    {
-      "sku": "CYLA-020",
-      "artikelname": {
-        "de": "Zyklon / Abscheider Typ CYLA-020, Stahl lackiert",
-        "nl": "Cycloon / afscheider type CYLA-020, gecoat staal",
-        "fr": "Cyclone / séparateur type CYLA-020, acier peint",
-        "en": "Cyclone / Separator type CYLA-020, coated steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Zyklon/Abscheider Typ CYLA-020 überzeugt mit einer Gesamthöhe von 1.465 mm und einem Durchmesser von 400 mm. Die tangentiale Eintrittsführung ohne Übergangsstück sorgt für effiziente Abscheidung. Mit einem Auslauf-Ø von 160 mm und Abluft-Ø von 225 mm ist er ideal für kompakte Absauganlagen. Die RAL 5010 Lackierung garantiert Schutz und Langlebigkeit.</p>",
-        "nl": "<p>De cycloon/afscheider type CYLA-020 heeft een totale hoogte van 1.465 mm en een diameter van 400 mm. De tangentiële inlaat zonder overgangsstuk zorgt voor efficiënte afscheiding. Met een uitlaat-Ø van 160 mm en een afzuig-Ø van 225 mm is hij ideaal voor compacte afzuigsystemen. De RAL 5010 coating garandeert bescherming en duurzaamheid.</p>",
-        "fr": "<p>Le cyclone/séparateur type CYLA-020 présente une hauteur totale de 1 465 mm et un diamètre de 400 mm. L'entrée tangentielle sans pièce de transition assure une séparation efficace. Avec un diamètre de sortie de 160 mm et un diamètre d'évacuation de 225 mm, il est idéal pour les installations compactes. La peinture RAL 5010 garantit protection et durabilité.</p>",
-        "en": "<p>The cyclone/separator type CYLA-020 features a total height of 1,465 mm and a diameter of 400 mm. The tangential inlet without transition piece ensures efficient separation. With an outlet diameter of 160 mm and an exhaust diameter of 225 mm, it is ideal for compact extraction systems. The RAL 5010 coating ensures protection and durability.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Gesamthöhe", "wert": "1.465 mm" },
-          { "schluessel": "Durchmesser", "wert": "400 mm" },
-          { "schluessel": "Ø Auslauf", "wert": "160 mm" },
-          { "schluessel": "Ø Abluft", "wert": "225 mm" },
-          { "schluessel": "Eintritt", "wert": "100 x 230 mm (links oder rechts)" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" }
-        ],
-        "nl": [
-          { "schluessel": "Totale hoogte", "wert": "1.465 mm" },
-          { "schluessel": "Diameter", "wert": "400 mm" },
-          { "schluessel": "Ø Uitlaat", "wert": "160 mm" },
-          { "schluessel": "Ø Afzuiging", "wert": "225 mm" },
-          { "schluessel": "Inlaat", "wert": "100 x 230 mm (links of rechts)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ],
-        "fr": [
-          { "schluessel": "Hauteur totale", "wert": "1 465 mm" },
-          { "schluessel": "Diamètre", "wert": "400 mm" },
-          { "schluessel": "Ø Sortie", "wert": "160 mm" },
-          { "schluessel": "Ø Évacuation", "wert": "225 mm" },
-          { "schluessel": "Entrée", "wert": "100 x 230 mm (gauche ou droite)" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" }
-        ],
-        "en": [
-          { "schluessel": "Total height", "wert": "1,465 mm" },
-          { "schluessel": "Diameter", "wert": "400 mm" },
-          { "schluessel": "Outlet Ø", "wert": "160 mm" },
-          { "schluessel": "Exhaust Ø", "wert": "225 mm" },
-          { "schluessel": "Inlet", "wert": "100 x 230 mm (left or right)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ]
-      }
-    },
-    {
-      "sku": "CYLA-035",
-      "artikelname": {
-        "de": "Zyklon / Abscheider Typ CYLA-035, Stahl lackiert",
-        "nl": "Cycloon / afscheider type CYLA-035, gecoat staal",
-        "fr": "Cyclone / séparateur type CYLA-035, acier peint",
-        "en": "Cyclone / Separator type CYLA-035, coated steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Zyklon/Abscheider Typ CYLA-035 bietet eine Gesamthöhe von 1.790 mm und einen Durchmesser von 500 mm. Die tangentiale Eintrittsführung ohne Übergangsstück sorgt für optimale Abscheidung. Mit einem Auslauf-Ø von 200 mm und Abluft-Ø von 250 mm ist er vielseitig einsetzbar. Die RAL 5010 Lackierung schützt vor Korrosion und Verschleiß.</p>",
-        "nl": "<p>De cycloon/afscheider type CYLA-035 heeft een totale hoogte van 1.790 mm en een diameter van 500 mm. De tangentiële inlaat zonder overgangsstuk zorgt voor optimale afscheiding. Met een uitlaat-Ø van 200 mm en een afzuig-Ø van 250 mm is hij veelzijdig inzetbaar. De RAL 5010 coating beschermt tegen corrosie en slijtage.</p>",
-        "fr": "<p>Le cyclone/séparateur type CYLA-035 présente une hauteur totale de 1 790 mm et un diamètre de 500 mm. L'entrée tangentielle sans pièce de transition assure une séparation optimale. Avec un diamètre de sortie de 200 mm et un diamètre d'évacuation de 250 mm, il est polyvalent. La peinture RAL 5010 protège contre la corrosion et l'usure.</p>",
-        "en": "<p>The cyclone/separator type CYLA-035 features a total height of 1,790 mm and a diameter of 500 mm. The tangential inlet without transition piece ensures optimal separation. With an outlet diameter of 200 mm and an exhaust diameter of 250 mm, it is versatile. The RAL 5010 coating protects against corrosion and wear.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Gesamthöhe", "wert": "1.790 mm" },
-          { "schluessel": "Durchmesser", "wert": "500 mm" },
-          { "schluessel": "Ø Auslauf", "wert": "200 mm" },
-          { "schluessel": "Ø Abluft", "wert": "250 mm" },
-          { "schluessel": "Eintritt", "wert": "125 x 285 mm (links oder rechts)" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" }
-        ],
-        "nl": [
-          { "schluessel": "Totale hoogte", "wert": "1.790 mm" },
-          { "schluessel": "Diameter", "wert": "500 mm" },
-          { "schluessel": "Ø Uitlaat", "wert": "200 mm" },
-          { "schluessel": "Ø Afzuiging", "wert": "250 mm" },
-          { "schluessel": "Inlaat", "wert": "125 x 285 mm (links of rechts)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ],
-        "fr": [
-          { "schluessel": "Hauteur totale", "wert": "1 790 mm" },
-          { "schluessel": "Diamètre", "wert": "500 mm" },
-          { "schluessel": "Ø Sortie", "wert": "200 mm" },
-          { "schluessel": "Ø Évacuation", "wert": "250 mm" },
-          { "schluessel": "Entrée", "wert": "125 x 285 mm (gauche ou droite)" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" }
-        ],
-        "en": [
-          { "schluessel": "Total height", "wert": "1,790 mm" },
-          { "schluessel": "Diameter", "wert": "500 mm" },
-          { "schluessel": "Outlet Ø", "wert": "200 mm" },
-          { "schluessel": "Exhaust Ø", "wert": "250 mm" },
-          { "schluessel": "Inlet", "wert": "125 x 285 mm (left or right)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ]
-      }
-    },
-    {
-      "sku": "CYLA-050",
-      "artikelname": {
-        "de": "Zyklon / Abscheider Typ CYLA-050, Stahl lackiert",
-        "nl": "Cycloon / afscheider type CYLA-050, gecoat staal",
-        "fr": "Cyclone / séparateur type CYLA-050, acier peint",
-        "en": "Cyclone / Separator type CYLA-050, coated steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Zyklon/Abscheider Typ CYLA-050 besticht durch seine Gesamthöhe von 1.790 mm und einen Durchmesser von 500 mm. Die tangentiale Eintrittsführung ohne Übergangsstück garantiert eine effektive Abscheidung. Mit einem Auslauf-Ø von 200 mm und Abluft-Ø von 250 mm passt er ideal in mittlere Absauganlagen. Die RAL 5010 Lackierung schützt vor Umwelteinflüssen.</p>",
-        "nl": "<p>De cycloon/afscheider type CYLA-050 heeft een totale hoogte van 1.790 mm en een diameter van 500 mm. De tangentiële inlaat zonder overgangsstuk garandeert een effectieve afscheiding. Met een uitlaat-Ø van 200 mm en een afzuig-Ø van 250 mm is hij ideaal voor middelgrote afzuigsystemen. De RAL 5010 coating beschermt tegen omgevingsinvloeden.</p>",
-        "fr": "<p>Le cyclone/séparateur type CYLA-050 se distingue par sa hauteur totale de 1 790 mm et un diamètre de 500 mm. L'entrée tangentielle sans pièce de transition garantit une séparation efficace. Avec un diamètre de sortie de 200 mm et un diamètre d'évacuation de 250 mm, il convient parfaitement aux installations moyennes. La peinture RAL 5010 protège contre les influences extérieures.</p>",
-        "en": "<p>The cyclone/separator type CYLA-050 features a total height of 1,790 mm and a diameter of 500 mm. The tangential inlet without transition piece ensures effective separation. With an outlet diameter of 200 mm and an exhaust diameter of 250 mm, it fits perfectly in medium-sized extraction systems. The RAL 5010 coating protects against environmental influences.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Gesamthöhe", "wert": "1.790 mm" },
-          { "schluessel": "Durchmesser", "wert": "500 mm" },
-          { "schluessel": "Ø Auslauf", "wert": "200 mm" },
-          { "schluessel": "Ø Abluft", "wert": "250 mm" },
-          { "schluessel": "Eintritt", "wert": "160 x 350 mm (links oder rechts)" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" }
-        ],
-        "nl": [
-          { "schluessel": "Totale hoogte", "wert": "1.790 mm" },
-          { "schluessel": "Diameter", "wert": "500 mm" },
-          { "schluessel": "Ø Uitlaat", "wert": "200 mm" },
-          { "schluessel": "Ø Afzuiging", "wert": "250 mm" },
-          { "schluessel": "Inlaat", "wert": "160 x 350 mm (links of rechts)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ],
-        "fr": [
-          { "schluessel": "Hauteur totale", "wert": "1 790 mm" },
-          { "schluessel": "Diamètre", "wert": "500 mm" },
-          { "schluessel": "Ø Sortie", "wert": "200 mm" },
-          { "schluessel": "Ø Évacuation", "wert": "250 mm" },
-          { "schluessel": "Entrée", "wert": "160 x 350 mm (gauche ou droite)" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" }
-        ],
-        "en": [
-          { "schluessel": "Total height", "wert": "1,790 mm" },
-          { "schluessel": "Diameter", "wert": "500 mm" },
-          { "schluessel": "Outlet Ø", "wert": "200 mm" },
-          { "schluessel": "Exhaust Ø", "wert": "250 mm" },
-          { "schluessel": "Inlet", "wert": "160 x 350 mm (left or right)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ]
-      }
-    },
-    {
-      "sku": "CYLA-065",
-      "artikelname": {
-        "de": "Zyklon / Abscheider Typ CYLA-065, Stahl lackiert",
-        "nl": "Cycloon / afscheider type CYLA-065, gecoat staal",
-        "fr": "Cyclone / séparateur type CYLA-065, acier peint",
-        "en": "Cyclone / Separator type CYLA-065, coated steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Zyklon/Abscheider Typ CYLA-065 beeindruckt mit einer Gesamthöhe von 2.500 mm und einem Durchmesser von 700 mm. Die tangentiale Eintrittsführung ohne Übergangsstück garantiert eine effektive Abscheidung. Mit einem Auslauf-Ø von 300 mm und Abluft-Ø von 400 mm ist er ideal für größere Absauganlagen. Die RAL 5010 Lackierung sorgt für zuverlässigen Korrosionsschutz.</p>",
-        "nl": "<p>De cycloon/afscheider type CYLA-065 valt op door zijn totale hoogte van 2.500 mm en een diameter van 700 mm. De tangentiële inlaat zonder overgangsstuk garandeert een effectieve afscheiding. Met een uitlaat-Ø van 300 mm en een afzuig-Ø van 400 mm is hij ideaal voor grotere afzuigsystemen. De RAL 5010 coating biedt betrouwbare corrosiebescherming.</p>",
-        "fr": "<p>Le cyclone/séparateur type CYLA-065 se distingue par sa hauteur totale de 2 500 mm et un diamètre de 700 mm. L'entrée tangentielle sans pièce de transition garantit une séparation efficace. Avec un diamètre de sortie de 300 mm et un diamètre d'évacuation de 400 mm, il est idéal pour les grandes installations. La peinture RAL 5010 assure une protection anticorrosion fiable.</p>",
-        "en": "<p>The cyclone/separator type CYLA-065 stands out with a total height of 2,500 mm and a diameter of 700 mm. The tangential inlet without transition piece ensures effective separation. With an outlet diameter of 300 mm and an exhaust diameter of 400 mm, it is ideal for larger extraction systems. The RAL 5010 coating provides reliable corrosion protection.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Gesamthöhe", "wert": "2.500 mm" },
-          { "schluessel": "Durchmesser", "wert": "700 mm" },
-          { "schluessel": "Ø Auslauf", "wert": "300 mm" },
-          { "schluessel": "Ø Abluft", "wert": "400 mm" },
-          { "schluessel": "Eintritt", "wert": "200 x 445 mm (links oder rechts)" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" }
-        ],
-        "nl": [
-          { "schluessel": "Totale hoogte", "wert": "2.500 mm" },
-          { "schluessel": "Diameter", "wert": "700 mm" },
-          { "schluessel": "Ø Uitlaat", "wert": "300 mm" },
-          { "schluessel": "Ø Afzuiging", "wert": "400 mm" },
-          { "schluessel": "Inlaat", "wert": "200 x 445 mm (links of rechts)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ],
-        "fr": [
-          { "schluessel": "Hauteur totale", "wert": "2 500 mm" },
-          { "schluessel": "Diamètre", "wert": "700 mm" },
-          { "schluessel": "Ø Sortie", "wert": "300 mm" },
-          { "schluessel": "Ø Évacuation", "wert": "400 mm" },
-          { "schluessel": "Entrée", "wert": "200 x 445 mm (gauche ou droite)" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" }
-        ],
-        "en": [
-          { "schluessel": "Total height", "wert": "2,500 mm" },
-          { "schluessel": "Diameter", "wert": "700 mm" },
-          { "schluessel": "Outlet Ø", "wert": "300 mm" },
-          { "schluessel": "Exhaust Ø", "wert": "400 mm" },
-          { "schluessel": "Inlet", "wert": "200 x 445 mm (left or right)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ]
-      }
-    },
-    {
-      "sku": "CYLA-100",
-      "artikelname": {
-        "de": "Zyklon / Abscheider Typ CYLA-100, Stahl lackiert",
-        "nl": "Cycloon / afscheider type CYLA-100, gecoat staal",
-        "fr": "Cyclone / séparateur type CYLA-100, acier peint",
-        "en": "Cyclone / Separator type CYLA-100, coated steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Zyklon/Abscheider Typ CYLA-100 beeindruckt mit einer Gesamthöhe von 3.750 mm und einem Durchmesser von 1.000 mm. Die tangentiale Eintrittsführung ohne Übergangsstück garantiert eine effektive Abscheidung. Mit einem Auslauf-Ø von 400 mm und Abluft-Ø von 550 mm ist er optimal für große Absauganlagen. Die RAL 5010 Lackierung schützt zuverlässig vor Korrosion.</p>",
-        "nl": "<p>De cycloon/afscheider type CYLA-100 valt op door zijn totale hoogte van 3.750 mm en een diameter van 1.000 mm. De tangentiële inlaat zonder overgangsstuk garandeert een effectieve afscheiding. Met een uitlaat-Ø van 400 mm en een afzuig-Ø van 550 mm is hij optimaal voor grote afzuigsystemen. De RAL 5010 coating biedt betrouwbare corrosiebescherming.</p>",
-        "fr": "<p>Le cyclone/séparateur type CYLA-100 se distingue par sa hauteur totale de 3 750 mm et un diamètre de 1 000 mm. L'entrée tangentielle sans pièce de transition garantit une séparation efficace. Avec un diamètre de sortie de 400 mm et un diamètre d'évacuation de 550 mm, il est optimal pour les grandes installations. La peinture RAL 5010 assure une protection anticorrosion fiable.</p>",
-        "en": "<p>The cyclone/separator type CYLA-100 stands out with a total height of 3,750 mm and a diameter of 1,000 mm. The tangential inlet without transition piece ensures effective separation. With an outlet diameter of 400 mm and an exhaust diameter of 550 mm, it is optimal for large extraction systems. The RAL 5010 coating provides reliable corrosion protection.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Gesamthöhe", "wert": "3.750 mm" },
-          { "schluessel": "Durchmesser", "wert": "1.000 mm" },
-          { "schluessel": "Ø Auslauf", "wert": "400 mm" },
-          { "schluessel": "Ø Abluft", "wert": "550 mm" },
-          { "schluessel": "Eintritt", "wert": "300 x 560 mm (links oder rechts)" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" }
-        ],
-        "nl": [
-          { "schluessel": "Totale hoogte", "wert": "3.750 mm" },
-          { "schluessel": "Diameter", "wert": "1.000 mm" },
-          { "schluessel": "Ø Uitlaat", "wert": "400 mm" },
-          { "schluessel": "Ø Afzuiging", "wert": "550 mm" },
-          { "schluessel": "Inlaat", "wert": "300 x 560 mm (links of rechts)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ],
-        "fr": [
-          { "schluessel": "Hauteur totale", "wert": "3 750 mm" },
-          { "schluessel": "Diamètre", "wert": "1 000 mm" },
-          { "schluessel": "Ø Sortie", "wert": "400 mm" },
-          { "schluessel": "Ø Évacuation", "wert": "550 mm" },
-          { "schluessel": "Entrée", "wert": "300 x 560 mm (gauche ou droite)" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" }
-        ],
-        "en": [
-          { "schluessel": "Total height", "wert": "3,750 mm" },
-          { "schluessel": "Diameter", "wert": "1,000 mm" },
-          { "schluessel": "Outlet Ø", "wert": "400 mm" },
-          { "schluessel": "Exhaust Ø", "wert": "550 mm" },
-          { "schluessel": "Inlet", "wert": "300 x 560 mm (left or right)" },
-          { "schluessel": "Coating", "wert": "RAL 5010" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "CYLA-000",
+    "master": [
+        {
+            "artikelnummer": "CYLA-000",
+            "artikelname": "Zyklon/Abscheider CYLA, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon/Abscheider Typ CYLA, Stahl lackiert RAL 5010",
+            "afs_artikel_id": 51469,
+            "meta_title": "Zyklon/Abscheider CYLA, Stahl lackiert",
+            "meta_description": "Zyklon/Abscheider CYLA, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYLA-020",
+            "artikelname": "Zyklon / Abscheider Typ CYLA-020, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon/Abscheider Typ CYLA, Stahl lackiert RAL 5010 Nennweite Eintritt : 100x230mm Nennweite Abluft : 225mm : Gesamtweite (ohne Flansche) 400mm : Höhe 1465mm : Material Stahl, t=2mm : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50933,
+            "meta_title": "Zyklon / Abscheider Typ CYLA-020, Stahl lackiert",
+            "meta_description": "Zyklon / Abscheider Typ CYLA-020, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYLA-035",
+            "artikelname": "Zyklon / Abscheider Typ CYLA-035, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon/Abscheider Typ CYLA, Stahl lackiert RAL 5010 Nennweite Eintritt : 125x285mm Nennweite Abluft : 250mm : Gesamtweite (ohne Flansche) 500mm : Höhe 1790mm : Material Stahl, t=2mm : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50934,
+            "meta_title": "Zyklon / Abscheider Typ CYLA-035, Stahl lackiert",
+            "meta_description": "Zyklon / Abscheider Typ CYLA-035, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYLA-050",
+            "artikelname": "Zyklon / Abscheider Typ CYLA-050, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon/Abscheider Typ CYLA, Stahl lackiert RAL 5010 Nennweite Eintritt : 160x350mm Nennweite Abluft : 250mm : Gesamtweite (ohne Flansche) 500mm : Höhe 1790mm : Material Stahl, t=2mm : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50935,
+            "meta_title": "Zyklon / Abscheider Typ CYLA-050, Stahl lackiert",
+            "meta_description": "Zyklon / Abscheider Typ CYLA-050, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYLA-065",
+            "artikelname": "Zyklon / Abscheider Typ CYLA-065, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon/Abscheider Typ CYLA, Stahl lackiert RAL 5010 Nennweite Eintritt : 200x445mm Nennweite Abluft : 400mm : Gesamtweite (ohne Flansche) 700mm : Höhe 2500mm : Material Stahl, t=2mm : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50936,
+            "meta_title": "Zyklon / Abscheider Typ CYLA-065, Stahl lackiert",
+            "meta_description": "Zyklon / Abscheider Typ CYLA-065, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYLA-100",
+            "artikelname": "Zyklon / Abscheider Typ CYLA-100, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon/Abscheider Typ CYLA, Stahl lackiert RAL 5010 Nennweite Eintritt : 300x560mm Nennweite Abluft : 550mm : Gesamtweite (ohne Flansche) 1000mm : Höhe 3750mm : Material Stahl, t=2mm : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50937,
+            "meta_title": "Zyklon / Abscheider Typ CYLA-100, Stahl lackiert",
+            "meta_description": "Zyklon / Abscheider Typ CYLA-100, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

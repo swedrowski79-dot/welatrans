@@ -1,444 +1,94 @@
 {
-  "artikelname": {
-    "de": "Ersatzfilter für Filterbox Typ FD",
-    "nl": "Vervangingsfilter voor filterbox type FD",
-    "fr": "Filtre de rechange pour boîte filtrante type FD",
-    "en": "Replacement Filter for Filter Box Type FD"
-  },
-  "werbetext": {
-    "de": "<p><strong>Frische Luft für Ihre Absauganlage – mit den Ersatzfiltern für Filterbox Typ FD!</strong> Verlassen Sie sich auf langlebige Filter, die Ihre Filterbox zuverlässig vor Verschmutzungen schützen und so die Luftqualität in Ihrem Betrieb hochhalten. Unsere Ersatzfilter sind optimal auf die Filterbox Typ FD abgestimmt und sorgen für eine effiziente Luftreinigung.</p><p>Sie profitieren von einer einfachen Montage, hoher Filterleistung und einer langen Lebensdauer, die Ausfallzeiten minimiert. Ideal für Industrie und Handwerk, wo saubere Luft und sichere Arbeitsbedingungen unerlässlich sind.</p><ul><li>Passgenau für verschiedene Filterbox-Größen</li><li>Hohe Filtereffizienz für saubere Luft</li><li>Langlebig und robust im Einsatz</li><li>Schneller Austausch für minimale Stillstandszeiten</li></ul>",
-    "nl": "<p><strong>Frisse lucht voor uw afzuigsysteem – met vervangingsfilters voor filterbox type FD!</strong> Vertrouw op duurzame filters die uw filterbox betrouwbaar beschermen tegen vervuiling en zo de luchtkwaliteit in uw bedrijf hoog houden. Onze vervangingsfilters zijn perfect afgestemd op filterbox type FD en zorgen voor een efficiënte luchtzuivering.</p><p>U profiteert van eenvoudige montage, hoge filterprestaties en een lange levensduur die stilstand minimaliseert. Ideaal voor industrie en ambacht waar schone lucht en veilige werkomstandigheden cruciaal zijn.</p><ul><li>Perfect passend voor verschillende filterboxmaten</li><li>Hoge filterefficiëntie voor schone lucht</li><li>Duurszaam en robuust in gebruik</li><li>Snel te vervangen voor minimale stilstand</li></ul>",
-    "fr": "<p><strong>De l'air pur pour votre système d'aspiration – avec les filtres de rechange pour boîte filtrante type FD !</strong> Comptez sur des filtres durables qui protègent efficacement votre boîte filtrante contre les impuretés et maintiennent une qualité d'air optimale dans votre entreprise. Nos filtres de rechange sont parfaitement adaptés à la boîte filtrante type FD pour une purification de l'air efficace.</p><p>Vous bénéficiez d'une installation facile, d'une haute performance de filtration et d'une longue durée de vie qui réduit les temps d'arrêt. Idéal pour l'industrie et l'artisanat où l'air propre et la sécurité sont essentiels.</p><ul><li>Adapté aux différentes tailles de boîte filtrante</li><li>Haute efficacité de filtration pour un air pur</li><li>Durable et robuste en utilisation</li><li>Remplacement rapide pour un minimum d'interruptions</li></ul>",
-    "en": "<p><strong>Fresh air for your extraction system – with replacement filters for Filter Box Type FD!</strong> Rely on durable filters that reliably protect your filter box from contamination and maintain high air quality in your facility. Our replacement filters are perfectly matched to Filter Box Type FD, ensuring efficient air purification.</p><p>Enjoy easy installation, high filtration performance, and long service life that minimizes downtime. Ideal for industry and craft where clean air and safe working conditions are essential.</p><ul><li>Precisely fitting various filter box sizes</li><li>High filtration efficiency for clean air</li><li>Durable and robust in use</li><li>Quick replacement for minimal downtime</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Unsere Ersatzfilter für die Filterbox Typ FD sorgen für eine zuverlässige Luftreinigung in Ihrer Absauganlage. Sie sind speziell auf die jeweiligen Filterbox-Größen abgestimmt und bieten eine hohe Filtereffizienz, die Staub und Schadstoffe effektiv zurückhält. Die langlebigen Filter sind einfach zu montieren und gewährleisten eine lange Einsatzdauer – so bleibt Ihre Anlage jederzeit leistungsfähig und die Luft sauber.</p>",
-    "nl": "<p>Onze vervangingsfilters voor filterbox type FD zorgen voor betrouwbare luchtzuivering in uw afzuigsysteem. Ze zijn speciaal afgestemd op de verschillende filterboxmaten en bieden een hoge filterefficiëntie die stof en verontreinigingen effectief tegenhoudt. De duurzame filters zijn eenvoudig te monteren en garanderen een lange levensduur, waardoor uw installatie altijd optimaal presteert en de lucht schoon blijft.</p>",
-    "fr": "<p>Nos filtres de rechange pour boîte filtrante type FD assurent une purification d'air fiable dans votre système d'aspiration. Ils sont spécialement conçus pour les différentes tailles de boîte filtrante et offrent une haute efficacité de filtration qui retient efficacement la poussière et les polluants. Les filtres durables sont faciles à monter et garantissent une longue durée d'utilisation – votre installation reste ainsi performante et l'air pur.</p>",
-    "en": "<p>Our replacement filters for Filter Box Type FD ensure reliable air purification in your extraction system. They are specially matched to the respective filter box sizes and provide high filtration efficiency that effectively traps dust and pollutants. The durable filters are easy to install and guarantee a long service life – keeping your system efficient and the air clean.</p>"
-  },
-  "meta_title": {
-    "de": "Ersatzfilter für Filterbox Typ FD | Welafix Industrietechnik",
-    "nl": "Vervangingsfilters voor filterbox type FD | Welafix Industrietechniek",
-    "fr": "Filtres de rechange pour boîte filtrante type FD | Welafix Industrie",
-    "en": "Replacement Filters for Filter Box Type FD | Welafix Industrial Technology"
-  },
-  "meta_description": {
-    "de": "Ersatzfilter für Filterbox Typ FD &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "Vervangingsfilters voor filterbox type FD &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "Filtres de rechange pour boîte filtrante type FD &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
-    "en": "Replacement filters for Filter Box Type FD &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "FIFD-100-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-100",
-        "nl": "Vervangingsfilter G4 FD-100",
-        "fr": "Filtre de rechange G4 FD-100",
-        "en": "Replacement Filter G4 FD-100"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FD-100 bietet eine hohe Filterleistung und schützt Ihre Anlage zuverlässig vor Staub und Schmutz. Mit seiner passgenauen Größe ist der Filter leicht zu montieren und sorgt für eine lange Lebensdauer Ihrer Filterbox.</p>",
-        "nl": "<p>Het vervangingsfilter G4 voor filterbox type FD-100 biedt hoge filterprestaties en beschermt uw installatie betrouwbaar tegen stof en vuil. Dankzij de precieze maat is het filter eenvoudig te monteren en zorgt het voor een lange levensduur van uw filterbox.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte filtrante type FD-100 offre une haute performance de filtration et protège efficacement votre installation contre la poussière et la saleté. Sa taille adaptée facilite le montage et assure une longue durée de vie de votre boîte filtrante.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-100 delivers high filtration performance and reliably protects your system from dust and dirt. Its precise size makes installation easy and ensures a long service life for your filter box.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-100" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-100" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-100" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-100" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-125-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-125",
-        "nl": "Vervangingsfilter G4 FD-125",
-        "fr": "Filtre de rechange G4 FD-125",
-        "en": "Replacement Filter G4 FD-125"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FD-125 überzeugt durch seine hohe Filtereffizienz und einfache Montage. Er schützt Ihre Anlage zuverlässig vor Staub und sorgt für eine saubere Luft in Ihrem Betrieb.</p>",
-        "nl": "<p>Het vervangingsfilter G4 voor filterbox type FD-125 overtuigt door hoge filterefficiëntie en eenvoudige montage. Het beschermt uw installatie betrouwbaar tegen stof en zorgt voor schone lucht in uw bedrijf.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte filtrante type FD-125 se distingue par sa haute efficacité de filtration et sa facilité d'installation. Il protège efficacement votre installation contre la poussière et assure un air pur dans votre entreprise.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-125 impresses with high filtration efficiency and easy installation. It reliably protects your system from dust and ensures clean air in your facility.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-125" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-125" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-125" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-125" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-160-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-160",
-        "nl": "Vervangingsfilter G4 FD-160",
-        "fr": "Filtre de rechange G4 FD-160",
-        "en": "Replacement Filter G4 FD-160"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit dem Ersatzfilter G4 für die Filterbox Typ FD-160 erhalten Sie eine effiziente Filterlösung, die Staub und Schadstoffe sicher zurückhält. Die einfache Montage und die lange Lebensdauer machen ihn zur idealen Wahl für Ihre Absauganlage.</p>",
-        "nl": "<p>Met het vervangingsfilter G4 voor filterbox type FD-160 krijgt u een efficiënte filteroplossing die stof en verontreinigingen veilig tegenhoudt. De eenvoudige montage en lange levensduur maken het de ideale keuze voor uw afzuigsysteem.</p>",
-        "fr": "<p>Avec le filtre de rechange G4 pour boîte filtrante type FD-160, vous bénéficiez d'une solution de filtration efficace qui retient poussières et polluants en toute sécurité. L'installation facile et la longue durée de vie en font un choix idéal pour votre système d'aspiration.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-160 provides an efficient filtration solution that securely traps dust and pollutants. Easy installation and long service life make it the ideal choice for your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-160" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-160" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-160" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-160" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-200-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-200",
-        "nl": "Vervangingsfilter G4 FD-200",
-        "fr": "Filtre de rechange G4 FD-200",
-        "en": "Replacement Filter G4 FD-200"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FD-200 bietet eine zuverlässige Filterleistung und schützt Ihre Absauganlage effektiv vor Verunreinigungen. Die einfache Handhabung und Langlebigkeit machen ihn zur optimalen Wahl.</p>",
-        "nl": "<p>Het vervangingsfilter G4 voor filterbox type FD-200 biedt betrouwbare filterprestaties en beschermt uw afzuigsysteem effectief tegen verontreinigingen. De eenvoudige bediening en duurzaamheid maken het de optimale keuze.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte filtrante type FD-200 offre une performance de filtration fiable et protège efficacement votre système d'aspiration contre les impuretés. La facilité d'utilisation et la durabilité en font un choix optimal.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-200 provides reliable filtration performance and effectively protects your extraction system from contaminants. Easy handling and durability make it the optimal choice.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-200" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-200" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-200" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-200" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-250-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-250",
-        "nl": "Vervangingsfilter G4 FD-250",
-        "fr": "Filtre de rechange G4 FD-250",
-        "en": "Replacement Filter G4 FD-250"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FD-250 garantiert eine effektive Filterung von Staubpartikeln und schützt Ihre Anlage vor Verschmutzung. Die robuste Bauweise und einfache Montage sorgen für einen reibungslosen Betrieb.</p>",
-        "nl": "<p>Het vervangingsfilter G4 voor filterbox type FD-250 garandeert een effectieve filtratie van stofdeeltjes en beschermt uw installatie tegen vervuiling. De robuuste constructie en eenvoudige montage zorgen voor een soepele werking.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte filtrante type FD-250 garantit une filtration efficace des particules de poussière et protège votre installation contre la saleté. La construction robuste et l'installation facile assurent un fonctionnement sans problème.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-250 ensures effective filtration of dust particles and protects your system from contamination. Its robust design and easy installation guarantee smooth operation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-250" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-250" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-250" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-250" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-315-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-315",
-        "nl": "Vervangingsfilter G4 FD-315",
-        "fr": "Filtre de rechange G4 FD-315",
-        "en": "Replacement Filter G4 FD-315"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FD-315 überzeugt durch seine hohe Filterqualität und einfache Handhabung. Er schützt Ihre Anlage zuverlässig vor Staub und sorgt für saubere Luft am Arbeitsplatz.</p>",
-        "nl": "<p>Het vervangingsfilter G4 voor filterbox type FD-315 overtuigt door zijn hoge filterkwaliteit en eenvoudige bediening. Het beschermt uw installatie betrouwbaar tegen stof en zorgt voor schone lucht op de werkplek.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte filtrante type FD-315 séduit par sa haute qualité de filtration et sa facilité d'utilisation. Il protège efficacement votre installation contre la poussière et assure un air pur sur le lieu de travail.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-315 impresses with high filtration quality and easy handling. It reliably protects your system from dust and ensures clean air at the workplace.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-315" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-315" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-315" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-315" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-355-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-355",
-        "nl": "Vervangingsfilter G4 FD-355",
-        "fr": "Filtre de rechange G4 FD-355",
-        "en": "Replacement Filter G4 FD-355"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit dem Ersatzfilter G4 für die Filterbox Typ FD-355 erhalten Sie eine zuverlässige Filterlösung, die Staub und Schadstoffe effektiv zurückhält. Die einfache Montage und die lange Lebensdauer machen ihn zur idealen Wahl für Ihre Absauganlage.</p>",
-        "nl": "<p>Met het vervangingsfilter G4 voor filterbox type FD-355 krijgt u een betrouwbare filteroplossing die stof en verontreinigingen effectief tegenhoudt. De eenvoudige montage en lange levensduur maken het de ideale keuze voor uw afzuigsysteem.</p>",
-        "fr": "<p>Avec le filtre de rechange G4 pour boîte filtrante type FD-355, vous bénéficiez d'une solution de filtration fiable qui retient efficacement poussières et polluants. L'installation facile et la longue durée de vie en font un choix idéal pour votre système d'aspiration.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-355 provides a reliable filtration solution that effectively traps dust and pollutants. Easy installation and long service life make it the ideal choice for your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-355" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-355" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-355" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-355" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-400-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-400",
-        "nl": "Vervangingsfilter G4 FD-400",
-        "fr": "Filtre de rechange G4 FD-400",
-        "en": "Replacement Filter G4 FD-400"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FD-400 überzeugt durch seine hohe Filterqualität und einfache Handhabung. Er schützt Ihre Anlage zuverlässig vor Staub und sorgt für saubere Luft am Arbeitsplatz.</p>",
-        "nl": "<p>Het vervangingsfilter G4 voor filterbox type FD-400 overtuigt door zijn hoge filterkwaliteit en eenvoudige bediening. Het beschermt uw installatie betrouwbaar tegen stof en zorgt voor schone lucht op de werkplek.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte filtrante type FD-400 séduit par sa haute qualité de filtration et sa facilité d'utilisation. Il protège efficacement votre installation contre la poussière et assure un air pur sur le lieu de travail.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-400 impresses with high filtration quality and easy handling. It reliably protects your system from dust and ensures clean air at the workplace.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-400" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-400" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-400" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-400" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-500-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-500",
-        "nl": "Vervangingsfilter G4 FD-500",
-        "fr": "Filtre de rechange G4 FD-500",
-        "en": "Replacement Filter G4 FD-500"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FD-500 bietet eine zuverlässige Filterleistung und schützt Ihre Absauganlage effektiv vor Verunreinigungen. Die einfache Handhabung und Langlebigkeit machen ihn zur optimalen Wahl.</p>",
-        "nl": "<p>Het vervangingsfilter G4 voor filterbox type FD-500 biedt betrouwbare filterprestaties en beschermt uw afzuigsysteem effectief tegen verontreinigingen. De eenvoudige bediening en duurzaamheid maken het de optimale keuze.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte filtrante type FD-500 offre une performance de filtration fiable et protège efficacement votre système d'aspiration contre les impuretés. La facilité d'utilisation et la durabilité en font un choix optimal.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-500 provides reliable filtration performance and effectively protects your extraction system from contaminants. Easy handling and durability make it the optimal choice.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-500" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-500" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-500" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-500" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    },
-    {
-      "sku": "FIFD-630-G4",
-      "artikelname": {
-        "de": "Ersatzfilter-G4- FD-630",
-        "nl": "Vervangingsfilter G4 FD-630",
-        "fr": "Filtre de rechange G4 FD-630",
-        "en": "Replacement Filter G4 FD-630"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Ersatzfilter G4 für die Filterbox Typ FD-630 überzeugt durch seine hohe Filtereffizienz und einfache Montage. Er schützt Ihre Anlage zuverlässig vor Staub und sorgt für eine saubere Luft in Ihrem Betrieb.</p>",
-        "nl": "<p>Het vervangingsfilter G4 voor filterbox type FD-630 overtuigt door hoge filterefficiëntie en eenvoudige montage. Het beschermt uw installatie betrouwbaar tegen stof en zorgt voor schone lucht in uw bedrijf.</p>",
-        "fr": "<p>Le filtre de rechange G4 pour boîte filtrante type FD-630 se distingue par sa haute efficacité de filtration et sa facilité d'installation. Il protège efficacement votre installation contre la poussière et assure un air pur dans votre entreprise.</p>",
-        "en": "<p>The replacement filter G4 for Filter Box Type FD-630 impresses with high filtration efficiency and easy installation. It reliably protects your system from dust and ensures clean air in your facility.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Passend für Filterbox", "wert": "Typ FD-630" },
-          { "schluessel": "Material", "wert": "Synthetikfasern" },
-          { "schluessel": "Lebensdauer", "wert": "Langfristig" }
-        ],
-        "nl": [
-          { "schluessel": "Filterklasse", "wert": "G4" },
-          { "schluessel": "Geschikt voor filterbox", "wert": "Type FD-630" },
-          { "schluessel": "Materiaal", "wert": "Synthetische vezels" },
-          { "schluessel": "Levensduur", "wert": "Langdurig" }
-        ],
-        "fr": [
-          { "schluessel": "Classe de filtre", "wert": "G4" },
-          { "schluessel": "Compatible avec boîte filtrante", "wert": "Type FD-630" },
-          { "schluessel": "Matériau", "wert": "Fibres synthétiques" },
-          { "schluessel": "Durée de vie", "wert": "Long terme" }
-        ],
-        "en": [
-          { "schluessel": "Filter class", "wert": "G4" },
-          { "schluessel": "Suitable for filter box", "wert": "Type FD-630" },
-          { "schluessel": "Material", "wert": "Synthetic fibers" },
-          { "schluessel": "Service life", "wert": "Long-term" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "FIFD-000",
+    "master": [
+        {
+            "artikelnummer": "FIFD-000",
+            "artikelname": "Ersatzfilter für Filterbox Typ FD",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD",
+            "afs_artikel_id": 52933,
+            "meta_title": "Ersatzfilter für Filterbox Typ FD",
+            "meta_description": "Ersatzfilter für Filterbox Typ FD &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-100-G4",
+            "artikelname": "Ersatzfilter-G4- FD-100",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-100 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52934,
+            "meta_title": "Ersatzfilter-G4- FD-100",
+            "meta_description": "Ersatzfilter-G4- FD-100 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-125-G4",
+            "artikelname": "Ersatzfilter-G4- FD-125",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-125 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52935,
+            "meta_title": "Ersatzfilter-G4- FD-125",
+            "meta_description": "Ersatzfilter-G4- FD-125 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-160-G4",
+            "artikelname": "Ersatzfilter-G4- FD-160",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-160 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52936,
+            "meta_title": "Ersatzfilter-G4- FD-160",
+            "meta_description": "Ersatzfilter-G4- FD-160 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-200-G4",
+            "artikelname": "Ersatzfilter-G4- FD-200",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-200 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52937,
+            "meta_title": "Ersatzfilter-G4- FD-200",
+            "meta_description": "Ersatzfilter-G4- FD-200 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-250-G4",
+            "artikelname": "Ersatzfilter-G4- FD-250",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-250 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52938,
+            "meta_title": "Ersatzfilter-G4- FD-250",
+            "meta_description": "Ersatzfilter-G4- FD-250 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-315-G4",
+            "artikelname": "Ersatzfilter-G4- FD-315",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-315 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52940,
+            "meta_title": "Ersatzfilter-G4- FD-315",
+            "meta_description": "Ersatzfilter-G4- FD-315 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-355-G4",
+            "artikelname": "Ersatzfilter-G4- FD-355",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-355 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52941,
+            "meta_title": "Ersatzfilter-G4- FD-355",
+            "meta_description": "Ersatzfilter-G4- FD-355 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-400-G4",
+            "artikelname": "Ersatzfilter-G4- FD-400",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-400 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52942,
+            "meta_title": "Ersatzfilter-G4- FD-400",
+            "meta_description": "Ersatzfilter-G4- FD-400 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-500-G4",
+            "artikelname": "Ersatzfilter-G4- FD-500",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-500 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52943,
+            "meta_title": "Ersatzfilter-G4- FD-500",
+            "meta_description": "Ersatzfilter-G4- FD-500 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FIFD-630-G4",
+            "artikelname": "Ersatzfilter-G4- FD-630",
+            "kurzbeschreibung": "Ersatzfilter für Filterbox Typ FD für Filterbox : FD-630 Material : Stahl Beschichtung : verzinkt Filterqualität : G4 (Coarse-75-SL)",
+            "afs_artikel_id": 52944,
+            "meta_title": "Ersatzfilter-G4- FD-630",
+            "meta_description": "Ersatzfilter-G4- FD-630 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

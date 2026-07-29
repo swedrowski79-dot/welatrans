@@ -5,280 +5,320 @@ declare(strict_types=1);
 class AttributeTranslationRepository
 {
     private const SUPPORTED_LANGUAGES = ['de', 'en', 'fr', 'nl'];
+    private const TARGET_LANGUAGES = ['en', 'fr', 'nl'];
 
     public function __construct(private readonly PDO $pdo)
     {
     }
 
-    public function findByAttributeAndLanguage(string $articleId, string $sortOrder, string $language): ?array
+    public function getOverview(array $filters): array
     {
-        if ($language === 'de') {
-            return $this->findSourceByAttributeAndLanguage($articleId, $sortOrder, $language);
+        $items = [];
+        foreach ($this->fetchActiveRows() as $row) {
+            $item = $this->mapOverviewRow($row);
+
+            if (($filters['source_text'] ?? '') !== '' && stripos($item['source_text'], (string) $filters['source_text']) === false) {
+                continue;
+            }
+
+            if (($filters['overall_status'] ?? '') !== '' && $item['overall_status'] !== $filters['overall_status']) {
+                continue;
+            }
+
+            $items[] = $item;
         }
 
-        return $this->findLocalByAttributeAndLanguage($articleId, $sortOrder, $language);
+        usort(
+            $items,
+            static function (array $left, array $right): int {
+                $statusOrder = ['missing' => 1, 'in_progress' => 2, 'completed' => 3];
+                $compare = ($statusOrder[$left['overall_status']] ?? 9) <=> ($statusOrder[$right['overall_status']] ?? 9);
+                if ($compare !== 0) {
+                    return $compare;
+                }
+
+                return strnatcasecmp($left['source_text'], $right['source_text']);
+            }
+        );
+
+        return $items;
     }
 
-    public function findAllByAttributeKey(string $articleId, string $sortOrder): array
+    public function countMissing(?string $language = null): int
     {
-        $rows = [];
-        $source = $this->findSourceByAttributeAndLanguage($articleId, $sortOrder, 'de');
-        if ($source !== null) {
-            $rows['de'] = $source;
-        }
+        $count = 0;
+        foreach ($this->fetchActiveRows() as $row) {
+            $languages = $this->buildLanguageStatuses($row);
+            if ($language !== null && $language !== '') {
+                if (($languages[$language] ?? 'missing') !== 'completed') {
+                    $count++;
+                }
+                continue;
+            }
 
-        foreach ($this->findAllLocalByAttributeKey($articleId, $sortOrder) as $language => $row) {
-            $rows[$language] = $row;
-        }
-
-        $sorted = [];
-        foreach (self::SUPPORTED_LANGUAGES as $language) {
-            if (isset($rows[$language])) {
-                $sorted[$language] = $rows[$language];
+            if ($this->calculateOverallStatus($languages) !== 'completed') {
+                $count++;
             }
         }
 
-        return $sorted;
+        return $count;
     }
 
-    public function findAttributeBaseData(string $articleId, string $sortOrder): ?array
+    public function countCompleted(?string $language = null): int
     {
-        $row = $this->findSourceByAttributeAndLanguage($articleId, $sortOrder, 'de');
-        if ($row === null) {
-            return null;
-        }
-
-        return [
-            'article_id' => (string) ($row['article_id'] ?? ''),
-            'article_number' => (string) ($row['article_number'] ?? ''),
-            'sort_order' => (string) ($row['sort_order'] ?? ''),
-            'attribute_name' => (string) ($row['attribute_name'] ?? ''),
-            'attribute_value' => (string) ($row['attribute_value'] ?? ''),
-            'source_directory' => (string) ($row['source_directory'] ?? ''),
-            'language' => 'de',
-            'status' => 'completed',
-            'detected_at' => '',
-            'last_checked_at' => '',
-        ];
-    }
-
-    public function save(array $data): void
-    {
-        $this->pdo->beginTransaction();
-
-        try {
-            $existing = $this->findLocalByAttributeAndLanguage(
-                (string) $data['article_id'],
-                (string) $data['sort_order'],
-                (string) $data['language']
-            );
-
-            if ($existing !== null) {
-                $statement = $this->pdo->prepare(
-                    "UPDATE attribute_translations
-                     SET article_id = :article_id,
-                         article_number = :article_number,
-                         sort_order = :sort_order,
-                         language = :language,
-                         attribute_name = :attribute_name,
-                         attribute_value = :attribute_value,
-                         source_directory = :source_directory
-                     WHERE id = :id"
-                );
-                $statement->execute($this->buildPayload($data, (int) $existing['id']));
-            } else {
-                $nextId = (int) $this->pdo->query('SELECT COALESCE(MAX(id), 0) + 1 FROM attribute_translations')->fetchColumn();
-                $statement = $this->pdo->prepare(
-                    "INSERT INTO attribute_translations (
-                        id,
-                        article_id,
-                        article_number,
-                        sort_order,
-                        language,
-                        attribute_name,
-                        attribute_value,
-                        source_directory
-                    ) VALUES (
-                        :id,
-                        :article_id,
-                        :article_number,
-                        :sort_order,
-                        :language,
-                        :attribute_name,
-                        :attribute_value,
-                        :source_directory
-                    )"
-                );
-                $statement->execute($this->buildPayload($data, $nextId));
+        $count = 0;
+        foreach ($this->fetchActiveRows() as $row) {
+            $languages = $this->buildLanguageStatuses($row);
+            if ($language !== null && $language !== '') {
+                if (($languages[$language] ?? 'missing') === 'completed') {
+                    $count++;
+                }
+                continue;
             }
 
-            $this->pdo->commit();
-        } catch (Throwable $exception) {
-            $this->pdo->rollBack();
-            throw $exception;
+            if ($this->calculateOverallStatus($languages) === 'completed') {
+                $count++;
+            }
         }
+
+        return $count;
     }
 
-    private function findLocalByAttributeAndLanguage(string $articleId, string $sortOrder, string $language): ?array
+    public function findById(string $id): ?array
     {
         $statement = $this->pdo->prepare(
             'SELECT *
              FROM attribute_translations
-             WHERE article_id = :article_id
-               AND sort_order = :sort_order
-               AND language = :language
+             WHERE id = :id
              LIMIT 1'
         );
-        $statement->execute([
-            'article_id' => $articleId,
-            'sort_order' => $sortOrder,
-            'language' => $language,
-        ]);
-
+        $statement->execute(['id' => $id]);
         $row = $statement->fetch();
 
         return $row ?: null;
     }
 
-    private function findAllLocalByAttributeKey(string $articleId, string $sortOrder): array
+    public function findAllById(string $id): array
     {
-        $statement = $this->pdo->prepare(
-            "SELECT *
-             FROM attribute_translations
-             WHERE article_id = :article_id
-               AND sort_order = :sort_order
-             ORDER BY FIELD(language, 'de', 'en', 'fr', 'nl'), language"
-        );
-        $statement->execute([
-            'article_id' => $articleId,
-            'sort_order' => $sortOrder,
-        ]);
+        $row = $this->findById($id);
+        if ($row === null) {
+            return [];
+        }
 
         $rows = [];
-        foreach ($statement->fetchAll() as $row) {
-            $rows[(string) $row['language']] = $row;
+        foreach (self::SUPPORTED_LANGUAGES as $language) {
+            $rows[$language] = [
+                'id' => (string) ($row['id'] ?? ''),
+                'language' => $language,
+                'attribute_name' => trim((string) ($row[$language] ?? '')),
+            ];
         }
 
         return $rows;
     }
 
-    private function findSourceByAttributeAndLanguage(string $articleId, string $sortOrder, string $language): ?array
+    public function findBaseData(string $id): ?array
     {
-        if ($language !== 'de') {
+        $row = $this->findById($id);
+        if ($row === null) {
             return null;
         }
 
-        foreach ($this->loadSourceAttributeRows() as $row) {
-            if ((string) ($row['article_id'] ?? '') !== $articleId) {
-                continue;
-            }
-
-            if ((string) ($row['sort_order'] ?? '') !== $sortOrder) {
-                continue;
-            }
-
-            return $row;
-        }
-
-        return null;
+        return $this->mapOverviewRow($row);
     }
 
-    private function loadSourceAttributeRows(): array
+    public function save(array $data): void
     {
-        $statement = $this->pdo->query(
-            "SELECT artikel_id, article_number, source_directory,
-                    attribute_name1, attribute_value1,
-                    attribute_name2, attribute_value2,
-                    attribute_name3, attribute_value3,
-                    attribute_name4, attribute_value4
-             FROM article_translations
-             WHERE language = 'de'"
+        $id = trim((string) ($data['id'] ?? ''));
+        if ($id === '') {
+            throw new RuntimeException('Attribut-ID fehlt.');
+        }
+
+        $existing = $this->findById($id);
+        if ($existing === null) {
+            throw new RuntimeException('Attributeintrag nicht gefunden.');
+        }
+
+        $updates = [];
+        $params = ['id' => $id];
+        foreach (self::SUPPORTED_LANGUAGES as $language) {
+            if (!array_key_exists($language, $data)) {
+                continue;
+            }
+
+            $updates[] = '`' . $language . '` = :' . $language;
+            $params[$language] = $this->normalizeNullableText($data[$language]);
+        }
+
+        if (isset($data['source_text'])) {
+            $sourceText = trim((string) $data['source_text']);
+            $updates[] = 'source_text = :source_text';
+            $updates[] = 'normalized_key = :normalized_key';
+            $params['source_text'] = $sourceText;
+            $params['normalized_key'] = $this->normalizeTextKey($sourceText);
+        }
+
+        if (isset($data['source_directory'])) {
+            $updates[] = 'source_directory = :source_directory';
+            $params['source_directory'] = $this->normalizeNullableText($data['source_directory']);
+        }
+
+        if ($updates === []) {
+            return;
+        }
+
+        $statement = $this->pdo->prepare(
+            'UPDATE attribute_translations
+             SET ' . implode(",\n                 ", $updates) . '
+             WHERE id = :id'
         );
+        $statement->execute($params);
+    }
 
-        $rows = [];
-        foreach ($statement->fetchAll() as $row) {
-            $articleId = trim((string) ($row['artikel_id'] ?? ''));
-            $articleNumber = trim((string) ($row['article_number'] ?? ''));
-            $resolvedId = $articleId !== '' ? $articleId : $articleNumber;
-            if ($resolvedId === '') {
+    public function deleteById(string $id): void
+    {
+        $statement = $this->pdo->prepare('DELETE FROM attribute_translations WHERE id = :id');
+        $statement->execute(['id' => $id]);
+    }
+
+    public function findNextIncompleteId(string $currentId, string $language): ?array
+    {
+        $items = $this->getOverview(['overall_status' => '', 'source_text' => '']);
+        $filtered = array_values(array_filter(
+            $items,
+            static fn (array $item): bool => ($item['languages'][$language] ?? 'missing') !== 'completed'
+        ));
+
+        foreach ($filtered as $index => $item) {
+            if ((string) $item['id'] !== $currentId) {
                 continue;
             }
 
-            for ($index = 1; $index <= 4; $index++) {
-                $attributeName = trim((string) ($row['attribute_name' . $index] ?? ''));
-                $attributeValue = trim((string) ($row['attribute_value' . $index] ?? ''));
-                if ($attributeName === '' && $attributeValue === '') {
-                    continue;
-                }
-
-                $rows[$this->buildAttributeRowKey($resolvedId, (string) $index)] = [
-                    'article_id' => $resolvedId,
-                    'article_number' => $articleNumber,
-                    'sort_order' => (string) $index,
-                    'language' => 'de',
-                    'attribute_name' => $attributeName,
-                    'attribute_value' => $attributeValue,
-                    'source_directory' => (string) ($row['source_directory'] ?? ''),
-                ];
-            }
+            return $filtered[$index + 1] ?? null;
         }
 
-        foreach ($this->pdo->query(
-            "SELECT article_id, article_number, sort_order, attribute_name, attribute_value, source_directory
+        return $filtered[0] ?? null;
+    }
+
+    public function create(array $data): string
+    {
+        $sourceText = trim((string) ($data['source_text'] ?? ''));
+        if ($sourceText === '') {
+            throw new RuntimeException('Der deutsche Attributname darf nicht leer sein.');
+        }
+
+        $statement = $this->pdo->prepare(
+            'INSERT INTO attribute_translations (
+                source_text,
+                normalized_key,
+                de,
+                en,
+                fr,
+                nl,
+                source_directory,
+                is_active
+            ) VALUES (
+                :source_text,
+                :normalized_key,
+                :de,
+                :en,
+                :fr,
+                :nl,
+                :source_directory,
+                :is_active
+            )'
+        );
+        $statement->execute([
+            'source_text' => $sourceText,
+            'normalized_key' => $this->normalizeTextKey($sourceText),
+            'de' => $sourceText,
+            'en' => $this->normalizeNullableText($data['en'] ?? null),
+            'fr' => $this->normalizeNullableText($data['fr'] ?? null),
+            'nl' => $this->normalizeNullableText($data['nl'] ?? null),
+            'source_directory' => $this->normalizeNullableText($data['source_directory'] ?? null),
+            'is_active' => !empty($data['is_active']) ? 1 : 0,
+        ]);
+
+        return (string) $this->pdo->lastInsertId();
+    }
+
+    private function fetchActiveRows(): array
+    {
+        return $this->pdo->query(
+            'SELECT *
              FROM attribute_translations
-             WHERE language = 'de'"
-        )->fetchAll() as $row) {
-            if (!$this->hasAttributeContent($row)) {
-                continue;
-            }
+             WHERE is_active = 1'
+        )->fetchAll();
+    }
 
-            $articleId = trim((string) ($row['article_id'] ?? ''));
-            $sortOrder = trim((string) ($row['sort_order'] ?? ''));
-            if ($articleId === '' || $sortOrder === '') {
-                continue;
-            }
+    private function mapOverviewRow(array $row): array
+    {
+        $languages = $this->buildLanguageStatuses($row);
 
-            $key = $this->buildAttributeRowKey($articleId, $sortOrder);
-            if (isset($rows[$key])) {
-                continue;
-            }
+        return [
+            'id' => (string) ($row['id'] ?? ''),
+            'source_text' => trim((string) ($row['source_text'] ?? '')),
+            'normalized_key' => trim((string) ($row['normalized_key'] ?? '')),
+            'source_directory' => trim((string) ($row['source_directory'] ?? '')),
+            'languages' => $languages,
+            'overall_status' => $this->calculateOverallStatus($languages),
+            'edit_language' => $this->resolveEditLanguage($languages),
+            'detected_at' => '',
+            'last_checked_at' => '',
+        ];
+    }
 
-            $rows[$key] = [
-                'article_id' => $articleId,
-                'article_number' => trim((string) ($row['article_number'] ?? '')),
-                'sort_order' => $sortOrder,
-                'language' => 'de',
-                'attribute_name' => trim((string) ($row['attribute_name'] ?? '')),
-                'attribute_value' => trim((string) ($row['attribute_value'] ?? '')),
-                'source_directory' => (string) ($row['source_directory'] ?? ''),
-            ];
+    private function buildLanguageStatuses(array $row): array
+    {
+        $statuses = [];
+        foreach (self::SUPPORTED_LANGUAGES as $language) {
+            $value = trim((string) ($row[$language] ?? ''));
+            $statuses[$language] = $value !== '' ? 'completed' : 'missing';
         }
 
-        return array_values($rows);
+        return $statuses;
     }
 
-    private function buildAttributeRowKey(string $articleId, string $sortOrder): string
+    private function calculateOverallStatus(array $languages): string
     {
-        return $articleId . '#' . $sortOrder;
+        foreach (self::TARGET_LANGUAGES as $language) {
+            if (($languages[$language] ?? 'missing') !== 'completed') {
+                return 'missing';
+            }
+        }
+
+        return 'completed';
     }
 
-    private function hasAttributeContent(array $row): bool
+    private function resolveEditLanguage(array $languages): string
     {
-        return trim((string) ($row['attribute_name'] ?? '')) !== ''
-            || trim((string) ($row['attribute_value'] ?? '')) !== '';
+        foreach (self::TARGET_LANGUAGES as $language) {
+            if (($languages[$language] ?? 'missing') !== 'completed') {
+                return $language;
+            }
+        }
+
+        return 'de';
     }
 
-    private function buildPayload(array $data, int $id): array
+    private function normalizeNullableText(mixed $value): ?string
     {
-        return [
-            'id' => $id,
-            'article_id' => $data['article_id'],
-            'article_number' => $data['article_number'] ?? null,
-            'sort_order' => $data['sort_order'],
-            'language' => $data['language'],
-            'attribute_name' => $data['attribute_name'] ?? null,
-            'attribute_value' => $data['attribute_value'] ?? null,
-            'source_directory' => $data['source_directory'] ?? null,
-        ];
+        $value = trim((string) $value);
+
+        return $value === '' ? null : $value;
+    }
+
+    private function normalizeTextKey(string $value): string
+    {
+        $value = trim(preg_replace('/\s+/u', ' ', $value) ?? $value);
+        if ($value === '') {
+            return '';
+        }
+
+        if (function_exists('mb_strtolower')) {
+            return mb_strtolower($value, 'UTF-8');
+        }
+
+        return strtolower($value);
     }
 }

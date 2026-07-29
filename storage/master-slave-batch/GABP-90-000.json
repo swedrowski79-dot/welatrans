@@ -1,0 +1,670 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GABP-90-000",
+    "master": [
+        {
+            "artikelnummer": "GABP-90-000",
+            "artikelname": "Abzweig GABP 90° mit Bord verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt",
+            "afs_artikel_id": 61582,
+            "meta_title": "Abzweig GABP 90° mit Bord verzinkt",
+            "meta_description": "Abzweig GABP 90° mit Bord verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-080-080-080-verz.",
+            "artikelname": "Abzweig GABP90 NW080-080-080 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 080mm Nennweite B (90° Abgang) : 080mm Einbaulänge : 230 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61583,
+            "meta_title": "Abzweig GABP90 NW080-080-080 verzinkt",
+            "meta_description": "Abzweig GABP90 NW080-080-080 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-100-080-100-verz.",
+            "artikelname": "Abzweig GABP90 NW100-080-100 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 100mm Nennweite B (90° Abgang) : 080mm Einbaulänge : 230 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61586,
+            "meta_title": "Abzweig GABP90 NW100-080-100 verzinkt",
+            "meta_description": "Abzweig GABP90 NW100-080-100 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-100-100-100-verz.",
+            "artikelname": "Abzweig GABP90 NW100-100-100 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 100mm Nennweite B (90° Abgang) : 100mm Einbaulänge : 250 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61591,
+            "meta_title": "Abzweig GABP90 NW100-100-100 verzinkt",
+            "meta_description": "Abzweig GABP90 NW100-100-100 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-120-080-120-verz",
+            "artikelname": "Abzweig GABP90 NW120-080-120 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 120mm Nennweite B (90° Abgang) : 080mm Einbaulänge : 230 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61574,
+            "meta_title": "Abzweig GABP90 NW120-080-120 verzinkt",
+            "meta_description": "Abzweig GABP90 NW120-080-120 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-120-100-120-verz.",
+            "artikelname": "Abzweig GABP90 NW120-100-120 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 120mm Nennweite B (90° Abgang) : 100mm Einbaulänge : 250 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61592,
+            "meta_title": "Abzweig GABP90 NW120-100-120 verzinkt",
+            "meta_description": "Abzweig GABP90 NW120-100-120 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-125-080-125-verz.",
+            "artikelname": "Abzweig GABP90 NW125-080-125 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 125mm Nennweite B (90° Abgang) : 080mm Einbaulänge : 230 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61587,
+            "meta_title": "Abzweig GABP90 NW125-080-125 verzinkt",
+            "meta_description": "Abzweig GABP90 NW125-080-125 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-125-100-125-verz.",
+            "artikelname": "Abzweig GABP90 NW125-100-125 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 125mm Nennweite B (90° Abgang) : 100mm Einbaulänge : 250 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61593,
+            "meta_title": "Abzweig GABP90 NW125-100-125 verzinkt",
+            "meta_description": "Abzweig GABP90 NW125-100-125 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-125-125-125-verz.",
+            "artikelname": "Abzweig GABP90 NW125-125-125 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 125mm Nennweite B (90° Abgang) : 125mm Einbaulänge : 275 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61599,
+            "meta_title": "Abzweig GABP90 NW125-125-125 verzinkt",
+            "meta_description": "Abzweig GABP90 NW125-125-125 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-140-080-140-verz.",
+            "artikelname": "Abzweig GABP90 NW140-080-140 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 140mm Nennweite B (90° Abgang) : 080mm Einbaulänge : 230 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61588,
+            "meta_title": "Abzweig GABP90 NW140-080-140 verzinkt",
+            "meta_description": "Abzweig GABP90 NW140-080-140 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-140-100-140-verz.",
+            "artikelname": "Abzweig GABP90 NW140-100-140 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 140mm Nennweite B (90° Abgang) : 100mm Einbaulänge : 250 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61594,
+            "meta_title": "Abzweig GABP90 NW140-100-140 verzinkt",
+            "meta_description": "Abzweig GABP90 NW140-100-140 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-140-125-140-verz.",
+            "artikelname": "Abzweig GABP90 NW140-125-140 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 140mm Nennweite B (90° Abgang) : 125mm Einbaulänge : 275 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61601,
+            "meta_title": "Abzweig GABP90 NW140-125-140 verzinkt",
+            "meta_description": "Abzweig GABP90 NW140-125-140 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-140-140-140-verz.",
+            "artikelname": "Abzweig GABP90 NW140-140-140 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 140mm Nennweite B (90° Abgang) : 140mm Einbaulänge : 290 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61607,
+            "meta_title": "Abzweig GABP90 NW140-140-140 verzinkt",
+            "meta_description": "Abzweig GABP90 NW140-140-140 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-150-080-150-verz.",
+            "artikelname": "Abzweig GABP90 NW150-080-150 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 150mm Nennweite B (90° Abgang) : 080mm Einbaulänge : 230 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61589,
+            "meta_title": "Abzweig GABP90 NW150-080-150 verzinkt",
+            "meta_description": "Abzweig GABP90 NW150-080-150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-150-100-150-verz.",
+            "artikelname": "Abzweig GABP90 NW150-100-150 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 150mm Nennweite B (90° Abgang) : 100mm Einbaulänge : 250 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61595,
+            "meta_title": "Abzweig GABP90 NW150-100-150 verzinkt",
+            "meta_description": "Abzweig GABP90 NW150-100-150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-150-125-150-verz.",
+            "artikelname": "Abzweig GABP90 NW150-125-150 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 150mm Nennweite B (90° Abgang) : 125mm Einbaulänge : 275 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61602,
+            "meta_title": "Abzweig GABP90 NW150-125-150 verzinkt",
+            "meta_description": "Abzweig GABP90 NW150-125-150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-150-140-150-verz.",
+            "artikelname": "Abzweig GABP90 NW150-140-150 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 150mm Nennweite B (90° Abgang) : 140mm Einbaulänge : 290 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61608,
+            "meta_title": "Abzweig GABP90 NW150-140-150 verzinkt",
+            "meta_description": "Abzweig GABP90 NW150-140-150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-150-150-150-verz.",
+            "artikelname": "Abzweig GABP90 NW150-150-150 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 150mm Nennweite B (90° Abgang) : 150mm Einbaulänge : 300 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61613,
+            "meta_title": "Abzweig GABP90 NW150-150-150 verzinkt",
+            "meta_description": "Abzweig GABP90 NW150-150-150 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-160-080-160-verz.",
+            "artikelname": "Abzweig GABP90 NW160-080-160 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 160mm Nennweite B (90° Abgang) : 080mm Einbaulänge : 230 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61590,
+            "meta_title": "Abzweig GABP90 NW160-080-160 verzinkt",
+            "meta_description": "Abzweig GABP90 NW160-080-160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-160-100-160-verz.",
+            "artikelname": "Abzweig GABP90 NW160-100-160 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 160mm Nennweite B (90° Abgang) : 100mm Einbaulänge : 250 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61596,
+            "meta_title": "Abzweig GABP90 NW160-100-160 verzinkt",
+            "meta_description": "Abzweig GABP90 NW160-100-160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-160-125-160-verz.",
+            "artikelname": "Abzweig GABP90 NW160-125-160 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 160mm Nennweite B (90° Abgang) : 125mm Einbaulänge : 275 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61603,
+            "meta_title": "Abzweig GABP90 NW160-125-160 verzinkt",
+            "meta_description": "Abzweig GABP90 NW160-125-160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-160-140-160-verz.",
+            "artikelname": "Abzweig GABP90 NW160-140-160 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 160mm Nennweite B (90° Abgang) : 140mm Einbaulänge : 290 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61609,
+            "meta_title": "Abzweig GABP90 NW160-140-160 verzinkt",
+            "meta_description": "Abzweig GABP90 NW160-140-160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-160-150-160-verz.",
+            "artikelname": "Abzweig GABP90 NW160-150-160 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 160mm Nennweite B (90° Abgang) : 150mm Einbaulänge : 300 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61614,
+            "meta_title": "Abzweig GABP90 NW160-150-160 verzinkt",
+            "meta_description": "Abzweig GABP90 NW160-150-160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-160-160-160-verz.",
+            "artikelname": "Abzweig GABP90 NW160-160-160 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 160mm Nennweite B (90° Abgang) : 160mm Einbaulänge : 310 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61620,
+            "meta_title": "Abzweig GABP90 NW160-160-160 verzinkt",
+            "meta_description": "Abzweig GABP90 NW160-160-160 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-180-100-180-verz.",
+            "artikelname": "Abzweig GABP90 NW180-100-180 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 180mm Nennweite B (90° Abgang) : 100mm Einbaulänge : 250 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61597,
+            "meta_title": "Abzweig GABP90 NW180-100-180 verzinkt",
+            "meta_description": "Abzweig GABP90 NW180-100-180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-180-125-180-verz.",
+            "artikelname": "Abzweig GABP90 NW180-125-180 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 180mm Nennweite B (90° Abgang) : 125mm Einbaulänge : 275 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61604,
+            "meta_title": "Abzweig GABP90 NW180-125-180 verzinkt",
+            "meta_description": "Abzweig GABP90 NW180-125-180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-180-140-180-verz.",
+            "artikelname": "Abzweig GABP90 NW180-140-180 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 180mm Nennweite B (90° Abgang) : 140mm Einbaulänge : 290 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61610,
+            "meta_title": "Abzweig GABP90 NW180-140-180 verzinkt",
+            "meta_description": "Abzweig GABP90 NW180-140-180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-180-150-180-verz.",
+            "artikelname": "Abzweig GABP90 NW180-150-180 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 180mm Nennweite B (90° Abgang) : 150mm Einbaulänge : 300 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61615,
+            "meta_title": "Abzweig GABP90 NW180-150-180 verzinkt",
+            "meta_description": "Abzweig GABP90 NW180-150-180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-180-160-180-verz.",
+            "artikelname": "Abzweig GABP90 NW180-160-180 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 180mm Nennweite B (90° Abgang) : 160mm Einbaulänge : 310 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61621,
+            "meta_title": "Abzweig GABP90 NW180-160-180 verzinkt",
+            "meta_description": "Abzweig GABP90 NW180-160-180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-180-180-180-verz.",
+            "artikelname": "Abzweig GABP90 NW180-180-180 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 180mm Nennweite B (90° Abgang) : 180mm Einbaulänge : 330 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61627,
+            "meta_title": "Abzweig GABP90 NW180-180-180 verzinkt",
+            "meta_description": "Abzweig GABP90 NW180-180-180 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-200-100-200-verz.",
+            "artikelname": "Abzweig GABP90 NW200-100-200 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 200mm Nennweite B (90° Abgang) : 100mm Einbaulänge : 250 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61598,
+            "meta_title": "Abzweig GABP90 NW200-100-200 verzinkt",
+            "meta_description": "Abzweig GABP90 NW200-100-200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-200-125-200-verz.",
+            "artikelname": "Abzweig GABP90 NW200-125-200 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 200mm Nennweite B (90° Abgang) : 125mm Einbaulänge : 275 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61605,
+            "meta_title": "Abzweig GABP90 NW200-125-200 verzinkt",
+            "meta_description": "Abzweig GABP90 NW200-125-200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-200-140-200-verz.",
+            "artikelname": "Abzweig GABP90 NW200-140-200 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 200mm Nennweite B (90° Abgang) : 140mm Einbaulänge : 290 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61611,
+            "meta_title": "Abzweig GABP90 NW200-140-200 verzinkt",
+            "meta_description": "Abzweig GABP90 NW200-140-200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-200-150-200-verz.",
+            "artikelname": "Abzweig GABP90 NW200-150-200 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 200mm Nennweite B (90° Abgang) : 150mm Einbaulänge : 300 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61616,
+            "meta_title": "Abzweig GABP90 NW200-150-200 verzinkt",
+            "meta_description": "Abzweig GABP90 NW200-150-200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-200-160-200-verz.",
+            "artikelname": "Abzweig GABP90 NW200-160-200 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 200mm Nennweite B (90° Abgang) : 160mm Einbaulänge : 310 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61622,
+            "meta_title": "Abzweig GABP90 NW200-160-200 verzinkt",
+            "meta_description": "Abzweig GABP90 NW200-160-200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-200-180-200-verz.",
+            "artikelname": "Abzweig GABP90 NW200-180-200 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 200mm Nennweite B (90° Abgang) : 180mm Einbaulänge : 330 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61628,
+            "meta_title": "Abzweig GABP90 NW200-180-200 verzinkt",
+            "meta_description": "Abzweig GABP90 NW200-180-200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-200-200-200-verz.",
+            "artikelname": "Abzweig GABP90 NW200-200-200 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 200mm Nennweite B (90° Abgang) : 200mm Einbaulänge : 350 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61636,
+            "meta_title": "Abzweig GABP90 NW200-200-200 verzinkt",
+            "meta_description": "Abzweig GABP90 NW200-200-200 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-225-150-225-verz.",
+            "artikelname": "Abzweig GABP90 NW225-150-225 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 225mm Nennweite B (90° Abgang) : 150mm Einbaulänge : 300 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61617,
+            "meta_title": "Abzweig GABP90 NW225-150-225 verzinkt",
+            "meta_description": "Abzweig GABP90 NW225-150-225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-225-160-225-verz.",
+            "artikelname": "Abzweig GABP90 NW225-160-225 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 225mm Nennweite B (90° Abgang) : 160mm Einbaulänge : 310 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61623,
+            "meta_title": "Abzweig GABP90 NW225-160-225 verzinkt",
+            "meta_description": "Abzweig GABP90 NW225-160-225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-225-180-225-verz.",
+            "artikelname": "Abzweig GABP90 NW225-180-225 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 225mm Nennweite B (90° Abgang) : 180mm Einbaulänge : 330 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61629,
+            "meta_title": "Abzweig GABP90 NW225-180-225 verzinkt",
+            "meta_description": "Abzweig GABP90 NW225-180-225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-225-200-225-verz.",
+            "artikelname": "Abzweig GABP90 NW225-200-225 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 225mm Nennweite B (90° Abgang) : 200mm Einbaulänge : 350 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61637,
+            "meta_title": "Abzweig GABP90 NW225-200-225 verzinkt",
+            "meta_description": "Abzweig GABP90 NW225-200-225 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-250-125-250-verz.",
+            "artikelname": "Abzweig GABP90 NW250-125-250 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 250mm Nennweite B (90° Abgang) : 125mm Einbaulänge : 275 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61606,
+            "meta_title": "Abzweig GABP90 NW250-125-250 verzinkt",
+            "meta_description": "Abzweig GABP90 NW250-125-250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-250-140-250-verz.",
+            "artikelname": "Abzweig GABP90 NW250-140-250 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 250mm Nennweite B (90° Abgang) : 140mm Einbaulänge : 290 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61612,
+            "meta_title": "Abzweig GABP90 NW250-140-250 verzinkt",
+            "meta_description": "Abzweig GABP90 NW250-140-250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-250-150-250-verz.",
+            "artikelname": "Abzweig GABP90 NW250-150-250 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 250mm Nennweite B (90° Abgang) : 150mm Einbaulänge : 300 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61618,
+            "meta_title": "Abzweig GABP90 NW250-150-250 verzinkt",
+            "meta_description": "Abzweig GABP90 NW250-150-250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-250-160-250-verz.",
+            "artikelname": "Abzweig GABP90 NW250-160-250 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 250mm Nennweite B (90° Abgang) : 160mm Einbaulänge : 310 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61624,
+            "meta_title": "Abzweig GABP90 NW250-160-250 verzinkt",
+            "meta_description": "Abzweig GABP90 NW250-160-250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-250-180-250-verz.",
+            "artikelname": "Abzweig GABP90 NW250-180-250 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 250mm Nennweite B (90° Abgang) : 180mm Einbaulänge : 330 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61630,
+            "meta_title": "Abzweig GABP90 NW250-180-250 verzinkt",
+            "meta_description": "Abzweig GABP90 NW250-180-250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-250-200-250-verz.",
+            "artikelname": "Abzweig GABP90 NW250-200-250 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 250mm Nennweite B (90° Abgang) : 200mm Einbaulänge : 350 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61638,
+            "meta_title": "Abzweig GABP90 NW250-200-250 verzinkt",
+            "meta_description": "Abzweig GABP90 NW250-200-250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-250-250-250-verz.",
+            "artikelname": "Abzweig GABP90 NW250-250-250 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 250mm Nennweite B (90° Abgang) : 250mm Einbaulänge : 450 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61642,
+            "meta_title": "Abzweig GABP90 NW250-250-250 verzinkt",
+            "meta_description": "Abzweig GABP90 NW250-250-250 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-300-150-300-verz.",
+            "artikelname": "Abzweig GABP90 NW300-150-300 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 300mm Nennweite B (90° Abgang) : 150mm Einbaulänge : 300 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61619,
+            "meta_title": "Abzweig GABP90 NW300-150-300 verzinkt",
+            "meta_description": "Abzweig GABP90 NW300-150-300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-300-160-300-verz.",
+            "artikelname": "Abzweig GABP90 NW300-160-300 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 300mm Nennweite B (90° Abgang) : 160mm Einbaulänge : 310 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61625,
+            "meta_title": "Abzweig GABP90 NW300-160-300 verzinkt",
+            "meta_description": "Abzweig GABP90 NW300-160-300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-300-180-300-verz.",
+            "artikelname": "Abzweig GABP90 NW300-180-300 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 300mm Nennweite B (90° Abgang) : 180mm Einbaulänge : 330 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61631,
+            "meta_title": "Abzweig GABP90 NW300-180-300 verzinkt",
+            "meta_description": "Abzweig GABP90 NW300-180-300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-300-200-300-verz.",
+            "artikelname": "Abzweig GABP90 NW300-200-300 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 300mm Nennweite B (90° Abgang) : 200mm Einbaulänge : 350 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61639,
+            "meta_title": "Abzweig GABP90 NW300-200-300 verzinkt",
+            "meta_description": "Abzweig GABP90 NW300-200-300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-300-250-300-verz.",
+            "artikelname": "Abzweig GABP90 NW300-250-300 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 300mm Nennweite B (90° Abgang) : 250mm Einbaulänge : 450 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61643,
+            "meta_title": "Abzweig GABP90 NW300-250-300 verzinkt",
+            "meta_description": "Abzweig GABP90 NW300-250-300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-300-300-300-verz.",
+            "artikelname": "Abzweig GABP90 NW300-300-300 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 300mm Nennweite B (90° Abgang) : 300mm Einbaulänge : 500 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61648,
+            "meta_title": "Abzweig GABP90 NW300-300-300 verzinkt",
+            "meta_description": "Abzweig GABP90 NW300-300-300 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-315-160-315-verz.",
+            "artikelname": "Abzweig GABP90 NW315-160-315 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 315mm Nennweite B (90° Abgang) : 160mm Einbaulänge : 310 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61626,
+            "meta_title": "Abzweig GABP90 NW315-160-315 verzinkt",
+            "meta_description": "Abzweig GABP90 NW315-160-315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-315-180-315-verz.",
+            "artikelname": "Abzweig GABP90 NW315-180-315 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 315mm Nennweite B (90° Abgang) : 180mm Einbaulänge : 330 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61632,
+            "meta_title": "Abzweig GABP90 NW315-180-315 verzinkt",
+            "meta_description": "Abzweig GABP90 NW315-180-315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-315-200-315-verz.",
+            "artikelname": "Abzweig GABP90 NW315-200-315 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 315mm Nennweite B (90° Abgang) : 200mm Einbaulänge : 350 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61640,
+            "meta_title": "Abzweig GABP90 NW315-200-315 verzinkt",
+            "meta_description": "Abzweig GABP90 NW315-200-315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-315-250-315-verz.",
+            "artikelname": "Abzweig GABP90 NW315-250-315 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 315mm Nennweite B (90° Abgang) : 250mm Einbaulänge : 450 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61644,
+            "meta_title": "Abzweig GABP90 NW315-250-315 verzinkt",
+            "meta_description": "Abzweig GABP90 NW315-250-315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-315-300-315-verz.",
+            "artikelname": "Abzweig GABP90 NW315-300-315 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 315mm Nennweite B (90° Abgang) : 300mm Einbaulänge : 500 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61649,
+            "meta_title": "Abzweig GABP90 NW315-300-315 verzinkt",
+            "meta_description": "Abzweig GABP90 NW315-300-315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-315-315-315-verz.",
+            "artikelname": "Abzweig GABP90 NW315-315-315 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 315mm Nennweite B (90° Abgang) : 315mm Einbaulänge : 515 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61654,
+            "meta_title": "Abzweig GABP90 NW315-315-315 verzinkt",
+            "meta_description": "Abzweig GABP90 NW315-315-315 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-350-180-350-verz.",
+            "artikelname": "Abzweig GABP90 NW350-180-350 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 350mm Nennweite B (90° Abgang) : 180mm Einbaulänge : 330 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61633,
+            "meta_title": "Abzweig GABP90 NW350-180-350 verzinkt",
+            "meta_description": "Abzweig GABP90 NW350-180-350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-350-200-350-verz.",
+            "artikelname": "Abzweig GABP90 NW350-200-350 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 350mm Nennweite B (90° Abgang) : 200mm Einbaulänge : 350 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61641,
+            "meta_title": "Abzweig GABP90 NW350-200-350 verzinkt",
+            "meta_description": "Abzweig GABP90 NW350-200-350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-350-250-350-verz.",
+            "artikelname": "Abzweig GABP90 NW350-250-350 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 350mm Nennweite B (90° Abgang) : 250mm Einbaulänge : 450 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61645,
+            "meta_title": "Abzweig GABP90 NW350-250-350 verzinkt",
+            "meta_description": "Abzweig GABP90 NW350-250-350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-350-300-350-verz.",
+            "artikelname": "Abzweig GABP90 NW350-300-350 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 350mm Nennweite B (90° Abgang) : 300mm Einbaulänge : 500 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61650,
+            "meta_title": "Abzweig GABP90 NW350-300-350 verzinkt",
+            "meta_description": "Abzweig GABP90 NW350-300-350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-350-315-350-verz.",
+            "artikelname": "Abzweig GABP90 NW350-315-350 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 350mm Nennweite B (90° Abgang) : 315mm Einbaulänge : 515 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61655,
+            "meta_title": "Abzweig GABP90 NW350-315-350 verzinkt",
+            "meta_description": "Abzweig GABP90 NW350-315-350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-350-350-350-verz.",
+            "artikelname": "Abzweig GABP90 NW350-350-350 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 350mm Nennweite B (90° Abgang) : 350mm Einbaulänge : 550 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61659,
+            "meta_title": "Abzweig GABP90 NW350-350-350 verzinkt",
+            "meta_description": "Abzweig GABP90 NW350-350-350 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-400-250-400-verz.",
+            "artikelname": "Abzweig GABP90 NW400-250-400 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 400mm Nennweite B (90° Abgang) : 250mm Einbaulänge : 450 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61646,
+            "meta_title": "Abzweig GABP90 NW400-250-400 verzinkt",
+            "meta_description": "Abzweig GABP90 NW400-250-400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-400-300-400-verz.",
+            "artikelname": "Abzweig GABP90 NW400-300-400 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 400mm Nennweite B (90° Abgang) : 300mm Einbaulänge : 500 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61651,
+            "meta_title": "Abzweig GABP90 NW400-300-400 verzinkt",
+            "meta_description": "Abzweig GABP90 NW400-300-400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-400-315-400-verz.",
+            "artikelname": "Abzweig GABP90 NW400-315-400 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 400mm Nennweite B (90° Abgang) : 315mm Einbaulänge : 515 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61656,
+            "meta_title": "Abzweig GABP90 NW400-315-400 verzinkt",
+            "meta_description": "Abzweig GABP90 NW400-315-400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-400-350-400-verz.",
+            "artikelname": "Abzweig GABP90 NW400-350-400 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 400mm Nennweite B (90° Abgang) : 350mm Einbaulänge : 550 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61660,
+            "meta_title": "Abzweig GABP90 NW400-350-400 verzinkt",
+            "meta_description": "Abzweig GABP90 NW400-350-400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-400-400-400-verz.",
+            "artikelname": "Abzweig GABP90 NW400-400-400 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 400mm Nennweite B (90° Abgang) : 400mm Einbaulänge : 600 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61663,
+            "meta_title": "Abzweig GABP90 NW400-400-400 verzinkt",
+            "meta_description": "Abzweig GABP90 NW400-400-400 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-450-250-450-verz.",
+            "artikelname": "Abzweig GABP90 NW450-250-450 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 450mm Nennweite B (90° Abgang) : 250mm Einbaulänge : 450 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61647,
+            "meta_title": "Abzweig GABP90 NW450-250-450 verzinkt",
+            "meta_description": "Abzweig GABP90 NW450-250-450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-450-300-450-verz.",
+            "artikelname": "Abzweig GABP90 NW450-300-450 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 450mm Nennweite B (90° Abgang) : 300mm Einbaulänge : 500 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61652,
+            "meta_title": "Abzweig GABP90 NW450-300-450 verzinkt",
+            "meta_description": "Abzweig GABP90 NW450-300-450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-450-315-450-verz.",
+            "artikelname": "Abzweig GABP90 NW450-315-450 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 450mm Nennweite B (90° Abgang) : 315mm Einbaulänge : 515 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61657,
+            "meta_title": "Abzweig GABP90 NW450-315-450 verzinkt",
+            "meta_description": "Abzweig GABP90 NW450-315-450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-450-350-450-verz.",
+            "artikelname": "Abzweig GABP90 NW450-350-450 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 450mm Nennweite B (90° Abgang) : 350mm Einbaulänge : 550 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61661,
+            "meta_title": "Abzweig GABP90 NW450-350-450 verzinkt",
+            "meta_description": "Abzweig GABP90 NW450-350-450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-450-400-450-verz.",
+            "artikelname": "Abzweig GABP90 NW450-400-450 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 450mm Nennweite B (90° Abgang) : 400mm Einbaulänge : 600 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61664,
+            "meta_title": "Abzweig GABP90 NW450-400-450 verzinkt",
+            "meta_description": "Abzweig GABP90 NW450-400-450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-450-450-450-verz.",
+            "artikelname": "Abzweig GABP90 NW450-450-450 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 450mm Nennweite B (90° Abgang) : 450mm Einbaulänge : 750 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61667,
+            "meta_title": "Abzweig GABP90 NW450-450-450 verzinkt",
+            "meta_description": "Abzweig GABP90 NW450-450-450 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-500-300-500-verz.",
+            "artikelname": "Abzweig GABP90 NW500-300-500 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 500mm Nennweite B (90° Abgang) : 300mm Einbaulänge : 500 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61653,
+            "meta_title": "Abzweig GABP90 NW500-300-500 verzinkt",
+            "meta_description": "Abzweig GABP90 NW500-300-500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-500-315-500-verz.",
+            "artikelname": "Abzweig GABP90 NW500-315-500 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 500mm Nennweite B (90° Abgang) : 315mm Einbaulänge : 515 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61658,
+            "meta_title": "Abzweig GABP90 NW500-315-500 verzinkt",
+            "meta_description": "Abzweig GABP90 NW500-315-500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-500-350-500-verz.",
+            "artikelname": "Abzweig GABP90 NW500-350-500 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 500mm Nennweite B (90° Abgang) : 350mm Einbaulänge : 550 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61662,
+            "meta_title": "Abzweig GABP90 NW500-350-500 verzinkt",
+            "meta_description": "Abzweig GABP90 NW500-350-500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-500-400-500-verz.",
+            "artikelname": "Abzweig GABP90 NW500-400-500 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 500mm Nennweite B (90° Abgang) : 400mm Einbaulänge : 600 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61665,
+            "meta_title": "Abzweig GABP90 NW500-400-500 verzinkt",
+            "meta_description": "Abzweig GABP90 NW500-400-500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-500-450-500-verz.",
+            "artikelname": "Abzweig GABP90 NW500-450-500 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 500mm Nennweite B (90° Abgang) : 450mm Einbaulänge : 750 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61668,
+            "meta_title": "Abzweig GABP90 NW500-450-500 verzinkt",
+            "meta_description": "Abzweig GABP90 NW500-450-500 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABP-90-600-600-600-verz.",
+            "artikelname": "Abzweig GABP90 NW600-600-600 verzinkt",
+            "kurzbeschreibung": "Abzweig Typ GABP 90° mit Bord für Spannschelle, verzinkt Nennweite A=C : 600mm Nennweite B (90° Abgang) : 600mm Einbaulänge : 900 Ausführung : Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 64286,
+            "meta_title": "Abzweig GABP90 NW600-600-600 verzinkt",
+            "meta_description": "Abzweig GABP90 NW600-600-600 verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

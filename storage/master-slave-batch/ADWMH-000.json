@@ -1,321 +1,70 @@
 {
-  "artikelname": {
-    "de": "Handschieber ADWMH Gehäuse wie Pneumatikschieber, glatt",
-    "nl": "Handschuif ADWMH behuizing zoals pneumatische schuif, glad",
-    "fr": "Clapet manuel ADWMH boîtier comme clapet pneumatique, lisse",
-    "en": "Manual slide valve ADWMH housing like pneumatic slide valve, smooth"
-  },
-  "werbetext": {
-    "de": "<p><strong>Präzise Steuerung für Ihre Absauganlage – mit dem Handschieber ADWMH.</strong> Dieser robuste und glatt ausgeführte Handschieber ermöglicht Ihnen eine einfache und zuverlässige Regulierung des Luftstroms in Ihrer Absauganlage. Dank hochwertiger Verarbeitung und langlebigem Material ist er ideal für den industriellen Einsatz geeignet.</p><p>Profitieren Sie von einer flexiblen Steuerung direkt am Rohrsystem, die Ihre Absaugung effizient und sicher macht. Ob bei der Erweiterung oder Wartung Ihrer Anlage – der ADWMH Handschieber ist Ihr praktischer Helfer für saubere Luft und optimale Arbeitsbedingungen.</p><p><strong>Einsatzbereiche:</strong></p><ul><li>Regelung von Luftströmen in Absauganlagen</li><li>Integration in Rohrsysteme mit glatten Stutzen</li><li>Industrie und Handwerk, wo präzise Steuerung gefragt ist</li></ul><p><strong>Ihre Vorteile:</strong></p><ul><li>Einfache Bedienung per Hand</li><li>Langlebig durch verzinktes Material (bei Varianten)</li><li>Kompatibel mit gängigen Rohrgrößen</li><li>Optimale Dichtung für sicheren Luftstrom</li></ul>",
-    "nl": "<p><strong>Precieze regeling voor uw afzuigsysteem – met de ADWMH handschuif.</strong> Deze robuuste en gladde handschuif maakt het eenvoudig en betrouwbaar om de luchtstroom in uw afzuigsysteem te regelen. Dankzij hoogwaardige afwerking en duurzaam materiaal is hij ideaal voor industrieel gebruik.</p><p>Profiteer van flexibele bediening direct op het leidingnetwerk, die uw afzuiging efficiënt en veilig maakt. Of het nu gaat om uitbreiding of onderhoud van uw installatie – de ADWMH handschuif is uw praktische hulp voor schone lucht en optimale werkomstandigheden.</p><p><strong>Toepassingsgebieden:</strong></p><ul><li>Regeling van luchtstromen in afzuigsystemen</li><li>Integratie in leidingsystemen met gladde aansluitingen</li><li>Industrie en ambacht waar nauwkeurige regeling vereist is</li></ul><p><strong>Uw voordelen:</strong></p><ul><li>Eenvoudige handbediening</li><li>Duurzaam door verzinkt materiaal (bij varianten)</li><li>Compatibel met gangbare leidingmaten</li><li>Optimale afdichting voor veilige luchtstroom</li></ul>",
-    "fr": "<p><strong>Contrôle précis pour votre système d’aspiration – avec la vanne manuelle ADWMH.</strong> Cette vanne manuelle robuste et à surface lisse vous permet de réguler facilement et de manière fiable le flux d’air dans votre système d’aspiration. Grâce à une finition de haute qualité et un matériau durable, elle est idéale pour une utilisation industrielle.</p><p>Bénéficiez d’une commande flexible directement sur le réseau de tuyauterie, rendant votre aspiration efficace et sûre. Que ce soit pour l’extension ou la maintenance de votre installation – la vanne manuelle ADWMH est votre alliée pratique pour un air propre et des conditions de travail optimales.</p><p><strong>Domaines d’application :</strong></p><ul><li>Régulation des flux d’air dans les systèmes d’aspiration</li><li>Intégration dans des systèmes de tuyauterie avec raccords lisses</li><li>Industrie et artisanat nécessitant un contrôle précis</li></ul><p><strong>Vos avantages :</strong></p><ul><li>Manipulation facile à la main</li><li>Durabilité grâce au matériau galvanisé (pour les variantes)</li><li>Compatible avec les dimensions de tuyaux courantes</li><li>Étanchéité optimale pour un flux d’air sécurisé</li></ul>",
-    "en": "<p><strong>Precise control for your extraction system – with the ADWMH manual slide valve.</strong> This robust and smooth manual slide valve allows you to easily and reliably regulate airflow in your extraction system. Thanks to high-quality finish and durable material, it’s perfect for industrial use.</p><p>Benefit from flexible control directly on the piping system, making your extraction efficient and safe. Whether expanding or maintaining your system – the ADWMH manual slide valve is your practical helper for clean air and optimal working conditions.</p><p><strong>Applications:</strong></p><ul><li>Airflow regulation in extraction systems</li><li>Integration into piping systems with smooth connectors</li><li>Industry and crafts requiring precise control</li></ul><p><strong>Your benefits:</strong></p><ul><li>Easy manual operation</li><li>Durable galvanized material (in variants)</li><li>Compatible with common pipe sizes</li><li>Optimal sealing for secure airflow</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Der Handschieber ADWMH ist Ihre einfache und zuverlässige Lösung zur Steuerung des Luftstroms in Absauganlagen. Mit glatten Stutzen und robuster Bauweise passt er perfekt in moderne Rohrsysteme. Die manuelle Bedienung ermöglicht eine präzise Regulierung, während die Varianten mit verzinktem Material für Langlebigkeit sorgen. Ideal für Industrie und Handwerk, die auf sichere und saubere Luft setzen.</p>",
-    "nl": "<p>De ADWMH handschuif is uw eenvoudige en betrouwbare oplossing voor het regelen van luchtstromen in afzuigsystemen. Met gladde aansluitingen en robuuste constructie past hij perfect in moderne leidingsystemen. De handmatige bediening zorgt voor nauwkeurige regeling, terwijl de verzinkte varianten duurzaamheid bieden. Ideaal voor industrie en ambacht die veilige en schone lucht waarderen.</p>",
-    "fr": "<p>La vanne manuelle ADWMH est votre solution simple et fiable pour contrôler le flux d’air dans les systèmes d’aspiration. Avec des raccords lisses et une construction robuste, elle s’intègre parfaitement aux réseaux de tuyauterie modernes. La commande manuelle permet une régulation précise, tandis que les variantes galvanisées assurent une grande durabilité. Idéale pour l’industrie et l’artisanat soucieux d’air propre et sécurisé.</p>",
-    "en": "<p>The ADWMH manual slide valve is your simple and reliable solution for controlling airflow in extraction systems. Featuring smooth connectors and a robust design, it fits perfectly into modern piping systems. Manual operation allows precise regulation, while galvanized variants ensure durability. Ideal for industry and crafts focused on safe and clean air.</p>"
-  },
-  "meta_title": {
-    "de": "Handschieber ADWMH – präzise Luftstromsteuerung | Welafix",
-    "nl": "ADWMH Handschuif – precieze luchtstroomregeling | Welafix",
-    "fr": "Vanne manuelle ADWMH – contrôle précis du flux d’air | Welafix",
-    "en": "ADWMH Manual Slide Valve – Precise Airflow Control | Welafix"
-  },
-  "meta_description": {
-    "de": "Handschieber ADWMH &Iota; robuste Bauweise ✅ einfache Bedienung ✅ langlebige Varianten ✅ &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "ADWMH handschuif &Iota; robuuste constructie ✅ eenvoudige bediening ✅ duurzame varianten ✅ &#10148; Nu kopen bij Welafix!",
-    "fr": "Vanne manuelle ADWMH &Iota; construction robuste ✅ commande facile ✅ variantes durables ✅ &#10148; Achetez maintenant chez Welafix!",
-    "en": "ADWMH manual slide valve &Iota; robust design ✅ easy operation ✅ durable variants ✅ &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "ADWMH-050-verz",
-      "artikelname": {
-        "de": "Handschieber-NW050-Dicht.-verz",
-        "nl": "Handschuif-NW050-met afdichting-verzinkt",
-        "fr": "Clapet manuel NW050 avec joint-galvanisé",
-        "en": "Manual slide valve NW050 with seal-galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Handschieber NW050 mit glatten Stutzen und Dichtung sorgt für eine sichere Luftstromregelung in Ihrem Absaugsystem. Verzinktes Material garantiert Schutz vor Korrosion und lange Lebensdauer. Ideal für Rohrdurchmesser 50 mm im industriellen Einsatz.</p>",
-        "nl": "<p>De NW050 handschuif met gladde aansluitingen en afdichting zorgt voor veilige luchtstroomregeling in uw afzuigsysteem. Verzinkt materiaal biedt bescherming tegen corrosie en lange levensduur. Ideaal voor buisdiameter 50 mm in industriële toepassingen.</p>",
-        "fr": "<p>Le clapet manuel NW050 avec raccords lisses et joint assure un contrôle sûr du flux d’air dans votre système d’aspiration. Le matériau galvanisé garantit une protection contre la corrosion et une longue durée de vie. Idéal pour un diamètre de tuyau de 50 mm en usage industriel.</p>",
-        "en": "<p>The NW050 slide valve with smooth connectors and seal ensures secure airflow control in your extraction system. Galvanized material provides corrosion protection and long service life. Ideal for 50 mm pipe diameter in industrial use.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "50 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Stutzen", "wert": "glatt" },
-          { "schluessel": "Dichtung", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "50 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Aansluitingen", "wert": "glad" },
-          { "schluessel": "Afdichting", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "50 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Raccords", "wert": "lisses" },
-          { "schluessel": "Joint", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Nominal size", "wert": "50 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Connectors", "wert": "smooth" },
-          { "schluessel": "Seal", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ADWMH-063-verz",
-      "artikelname": {
-        "de": "Handschieber-NW063-Dicht.-verz",
-        "nl": "Handschuif-NW063-met afdichting-verzinkt",
-        "fr": "Clapet manuel NW063 avec joint-galvanisé",
-        "en": "Manual slide valve NW063 with seal-galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Handschieber NW063 mit 63 mm Nennweite überzeugt durch verzinktes Material und glatte Stutzen mit Dichtung. Er bietet eine zuverlässige und langlebige Lösung zur Luftstromregelung in Absauganlagen.</p>",
-        "nl": "<p>De NW063 handschuif met 63 mm nominale diameter overtuigt met verzinkt materiaal en gladde aansluitingen met afdichting. Het biedt een betrouwbare en duurzame oplossing voor luchtstroomregeling in afzuigsystemen.</p>",
-        "fr": "<p>Le clapet manuel NW063 de 63 mm de diamètre nominal séduit par son matériau galvanisé et ses raccords lisses avec joint. Il offre une solution fiable et durable pour la régulation du flux d’air dans les systèmes d’aspiration.</p>",
-        "en": "<p>The NW063 slide valve with 63 mm nominal size features galvanized material and smooth connectors with seal. It provides a reliable and durable solution for airflow control in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "63 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Stutzen", "wert": "glatt" },
-          { "schluessel": "Dichtung", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "63 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Aansluitingen", "wert": "glad" },
-          { "schluessel": "Afdichting", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "63 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Raccords", "wert": "lisses" },
-          { "schluessel": "Joint", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Nominal size", "wert": "63 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Connectors", "wert": "smooth" },
-          { "schluessel": "Seal", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ADWMH-076-verz",
-      "artikelname": {
-        "de": "Handschieber-NW076-Dicht.-verz",
-        "nl": "Handschuif-NW076-met afdichting-verzinkt",
-        "fr": "Clapet manuel NW076 avec joint-galvanisé",
-        "en": "Manual slide valve NW076 with seal-galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Handschieber NW076 mit 76 mm Nennweite bietet dank verzinktem Material und Dichtung eine sichere Luftstromregelung. Glatte Stutzen erleichtern die Integration in Ihr Rohrsystem.</p>",
-        "nl": "<p>De NW076 handschuif met 76 mm nominale diameter biedt dankzij verzinkt materiaal en afdichting een veilige luchtstroomregeling. Gladde aansluitingen maken integratie in uw leidingsysteem eenvoudig.</p>",
-        "fr": "<p>Le clapet manuel NW076 de 76 mm de diamètre nominal offre un contrôle sûr du flux d’air grâce au matériau galvanisé et au joint. Les raccords lisses facilitent l’intégration dans votre réseau de tuyauterie.</p>",
-        "en": "<p>The NW076 slide valve with 76 mm nominal size provides secure airflow control thanks to galvanized material and seal. Smooth connectors simplify integration into your piping system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "76 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Stutzen", "wert": "glatt" },
-          { "schluessel": "Dichtung", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "76 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Aansluitingen", "wert": "glad" },
-          { "schluessel": "Afdichting", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "76 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Raccords", "wert": "lisses" },
-          { "schluessel": "Joint", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Nominal size", "wert": "76 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Connectors", "wert": "smooth" },
-          { "schluessel": "Seal", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ADWMH-102-verz",
-      "artikelname": {
-        "de": "Handschieber-NW102-Dicht.-verz",
-        "nl": "Handschuif-NW102-met afdichting-verzinkt",
-        "fr": "Clapet manuel NW102 avec joint-galvanisé",
-        "en": "Manual slide valve NW102 with seal-galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Handschieber NW102 mit 102 mm Nennweite überzeugt durch robuste Verzinkung und Dichtung. Die glatten Stutzen sorgen für eine einfache Montage und zuverlässige Luftstromsteuerung.</p>",
-        "nl": "<p>De NW102 handschuif met 102 mm nominale diameter overtuigt met robuuste verzinking en afdichting. De gladde aansluitingen zorgen voor eenvoudige montage en betrouwbare luchtstroomregeling.</p>",
-        "fr": "<p>Le clapet manuel NW102 de 102 mm de diamètre nominal séduit par sa galvanisation robuste et son joint. Les raccords lisses facilitent le montage et assurent un contrôle fiable du flux d’air.</p>",
-        "en": "<p>The NW102 slide valve with 102 mm nominal size features robust galvanization and seal. Smooth connectors ensure easy installation and reliable airflow control.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "102 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Stutzen", "wert": "glatt" },
-          { "schluessel": "Dichtung", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "102 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Aansluitingen", "wert": "glad" },
-          { "schluessel": "Afdichting", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "102 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Raccords", "wert": "lisses" },
-          { "schluessel": "Joint", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Nominal size", "wert": "102 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Connectors", "wert": "smooth" },
-          { "schluessel": "Seal", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ADWMH-108-verz",
-      "artikelname": {
-        "de": "Handschieber-NW108-Dicht.-verz",
-        "nl": "Handschuif-NW108-met afdichting-verzinkt",
-        "fr": "Clapet manuel NW108 avec joint-galvanisé",
-        "en": "Manual slide valve NW108 with seal-galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Handschieber NW108 mit 108 mm Nennweite bietet dank verzinktem Material und Dichtung eine langlebige und sichere Lösung zur Luftstromregelung. Glatte Stutzen erleichtern die Installation.</p>",
-        "nl": "<p>De NW108 handschuif met 108 mm nominale diameter biedt dankzij verzinkt materiaal en afdichting een duurzame en veilige oplossing voor luchtstroomregeling. Gladde aansluitingen maken installatie eenvoudig.</p>",
-        "fr": "<p>Le clapet manuel NW108 de 108 mm de diamètre nominal offre une solution durable et sûre pour la régulation du flux d’air grâce au matériau galvanisé et au joint. Les raccords lisses facilitent l’installation.</p>",
-        "en": "<p>The NW108 slide valve with 108 mm nominal size provides a durable and secure solution for airflow control thanks to galvanized material and seal. Smooth connectors simplify installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "108 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Stutzen", "wert": "glatt" },
-          { "schluessel": "Dichtung", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "108 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Aansluitingen", "wert": "glad" },
-          { "schluessel": "Afdichting", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "108 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Raccords", "wert": "lisses" },
-          { "schluessel": "Joint", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Nominal size", "wert": "108 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Connectors", "wert": "smooth" },
-          { "schluessel": "Seal", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ADWMH-127-verz",
-      "artikelname": {
-        "de": "Handschieber-NW127-Dicht.-verz",
-        "nl": "Handschuif-NW127-met afdichting-verzinkt",
-        "fr": "Clapet manuel NW127 avec joint-galvanisé",
-        "en": "Manual slide valve NW127 with seal-galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Handschieber NW127 mit 127 mm Nennweite ist ideal für größere Rohrsysteme. Verzinktes Material und Dichtung sorgen für eine sichere und langlebige Luftstromregelung mit glatten Stutzen.</p>",
-        "nl": "<p>De NW127 handschuif met 127 mm nominale diameter is ideaal voor grotere leidingsystemen. Verzinkt materiaal en afdichting zorgen voor een veilige en duurzame luchtstroomregeling met gladde aansluitingen.</p>",
-        "fr": "<p>Le clapet manuel NW127 de 127 mm de diamètre nominal est idéal pour les réseaux de tuyauterie plus grands. Le matériau galvanisé et le joint assurent un contrôle sûr et durable du flux d’air avec des raccords lisses.</p>",
-        "en": "<p>The NW127 slide valve with 127 mm nominal size is ideal for larger piping systems. Galvanized material and seal provide secure and durable airflow control with smooth connectors.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "127 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Stutzen", "wert": "glatt" },
-          { "schluessel": "Dichtung", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "127 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Aansluitingen", "wert": "glad" },
-          { "schluessel": "Afdichting", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "127 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Raccords", "wert": "lisses" },
-          { "schluessel": "Joint", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Nominal size", "wert": "127 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Connectors", "wert": "smooth" },
-          { "schluessel": "Seal", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ADWMH-152-verz",
-      "artikelname": {
-        "de": "Handschieber-NW152-Dicht.-verz",
-        "nl": "Handschuif-NW152-met afdichting-verzinkt",
-        "fr": "Clapet manuel NW152 avec joint-galvanisé",
-        "en": "Manual slide valve NW152 with seal-galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Handschieber NW152 mit 152 mm Nennweite ist die perfekte Wahl für große industrielle Absaugsysteme. Verzinktes Material und Dichtung garantieren eine zuverlässige und langlebige Luftstromregelung.</p>",
-        "nl": "<p>De NW152 handschuif met 152 mm nominale diameter is de perfecte keuze voor grote industriële afzuigsystemen. Verzinkt materiaal en afdichting garanderen betrouwbare en duurzame luchtstroomregeling.</p>",
-        "fr": "<p>Le clapet manuel NW152 de 152 mm de diamètre nominal est le choix parfait pour les grands systèmes d’aspiration industriels. Le matériau galvanisé et le joint garantissent un contrôle fiable et durable du flux d’air.</p>",
-        "en": "<p>The NW152 slide valve with 152 mm nominal size is the perfect choice for large industrial extraction systems. Galvanized material and seal ensure reliable and durable airflow control.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "152 mm" },
-          { "schluessel": "Material", "wert": "verzinkt" },
-          { "schluessel": "Stutzen", "wert": "glatt" },
-          { "schluessel": "Dichtung", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "152 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt" },
-          { "schluessel": "Aansluitingen", "wert": "glad" },
-          { "schluessel": "Afdichting", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "152 mm" },
-          { "schluessel": "Matériau", "wert": "galvanisé" },
-          { "schluessel": "Raccords", "wert": "lisses" },
-          { "schluessel": "Joint", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Nominal size", "wert": "152 mm" },
-          { "schluessel": "Material", "wert": "galvanized" },
-          { "schluessel": "Connectors", "wert": "smooth" },
-          { "schluessel": "Seal", "wert": "yes" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "ADWMH-000",
+    "master": [
+        {
+            "artikelnummer": "ADWMH-000",
+            "artikelname": "Handschieber ADWMH Gehäuse wie Pneumatikschieber, glatt",
+            "kurzbeschreibung": "Handschieber Typ ADWMH mit Dichtung, verzinkt, vobereitet für Pneumatik",
+            "afs_artikel_id": 51569,
+            "meta_title": "Handschieber ADWMH Gehäuse wie Pneumatikschieber, glatt",
+            "meta_description": "Handschieber ADWMH Gehäuse wie Pneumatikschieber, glatt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWMH-050-verz",
+            "artikelname": "Handschieber-NW050-Dicht.-verz",
+            "kurzbeschreibung": "Handschieber Typ ADWMH mit Dichtung, verzinkt, vobereitet für Pneumatik Nennweite : 50mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : manuell Rohranschluss : glatt für Rohrkupplung oder Schlauch",
+            "afs_artikel_id": 180,
+            "meta_title": "Handschieber-NW050-Dicht.-verz",
+            "meta_description": "Handschieber-NW050-Dicht.-verz &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWMH-063-verz",
+            "artikelname": "Handschieber-NW063-Dicht.-verz",
+            "kurzbeschreibung": "Handschieber Typ ADWMH mit Dichtung, verzinkt, vobereitet für Pneumatik Nennweite : 63mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : manuell Rohranschluss : glatt für Rohrkupplung oder Schlauch",
+            "afs_artikel_id": 181,
+            "meta_title": "Handschieber-NW063-Dicht.-verz",
+            "meta_description": "Handschieber-NW063-Dicht.-verz &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWMH-076-verz",
+            "artikelname": "Handschieber-NW076-Dicht.-verz",
+            "kurzbeschreibung": "Handschieber Typ ADWMH mit Dichtung, verzinkt, vobereitet für Pneumatik Nennweite : 76mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : manuell Rohranschluss : glatt für Rohrkupplung oder Schlauch",
+            "afs_artikel_id": 182,
+            "meta_title": "Handschieber-NW076-Dicht.-verz",
+            "meta_description": "Handschieber-NW076-Dicht.-verz &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWMH-102-verz",
+            "artikelname": "Handschieber-NW102-Dicht.-verz",
+            "kurzbeschreibung": "Handschieber Typ ADWMH mit Dichtung, verzinkt, vobereitet für Pneumatik Nennweite : 102mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : manuell Rohranschluss : glatt für Rohrkupplung oder Schlauch",
+            "afs_artikel_id": 1368,
+            "meta_title": "Handschieber-NW102-Dicht.-verz",
+            "meta_description": "Handschieber-NW102-Dicht.-verz &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWMH-108-verz",
+            "artikelname": "Handschieber-NW108-Dicht.-verz",
+            "kurzbeschreibung": "Handschieber Typ ADWMH mit Dichtung, verzinkt, vobereitet für Pneumatik Nennweite : 108mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : manuell Rohranschluss : glatt für Rohrkupplung oder Schlauch",
+            "afs_artikel_id": 184,
+            "meta_title": "Handschieber-NW108-Dicht.-verz",
+            "meta_description": "Handschieber-NW108-Dicht.-verz &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWMH-127-verz",
+            "artikelname": "Handschieber-NW127-Dicht.-verz",
+            "kurzbeschreibung": "Handschieber Typ ADWMH mit Dichtung, verzinkt, vobereitet für Pneumatik Nennweite : 127mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : manuell Rohranschluss : glatt für Rohrkupplung oder Schlauch",
+            "afs_artikel_id": 187,
+            "meta_title": "Handschieber-NW127-Dicht.-verz",
+            "meta_description": "Handschieber-NW127-Dicht.-verz &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ADWMH-152-verz",
+            "artikelname": "Handschieber-NW152-Dicht.-verz",
+            "kurzbeschreibung": "Handschieber Typ ADWMH mit Dichtung, verzinkt, vobereitet für Pneumatik Nennweite : 152mm Dichtung : Ja Material : Stahl Beschichtung : verzinkt Ausführung : manuell Rohranschluss : glatt für Rohrkupplung oder Schlauch",
+            "afs_artikel_id": 1369,
+            "meta_title": "Handschieber-NW152-Dicht.-verz",
+            "meta_description": "Handschieber-NW152-Dicht.-verz &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

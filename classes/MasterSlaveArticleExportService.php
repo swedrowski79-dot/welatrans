@@ -27,7 +27,8 @@ Allgemeine Schreibregeln:
 - erfinde keine unbelegten Eigenschaften, Funktionen oder Einsatzbereiche
 
 Wichtige inhaltliche Regeln:
-- die allgemeine Beschreibung bezieht sich immer auf den Masterartikel
+- Werbetext und Einleitungstext des Masters dienen als Standard für die Varianten
+- falls eine Variante einen eigenen, abweichenden Werbetext oder Einleitungstext benötigt, gib ihn direkt an dieser Variante aus
 - die technischen Daten werden pro Slave / Variante getrennt ausgegeben
 - Meta Title und Meta Description werden in alle Sprachen natürlich übersetzt
 - die Texte müssen HTML-fähig ausgegeben werden
@@ -103,11 +104,24 @@ Erwartete JSON-Struktur:
   "varianten": [
     {
       "sku": "...",
+      "afs_artikel_id": 12345,
       "artikelname": {
         "de": "...",
         "nl": "...",
         "fr": "...",
         "en": "..."
+      },
+      "werbetext": {
+        "de": "<p>...</p>",
+        "nl": "<p>...</p>",
+        "fr": "<p>...</p>",
+        "en": "<p>...</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>...</p>",
+        "nl": "<p>...</p>",
+        "fr": "<p>...</p>",
+        "en": "<p>...</p>"
       },
       "daten": {
         "de": [
@@ -265,10 +279,16 @@ TEXT;
 
         $members = $this->loadGroupMembers($masterSku, $context);
         $membersBySku = [];
+        $membersById = [];
         foreach ($members as $member) {
             $sku = trim((string) ($member['article_number'] ?? ''));
             if ($sku !== '' && !isset($membersBySku[$sku])) {
                 $membersBySku[$sku] = $member;
+            }
+
+            $memberId = trim((string) ($member['afs_artikel_id'] ?? ''));
+            if ($memberId !== '') {
+                $membersById[$memberId] = $member;
             }
         }
 
@@ -293,18 +313,25 @@ TEXT;
 
         try {
             $masterDescriptions = [];
+            $masterIntroTexts = [];
             $masterArticleNames = [];
             $masterMetaTitles = [];
             $masterMetaDescriptions = [];
             foreach (self::SUPPORTED_LANGUAGES as $language) {
+                $hasMasterTechnicalDataInput = is_array($decoded['daten'] ?? null)
+                    && array_key_exists($language, $decoded['daten']);
                 $masterPayload = [
                     'article_name' => $this->readLocalizedString($decoded['artikelname'] ?? null, $language),
                     'intro_text' => $this->readLocalizedString($decoded['einleitungstext'] ?? null, $language),
                     'description' => $this->readLocalizedString($decoded['werbetext'] ?? null, $language),
                     'meta_title' => $this->readLocalizedString($decoded['meta_title'] ?? null, $language),
                     'meta_description' => $this->readLocalizedString($decoded['meta_description'] ?? null, $language),
+                    'technical_data_html' => $hasMasterTechnicalDataInput
+                        ? ($this->buildTechnicalDataHtml($decoded['daten'][$language] ?? null) ?? '')
+                        : null,
                 ];
                 $masterArticleNames[$language] = $masterPayload['article_name'];
+                $masterIntroTexts[$language] = $masterPayload['intro_text'];
                 $masterDescriptions[$language] = $masterPayload['description'];
                 $masterMetaTitles[$language] = $masterPayload['meta_title'];
                 $masterMetaDescriptions[$language] = $masterPayload['meta_description'];
@@ -329,19 +356,26 @@ TEXT;
                 }
 
                 $sku = trim((string) ($variant['sku'] ?? ''));
-                if ($sku === '' || !isset($membersBySku[$sku])) {
+                $variantArticleId = trim((string) ($variant['afs_artikel_id'] ?? ''));
+                $member = $variantArticleId !== '' && isset($membersById[$variantArticleId])
+                    ? $membersById[$variantArticleId]
+                    : ($membersBySku[$sku] ?? null);
+                if (!is_array($member)) {
                     continue;
                 }
 
-                $member = $membersBySku[$sku];
                 foreach (self::SUPPORTED_LANGUAGES as $language) {
                     $variantArticleName = $this->readLocalizedString($variant['artikelname'] ?? null, $language);
                     $variantMetaTitle = $this->readLocalizedString($variant['meta_title'] ?? null, $language);
                     $variantMetaDescription = $this->readLocalizedString($variant['meta_description'] ?? null, $language);
+                    $hasTechnicalDataInput = is_array($variant['daten'] ?? null)
+                        && array_key_exists($language, $variant['daten']);
                     $variantPayload = [
                         'article_name' => $variantArticleName,
-                        'intro_text' => $this->readLocalizedString($variant['einleitungstext'] ?? null, $language),
-                        'description' => $masterDescriptions[$language] ?? null,
+                        'intro_text' => $this->readLocalizedString($variant['einleitungstext'] ?? null, $language)
+                            ?? ($masterIntroTexts[$language] ?? null),
+                        'description' => $this->readLocalizedString($variant['werbetext'] ?? null, $language)
+                            ?? ($masterDescriptions[$language] ?? null),
                         'meta_title' => $variantMetaTitle ?? $this->buildVariantMetaTitle(
                             $masterMetaTitles[$language] ?? null,
                             $masterArticleNames[$language] ?? null,
@@ -352,7 +386,9 @@ TEXT;
                             $masterArticleNames[$language] ?? null,
                             $variantArticleName
                         ),
-                        'technical_data_html' => $this->buildTechnicalDataHtml($variant['daten'][$language] ?? null),
+                        'technical_data_html' => $hasTechnicalDataInput
+                            ? ($this->buildTechnicalDataHtml($variant['daten'][$language] ?? null) ?? '')
+                            : null,
                     ];
 
                     if ($this->hasImportableContent($variantPayload)) {
@@ -461,6 +497,9 @@ TEXT;
 
         foreach (['intro_text', 'description', 'technical_data_html'] as $htmlField) {
             if (array_key_exists($htmlField, $payload)) {
+                if ($htmlField === 'technical_data_html' && $payload[$htmlField] === '') {
+                    continue;
+                }
                 $payload[$htmlField] = $this->formatImportedHtml($payload[$htmlField]);
             }
         }
@@ -487,7 +526,7 @@ TEXT;
             'meta_description' => $existing['meta_description'] ?? null,
             'is_master' => $existing['is_master'] ?? ($this->isTruthyValue($member['is_master'] ?? null) ? 1 : 0),
             'source_directory' => $existing['source_directory'] ?? 'chatgpt_import',
-        ], array_filter($payload, static fn (mixed $value): bool => $value !== null && trim((string) $value) !== ''));
+        ], $this->filterImportPayload($payload));
 
         $existingId = $existing !== null ? (int) $existing['id'] : null;
         $this->upsertArticleTranslation($data, $existingId);
@@ -750,7 +789,10 @@ TEXT;
         if ($node instanceof DOMText) {
             $text = trim(preg_replace('/\s+/u', ' ', $node->nodeValue ?? ''));
 
-            return $text === '' ? '' : str_repeat('    ', $indentLevel) . $text;
+            return $text === ''
+                ? ''
+                : str_repeat('    ', $indentLevel)
+                    . htmlspecialchars($text, ENT_NOQUOTES | ENT_SUBSTITUTE, 'UTF-8');
         }
 
         if (!$node instanceof DOMElement) {
@@ -791,7 +833,17 @@ TEXT;
             }
         }
 
-        return false;
+        return array_key_exists('technical_data_html', $payload) && $payload['technical_data_html'] === '';
+    }
+
+    private function filterImportPayload(array $payload): array
+    {
+        return array_filter(
+            $payload,
+            static fn (mixed $value, string $key): bool => $value !== null
+                && ($key === 'technical_data_html' || trim((string) $value) !== ''),
+            ARRAY_FILTER_USE_BOTH
+        );
     }
 
     private function extractJsonPayload(string $payload): string
@@ -865,8 +917,32 @@ TEXT;
             return true;
         }
 
-        return trim((string) ($context['article_number'] ?? '')) !== ''
-            && trim((string) ($context['article_number'] ?? '')) === $masterSku;
+        if (
+            trim((string) ($context['article_number'] ?? '')) !== ''
+            && trim((string) ($context['article_number'] ?? '')) === $masterSku
+        ) {
+            return true;
+        }
+
+        $masterArticleNumber = trim((string) ($context['master_article_number'] ?? ''));
+        if ($masterArticleNumber === '' || $masterArticleNumber !== $masterSku) {
+            return false;
+        }
+
+        $statement = $this->pdo->prepare(
+            'SELECT 1
+             FROM stage_sync.stage_products
+             WHERE sku = :master_sku
+             LIMIT 1'
+        );
+
+        try {
+            $statement->execute(['master_sku' => $masterSku]);
+        } catch (Throwable) {
+            return false;
+        }
+
+        return $statement->fetchColumn() === false;
     }
 
     private function loadGroupMembers(string $masterSku, array $context): array
@@ -902,19 +978,20 @@ TEXT;
         }
 
         $members = [];
-        $seenSkus = [];
+        $seenIds = [];
         foreach ($rows as $row) {
+            $articleId = trim((string) ($row['afs_artikel_id'] ?? ''));
             $articleNumber = trim((string) ($row['sku'] ?? ''));
-            if ($articleNumber !== '' && isset($seenSkus[$articleNumber])) {
+            if ($articleId !== '' && isset($seenIds[$articleId])) {
                 continue;
             }
 
-            if ($articleNumber !== '') {
-                $seenSkus[$articleNumber] = true;
+            if ($articleId !== '') {
+                $seenIds[$articleId] = true;
             }
 
             $members[] = [
-                'afs_artikel_id' => trim((string) ($row['afs_artikel_id'] ?? '')),
+                'afs_artikel_id' => $articleId,
                 'article_number' => $articleNumber,
                 'article_name' => trim((string) ($row['name_default'] ?? '')),
                 'is_master' => $this->isTruthyValue($row['is_master'] ?? null),

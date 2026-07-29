@@ -1,191 +1,174 @@
 {
-  "artikelname": {
-    "de": "Wartungsklappe GAAL einzeln, verzinkt",
-    "nl": "Onderhoudsklep GAAL los, verzinkt",
-    "fr": "Trappe de maintenance GAAL individuelle, galvanisée",
-    "en": "Maintenance flap GAAL single, galvanized"
-  },
-  "werbetext": {
-    "de": "<p><strong>Robuste Wartungsklappen für Ihre Absauganlage – zuverlässig und langlebig.</strong></p><p>Mit unseren verzinkten Wartungsklappen GAAL erhalten Sie ein praktisches Bauteil, das Ihnen den Zugang zu wichtigen Anlagenteilen erleichtert. Die Klappen sind mit Scharnier und Vorreiber ausgestattet, sodass Sie schnell und sicher Wartungsarbeiten durchführen können. Die verzinkte Oberfläche schützt vor Korrosion und sorgt für eine lange Lebensdauer.</p><p>Ideal geeignet für industrielle Absauganlagen, bieten die Wartungsklappen eine einfache Möglichkeit, Ihre Systeme instand zu halten und Ausfallzeiten zu minimieren. Ob in Werkstätten, Produktionshallen oder bei der Luftreinigung – mit GAAL setzen Sie auf Qualität und Funktionalität.</p><ul><li>Korrosionsbeständige Verzinkung</li><li>Integriertes Scharnier und Vorreiber</li><li>Vielseitig einsetzbar in Absaugsystemen</li><li>Einfacher Zugang für Wartung und Kontrolle</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die verzinkte Wartungsklappe GAAL ist Ihr praktischer Helfer für den schnellen Zugang zu Absauganlagen. Mit einer Materialstärke von 0,7 bis 0,9 mm und robustem Scharnier sowie Vorreiber bietet sie Stabilität und einfache Handhabung. Perfekt für den Einsatz in industriellen Entstaubungssystemen, erleichtert sie Wartungsarbeiten und sorgt für reibungslose Abläufe.</p>",
-    "nl": "<p>De verzinkte onderhoudsklep GAAL is uw praktische oplossing voor snelle toegang tot afzuigsystemen. Met een materiaaldikte van 0,7 tot 0,9 mm en een robuuste scharnier en grendel biedt hij stabiliteit en gebruiksgemak. Perfect voor gebruik in industriële stofafzuigingssystemen, vergemakkelijkt hij onderhoudswerkzaamheden en zorgt hij voor soepele processen.</p>",
-    "fr": "<p>La trappe de maintenance GAAL galvanisée est votre alliée pratique pour un accès rapide aux systèmes d'aspiration. Avec une épaisseur de matériau de 0,7 à 0,9 mm et une charnière robuste ainsi qu'un verrou, elle offre stabilité et facilité d'utilisation. Parfaite pour les systèmes industriels de dépoussiérage, elle facilite les opérations de maintenance et assure un fonctionnement fluide.</p>",
-    "en": "<p>The galvanized GAAL maintenance flap is your practical solution for quick access to extraction systems. With a material thickness of 0.7 to 0.9 mm and sturdy hinges and latch, it offers stability and ease of use. Ideal for industrial dust extraction systems, it simplifies maintenance tasks and ensures smooth operation.</p>"
-  },
-  "meta_title": {
-    "de": "Wartungsklappe GAAL einzeln, verzinkt | Welafix",
-    "nl": "Onderhoudsklep GAAL los, verzinkt | Welafix",
-    "fr": "Trappe de maintenance GAAL individuelle, galvanisée | Welafix",
-    "en": "Maintenance flap GAAL single, galvanized | Welafix"
-  },
-  "meta_description": {
-    "de": "Wartungsklappe GAAL einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "Onderhoudsklep GAAL los, verzinkt &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "Trappe de maintenance GAAL individuelle, galvanisée &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
-    "en": "Maintenance flap GAAL single, galvanized &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "GAAL-000",
-      "artikelname": {
-        "de": "Wartungsklappe einzeln, verzinkt",
-        "nl": "Onderhoudsklep los, verzinkt",
-        "fr": "Trappe de maintenance individuelle, galvanisée",
-        "en": "Maintenance flap single, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Wartungsklappe GAAL-000 mit 0,7 bis 0,9 mm Materialstärke bietet Ihnen robusten Schutz und einfachen Zugang. Ausgestattet mit Scharnier und Vorreiber, ist sie ideal für Wartungsarbeiten an Absauganlagen.</p>",
-        "nl": "<p>De verzinkte onderhoudsklep GAAL-000 met een materiaaldikte van 0,7 tot 0,9 mm biedt robuuste bescherming en gemakkelijke toegang. Uitgerust met scharnier en grendel, ideaal voor onderhoudswerkzaamheden aan afzuigsystemen.</p>",
-        "fr": "<p>La trappe de maintenance galvanisée GAAL-000 avec une épaisseur de matériau de 0,7 à 0,9 mm offre une protection robuste et un accès facile. Équipée d'une charnière et d'un verrou, idéale pour les opérations de maintenance des systèmes d'aspiration.</p>",
-        "en": "<p>The galvanized GAAL-000 maintenance flap with a material thickness of 0.7 to 0.9 mm offers robust protection and easy access. Equipped with hinges and latch, ideal for maintenance tasks on extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Materialstärke", "wert": "0,7 - 0,9 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Ausstattung", "wert": "Scharnier, Vorreiber" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal dikte", "wert": "0,7 - 0,9 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Uitvoering", "wert": "scharnier, grendel" }
-        ],
-        "fr": [
-          { "schluessel": "Épaisseur du matériau", "wert": "0,7 - 0,9 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Équipement", "wert": "charnière, verrou" }
-        ],
-        "en": [
-          { "schluessel": "Material thickness", "wert": "0.7 - 0.9 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Features", "wert": "hinges, latch" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAL-080",
-      "artikelname": {
-        "de": "Wartungsklappe GAAL-080 einzeln, verzinkt",
-        "nl": "Onderhoudsklep GAAL-080 los, verzinkt",
-        "fr": "Trappe de maintenance GAAL-080 individuelle, galvanisée",
-        "en": "Maintenance flap GAAL-080 single, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAL-080 Wartungsklappe ist verzinkt und misst 70x150 mm bei 0,7 mm Materialstärke. Mit Scharnier und Vorreiber ausgestattet, garantiert sie Ihnen unkomplizierten Zugang und Langlebigkeit.</p>",
-        "nl": "<p>De GAAL-080 onderhoudsklep is verzinkt en meet 70x150 mm met een materiaaldikte van 0,7 mm. Voorzien van scharnier en grendel, garandeert hij gemakkelijke toegang en duurzaamheid.</p>",
-        "fr": "<p>La trappe de maintenance GAAL-080 est galvanisée et mesure 70x150 mm avec une épaisseur de 0,7 mm. Équipée d'une charnière et d'un verrou, elle garantit un accès facile et une grande durabilité.</p>",
-        "en": "<p>The GAAL-080 maintenance flap is galvanized and measures 70x150 mm with a material thickness of 0.7 mm. Equipped with hinges and latch, it ensures easy access and durability.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Maße", "wert": "70x150 mm" },
-          { "schluessel": "Materialstärke", "wert": "0,7 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Ausstattung", "wert": "Scharnier, Vorreiber" }
-        ],
-        "nl": [
-          { "schluessel": "Afmetingen", "wert": "70x150 mm" },
-          { "schluessel": "Materiaal dikte", "wert": "0,7 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Uitvoering", "wert": "scharnier, grendel" }
-        ],
-        "fr": [
-          { "schluessel": "Dimensions", "wert": "70x150 mm" },
-          { "schluessel": "Épaisseur du matériau", "wert": "0,7 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Équipement", "wert": "charnière, verrou" }
-        ],
-        "en": [
-          { "schluessel": "Dimensions", "wert": "70x150 mm" },
-          { "schluessel": "Material thickness", "wert": "0.7 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Features", "wert": "hinges, latch" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAL-100",
-      "artikelname": {
-        "de": "Wartungsklappe GAAL-100 einzeln, verzinkt",
-        "nl": "Onderhoudsklep GAAL-100 los, verzinkt",
-        "fr": "Trappe de maintenance GAAL-100 individuelle, galvanisée",
-        "en": "Maintenance flap GAAL-100 single, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte GAAL-100 Wartungsklappe mit den Maßen 70x150 mm und 0,7 mm Materialstärke bietet Ihnen zuverlässigen Schutz und einfachen Zugang dank Scharnier und Vorreiber.</p>",
-        "nl": "<p>De verzinkte GAAL-100 onderhoudsklep met afmetingen 70x150 mm en 0,7 mm materiaaldikte biedt betrouwbare bescherming en gemakkelijke toegang dankzij scharnier en grendel.</p>",
-        "fr": "<p>La trappe de maintenance galvanisée GAAL-100 de dimensions 70x150 mm et d'une épaisseur de 0,7 mm vous offre une protection fiable et un accès facile grâce à la charnière et au verrou.</p>",
-        "en": "<p>The galvanized GAAL-100 maintenance flap measuring 70x150 mm with 0.7 mm material thickness offers reliable protection and easy access thanks to hinges and latch.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Maße", "wert": "70x150 mm" },
-          { "schluessel": "Materialstärke", "wert": "0,7 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Ausstattung", "wert": "Scharnier, Vorreiber" }
-        ],
-        "nl": [
-          { "schluessel": "Afmetingen", "wert": "70x150 mm" },
-          { "schluessel": "Materiaal dikte", "wert": "0,7 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Uitvoering", "wert": "scharnier, grendel" }
-        ],
-        "fr": [
-          { "schluessel": "Dimensions", "wert": "70x150 mm" },
-          { "schluessel": "Épaisseur du matériau", "wert": "0,7 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Équipement", "wert": "charnière, verrou" }
-        ],
-        "en": [
-          { "schluessel": "Dimensions", "wert": "70x150 mm" },
-          { "schluessel": "Material thickness", "wert": "0.7 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Features", "wert": "hinges, latch" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAL-120",
-      "artikelname": {
-        "de": "Wartungsklappe GAAL-120 einzeln, verzinkt",
-        "nl": "Onderhoudsklep GAAL-120 los, verzinkt",
-        "fr": "Trappe de maintenance GAAL-120 individuelle, galvanisée",
-        "en": "Maintenance flap GAAL-120 single, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAL-120 Wartungsklappe überzeugt mit einer Größe von 100x150 mm und 0,7 mm Materialstärke. Verzinkt und mit Scharnier sowie Vorreiber ausgestattet, ist sie perfekt für den einfachen Wartungszugang.</p>",
-        "nl": "<p>De GAAL-120 onderhoudsklep meet 100x150 mm en heeft een materiaaldikte van 0,7 mm. Verzinkt en voorzien van scharnier en grendel, ideaal voor gemakkelijke onderhoudstoegang.</p>",
-        "fr": "<p>La trappe de maintenance GAAL-120 mesure 100x150 mm avec une épaisseur de matériau de 0,7 mm. Galvanisée et équipée d'une charnière et d'un verrou, parfaite pour un accès facile à la maintenance.</p>",
-        "en": "<p>The GAAL-120 maintenance flap measures 100x150 mm with a material thickness of 0.7 mm. Galvanized and equipped with hinges and latch, perfect for easy maintenance access.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Maße", "wert": "100x150 mm" },
-          { "schluessel": "Materialstärke", "wert": "0,7 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Ausstattung", "wert": "Scharnier, Vorreiber" }
-        ],
-        "nl": [
-          { "schluessel": "Afmetingen", "wert": "100x150 mm" },
-          { "schluessel": "Materiaal dikte", "wert": "0,7 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Uitvoering", "wert": "scharnier, grendel" }
-        ],
-        "fr": [
-          { "schluessel": "Dimensions", "wert": "100x150 mm" },
-          { "schluessel": "Épaisseur du matériau", "wert": "0,7 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Équipement", "wert": "charnière, verrou" }
-        ],
-        "en": [
-          { "schluessel": "Dimensions", "wert": "100x150 mm" },
-          { "schluessel": "Material thickness", "wert": "0.7 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Features", "wert": "hinges, latch" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GAAL-000",
+    "master": [
+        {
+            "artikelnummer": "GAAL-000",
+            "artikelname": "Wartungsklappe einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt",
+            "afs_artikel_id": 56863,
+            "meta_title": "Wartungsklappe einzeln, verzinkt",
+            "meta_description": "Wartungsklappe einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-080",
+            "artikelname": "Wartungsklappe GAAL-080 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 80mm für Reinigungsöffnung : 70x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56864,
+            "meta_title": "Wartungsklappe GAAL-080 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-080 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-100",
+            "artikelname": "Wartungsklappe GAAL-100 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 100mm für Reinigungsöffnung : 70x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56868,
+            "meta_title": "Wartungsklappe GAAL-100 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-100 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-120",
+            "artikelname": "Wartungsklappe GAAL-120 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 120mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56870,
+            "meta_title": "Wartungsklappe GAAL-120 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-120 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-125",
+            "artikelname": "Wartungsklappe GAAL-125 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 125mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56872,
+            "meta_title": "Wartungsklappe GAAL-125 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-125 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-140",
+            "artikelname": "Wartungsklappe GAAL-140 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 140mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56873,
+            "meta_title": "Wartungsklappe GAAL-140 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-140 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-150",
+            "artikelname": "Wartungsklappe GAAL-150 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 150mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56875,
+            "meta_title": "Wartungsklappe GAAL-150 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-150 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-160",
+            "artikelname": "Wartungsklappe GAAL-160 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 160mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56877,
+            "meta_title": "Wartungsklappe GAAL-160 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-160 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-180",
+            "artikelname": "Wartungsklappe GAAL-180 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 180mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56879,
+            "meta_title": "Wartungsklappe GAAL-180 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-180 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-200",
+            "artikelname": "Wartungsklappe GAAL-200 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 200mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56880,
+            "meta_title": "Wartungsklappe GAAL-200 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-200 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-220",
+            "artikelname": "Wartungsklappe GAAL-220 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 220mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56882,
+            "meta_title": "Wartungsklappe GAAL-220 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-220 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-225",
+            "artikelname": "Wartungsklappe GAAL-225 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 225mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56884,
+            "meta_title": "Wartungsklappe GAAL-225 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-225 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-250",
+            "artikelname": "Wartungsklappe GAAL-250 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 250mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56885,
+            "meta_title": "Wartungsklappe GAAL-250 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-250 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-280",
+            "artikelname": "Wartungsklappe GAAL-280 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 251mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56887,
+            "meta_title": "Wartungsklappe GAAL-280 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-280 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-300",
+            "artikelname": "Wartungsklappe GAAL-300 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 300mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56889,
+            "meta_title": "Wartungsklappe GAAL-300 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-300 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-315",
+            "artikelname": "Wartungsklappe GAAL-315 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 315mm für Reinigungsöffnung : 100x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,7mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56890,
+            "meta_title": "Wartungsklappe GAAL-315 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-315 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-350",
+            "artikelname": "Wartungsklappe GAAL-350 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 350mm für Reinigungsöffnung : 200x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,9mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56891,
+            "meta_title": "Wartungsklappe GAAL-350 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-350 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-355",
+            "artikelname": "Wartungsklappe GAAL-355 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 355mm für Reinigungsöffnung : 200x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,9mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56894,
+            "meta_title": "Wartungsklappe GAAL-355 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-355 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-400",
+            "artikelname": "Wartungsklappe GAAL-400 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 400mm für Reinigungsöffnung : 200x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,9mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56895,
+            "meta_title": "Wartungsklappe GAAL-400 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-400 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-450",
+            "artikelname": "Wartungsklappe GAAL-450 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 450mm für Reinigungsöffnung : 200x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,9mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56897,
+            "meta_title": "Wartungsklappe GAAL-450 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-450 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAL-500",
+            "artikelname": "Wartungsklappe GAAL-500 einzeln, verzinkt",
+            "kurzbeschreibung": "Wartungsklappe Typ GAAL einzeln, verzinkt für Nennweite : 500mm für Reinigungsöffnung : 200x150mm Ausführung : mit Scharnier und Vorreiber Material : Stahl, t=0,9mm Beschichtung : verzinkt",
+            "afs_artikel_id": 56899,
+            "meta_title": "Wartungsklappe GAAL-500 einzeln, verzinkt",
+            "meta_description": "Wartungsklappe GAAL-500 einzeln, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

@@ -23,7 +23,7 @@ $monitorRows = [
         'icon' => 'bi-sliders2',
         'label' => 'Attribute',
         'count' => (int) ($stats['missing_attributes'] ?? 0),
-        'detail' => 'Attributnamen und Attributwerte',
+        'detail' => 'Attributnamen aus dem Übersetzungsglossar',
         'url' => url('missing-attributes', ['language' => $selectedLanguage]),
     ],
 ];
@@ -104,7 +104,7 @@ $monitorRows = [
             <div class="dashboard-metric-card__icon"><i class="bi bi-sliders2"></i></div>
             <span class="dashboard-metric-card__label">Fehlende Attribute</span>
             <div class="dashboard-metric-card__value"><?= e((string) ($stats['missing_attributes'] ?? 0)) ?></div>
-            <p class="dashboard-metric-card__text">Attributwerte und Bezeichnungen mit separatem Arbeitsbereich.</p>
+            <p class="dashboard-metric-card__text">Zentrale Attributnamen mit direkter Bearbeitung im Übersetzungsglossar.</p>
             <a class="btn btn-light" href="<?= e(url('missing-attributes', ['language' => $selectedLanguage])) ?>">
                 Attribute öffnen <i class="bi bi-arrow-right-short ms-1"></i>
             </a>

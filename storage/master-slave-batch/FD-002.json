@@ -1,217 +1,38 @@
 {
-  "artikelname": {
-    "de": "Filtergerät FD mit Frequenzumrichter autom. Druckluftabrein.",
-    "nl": "Filterapparaat FD met frequentieomvormer en automatische persluchtreiniging",
-    "fr": "Appareil de filtration FD avec variateur de fréquence et nettoyage automatique à air comprimé",
-    "en": "Filter unit FD with frequency inverter and automatic compressed air cleaning"
-  },
-  "werbetext": {
-    "de": "<p><strong>Maximale Luftreinigung mit minimalem Aufwand – das Filtergerät FD macht’s möglich!</strong> Mit modernster Frequenzumrichter-Technologie passt sich das Gerät flexibel an Ihre Anforderungen an und sorgt für effiziente Filterleistung. Die automatische Druckluftabreinigung hält den Filter dauerhaft sauber, reduziert Ausfallzeiten und verlängert die Lebensdauer. Ideal für Industrie und Handwerk, wo saubere Luft und zuverlässiger Betrieb unverzichtbar sind.</p><p>Ob in der Produktion, Werkstatt oder bei anspruchsvollen Absauganlagen – das FD Filtergerät überzeugt durch seine robuste Bauweise und smarte Technik. Profitieren Sie von:</p><ul><li>Automatischer Filterreinigung per Druckluft für konstant hohe Leistung</li><li>Flexibler Steuerung dank Frequenzumrichter</li><li>Langlebigkeit und geringer Wartungsaufwand</li><li>Optimale Integration in bestehende Absaugsysteme</li></ul>",
-    "nl": "<p><strong>Maximale luchtzuivering met minimale inspanning – dat maakt het FD filterapparaat mogelijk!</strong> Met de nieuwste frequentieomvormertechnologie past het apparaat zich flexibel aan uw behoeften aan en zorgt het voor een efficiënte filterprestatie. De automatische persluchtreiniging houdt het filter continu schoon, vermindert stilstand en verlengt de levensduur. Ideaal voor industrie en ambacht waar schone lucht en betrouwbare werking onmisbaar zijn.</p><p>Of het nu in productie, werkplaats of bij veeleisende afzuigsystemen is – het FD filterapparaat overtuigt met zijn robuuste constructie en slimme technologie. Profiteer van:</p><ul><li>Automatische filterreiniging met perslucht voor constant hoge prestaties</li><li>Flexibele regeling dankzij frequentieomvormer</li><li>Duurzaamheid en weinig onderhoud</li><li>Optimale integratie in bestaande afzuigsystemen</li></ul>",
-    "fr": "<p><strong>Une purification d’air maximale avec un minimum d’effort – c’est ce que permet l’appareil de filtration FD !</strong> Grâce à la technologie moderne du variateur de fréquence, l’appareil s’adapte de manière flexible à vos besoins et assure une performance de filtration efficace. Le nettoyage automatique par air comprimé maintient le filtre propre en permanence, réduit les temps d’arrêt et prolonge la durée de vie. Idéal pour l’industrie et l’artisanat où l’air propre et un fonctionnement fiable sont indispensables.</p><p>Que ce soit en production, en atelier ou dans des systèmes d’aspiration exigeants – l’appareil FD convainc par sa construction robuste et sa technologie intelligente. Profitez de :</p><ul><li>Nettoyage automatique du filtre par air comprimé pour des performances constantes</li><li>Contrôle flexible grâce au variateur de fréquence</li><li>Durabilité et faible maintenance</li><li>Intégration optimale dans les systèmes d’aspiration existants</li></ul>",
-    "en": "<p><strong>Maximum air purification with minimal effort – that’s what the FD filter unit delivers!</strong> Featuring state-of-the-art frequency inverter technology, the unit adapts flexibly to your needs and ensures efficient filtration performance. The automatic compressed air cleaning keeps the filter clean at all times, reduces downtime, and extends service life. Perfect for industry and crafts where clean air and reliable operation are essential.</p><p>Whether in production, workshop, or demanding extraction systems – the FD filter unit impresses with its robust design and smart technology. Benefit from:</p><ul><li>Automatic compressed air filter cleaning for consistently high performance</li><li>Flexible control thanks to frequency inverter</li><li>Durability and low maintenance</li><li>Optimal integration into existing extraction systems</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Das Filtergerät FD mit Frequenzumrichter und automatischer Druckluftabreinigung bietet Ihnen flexible Leistung und zuverlässige Luftreinigung. Die automatische Reinigung sorgt für dauerhafte Effizienz, während der Frequenzumrichter die Leistung optimal anpasst. Perfekt für industrielle Absauganlagen, die hohe Ansprüche an Sauberkeit und Betriebssicherheit stellen.</p>",
-    "nl": "<p>Het FD filterapparaat met frequentieomvormer en automatische persluchtreiniging biedt flexibele prestaties en betrouwbare luchtzuivering. De automatische reiniging zorgt voor blijvende efficiëntie, terwijl de frequentieomvormer het vermogen optimaal aanpast. Perfect voor industriële afzuigsystemen met hoge eisen aan reinheid en bedrijfszekerheid.</p>",
-    "fr": "<p>L’appareil de filtration FD avec variateur de fréquence et nettoyage automatique à air comprimé vous offre une performance flexible et une purification de l’air fiable. Le nettoyage automatique garantit une efficacité durable, tandis que le variateur de fréquence ajuste la puissance de manière optimale. Parfait pour les systèmes d’aspiration industriels exigeant propreté et sécurité de fonctionnement.</p>",
-    "en": "<p>The FD filter unit with frequency inverter and automatic compressed air cleaning delivers flexible performance and reliable air purification. Automatic cleaning ensures lasting efficiency, while the frequency inverter optimally adjusts power. Ideal for industrial extraction systems demanding high cleanliness and operational safety.</p>"
-  },
-  "meta_title": {
-    "de": "FD-002",
-    "nl": "FD-002",
-    "fr": "FD-002",
-    "en": "FD-002"
-  },
-  "meta_description": {
-    "de": "FD-002 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "FD-002 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "FD-002 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix !",
-    "en": "FD-002 &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "FD-13F",
-      "artikelname": {
-        "de": "Filtergerät FD-13F",
-        "nl": "Filterapparaat FD-13F",
-        "fr": "Appareil de filtration FD-13F",
-        "en": "Filter unit FD-13F"
-      },
-      "einleitungstext": {
-        "de": "<p>Das Filtergerät FD-13F überzeugt mit 12,5 kW Leistung und einem Luftvolumen von 1.685 cbm/h. Der Frequenzumrichter sorgt für flexible Steuerung, während die automatische Druckluftabreinigung den Filter sauber hält. Mit 7,5 qm Filterfläche und integriertem Kompressor ist es perfekt für anspruchsvolle industrielle Anwendungen.</p>",
-        "nl": "<p>Het FD-13F filterapparaat biedt 12,5 kW vermogen en een luchtvolume van 1.685 m³/u. De frequentieomvormer zorgt voor flexibele regeling, terwijl de automatische persluchtreiniging het filter schoon houdt. Met 7,5 m² filteroppervlak en geïntegreerde compressor is het perfect voor veeleisende industriële toepassingen.</p>",
-        "fr": "<p>L’appareil de filtration FD-13F offre une puissance de 12,5 kW et un débit d’air de 1 685 m³/h. Le variateur de fréquence assure un contrôle flexible, tandis que le nettoyage automatique à air comprimé maintient le filtre propre. Avec une surface filtrante de 7,5 m² et un compresseur intégré, il est parfait pour les applications industrielles exigeantes.</p>",
-        "en": "<p>The FD-13F filter unit features 12.5 kW power and an air volume of 1,685 m³/h. The frequency inverter provides flexible control, while the automatic compressed air cleaning keeps the filter clean. With 7.5 m² filter area and integrated compressor, it is ideal for demanding industrial applications.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Leistung", "wert": "12,5 kW" },
-          { "schluessel": "Spannung", "wert": "400 V" },
-          { "schluessel": "Luftmenge", "wert": "1.685 cbm/h" },
-          { "schluessel": "Druck", "wert": "280 daPa" },
-          { "schluessel": "max. Ansaugöffnung", "wert": "102 mm" },
-          { "schluessel": "Ausblasöffnung", "wert": "100 mm" },
-          { "schluessel": "Filterfläche", "wert": "7,5 qm" },
-          { "schluessel": "Druckluftabreinigung", "wert": "automatisch" },
-          { "schluessel": "Kompressor", "wert": "inklusive" }
-        ],
-        "nl": [
-          { "schluessel": "Vermogen", "wert": "12,5 kW" },
-          { "schluessel": "Spanning", "wert": "400 V" },
-          { "schluessel": "Luchtvolume", "wert": "1.685 m³/u" },
-          { "schluessel": "Druk", "wert": "280 daPa" },
-          { "schluessel": "Max. zuigopening", "wert": "102 mm" },
-          { "schluessel": "Uitblaasopening", "wert": "100 mm" },
-          { "schluessel": "Filteroppervlak", "wert": "7,5 m²" },
-          { "schluessel": "Persluchtreiniging", "wert": "automatisch" },
-          { "schluessel": "Compressor", "wert": "inbegrepen" }
-        ],
-        "fr": [
-          { "schluessel": "Puissance", "wert": "12,5 kW" },
-          { "schluessel": "Tension", "wert": "400 V" },
-          { "schluessel": "Débit d’air", "wert": "1 685 m³/h" },
-          { "schluessel": "Pression", "wert": "280 daPa" },
-          { "schluessel": "Ouverture d’aspiration max.", "wert": "102 mm" },
-          { "schluessel": "Ouverture de refoulement", "wert": "100 mm" },
-          { "schluessel": "Surface filtrante", "wert": "7,5 m²" },
-          { "schluessel": "Nettoyage à air comprimé", "wert": "automatique" },
-          { "schluessel": "Compresseur", "wert": "inclus" }
-        ],
-        "en": [
-          { "schluessel": "Power", "wert": "12.5 kW" },
-          { "schluessel": "Voltage", "wert": "400 V" },
-          { "schluessel": "Air volume", "wert": "1,685 m³/h" },
-          { "schluessel": "Pressure", "wert": "280 daPa" },
-          { "schluessel": "Max. suction opening", "wert": "102 mm" },
-          { "schluessel": "Blow-out opening", "wert": "100 mm" },
-          { "schluessel": "Filter area", "wert": "7.5 m²" },
-          { "schluessel": "Compressed air cleaning", "wert": "automatic" },
-          { "schluessel": "Compressor", "wert": "included" }
-        ]
-      }
-    },
-    {
-      "sku": "FD-5F",
-      "artikelname": {
-        "de": "Filtergerät FD-5F",
-        "nl": "Filterapparaat FD-5F",
-        "fr": "Appareil de filtration FD-5F",
-        "en": "Filter unit FD-5F"
-      },
-      "einleitungstext": {
-        "de": "<p>Das kompakte Filtergerät FD-5F bietet 5,5 kW Leistung bei 670 cbm/h Luftmenge. Mit Frequenzumrichter und automatischer Druckluftabreinigung sorgt es für effiziente und saubere Luft in kleineren bis mittleren Anlagen. Die 7,5 qm Filterfläche und der integrierte Kompressor garantieren zuverlässigen Betrieb.</p>",
-        "nl": "<p>Het compacte FD-5F filterapparaat levert 5,5 kW vermogen bij 670 m³/u luchtvolume. Met frequentieomvormer en automatische persluchtreiniging zorgt het voor efficiënte en schone lucht in kleine tot middelgrote installaties. Het filteroppervlak van 7,5 m² en de geïntegreerde compressor garanderen betrouwbare werking.</p>",
-        "fr": "<p>L’appareil de filtration compact FD-5F offre 5,5 kW de puissance avec un débit d’air de 670 m³/h. Avec variateur de fréquence et nettoyage automatique à air comprimé, il assure une purification efficace de l’air dans les installations petites à moyennes. La surface filtrante de 7,5 m² et le compresseur intégré garantissent un fonctionnement fiable.</p>",
-        "en": "<p>The compact FD-5F filter unit provides 5.5 kW power at 670 m³/h air volume. Equipped with frequency inverter and automatic compressed air cleaning, it ensures efficient and clean air in small to medium systems. The 7.5 m² filter area and integrated compressor guarantee reliable operation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Leistung", "wert": "5,5 kW" },
-          { "schluessel": "Spannung", "wert": "400 V" },
-          { "schluessel": "Luftmenge", "wert": "670 cbm/h" },
-          { "schluessel": "Druck", "wert": "280 daPa" },
-          { "schluessel": "max. Ansaugöffnung", "wert": "76 mm" },
-          { "schluessel": "Ausblasöffnung", "wert": "80 mm" },
-          { "schluessel": "Filterfläche", "wert": "7,5 qm" },
-          { "schluessel": "Druckluftabreinigung", "wert": "automatisch" },
-          { "schluessel": "Kompressor", "wert": "inklusive" }
-        ],
-        "nl": [
-          { "schluessel": "Vermogen", "wert": "5,5 kW" },
-          { "schluessel": "Spanning", "wert": "400 V" },
-          { "schluessel": "Luchtvolume", "wert": "670 m³/u" },
-          { "schluessel": "Druk", "wert": "280 daPa" },
-          { "schluessel": "Max. zuigopening", "wert": "76 mm" },
-          { "schluessel": "Uitblaasopening", "wert": "80 mm" },
-          { "schluessel": "Filteroppervlak", "wert": "7,5 m²" },
-          { "schluessel": "Persluchtreiniging", "wert": "automatisch" },
-          { "schluessel": "Compressor", "wert": "inbegrepen" }
-        ],
-        "fr": [
-          { "schluessel": "Puissance", "wert": "5,5 kW" },
-          { "schluessel": "Tension", "wert": "400 V" },
-          { "schluessel": "Débit d’air", "wert": "670 m³/h" },
-          { "schluessel": "Pression", "wert": "280 daPa" },
-          { "schluessel": "Ouverture d’aspiration max.", "wert": "76 mm" },
-          { "schluessel": "Ouverture de refoulement", "wert": "80 mm" },
-          { "schluessel": "Surface filtrante", "wert": "7,5 m²" },
-          { "schluessel": "Nettoyage à air comprimé", "wert": "automatique" },
-          { "schluessel": "Compresseur", "wert": "inclus" }
-        ],
-        "en": [
-          { "schluessel": "Power", "wert": "5.5 kW" },
-          { "schluessel": "Voltage", "wert": "400 V" },
-          { "schluessel": "Air volume", "wert": "670 m³/h" },
-          { "schluessel": "Pressure", "wert": "280 daPa" },
-          { "schluessel": "Max. suction opening", "wert": "76 mm" },
-          { "schluessel": "Blow-out opening", "wert": "80 mm" },
-          { "schluessel": "Filter area", "wert": "7.5 m²" },
-          { "schluessel": "Compressed air cleaning", "wert": "automatic" },
-          { "schluessel": "Compressor", "wert": "included" }
-        ]
-      }
-    },
-    {
-      "sku": "FD-7F",
-      "artikelname": {
-        "de": "Filtergerät FD-7F",
-        "nl": "Filterapparaat FD-7F",
-        "fr": "Appareil de filtration FD-7F",
-        "en": "Filter unit FD-7F"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 7,5 kW Leistung und 670 cbm/h Luftmenge bietet das FD-7F Filtergerät starke Leistung in kompakter Bauweise. Die automatische Druckluftabreinigung und der Frequenzumrichter sorgen für effiziente und flexible Luftreinigung. Die 7,5 qm Filterfläche und der integrierte Kompressor machen es zur idealen Lösung für mittlere industrielle Anwendungen.</p>",
-        "nl": "<p>Het FD-7F filterapparaat levert 7,5 kW vermogen bij 670 m³/u luchtvolume in een compacte uitvoering. De automatische persluchtreiniging en frequentieomvormer zorgen voor efficiënte en flexibele luchtzuivering. Het filteroppervlak van 7,5 m² en de geïntegreerde compressor maken het ideaal voor middelgrote industriële toepassingen.</p>",
-        "fr": "<p>L’appareil de filtration FD-7F offre 7,5 kW de puissance avec un débit d’air de 670 m³/h dans un format compact. Le nettoyage automatique à air comprimé et le variateur de fréquence assurent une purification efficace et flexible de l’air. La surface filtrante de 7,5 m² et le compresseur intégré en font la solution idéale pour les applications industrielles moyennes.</p>",
-        "en": "<p>The FD-7F filter unit delivers 7.5 kW power at 670 m³/h air volume in a compact design. Automatic compressed air cleaning and frequency inverter ensure efficient and flexible air purification. The 7.5 m² filter area and integrated compressor make it the ideal solution for medium industrial applications.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Leistung", "wert": "7,5 kW" },
-          { "schluessel": "Spannung", "wert": "400 V" },
-          { "schluessel": "Luftmenge", "wert": "670 cbm/h" },
-          { "schluessel": "Druck", "wert": "300 daPa" },
-          { "schluessel": "max. Ansaugöffnung", "wert": "76 mm" },
-          { "schluessel": "Ausblasöffnung", "wert": "80 mm" },
-          { "schluessel": "Filterfläche", "wert": "7,5 qm" },
-          { "schluessel": "Druckluftabreinigung", "wert": "automatisch" },
-          { "schluessel": "Kompressor", "wert": "inklusive" }
-        ],
-        "nl": [
-          { "schluessel": "Vermogen", "wert": "7,5 kW" },
-          { "schluessel": "Spanning", "wert": "400 V" },
-          { "schluessel": "Luchtvolume", "wert": "670 m³/u" },
-          { "schluessel": "Druk", "wert": "300 daPa" },
-          { "schluessel": "Max. zuigopening", "wert": "76 mm" },
-          { "schluessel": "Uitblaasopening", "wert": "80 mm" },
-          { "schluessel": "Filteroppervlak", "wert": "7,5 m²" },
-          { "schluessel": "Persluchtreiniging", "wert": "automatisch" },
-          { "schluessel": "Compressor", "wert": "inbegrepen" }
-        ],
-        "fr": [
-          { "schluessel": "Puissance", "wert": "7,5 kW" },
-          { "schluessel": "Tension", "wert": "400 V" },
-          { "schluessel": "Débit d’air", "wert": "670 m³/h" },
-          { "schluessel": "Pression", "wert": "300 daPa" },
-          { "schluessel": "Ouverture d’aspiration max.", "wert": "76 mm" },
-          { "schluessel": "Ouverture de refoulement", "wert": "80 mm" },
-          { "schluessel": "Surface filtrante", "wert": "7,5 m²" },
-          { "schluessel": "Nettoyage à air comprimé", "wert": "automatique" },
-          { "schluessel": "Compresseur", "wert": "inclus" }
-        ],
-        "en": [
-          { "schluessel": "Power", "wert": "7.5 kW" },
-          { "schluessel": "Voltage", "wert": "400 V" },
-          { "schluessel": "Air volume", "wert": "670 m³/h" },
-          { "schluessel": "Pressure", "wert": "300 daPa" },
-          { "schluessel": "Max. suction opening", "wert": "76 mm" },
-          { "schluessel": "Blow-out opening", "wert": "80 mm" },
-          { "schluessel": "Filter area", "wert": "7.5 m²" },
-          { "schluessel": "Compressed air cleaning", "wert": "automatic" },
-          { "schluessel": "Compressor", "wert": "included" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "FD-002",
+    "master": [
+        {
+            "artikelnummer": "FD-002",
+            "artikelname": "Filtergerät FD mit Frequenzumrichter autom. Druckluftabrein.",
+            "kurzbeschreibung": "",
+            "afs_artikel_id": 51580,
+            "meta_title": "Filtergerät FD mit Frequenzumrichter autom. Druckluftabrein.",
+            "meta_description": "Filtergerät FD mit Frequenzumrichter autom. Druckluftabrein. &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FD-13F",
+            "artikelname": "Filtergerät-FD-13F",
+            "kurzbeschreibung": "Filtergerät \"FD-13F\" Leistung: 12,5 KW, 400V Mit Frequenzumrichter Luftmenge: 1.685 cbm/h Druck: 280 daPa max. Ansaugöffnung: 102mm Ausblasöffnung: 100mm Druckluftabreinigung automatisch Filterfläche: 7,5 qm inkl. Kompressor für Druckluft",
+            "afs_artikel_id": 48437,
+            "meta_title": "Filtergerät-FD-13F",
+            "meta_description": "Filtergerät-FD-13F &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FD-5F",
+            "artikelname": "Filtergerät-FD-5F",
+            "kurzbeschreibung": "Filtergerät \"FD-5F\" Leistung: 5,5 KW, 400V Mit Frequenzumrichter Luftmenge: 670 cbm/h Druck: 280 daPa max. Ansaugöffnung: 76mm Ausblasöffnung: 80mm Druckluftabreinigung automatisch Filterfläche: 7,5 qm inkl. Kompressor für Druckluft",
+            "afs_artikel_id": 48434,
+            "meta_title": "Filtergerät-FD-5F",
+            "meta_description": "Filtergerät-FD-5F &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "FD-7F",
+            "artikelname": "Filtergerät-FD-7F",
+            "kurzbeschreibung": "Filtergerät \"FD-7F\" Leistung: 7,5 KW, 400V Mit Frequenzumrichter Luftmenge: 670 cbm/h Druck: 300 daPa max. Ansaugöffnung: 76mm Ausblasöffnung: 80mm Druckluftabreinigung automatisch Filterfläche: 7,5 qm inkl. Kompressor für Druckluft",
+            "afs_artikel_id": 48435,
+            "meta_title": "Filtergerät-FD-7F",
+            "meta_description": "Filtergerät-FD-7F &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

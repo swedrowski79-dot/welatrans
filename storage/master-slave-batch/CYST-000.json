@@ -1,239 +1,54 @@
 {
-  "artikelname": {
-    "de": "Zyklon-Stütze CYST, Stahl lackiert",
-    "nl": "Cycloonsteun CYST, gecoat staal",
-    "fr": "Support cyclone CYST, acier peint",
-    "en": "Cyclone Support CYST, painted steel"
-  },
-  "werbetext": {
-    "de": "<p><strong>Robuste Zyklon-Stütze CYST – die stabile Basis für Ihre Absauganlage.</strong> Mit dieser langlebigen Stahlkonstruktion sichern Sie die zuverlässige Aufstellung Ihres Zyklons und sorgen für eine sichere und effiziente Absaugung. Die lackierte Oberfläche schützt vor Korrosion und garantiert eine lange Lebensdauer, selbst unter anspruchsvollen Industriebedingungen.</p><p>Ideal geeignet für den Einsatz in industriellen Absauganlagen, unterstützt die Zyklon-Stütze CYST die optimale Positionierung Ihres Zyklons mit einem festen Abstand zum Auslauf. So profitieren Sie von maximaler Stabilität und einem reibungslosen Materialfluss.</p><ul><li>Korrosionsbeständige Lackierung in RAL 5010</li><li>Standard-Abstand von 1.000 mm zum Auslauf</li><li>Passend für verschiedene Zyklon-Typen</li><li>Einfache Montage und langlebige Konstruktion</li></ul>",
-    "nl": "<p><strong>Stevige Cycloonsteun CYST – de betrouwbare basis voor uw afzuigsysteem.</strong> Met deze duurzame stalen constructie zorgt u voor een stabiele plaatsing van uw cycloon en garandeert u een veilige en efficiënte afzuiging. De gecoate oppervlakte beschermt tegen corrosie en garandeert een lange levensduur, zelfs onder zware industriële omstandigheden.</p><p>Perfect geschikt voor gebruik in industriële afzuigsystemen ondersteunt de Cycloonsteun CYST de optimale positionering van uw cycloon met een vaste afstand tot de uitlaat. Zo profiteert u van maximale stabiliteit en een soepel materiaaltransport.</p><ul><li>Corrosiebestendige coating in RAL 5010</li><li>Standaardafstand van 1.000 mm tot de uitlaat</li><li>Geschikt voor verschillende cycloontypes</li><li>Eenvoudige montage en duurzame constructie</li></ul>",
-    "fr": "<p><strong>Support cyclone CYST robuste – la base fiable pour votre système d’aspiration.</strong> Avec cette construction en acier durable, vous assurez une installation stable de votre cyclone et garantissez une aspiration sûre et efficace. La surface peinte protège contre la corrosion et assure une longue durée de vie, même dans des conditions industrielles exigeantes.</p><p>Idéal pour une utilisation dans les systèmes d’aspiration industriels, le support cyclone CYST permet un positionnement optimal de votre cyclone avec une distance fixe par rapport à la sortie. Vous bénéficiez ainsi d’une stabilité maximale et d’un flux de matériau fluide.</p><ul><li>Revêtement anticorrosion en RAL 5010</li><li>Distance standard de 1 000 mm à la sortie</li><li>Compatible avec plusieurs types de cyclone</li><li>Montage facile et construction durable</li></ul>",
-    "en": "<p><strong>Robust Cyclone Support CYST – the stable foundation for your extraction system.</strong> This durable steel construction ensures reliable positioning of your cyclone and guarantees safe and efficient extraction. The painted surface protects against corrosion and ensures a long service life, even under demanding industrial conditions.</p><p>Perfectly suited for industrial extraction systems, the Cyclone Support CYST maintains an optimal position with a fixed distance to the outlet. Benefit from maximum stability and smooth material flow.</p><ul><li>Corrosion-resistant coating in RAL 5010</li><li>Standard distance of 1,000 mm to the outlet</li><li>Compatible with various cyclone types</li><li>Easy installation and durable design</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die Zyklon-Stütze CYST aus lackiertem Stahl bietet Ihnen eine stabile und langlebige Basis für Ihre Zyklonabscheider. Mit einem standardisierten Abstand von 1.000 mm zum Auslauf sorgt sie für optimale Positionierung und sicheren Stand. Die robuste Konstruktion mit Korrosionsschutz in RAL 5010 macht sie ideal für den industriellen Einsatz.</p>",
-    "nl": "<p>De Cycloonsteun CYST van gecoat staal biedt een stabiele en duurzame basis voor uw cycloonafscheiders. Met een standaardafstand van 1.000 mm tot de uitlaat zorgt hij voor een optimale positionering en stevige ondersteuning. De robuuste constructie met corrosiebescherming in RAL 5010 maakt hem ideaal voor industrieel gebruik.</p>",
-    "fr": "<p>Le support cyclone CYST en acier peint vous offre une base stable et durable pour vos séparateurs cycloniques. Avec une distance standard de 1 000 mm à la sortie, il garantit un positionnement optimal et une bonne stabilité. Sa construction robuste avec protection anticorrosion en RAL 5010 le rend idéal pour une utilisation industrielle.</p>",
-    "en": "<p>The Cyclone Support CYST made of painted steel provides a stable and durable base for your cyclone separators. With a standard distance of 1,000 mm to the outlet, it ensures optimal positioning and secure footing. The robust construction with corrosion protection in RAL 5010 makes it ideal for industrial use.</p>"
-  },
-  "meta_title": {
-    "de": "CYST-000",
-    "nl": "CYST-000",
-    "fr": "CYST-000",
-    "en": "CYST-000"
-  },
-  "meta_description": {
-    "de": "CYST-000 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "CYST-000 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "CYST-000 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
-    "en": "CYST-000 &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "CYST-020",
-      "artikelname": {
-        "de": "Zyklon-Stützen Typ CYST-020, Stahl lackiert",
-        "nl": "Cycloonsteun type CYST-020, gecoat staal",
-        "fr": "Support cyclone type CYST-020, acier peint",
-        "en": "Cyclone Support type CYST-020, painted steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Zyklon-Stütze Typ CYST-020 ist speziell für den Zyklon Typ CYLA-020 konzipiert. Sie bietet eine stabile Stahlkonstruktion mit einer Lackierung in RAL 5010 und garantiert einen Abstand von 1.000 mm vom Aufstellungsort zum Auslauf. So sichern Sie eine optimale Funktion Ihrer Absauganlage.</p>",
-        "nl": "<p>De Cycloonsteun type CYST-020 is speciaal ontworpen voor cycloon type CYLA-020. Hij biedt een stevige stalen constructie met een coating in RAL 5010 en garandeert een afstand van 1.000 mm van de plaatsing tot de uitlaat. Zo zorgt u voor een optimale werking van uw afzuigsysteem.</p>",
-        "fr": "<p>Le support cyclone type CYST-020 est spécialement conçu pour le cyclone type CYLA-020. Il offre une construction en acier robuste avec une peinture en RAL 5010 et garantit une distance de 1 000 mm entre la base et la sortie. Vous assurez ainsi un fonctionnement optimal de votre système d’aspiration.</p>",
-        "en": "<p>The Cyclone Support type CYST-020 is specially designed for cyclone type CYLA-020. It features a sturdy steel construction with RAL 5010 coating and guarantees a 1,000 mm distance from the base to the outlet. This ensures optimal performance of your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahl lackiert" },
-          { "schluessel": "Abstand Aufstellfläche zum Auslauf", "wert": "1.000 mm" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" },
-          { "schluessel": "Passend für Zyklon Typ", "wert": "CYLA-020" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "Gecoat staal" },
-          { "schluessel": "Afstand plaatsing tot uitlaat", "wert": "1.000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Geschikt voor cycloon type", "wert": "CYLA-020" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "Acier peint" },
-          { "schluessel": "Distance base à la sortie", "wert": "1 000 mm" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" },
-          { "schluessel": "Compatible avec cyclone type", "wert": "CYLA-020" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "Painted steel" },
-          { "schluessel": "Distance base to outlet", "wert": "1,000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Suitable for cyclone type", "wert": "CYLA-020" }
-        ]
-      }
-    },
-    {
-      "sku": "CYST-035",
-      "artikelname": {
-        "de": "Zyklon-Stützen Typ CYST-035, Stahl lackiert",
-        "nl": "Cycloonsteun type CYST-035, gecoat staal",
-        "fr": "Support cyclone type CYST-035, acier peint",
-        "en": "Cyclone Support type CYST-035, painted steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Zyklon-Stütze Typ CYST-035 ist optimal abgestimmt auf den Zyklon Typ CYLA-035. Sie überzeugt mit robustem Stahl, einer schützenden RAL 5010 Lackierung und einem festen Abstand von 1.000 mm zum Auslauf. So gewährleisten Sie eine sichere und effiziente Absaugung.</p>",
-        "nl": "<p>De Cycloonsteun type CYST-035 is perfect afgestemd op cycloon type CYLA-035. Hij overtuigt met stevig staal, een beschermende RAL 5010 coating en een vaste afstand van 1.000 mm tot de uitlaat. Zo garandeert u een veilige en efficiënte afzuiging.</p>",
-        "fr": "<p>Le support cyclone type CYST-035 est parfaitement adapté au cyclone type CYLA-035. Il se distingue par son acier robuste, sa peinture protectrice RAL 5010 et une distance fixe de 1 000 mm à la sortie. Vous assurez ainsi une aspiration sûre et efficace.</p>",
-        "en": "<p>The Cyclone Support type CYST-035 is perfectly matched to cyclone type CYLA-035. It features sturdy steel, protective RAL 5010 coating, and a fixed 1,000 mm distance to the outlet. This ensures safe and efficient extraction.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahl lackiert" },
-          { "schluessel": "Abstand Aufstellfläche zum Auslauf", "wert": "1.000 mm" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" },
-          { "schluessel": "Passend für Zyklon Typ", "wert": "CYLA-035" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "Gecoat staal" },
-          { "schluessel": "Afstand plaatsing tot uitlaat", "wert": "1.000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Geschikt voor cycloon type", "wert": "CYLA-035" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "Acier peint" },
-          { "schluessel": "Distance base à la sortie", "wert": "1 000 mm" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" },
-          { "schluessel": "Compatible avec cyclone type", "wert": "CYLA-035" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "Painted steel" },
-          { "schluessel": "Distance base to outlet", "wert": "1,000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Suitable for cyclone type", "wert": "CYLA-035" }
-        ]
-      }
-    },
-    {
-      "sku": "CYST-050",
-      "artikelname": {
-        "de": "Zyklon-Stützen Typ CYST-050, Stahl lackiert",
-        "nl": "Cycloonsteun type CYST-050, gecoat staal",
-        "fr": "Support cyclone type CYST-050, acier peint",
-        "en": "Cyclone Support type CYST-050, painted steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Zyklon-Stütze Typ CYST-050 wurde für den Zyklon Typ CYLA-050 entwickelt. Sie zeichnet sich durch ihre stabile Stahlkonstruktion, eine schützende RAL 5010 Lackierung und einen Abstand von 1.000 mm zum Auslauf aus. So sichern Sie eine zuverlässige und langlebige Absaugung.</p>",
-        "nl": "<p>De Cycloonsteun type CYST-050 is ontworpen voor cycloon type CYLA-050. Hij kenmerkt zich door een stevige stalen constructie, een beschermende RAL 5010 coating en een afstand van 1.000 mm tot de uitlaat. Zo garandeert u een betrouwbare en duurzame afzuiging.</p>",
-        "fr": "<p>Le support cyclone type CYST-050 a été conçu pour le cyclone type CYLA-050. Il se distingue par sa construction en acier robuste, sa peinture protectrice RAL 5010 et une distance de 1 000 mm à la sortie. Vous assurez ainsi une aspiration fiable et durable.</p>",
-        "en": "<p>The Cyclone Support type CYST-050 is designed for cyclone type CYLA-050. It features a stable steel construction, protective RAL 5010 coating, and a 1,000 mm distance to the outlet. This ensures reliable and durable extraction.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahl lackiert" },
-          { "schluessel": "Abstand Aufstellfläche zum Auslauf", "wert": "1.000 mm" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" },
-          { "schluessel": "Passend für Zyklon Typ", "wert": "CYLA-050" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "Gecoat staal" },
-          { "schluessel": "Afstand plaatsing tot uitlaat", "wert": "1.000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Geschikt voor cycloon type", "wert": "CYLA-050" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "Acier peint" },
-          { "schluessel": "Distance base à la sortie", "wert": "1 000 mm" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" },
-          { "schluessel": "Compatible avec cyclone type", "wert": "CYLA-050" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "Painted steel" },
-          { "schluessel": "Distance base to outlet", "wert": "1,000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Suitable for cyclone type", "wert": "CYLA-050" }
-        ]
-      }
-    },
-    {
-      "sku": "CYST-065",
-      "artikelname": {
-        "de": "Zyklon-Stützen Typ CYST-065, Stahl lackiert",
-        "nl": "Cycloonsteun type CYST-065, gecoat staal",
-        "fr": "Support cyclone type CYST-065, acier peint",
-        "en": "Cyclone Support type CYST-065, painted steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Zyklon-Stütze Typ CYST-065 ist passend für den Zyklon Typ CYLA-065. Sie besticht durch eine stabile Stahlbauweise, eine schützende RAL 5010 Lackierung und einen Abstand von 1.000 mm vom Aufstellungsort zum Auslauf. So garantieren Sie eine sichere und effiziente Absaugung.</p>",
-        "nl": "<p>De Cycloonsteun type CYST-065 is geschikt voor cycloon type CYLA-065. Hij valt op door zijn stevige stalen constructie, beschermende RAL 5010 coating en een afstand van 1.000 mm van de plaatsing tot de uitlaat. Zo garandeert u een veilige en efficiënte afzuiging.</p>",
-        "fr": "<p>Le support cyclone type CYST-065 convient au cyclone type CYLA-065. Il se distingue par sa construction en acier robuste, sa peinture protectrice RAL 5010 et une distance de 1 000 mm entre la base et la sortie. Vous assurez ainsi une aspiration sûre et efficace.</p>",
-        "en": "<p>The Cyclone Support type CYST-065 fits cyclone type CYLA-065. It features sturdy steel construction, protective RAL 5010 coating, and a 1,000 mm distance from base to outlet. This guarantees safe and efficient extraction.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahl lackiert" },
-          { "schluessel": "Abstand Aufstellfläche zum Auslauf", "wert": "1.000 mm" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" },
-          { "schluessel": "Passend für Zyklon Typ", "wert": "CYLA-065" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "Gecoat staal" },
-          { "schluessel": "Afstand plaatsing tot uitlaat", "wert": "1.000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Geschikt voor cycloon type", "wert": "CYLA-065" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "Acier peint" },
-          { "schluessel": "Distance base à la sortie", "wert": "1 000 mm" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" },
-          { "schluessel": "Compatible avec cyclone type", "wert": "CYLA-065" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "Painted steel" },
-          { "schluessel": "Distance base to outlet", "wert": "1,000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Suitable for cyclone type", "wert": "CYLA-065" }
-        ]
-      }
-    },
-    {
-      "sku": "CYST-100",
-      "artikelname": {
-        "de": "Zyklon-Stützen Typ CYST-100, Stahl lackiert",
-        "nl": "Cycloonsteun type CYST-100, gecoat staal",
-        "fr": "Support cyclone type CYST-100, acier peint",
-        "en": "Cyclone Support type CYST-100, painted steel"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Zyklon-Stütze Typ CYST-100 ist für den Zyklon Typ CYLA-100 ausgelegt. Sie überzeugt durch stabile Stahlqualität, eine schützende RAL 5010 Lackierung und einen Abstand von 1.000 mm zum Auslauf. Damit sichern Sie eine langlebige und sichere Absaugung in Ihrer Anlage.</p>",
-        "nl": "<p>De Cycloonsteun type CYST-100 is ontworpen voor cycloon type CYLA-100. Hij overtuigt met stabiele staalkwaliteit, een beschermende RAL 5010 coating en een afstand van 1.000 mm tot de uitlaat. Zo garandeert u een duurzame en veilige afzuiging in uw systeem.</p>",
-        "fr": "<p>Le support cyclone type CYST-100 est conçu pour le cyclone type CYLA-100. Il séduit par sa qualité d’acier stable, sa peinture protectrice RAL 5010 et une distance de 1 000 mm à la sortie. Vous assurez ainsi une aspiration durable et sûre dans votre installation.</p>",
-        "en": "<p>The Cyclone Support type CYST-100 is designed for cyclone type CYLA-100. It impresses with stable steel quality, protective RAL 5010 coating, and a 1,000 mm distance to the outlet. This ensures durable and safe extraction in your system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahl lackiert" },
-          { "schluessel": "Abstand Aufstellfläche zum Auslauf", "wert": "1.000 mm" },
-          { "schluessel": "Lackierung", "wert": "RAL 5010" },
-          { "schluessel": "Passend für Zyklon Typ", "wert": "CYLA-100" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "Gecoat staal" },
-          { "schluessel": "Afstand plaatsing tot uitlaat", "wert": "1.000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Geschikt voor cycloon type", "wert": "CYLA-100" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "Acier peint" },
-          { "schluessel": "Distance base à la sortie", "wert": "1 000 mm" },
-          { "schluessel": "Peinture", "wert": "RAL 5010" },
-          { "schluessel": "Compatible avec cyclone type", "wert": "CYLA-100" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "Painted steel" },
-          { "schluessel": "Distance base to outlet", "wert": "1,000 mm" },
-          { "schluessel": "Coating", "wert": "RAL 5010" },
-          { "schluessel": "Suitable for cyclone type", "wert": "CYLA-100" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "CYST-000",
+    "master": [
+        {
+            "artikelnummer": "CYST-000",
+            "artikelname": "Zyklon-Stütze CYST, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon-Stützen Typ CYST, 1 Satz bestehend aus 4x Stützen, Stahl lackiert RAL 5010",
+            "afs_artikel_id": 51470,
+            "meta_title": "Zyklon-Stütze CYST, Stahl lackiert",
+            "meta_description": "Zyklon-Stütze CYST, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYST-020",
+            "artikelname": "Zyklon-Stützen Typ CYST-020, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon-Stützen Typ CYST, 1 Satz bestehend aus 4x Stützen, Stahl lackiert RAL 5010 für Zyklon : CYLA-020 Höhe unter Zyklon Auslauf : 1000mm : Ausführung inkl. Fußplatten und Verstrebungen : Material Stahl : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50938,
+            "meta_title": "Zyklon-Stützen Typ CYST-020, Stahl lackiert",
+            "meta_description": "Zyklon-Stützen Typ CYST-020, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYST-035",
+            "artikelname": "Zyklon-Stützen Typ CYST-035, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon-Stützen Typ CYST, 1 Satz bestehend aus 4x Stützen, Stahl lackiert RAL 5010 für Zyklon : CYLA-035 Höhe unter Zyklon Auslauf : 1000mm : Ausführung inkl. Fußplatten und Verstrebungen : Material Stahl : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50939,
+            "meta_title": "Zyklon-Stützen Typ CYST-035, Stahl lackiert",
+            "meta_description": "Zyklon-Stützen Typ CYST-035, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYST-050",
+            "artikelname": "Zyklon-Stützen Typ CYST-050, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon-Stützen Typ CYST, 1 Satz bestehend aus 4x Stützen, Stahl lackiert RAL 5010 für Zyklon : CYLA-050 Höhe unter Zyklon Auslauf : 1000mm : Ausführung inkl. Fußplatten und Verstrebungen : Material Stahl : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50940,
+            "meta_title": "Zyklon-Stützen Typ CYST-050, Stahl lackiert",
+            "meta_description": "Zyklon-Stützen Typ CYST-050, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYST-065",
+            "artikelname": "Zyklon-Stützen Typ CYST-065, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon-Stützen Typ CYST, 1 Satz bestehend aus 4x Stützen, Stahl lackiert RAL 5010 für Zyklon : CYLA-065 Höhe unter Zyklon Auslauf : 1000mm : Ausführung inkl. Fußplatten und Verstrebungen : Material Stahl : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50941,
+            "meta_title": "Zyklon-Stützen Typ CYST-065, Stahl lackiert",
+            "meta_description": "Zyklon-Stützen Typ CYST-065, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CYST-100",
+            "artikelname": "Zyklon-Stützen Typ CYST-100, Stahl lackiert",
+            "kurzbeschreibung": "Zyklon-Stützen Typ CYST, 1 Satz bestehend aus 4x Stützen, Stahl lackiert RAL 5010 für Zyklon : CYLA-100 Höhe unter Zyklon Auslauf : 1000mm : Ausführung inkl. Fußplatten und Verstrebungen : Material Stahl : Beschichtung lackiert RAL 5010 :",
+            "afs_artikel_id": 50942,
+            "meta_title": "Zyklon-Stützen Typ CYST-100, Stahl lackiert",
+            "meta_description": "Zyklon-Stützen Typ CYST-100, Stahl lackiert &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

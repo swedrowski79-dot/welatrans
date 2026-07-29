@@ -1,0 +1,326 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "SSPI-000",
+    "master": [
+        {
+            "artikelnummer": "SSPI-000",
+            "artikelname": "Rohr SSPI gefalzt mit Bord Edelstahl",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl",
+            "afs_artikel_id": 52013,
+            "meta_title": "Rohr SSPI gefalzt mit Bord Edelstahl",
+            "meta_description": "Rohr SSPI gefalzt mit Bord Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-080-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI-NW080-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 80mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38720,
+            "meta_title": "Rohr SSPI-NW080-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI-NW080-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-080-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI-NW080-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 80mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38718,
+            "meta_title": "Rohr SSPI-NW080-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI-NW080-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-100-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW100-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 100mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38719,
+            "meta_title": "Rohr SSPI NW100-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW100-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-100-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW100-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 100mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38721,
+            "meta_title": "Rohr SSPI NW100-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW100-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-120-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW120-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 120mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38722,
+            "meta_title": "Rohr SSPI NW120-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW120-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-120-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW120-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 120mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38723,
+            "meta_title": "Rohr SSPI NW120-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW120-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-125-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW125-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 125mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38724,
+            "meta_title": "Rohr SSPI NW125-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW125-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-125-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW125-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 125mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38725,
+            "meta_title": "Rohr SSPI NW125-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW125-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-140-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW140-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 140mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38726,
+            "meta_title": "Rohr SSPI NW140-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW140-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-140-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW140-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 140mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38727,
+            "meta_title": "Rohr SSPI NW140-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW140-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-150-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW150-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 150mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38728,
+            "meta_title": "Rohr SSPI NW150-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW150-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-150-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW150-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 150mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38729,
+            "meta_title": "Rohr SSPI NW150-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW150-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-160-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW160-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 160mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38730,
+            "meta_title": "Rohr SSPI NW160-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW160-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-160-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW160-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 160mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38731,
+            "meta_title": "Rohr SSPI NW160-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW160-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-160-1.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW160-1.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 160mm Einbaulänge : 1490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 63940,
+            "meta_title": "Rohr SSPI NW160-1.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW160-1.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-180-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW180-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 180mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38732,
+            "meta_title": "Rohr SSPI NW180-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW180-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-180-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW180-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 180mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38733,
+            "meta_title": "Rohr SSPI NW180-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW180-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-200-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW200-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 200mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38734,
+            "meta_title": "Rohr SSPI NW200-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW200-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-200-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW200-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 200mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38735,
+            "meta_title": "Rohr SSPI NW200-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW200-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-220-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW220-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 220mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38736,
+            "meta_title": "Rohr SSPI NW220-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW220-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-220-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW220-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 220mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38737,
+            "meta_title": "Rohr SSPI NW220-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW220-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-225-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW225-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 225mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38738,
+            "meta_title": "Rohr SSPI NW225-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW225-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-225-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW225-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 225mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38739,
+            "meta_title": "Rohr SSPI NW225-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW225-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-250-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW250-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 250mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38740,
+            "meta_title": "Rohr SSPI NW250-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW250-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-250-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW250-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 250mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38741,
+            "meta_title": "Rohr SSPI NW250-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW250-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-280-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW280-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 280mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38742,
+            "meta_title": "Rohr SSPI NW280-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW280-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-280-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW280-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 280mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38743,
+            "meta_title": "Rohr SSPI NW280-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW280-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-300-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW300-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Rohr SSPI NW300 Edelstahl 0,5m mit E-Bord rollnahtgeschweisst",
+            "afs_artikel_id": 38744,
+            "meta_title": "Rohr SSPI NW300-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW300-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-300-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW300-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 300mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38745,
+            "meta_title": "Rohr SSPI NW300-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW300-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-315-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW315-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 300mm Einbaulänge : 490mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38746,
+            "meta_title": "Rohr SSPI NW315-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW315-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-315-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW315-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 315mm Einbaulänge : 990mm Material : Edelstahl, t=0,6mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38747,
+            "meta_title": "Rohr SSPI NW315-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW315-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-350-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW350-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 350mm Einbaulänge : 490mm Material : Edelstahl, t=0,8mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38748,
+            "meta_title": "Rohr SSPI NW350-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW350-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-350-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW350-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Rohr SSPI NW350 Edelstahl 1,0m mit E-Bord rollnahtgeschweisst",
+            "afs_artikel_id": 38749,
+            "meta_title": "Rohr SSPI NW350-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW350-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-400-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW400-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 400mm Einbaulänge : 490mm Material : Edelstahl, t=0,8mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38752,
+            "meta_title": "Rohr SSPI NW400-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW400-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-400-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW400-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 400mm Einbaulänge : 990mm Material : Edelstahl, t=0,8mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38753,
+            "meta_title": "Rohr SSPI NW400-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW400-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-450-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW450-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 450mm Einbaulänge : 490mm Material : Edelstahl, t=0,8mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38754,
+            "meta_title": "Rohr SSPI NW450-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW450-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-450-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW450-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 450mm Einbaulänge : 990mm Material : Edelstahl, t=0,8mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38755,
+            "meta_title": "Rohr SSPI NW450-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW450-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-500-0.5-Edelstahl",
+            "artikelname": "Rohr SSPI NW500-0.5m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 500mm Einbaulänge : 490mm Material : Edelstahl, t=0,8mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38756,
+            "meta_title": "Rohr SSPI NW500-0.5m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW500-0.5m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSPI-500-1.0-Edelstahl",
+            "artikelname": "Rohr SSPI NW500-1.0m-Edelstahl-rollnahtgeschweisst",
+            "kurzbeschreibung": "Absaugrohr Typ SSPI rollnahtgeschweisst, mit Bord für Spannschelle, Edelstahl Nennweite : 500mm Einbaulänge : 990mm Material : Edelstahl, t=0,8mm Ausführung : rollnahtgeschweisst Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38757,
+            "meta_title": "Rohr SSPI NW500-1.0m-Edelstahl-rollnahtgeschweisst",
+            "meta_description": "Rohr SSPI NW500-1.0m-Edelstahl-rollnahtgeschweisst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

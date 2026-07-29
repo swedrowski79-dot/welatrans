@@ -35,17 +35,17 @@ $currentTitle = $title ?? config('app.name');
 
         <nav class="sidebar-nav">
             <div class="sidebar-nav__label">Navigation</div>
-            <?php foreach ($navItems as $item): ?>
+            <?php foreach ($navItems as $navItem): ?>
                 <?php
-                $isActive = ($page ?? '') === $item['page']
-                    || ($item['page'] === 'missing-articles' && in_array(($page ?? ''), ['article-edit'], true))
-                    || ($item['page'] === 'missing-categories' && in_array(($page ?? ''), ['category-edit'], true))
-                    || ($item['page'] === 'missing-attributes' && in_array(($page ?? ''), ['attribute-edit'], true))
-                    || ($item['page'] === 'backups' && in_array(($page ?? ''), ['backups-download'], true));
+                $isActive = ($page ?? '') === $navItem['page']
+                    || ($navItem['page'] === 'missing-articles' && in_array(($page ?? ''), ['article-edit'], true))
+                    || ($navItem['page'] === 'missing-categories' && in_array(($page ?? ''), ['category-edit'], true))
+                    || ($navItem['page'] === 'missing-attributes' && in_array(($page ?? ''), ['attribute-edit'], true))
+                    || ($navItem['page'] === 'backups' && in_array(($page ?? ''), ['backups-download'], true));
                 ?>
-                <a class="sidebar-link <?= $isActive ? 'is-active' : '' ?>" href="<?= e($item['url']) ?>">
-                    <i class="bi <?= e($item['icon']) ?>"></i>
-                    <span><?= e($item['label']) ?></span>
+                <a class="sidebar-link <?= $isActive ? 'is-active' : '' ?>" href="<?= e($navItem['url']) ?>">
+                    <i class="bi <?= e($navItem['icon']) ?>"></i>
+                    <span><?= e($navItem['label']) ?></span>
                 </a>
             <?php endforeach; ?>
         </nav>

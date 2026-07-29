@@ -1,1 +1,0 @@
-HTTP 429: {"error":{"code":"RateLimitReached","message":"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying.","details":"Rate limit of 60000 per 60s exceeded for UserByModelByMinuteTokens. Please wait 33 seconds before retrying."}}

@@ -1,367 +1,198 @@
 {
-  "artikelname": {
-    "de": "Schlauchstutzen Typ GANI mit Bord verzinkt",
-    "nl": "Slangtule type GANI met rand verzinkt",
-    "fr": "Manchon de tuyau type GANI avec bord galvanisé",
-    "en": "Hose Connector Type GANI with Galvanized Flange"
-  },
-  "werbetext": {
-    "de": "<p>Entdecken Sie den robusten Schlauchstutzen Typ GANI mit verzinktem Bord – Ihr zuverlässiger Partner für industrielle Absaugsysteme. Dieser Stutzen überzeugt durch seine langlebige Verzinkung, die optimalen Schutz vor Korrosion bietet und somit eine lange Lebensdauer garantiert. Dank seiner passgenauen Bauweise fügt er sich nahtlos in Ihr Absaugsystem ein und sorgt für eine sichere Verbindung.</p><p>Profitieren Sie von einer einfachen Montage und hoher Stabilität, die Ihren Arbeitsalltag erleichtern. Ob im Handwerk oder in der Industrie – der GANI Schlauchstutzen ist vielseitig einsetzbar und unterstützt Sie dabei, Ihre Absauganlage effizient und sicher zu betreiben.</p><ul><li>Korrosionsschutz durch verzinkte Oberfläche</li><li>Passgenaue Verbindung für zuverlässigen Halt</li><li>Robust und langlebig für den industriellen Einsatz</li><li>Einfache Montage und Integration</li></ul>",
-    "nl": "<p>Ontdek de robuuste slangtule type GANI met verzinkte rand – uw betrouwbare partner voor industriële afzuigsystemen. Deze tule overtuigt met zijn duurzame verzinking die optimale bescherming tegen corrosie biedt en daardoor een lange levensduur garandeert. Dankzij het nauwkeurige ontwerp past hij perfect in uw afzuigsysteem en zorgt voor een veilige verbinding.</p><p>Profiteer van eenvoudige montage en hoge stabiliteit die uw werkdag vergemakkelijken. Of het nu in de ambacht of industrie is – de GANI slangtule is veelzijdig inzetbaar en helpt u uw afzuiginstallatie efficiënt en veilig te laten werken.</p><ul><li>Corrosiebescherming door verzinkte oppervlakte</li><li>Perfecte aansluiting voor betrouwbare grip</li><li>Robuust en duurzaam voor industrieel gebruik</li><li>Eenvoudige montage en integratie</li></ul>",
-    "fr": "<p>Découvrez le manchon de tuyau robuste type GANI avec bord galvanisé – votre partenaire fiable pour les systèmes d'aspiration industriels. Ce manchon séduit par sa galvanisation durable offrant une protection optimale contre la corrosion et garantissant ainsi une longue durée de vie. Grâce à sa conception précise, il s'intègre parfaitement à votre système d'aspiration et assure une connexion sécurisée.</p><p>Bénéficiez d'une installation facile et d'une grande stabilité qui facilitent votre quotidien professionnel. Que ce soit dans l'artisanat ou l'industrie, le manchon GANI est polyvalent et vous aide à exploiter votre installation d'aspiration de manière efficace et sûre.</p><ul><li>Protection contre la corrosion grâce à la surface galvanisée</li><li>Connexion précise pour une tenue fiable</li><li>Robuste et durable pour une utilisation industrielle</li><li>Installation et intégration simples</li></ul>",
-    "en": "<p>Discover the sturdy Hose Connector Type GANI with galvanized flange – your reliable partner for industrial extraction systems. This connector impresses with its durable galvanization providing optimal corrosion protection and ensuring a long service life. Thanks to its precise design, it fits seamlessly into your extraction system and guarantees a secure connection.</p><p>Benefit from easy installation and high stability that make your workday easier. Whether in craftsmanship or industry, the GANI hose connector is versatile and helps you operate your extraction system efficiently and safely.</p><ul><li>Corrosion protection through galvanized surface</li><li>Precise fit for reliable hold</li><li>Robust and durable for industrial use</li><li>Easy installation and integration</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Der Schlauchstutzen Typ GANI mit verzinktem Bord ist die perfekte Verbindungslösung für Ihre Absauganlage. Er besticht durch seine langlebige Verzinkung, die optimalen Korrosionsschutz bietet, und seine passgenaue Bauweise für eine sichere Montage. Ideal für den industriellen Einsatz, sorgt er für eine stabile und dichte Verbindung zwischen Schlauch und Rohr.</p>",
-    "nl": "<p>De slangtule type GANI met verzinkte rand is de perfecte verbindingsoplossing voor uw afzuigsysteem. Hij valt op door zijn duurzame verzinking die optimale corrosiebescherming biedt en zijn nauwkeurige ontwerp voor een veilige montage. Ideaal voor industrieel gebruik, zorgt hij voor een stabiele en dichte verbinding tussen slang en buis.</p>",
-    "fr": "<p>Le manchon de tuyau type GANI avec bord galvanisé est la solution de connexion parfaite pour votre système d'aspiration. Il se distingue par sa galvanisation durable offrant une protection optimale contre la corrosion et sa conception précise pour un montage sécurisé. Idéal pour une utilisation industrielle, il assure une connexion stable et étanche entre le tuyau et le conduit.</p>",
-    "en": "<p>The Hose Connector Type GANI with galvanized flange is the perfect connection solution for your extraction system. It features durable galvanization for optimal corrosion protection and a precise design for secure installation. Ideal for industrial use, it ensures a stable and tight connection between hose and pipe.</p>"
-  },
-  "meta_title": {
-    "de": "Schlauchstutzen Typ GANI verzinkt | Welafix Industrietechnik",
-    "nl": "Slangtule type GANI verzinkt | Welafix Industrietechniek",
-    "fr": "Manchon tuyau type GANI galvanisé | Welafix Industrie",
-    "en": "Hose Connector Type GANI Galvanized | Welafix Industrial Technology"
-  },
-  "meta_description": {
-    "de": "Schlauchstutzen Typ GANI mit verzinktem Bord – langlebig, korrosionsgeschützt und einfach montierbar. Jetzt bei Welafix kaufen!",
-    "nl": "Slangtule type GANI met verzinkte rand – duurzaam, corrosiebestendig en eenvoudig te monteren. Nu kopen bij Welafix!",
-    "fr": "Manchon de tuyau type GANI avec bord galvanisé – durable, résistant à la corrosion et facile à monter. Achetez maintenant chez Welafix !",
-    "en": "Hose Connector Type GANI with galvanized flange – durable, corrosion-resistant and easy to install. Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "GANI-080",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW080-verzinkt",
-        "nl": "E-tule GANI-NW080 verzinkt",
-        "fr": "Manchon E GANI-NW080 galvanisé",
-        "en": "E-Connector GANI-NW080 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW080 verzinkt bietet eine robuste Verbindung mit einem Nennweite von 80 mm. Die verzinkte Oberfläche schützt zuverlässig vor Korrosion, während das Einfachbord eine sichere Montage gewährleistet. Perfekt für Absaugsysteme, die auf Langlebigkeit und Stabilität setzen.</p>",
-        "nl": "<p>De E-tule GANI-NW080 verzinkt biedt een robuuste verbinding met een nominale diameter van 80 mm. Het verzinkte oppervlak beschermt betrouwbaar tegen corrosie, terwijl de enkele rand een veilige montage garandeert. Perfect voor afzuigsystemen die duurzaamheid en stabiliteit vereisen.</p>",
-        "fr": "<p>Le manchon E GANI-NW080 galvanisé offre une connexion robuste avec un diamètre nominal de 80 mm. La surface galvanisée protège efficacement contre la corrosion, tandis que le bord simple assure un montage sécurisé. Parfait pour les systèmes d'aspiration nécessitant durabilité et stabilité.</p>",
-        "en": "<p>The E-Connector GANI-NW080 galvanized provides a sturdy connection with a nominal diameter of 80 mm. The galvanized surface reliably protects against corrosion, while the single flange ensures secure installation. Ideal for extraction systems demanding durability and stability.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "80 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "80 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "80 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "80 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    },
-    {
-      "sku": "GANI-100",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW100-verzinkt",
-        "nl": "E-tule GANI-NW100 verzinkt",
-        "fr": "Manchon E GANI-NW100 galvanisé",
-        "en": "E-Connector GANI-NW100 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW100 verzinkt überzeugt mit einer Nennweite von 100 mm und einer widerstandsfähigen verzinkten Oberfläche. Das Einfachbord sorgt für eine sichere und einfache Montage. Ideal für den Einsatz in langlebigen Absaugsystemen.</p>",
-        "nl": "<p>De E-tule GANI-NW100 verzinkt overtuigt met een nominale diameter van 100 mm en een duurzame verzinkte oppervlakte. De enkele rand zorgt voor een veilige en eenvoudige montage. Ideaal voor gebruik in duurzame afzuigsystemen.</p>",
-        "fr": "<p>Le manchon E GANI-NW100 galvanisé séduit par un diamètre nominal de 100 mm et une surface galvanisée résistante. Le bord simple garantit un montage sécurisé et facile. Idéal pour les systèmes d'aspiration durables.</p>",
-        "en": "<p>The E-Connector GANI-NW100 galvanized features a nominal diameter of 100 mm and a durable galvanized surface. The single flange ensures secure and easy installation. Perfect for use in long-lasting extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "100 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "100 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "100 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "100 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    },
-    {
-      "sku": "GANI-120",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW120-verzinkt",
-        "nl": "E-tule GANI-NW120 verzinkt",
-        "fr": "Manchon E GANI-NW120 galvanisé",
-        "en": "E-Connector GANI-NW120 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW120 verzinkt mit 120 mm Nennweite bietet eine stabile Verbindung dank verzinkter Oberfläche und Einfachbord. Er ist ideal für den Einsatz in robusten Absaugsystemen, die auf Zuverlässigkeit setzen.</p>",
-        "nl": "<p>De E-tule GANI-NW120 verzinkt met een nominale diameter van 120 mm biedt een stabiele verbinding dankzij de verzinkte oppervlakte en enkele rand. Ideaal voor gebruik in robuuste afzuigsystemen die betrouwbaarheid vereisen.</p>",
-        "fr": "<p>Le manchon E GANI-NW120 galvanisé avec un diamètre nominal de 120 mm offre une connexion stable grâce à sa surface galvanisée et son bord simple. Idéal pour les systèmes d'aspiration robustes nécessitant fiabilité.</p>",
-        "en": "<p>The E-Connector GANI-NW120 galvanized with a nominal diameter of 120 mm provides a stable connection thanks to its galvanized surface and single flange. Ideal for robust extraction systems requiring reliability.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "120 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "120 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "120 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "120 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    },
-    {
-      "sku": "GANI-125",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW125-verzinkt",
-        "nl": "E-tule GANI-NW125 verzinkt",
-        "fr": "Manchon E GANI-NW125 galvanisé",
-        "en": "E-Connector GANI-NW125 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW125 verzinkt verbindet mit 125 mm Nennweite und verzinkter Oberfläche sicher und langlebig. Das Einfachbord ermöglicht eine schnelle und feste Montage in Absaugsystemen.</p>",
-        "nl": "<p>De E-tule GANI-NW125 verzinkt verbindt met een nominale diameter van 125 mm en verzinkte oppervlakte veilig en duurzaam. De enkele rand zorgt voor een snelle en stevige montage in afzuigsystemen.</p>",
-        "fr": "<p>Le manchon E GANI-NW125 galvanisé connecte avec un diamètre nominal de 125 mm et une surface galvanisée de manière sûre et durable. Le bord simple permet un montage rapide et solide dans les systèmes d'aspiration.</p>",
-        "en": "<p>The E-Connector GANI-NW125 galvanized connects securely and durably with a nominal diameter of 125 mm and galvanized surface. The single flange allows quick and firm installation in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "125 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "125 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "125 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "125 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    },
-    {
-      "sku": "GANI-140",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW140-verzinkt",
-        "nl": "E-tule GANI-NW140 verzinkt",
-        "fr": "Manchon E GANI-NW140 galvanisé",
-        "en": "E-Connector GANI-NW140 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW140 verzinkt mit 140 mm Nennweite ist ideal für stabile Verbindungen in Absaugsystemen. Die verzinkte Oberfläche schützt vor Rost, das Einfachbord sorgt für eine sichere Montage.</p>",
-        "nl": "<p>De E-tule GANI-NW140 verzinkt met een nominale diameter van 140 mm is ideaal voor stabiele verbindingen in afzuigsystemen. Het verzinkte oppervlak beschermt tegen roest, de enkele rand zorgt voor een veilige montage.</p>",
-        "fr": "<p>Le manchon E GANI-NW140 galvanisé avec un diamètre nominal de 140 mm est idéal pour des connexions stables dans les systèmes d'aspiration. La surface galvanisée protège contre la rouille, le bord simple assure un montage sécurisé.</p>",
-        "en": "<p>The E-Connector GANI-NW140 galvanized with a nominal diameter of 140 mm is ideal for stable connections in extraction systems. The galvanized surface protects against rust, and the single flange ensures secure installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "140 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "140 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "140 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "140 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    },
-    {
-      "sku": "GANI-150",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW150-verzinkt",
-        "nl": "E-tule GANI-NW150 verzinkt",
-        "fr": "Manchon E GANI-NW150 galvanisé",
-        "en": "E-Connector GANI-NW150 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW150 verzinkt mit 150 mm Nennweite bietet eine korrosionsgeschützte Verbindung mit sicherem Einfachbord. Ideal für den Einsatz in industriellen Absaugsystemen.</p>",
-        "nl": "<p>De E-tule GANI-NW150 verzinkt met een nominale diameter van 150 mm biedt een corrosiebeschermde verbinding met veilige enkele rand. Ideaal voor gebruik in industriële afzuigsystemen.</p>",
-        "fr": "<p>Le manchon E GANI-NW150 galvanisé avec un diamètre nominal de 150 mm offre une connexion protégée contre la corrosion avec un bord simple sécurisé. Idéal pour une utilisation dans les systèmes d'aspiration industriels.</p>",
-        "en": "<p>The E-Connector GANI-NW150 galvanized with a nominal diameter of 150 mm offers a corrosion-protected connection with a secure single flange. Ideal for use in industrial extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "150 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "150 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "150 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "150 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    },
-    {
-      "sku": "GANI-160",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW160-verzinkt",
-        "nl": "E-tule GANI-NW160 verzinkt",
-        "fr": "Manchon E GANI-NW160 galvanisé",
-        "en": "E-Connector GANI-NW160 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW160 verzinkt mit 160 mm Nennweite garantiert eine langlebige, verzinkte Oberfläche und eine sichere Verbindung durch das Einfachbord. Optimal für industrielle Absaugsysteme.</p>",
-        "nl": "<p>De E-tule GANI-NW160 verzinkt met een nominale diameter van 160 mm garandeert een duurzame, verzinkte oppervlakte en een veilige verbinding dankzij de enkele rand. Perfect voor industriële afzuigsystemen.</p>",
-        "fr": "<p>Le manchon E GANI-NW160 galvanisé avec un diamètre nominal de 160 mm garantit une surface galvanisée durable et une connexion sécurisée grâce au bord simple. Idéal pour les systèmes d'aspiration industriels.</p>",
-        "en": "<p>The E-Connector GANI-NW160 galvanized with a nominal diameter of 160 mm ensures a durable galvanized surface and a secure connection thanks to the single flange. Perfect for industrial extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "160 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "160 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "160 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "160 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    },
-    {
-      "sku": "GANI-180",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW180-verzinkt",
-        "nl": "E-tule GANI-NW180 verzinkt",
-        "fr": "Manchon E GANI-NW180 galvanisé",
-        "en": "E-Connector GANI-NW180 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW180 verzinkt mit 180 mm Nennweite überzeugt durch seine verzinkte Oberfläche und das sichere Einfachbord. Ideal für stabile Verbindungen in Absaugsystemen.</p>",
-        "nl": "<p>De E-tule GANI-NW180 verzinkt met een nominale diameter van 180 mm overtuigt door zijn verzinkte oppervlakte en veilige enkele rand. Ideaal voor stabiele verbindingen in afzuigsystemen.</p>",
-        "fr": "<p>Le manchon E GANI-NW180 galvanisé avec un diamètre nominal de 180 mm séduit par sa surface galvanisée et son bord simple sécurisé. Idéal pour des connexions stables dans les systèmes d'aspiration.</p>",
-        "en": "<p>The E-Connector GANI-NW180 galvanized with a nominal diameter of 180 mm impresses with its galvanized surface and secure single flange. Ideal for stable connections in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "180 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "180 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "180 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "180 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    },
-    {
-      "sku": "GANI-200",
-      "artikelname": {
-        "de": "E-Stutzen GANI-NW200-verzinkt",
-        "nl": "E-tule GANI-NW200 verzinkt",
-        "fr": "Manchon E GANI-NW200 galvanisé",
-        "en": "E-Connector GANI-NW200 galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Der E-Stutzen GANI-NW200 verzinkt mit 200 mm Nennweite bietet eine langlebige und korrosionsgeschützte Verbindung. Das Einfachbord gewährleistet eine sichere Montage in industriellen Absaugsystemen.</p>",
-        "nl": "<p>De E-tule GANI-NW200 verzinkt met een nominale diameter van 200 mm biedt een duurzame en corrosiebeschermde verbinding. De enkele rand zorgt voor een veilige montage in industriële afzuigsystemen.</p>",
-        "fr": "<p>Le manchon E GANI-NW200 galvanisé avec un diamètre nominal de 200 mm offre une connexion durable et protégée contre la corrosion. Le bord simple garantit un montage sécurisé dans les systèmes d'aspiration industriels.</p>",
-        "en": "<p>The E-Connector GANI-NW200 galvanized with a nominal diameter of 200 mm provides a durable and corrosion-protected connection. The single flange ensures secure installation in industrial extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "200 mm" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" },
-          { "schluessel": "Bord", "wert": "Einfachbord" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "200 mm" },
-          { "schluessel": "Oppervlak", "wert": "verzinkt" },
-          { "schluessel": "Rand", "wert": "enkele rand" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "200 mm" },
-          { "schluessel": "Surface", "wert": "galvanisée" },
-          { "schluessel": "Bord", "wert": "bord simple" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "200 mm" },
-          { "schluessel": "Surface", "wert": "galvanized" },
-          { "schluessel": "Flange", "wert": "single flange" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GANI-000",
+    "master": [
+        {
+            "artikelnummer": "GANI-000",
+            "artikelname": "Schlauchstutzen Typ GANI mit Bord verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt",
+            "afs_artikel_id": 51369,
+            "meta_title": "Schlauchstutzen Typ GANI mit Bord verzinkt",
+            "meta_description": "Schlauchstutzen Typ GANI mit Bord verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-080",
+            "artikelname": "E-Stutzen GANI-NW080-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 80mm Länge : 100mm Material : Stahl, t=0,7mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 68,
+            "meta_title": "E-Stutzen GANI-NW080-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW080-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-100",
+            "artikelname": "E-Stutzen GANI-NW100-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 100mm Länge : 100mm Material : Stahl, t=0,7mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 72,
+            "meta_title": "E-Stutzen GANI-NW100-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW100-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-120",
+            "artikelname": "E-Stutzen GANI-NW120-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 120mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 73,
+            "meta_title": "E-Stutzen GANI-NW120-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW120-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-125",
+            "artikelname": "E-Stutzen GANI-NW125-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 125mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 74,
+            "meta_title": "E-Stutzen GANI-NW125-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW125-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-140",
+            "artikelname": "E-Stutzen GANI-NW140-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 140mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 75,
+            "meta_title": "E-Stutzen GANI-NW140-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW140-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-150",
+            "artikelname": "E-Stutzen GANI-NW150-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 150mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 76,
+            "meta_title": "E-Stutzen GANI-NW150-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW150-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-160",
+            "artikelname": "E-Stutzen GANI-NW160-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 160mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 77,
+            "meta_title": "E-Stutzen GANI-NW160-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW160-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-180",
+            "artikelname": "E-Stutzen GANI-NW180-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 180mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 78,
+            "meta_title": "E-Stutzen GANI-NW180-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW180-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-200",
+            "artikelname": "E-Stutzen GANI-NW200-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 200mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 79,
+            "meta_title": "E-Stutzen GANI-NW200-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW200-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-220",
+            "artikelname": "E-Stutzen GANI-NW220-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 220mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 80,
+            "meta_title": "E-Stutzen GANI-NW220-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW220-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-225",
+            "artikelname": "E-Stutzen GANI-NW225-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 225mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 81,
+            "meta_title": "E-Stutzen GANI-NW225-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW225-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-250",
+            "artikelname": "E-Stutzen GANI-NW250-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 250mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 82,
+            "meta_title": "E-Stutzen GANI-NW250-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW250-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-280",
+            "artikelname": "E-Stutzen GANI-NW280-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 280mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 83,
+            "meta_title": "E-Stutzen GANI-NW280-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW280-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-300",
+            "artikelname": "E-Stutzen GANI-NW300-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 300mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 84,
+            "meta_title": "E-Stutzen GANI-NW300-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW300-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-315",
+            "artikelname": "E-Stutzen GANI-NW315-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 315mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 85,
+            "meta_title": "E-Stutzen GANI-NW315-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW315-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-350",
+            "artikelname": "E-Stutzen GANI-NW350-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 350mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 86,
+            "meta_title": "E-Stutzen GANI-NW350-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW350-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-355",
+            "artikelname": "E-Stutzen GANI-NW355-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 355mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 87,
+            "meta_title": "E-Stutzen GANI-NW355-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW355-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-400",
+            "artikelname": "E-Stutzen GANI-NW400-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 400mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 88,
+            "meta_title": "E-Stutzen GANI-NW400-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW400-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-450",
+            "artikelname": "E-Stutzen GANI-NW450-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 450mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 2402,
+            "meta_title": "E-Stutzen GANI-NW450-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW450-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-500",
+            "artikelname": "E-Stutzen GANI-NW500-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 500mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 2409,
+            "meta_title": "E-Stutzen GANI-NW500-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW500-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-560",
+            "artikelname": "E-Stutzen GANI-NW560-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 560mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 2408,
+            "meta_title": "E-Stutzen GANI-NW560-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW560-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-630",
+            "artikelname": "E-Stutzen GANI-NW630-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 560mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 21912,
+            "meta_title": "E-Stutzen GANI-NW630-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW630-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GANI-710",
+            "artikelname": "E-Stutzen GANI-NW710-verzinkt",
+            "kurzbeschreibung": "Schlauchstutzen Typ GANI mit Bord für Spannschelle, verzinkt Nennweite : 710mm Länge : 100mm Material : Stahl, t=0,9mm Beschichtung : verzinkt Ausführung : zum einstecken in den Schlauch Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56390,
+            "meta_title": "E-Stutzen GANI-NW710-verzinkt",
+            "meta_description": "E-Stutzen GANI-NW710-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

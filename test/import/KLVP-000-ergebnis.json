@@ -1,0 +1,835 @@
+{
+    "artikelname": {
+        "de": "Klappenventil KLVP zur Rohrkupplungsmontage, verzinkt",
+        "nl": "KLVP-klepventiel voor montage met buiskoppeling, verzinkt",
+        "fr": "Clapet KLVP pour montage par manchon, galvanisé",
+        "en": "KLVP flap valve for pipe-coupling installation, galvanized"
+    },
+    "werbetext": {
+        "de": "<p><strong>Klappenventil KLVP zur Rohrkupplungsmontage, verzinkt</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Die Serie fasst die tatsächlich verfügbaren Ausführungen zusammen; technische Unterschiede gelten jeweils nur für die ausgewählte Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite Anschluss:</strong> 50–76mm</li><li><strong>Nennweite Schlauch:</strong> 50–76mm</li><li><strong>Klappdeckelüberwachung:</strong> ohne</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li></ul><p>Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden.</p>",
+        "nl": "<p><strong>KLVP-klepventiel voor montage met buiskoppeling, verzinkt</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. De serie bundelt de werkelijk beschikbare uitvoeringen; technische verschillen gelden telkens alleen voor de gekozen variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale aansluitmaat:</strong> 50–76mm</li><li><strong>Nominale slangmaat:</strong> 50–76mm</li><li><strong>Klepdekselbewaking:</strong> zonder</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li></ul><p>Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past.</p>",
+        "fr": "<p><strong>Clapet KLVP pour montage par manchon, galvanisé</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. La gamme regroupe les versions réellement disponibles; les différences techniques s’appliquent uniquement à la variante sélectionnée.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal du raccord:</strong> 50–76mm</li><li><strong>Diamètre nominal du flexible:</strong> 50–76mm</li><li><strong>Surveillance du couvercle:</strong> sans</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li></ul><p>Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation. La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme. La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable des caractéristiques.</p>",
+        "en": "<p><strong>KLVP flap valve for pipe-coupling installation, galvanized</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. The series groups the versions that are actually available; technical differences apply only to the selected variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal connection size:</strong> 50–76mm</li><li><strong>Nominal hose size:</strong> 50–76mm</li><li><strong>Flap-cover monitoring:</strong> without</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li></ul><p>Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p><strong>Klappenventil KLVP zur Rohrkupplungsmontage, verzinkt</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Die verfügbaren Varianten werden mit ihren jeweiligen technischen Unterschieden getrennt ausgewiesen. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich.</p>",
+        "nl": "<p><strong>KLVP-klepventiel voor montage met buiskoppeling, verzinkt</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. De beschikbare varianten worden afzonderlijk met hun respectieve technische verschillen weergegeven. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken.</p>",
+        "fr": "<p><strong>Clapet KLVP pour montage par manchon, galvanisé</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. Les variantes disponibles sont présentées séparément avec leurs différences techniques respectives.</p>",
+        "en": "<p><strong>KLVP flap valve for pipe-coupling installation, galvanized</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. The available variants are presented separately with their respective technical differences. The specific item number and the listed technical values are decisive for unambiguous identification.</p>"
+    },
+    "meta_title": {
+        "de": "Klappenventil KLVP zur Rohrkupplungsmontage, verzinkt",
+        "nl": "KLVP-klepventiel voor montage met buiskoppeling, verzinkt",
+        "fr": "Clapet KLVP pour montage par manchon, galvanisé",
+        "en": "KLVP flap valve for pipe-coupling installation, galvanized"
+    },
+    "meta_description": {
+        "de": "Klappenventil KLVP zur Rohrkupplungsmontage, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "KLVP-klepventiel voor montage met buiskoppeling, verzinkt &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Clapet KLVP pour montage par manchon, galvanisé &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+        "en": "KLVP flap valve for pipe-coupling installation, galvanized &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite Anschluss",
+                "wert": "50–76mm"
+            },
+            {
+                "schluessel": "Nennweite Schlauch",
+                "wert": "50–76mm"
+            },
+            {
+                "schluessel": "Klappdeckelüberwachung",
+                "wert": "ohne"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "galvanisch verzinkt"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "Rohranschluß mit Typ PICO o. PICH-050 / Schlauchanschluß mit HOCO-050, Rohranschluß mit Typ PICO o. PICH-063 / Schlauchanschluß mit HOCO-050, Rohranschluß mit Typ PICO o. PICH-063 / Schlauchanschluß mit HOCO-063, Rohranschluß mit Typ PICO o. PICH-076 / Schlauchanschluß mit HOCO-063, Rohranschluß mit Typ PICO o. PICH-076 / Schlauchanschluß mit HOCO-076"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale aansluitmaat",
+                "wert": "50–76mm"
+            },
+            {
+                "schluessel": "Nominale slangmaat",
+                "wert": "50–76mm"
+            },
+            {
+                "schluessel": "Klepdekselbewaking",
+                "wert": "zonder"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "staal"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanisch verzinkt"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "buisaansluiting met type PICO of PICH-050 / slangaansluiting met HOCO-050, buisaansluiting met type PICO of PICH-063 / slangaansluiting met HOCO-050, buisaansluiting met type PICO of PICH-063 / slangaansluiting met HOCO-063, buisaansluiting met type PICO of PICH-076 / slangaansluiting met HOCO-063, buisaansluiting met type PICO of PICH-076 / slangaansluiting met HOCO-076"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal du raccord",
+                "wert": "50–76mm"
+            },
+            {
+                "schluessel": "Diamètre nominal du flexible",
+                "wert": "50–76mm"
+            },
+            {
+                "schluessel": "Surveillance du couvercle",
+                "wert": "sans"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "acier"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "galvanisé"
+            },
+            {
+                "schluessel": "Version",
+                "wert": "raccord de tube avec type PICO ou PICH-050 / raccord de flexible avec HOCO-050, raccord de tube avec type PICO ou PICH-063 / raccord de flexible avec HOCO-050, raccord de tube avec type PICO ou PICH-063 / raccord de flexible avec HOCO-063, raccord de tube avec type PICO ou PICH-076 / raccord de flexible avec HOCO-063, raccord de tube avec type PICO ou PICH-076 / raccord de flexible avec HOCO-076"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal connection size",
+                "wert": "50–76mm"
+            },
+            {
+                "schluessel": "Nominal hose size",
+                "wert": "50–76mm"
+            },
+            {
+                "schluessel": "Flap-cover monitoring",
+                "wert": "without"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "steel"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "electro-galvanized"
+            },
+            {
+                "schluessel": "Version",
+                "wert": "pipe connection with type PICO or PICH-050 / hose connection with HOCO-050, pipe connection with type PICO or PICH-063 / hose connection with HOCO-050, pipe connection with type PICO or PICH-063 / hose connection with HOCO-063, pipe connection with type PICO or PICH-076 / hose connection with HOCO-063, pipe connection with type PICO or PICH-076 / hose connection with HOCO-076"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "KLVP-050-050-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVP 50mm/50mm",
+                "nl": "KLVP-klepventiel 50mm/50mm",
+                "fr": "Clapet KLVP 50mm/50mm",
+                "en": "KLVP flap valve 50mm/50mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVP 50mm/50mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Diese konkrete Ausführung ist über die Artikelnummer KLVP-050-050-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite Anschluss:</strong> 50mm</li><li><strong>Nennweite Schlauch:</strong> 50mm</li><li><strong>Klappdeckelüberwachung:</strong> ohne</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li></ul><p>Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 50mm/50mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer KLVP-050-050-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale aansluitmaat:</strong> 50mm</li><li><strong>Nominale slangmaat:</strong> 50mm</li><li><strong>Klepdekselbewaking:</strong> zonder</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li></ul><p>De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning.</p>",
+                "fr": "<p><strong>Clapet KLVP 50mm/50mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. Cette version précise est identifiée sans ambiguïté par la référence KLVP-050-050-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal du raccord:</strong> 50mm</li><li><strong>Diamètre nominal du flexible:</strong> 50mm</li><li><strong>Surveillance du couvercle:</strong> sans</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li></ul><p>La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme. La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable des caractéristiques. Pour votre sélection, prenez uniquement en compte les données mentionnées pour la variante choisie.</p>",
+                "en": "<p><strong>KLVP flap valve 50mm/50mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. This specific version is identified unambiguously by item number KLVP-050-050-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal connection size:</strong> 50mm</li><li><strong>Nominal hose size:</strong> 50mm</li><li><strong>Flap-cover monitoring:</strong> without</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li></ul><p>The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Klappenventil KLVP 50mm/50mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Die Artikelnummer KLVP-050-050-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 50mm/50mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Artikelnummer KLVP-050-050-verz identificeert precies deze uitvoering en haar concrete technische waarden. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld.</p>",
+                "fr": "<p><strong>Clapet KLVP 50mm/50mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. La référence KLVP-050-050-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>KLVP flap valve 50mm/50mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. Item number KLVP-050-050-verz identifies this exact version and its specific technical values. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVP 50mm/50mm",
+                "nl": "KLVP-klepventiel 50mm/50mm",
+                "fr": "Clapet KLVP 50mm/50mm",
+                "en": "KLVP flap valve 50mm/50mm"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVP 50mm/50mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "KLVP-klepventiel 50mm/50mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Clapet KLVP 50mm/50mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "KLVP flap valve 50mm/50mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluss",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß mit Typ PICO o. PICH-050 / Schlauchanschluß mit HOCO-050"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "buisaansluiting met type PICO of PICH-050 / slangaansluiting met HOCO-050"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "raccord de tube avec type PICO ou PICH-050 / raccord de flexible avec HOCO-050"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "without"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "pipe connection with type PICO or PICH-050 / hose connection with HOCO-050"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "KLVP-063-050-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVP 63mm/50mm",
+                "nl": "KLVP-klepventiel 63mm/50mm",
+                "fr": "Clapet KLVP 63mm/50mm",
+                "en": "KLVP flap valve 63mm/50mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVP 63mm/50mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Diese konkrete Ausführung ist über die Artikelnummer KLVP-063-050-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite Anschluss:</strong> 63mm</li><li><strong>Nennweite Schlauch:</strong> 50mm</li><li><strong>Klappdeckelüberwachung:</strong> ohne</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li></ul><p>Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 63mm/50mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer KLVP-063-050-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale aansluitmaat:</strong> 63mm</li><li><strong>Nominale slangmaat:</strong> 50mm</li><li><strong>Klepdekselbewaking:</strong> zonder</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li></ul><p>Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger.</p>",
+                "fr": "<p><strong>Clapet KLVP 63mm/50mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. Cette version précise est identifiée sans ambiguïté par la référence KLVP-063-050-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal du raccord:</strong> 63mm</li><li><strong>Diamètre nominal du flexible:</strong> 50mm</li><li><strong>Surveillance du couvercle:</strong> sans</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li></ul><p>La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable des caractéristiques. Pour votre sélection, prenez uniquement en compte les données mentionnées pour la variante choisie. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques disponibles.</p>",
+                "en": "<p><strong>KLVP flap valve 63mm/50mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. This specific version is identified unambiguously by item number KLVP-063-050-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal connection size:</strong> 63mm</li><li><strong>Nominal hose size:</strong> 50mm</li><li><strong>Flap-cover monitoring:</strong> without</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li></ul><p>The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Klappenventil KLVP 63mm/50mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Die Artikelnummer KLVP-063-050-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 63mm/50mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Artikelnummer KLVP-063-050-verz identificeert precies deze uitvoering en haar concrete technische waarden. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht.</p>",
+                "fr": "<p><strong>Clapet KLVP 63mm/50mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. La référence KLVP-063-050-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>KLVP flap valve 63mm/50mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. Item number KLVP-063-050-verz identifies this exact version and its specific technical values. When selecting, use only the data stated for the particular variant you require.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVP 63mm/50mm",
+                "nl": "KLVP-klepventiel 63mm/50mm",
+                "fr": "Clapet KLVP 63mm/50mm",
+                "en": "KLVP flap valve 63mm/50mm"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVP 63mm/50mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "KLVP-klepventiel 63mm/50mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Clapet KLVP 63mm/50mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "KLVP flap valve 63mm/50mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluss",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß mit Typ PICO o. PICH-063 / Schlauchanschluß mit HOCO-050"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "buisaansluiting met type PICO of PICH-063 / slangaansluiting met HOCO-050"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "raccord de tube avec type PICO ou PICH-063 / raccord de flexible avec HOCO-050"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "without"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "pipe connection with type PICO or PICH-063 / hose connection with HOCO-050"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "KLVP-063-063-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVP 63mm/63mm",
+                "nl": "KLVP-klepventiel 63mm/63mm",
+                "fr": "Clapet KLVP 63mm/63mm",
+                "en": "KLVP flap valve 63mm/63mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVP 63mm/63mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Diese konkrete Ausführung ist über die Artikelnummer KLVP-063-063-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite Anschluss:</strong> 63mm</li><li><strong>Nennweite Schlauch:</strong> 63mm</li><li><strong>Klappdeckelüberwachung:</strong> ohne</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li></ul><p>Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 63mm/63mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer KLVP-063-063-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale aansluitmaat:</strong> 63mm</li><li><strong>Nominale slangmaat:</strong> 63mm</li><li><strong>Klepdekselbewaking:</strong> zonder</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li></ul><p>Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend.</p>",
+                "fr": "<p><strong>Clapet KLVP 63mm/63mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. Cette version précise est identifiée sans ambiguïté par la référence KLVP-063-063-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal du raccord:</strong> 63mm</li><li><strong>Diamètre nominal du flexible:</strong> 63mm</li><li><strong>Surveillance du couvercle:</strong> sans</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li></ul><p>Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable des caractéristiques. Pour votre sélection, prenez uniquement en compte les données mentionnées pour la variante choisie. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques disponibles. Vous pouvez ainsi déterminer avant l’achat quelle version correspond aux paramètres techniques recherchés. Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation.</p>",
+                "en": "<p><strong>KLVP flap valve 63mm/63mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. This specific version is identified unambiguously by item number KLVP-063-063-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal connection size:</strong> 63mm</li><li><strong>Nominal hose size:</strong> 63mm</li><li><strong>Flap-cover monitoring:</strong> without</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li></ul><p>All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Klappenventil KLVP 63mm/63mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Die Artikelnummer KLVP-063-063-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 63mm/63mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Artikelnummer KLVP-063-063-verz identificeert precies deze uitvoering en haar concrete technische waarden. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past.</p>",
+                "fr": "<p><strong>Clapet KLVP 63mm/63mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. La référence KLVP-063-063-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>KLVP flap valve 63mm/63mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. Item number KLVP-063-063-verz identifies this exact version and its specific technical values. The structured data table presents material, dimensions and other available characteristics in a clear overview.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVP 63mm/63mm",
+                "nl": "KLVP-klepventiel 63mm/63mm",
+                "fr": "Clapet KLVP 63mm/63mm",
+                "en": "KLVP flap valve 63mm/63mm"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVP 63mm/63mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "KLVP-klepventiel 63mm/63mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Clapet KLVP 63mm/63mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "KLVP flap valve 63mm/63mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluss",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß mit Typ PICO o. PICH-063 / Schlauchanschluß mit HOCO-063"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "buisaansluiting met type PICO of PICH-063 / slangaansluiting met HOCO-063"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "raccord de tube avec type PICO ou PICH-063 / raccord de flexible avec HOCO-063"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "without"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "pipe connection with type PICO or PICH-063 / hose connection with HOCO-063"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "KLVP-076-063-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVP 76mm/63mm",
+                "nl": "KLVP-klepventiel 76mm/63mm",
+                "fr": "Clapet KLVP 76mm/63mm",
+                "en": "KLVP flap valve 76mm/63mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVP 76mm/63mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Diese konkrete Ausführung ist über die Artikelnummer KLVP-076-063-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite Anschluss:</strong> 76mm</li><li><strong>Nennweite Schlauch:</strong> 63mm</li><li><strong>Klappdeckelüberwachung:</strong> ohne</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li></ul><p>Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 76mm/63mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer KLVP-076-063-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale aansluitmaat:</strong> 76mm</li><li><strong>Nominale slangmaat:</strong> 63mm</li><li><strong>Klepdekselbewaking:</strong> zonder</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li></ul><p>Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken.</p>",
+                "fr": "<p><strong>Clapet KLVP 76mm/63mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. Cette version précise est identifiée sans ambiguïté par la référence KLVP-076-063-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal du raccord:</strong> 76mm</li><li><strong>Diamètre nominal du flexible:</strong> 63mm</li><li><strong>Surveillance du couvercle:</strong> sans</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li></ul><p>Pour votre sélection, prenez uniquement en compte les données mentionnées pour la variante choisie. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques disponibles. Vous pouvez ainsi déterminer avant l’achat quelle version correspond aux paramètres techniques recherchés. Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation. La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme.</p>",
+                "en": "<p><strong>KLVP flap valve 76mm/63mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. This specific version is identified unambiguously by item number KLVP-076-063-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal connection size:</strong> 76mm</li><li><strong>Nominal hose size:</strong> 63mm</li><li><strong>Flap-cover monitoring:</strong> without</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li></ul><p>When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Klappenventil KLVP 76mm/63mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Die Artikelnummer KLVP-076-063-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 76mm/63mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Artikelnummer KLVP-076-063-verz identificeert precies deze uitvoering en haar concrete technische waarden. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past.</p>",
+                "fr": "<p><strong>Clapet KLVP 76mm/63mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. La référence KLVP-076-063-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>KLVP flap valve 76mm/63mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. Item number KLVP-076-063-verz identifies this exact version and its specific technical values. This lets you determine before purchasing which version matches the required technical parameters.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVP 76mm/63mm",
+                "nl": "KLVP-klepventiel 76mm/63mm",
+                "fr": "Clapet KLVP 76mm/63mm",
+                "en": "KLVP flap valve 76mm/63mm"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVP 76mm/63mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "KLVP-klepventiel 76mm/63mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Clapet KLVP 76mm/63mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "KLVP flap valve 76mm/63mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluss",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß mit Typ PICO o. PICH-076 / Schlauchanschluß mit HOCO-063"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "buisaansluiting met type PICO of PICH-076 / slangaansluiting met HOCO-063"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "raccord de tube avec type PICO ou PICH-076 / raccord de flexible avec HOCO-063"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "without"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "pipe connection with type PICO or PICH-076 / hose connection with HOCO-063"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "KLVP-076-076-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVP 76mm/76mm",
+                "nl": "KLVP-klepventiel 76mm/76mm",
+                "fr": "Clapet KLVP 76mm/76mm",
+                "en": "KLVP flap valve 76mm/76mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVP 76mm/76mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Diese konkrete Ausführung ist über die Artikelnummer KLVP-076-076-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite Anschluss:</strong> 76mm</li><li><strong>Nennweite Schlauch:</strong> 76mm</li><li><strong>Klappdeckelüberwachung:</strong> ohne</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li></ul><p>Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 76mm/76mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer KLVP-076-076-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale aansluitmaat:</strong> 76mm</li><li><strong>Nominale slangmaat:</strong> 76mm</li><li><strong>Klepdekselbewaking:</strong> zonder</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li></ul><p>De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld.</p>",
+                "fr": "<p><strong>Clapet KLVP 76mm/76mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. Cette version précise est identifiée sans ambiguïté par la référence KLVP-076-076-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal du raccord:</strong> 76mm</li><li><strong>Diamètre nominal du flexible:</strong> 76mm</li><li><strong>Surveillance du couvercle:</strong> sans</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li></ul><p>Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques disponibles. Vous pouvez ainsi déterminer avant l’achat quelle version correspond aux paramètres techniques recherchés. Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation. La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme. La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté.</p>",
+                "en": "<p><strong>KLVP flap valve 76mm/76mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. This specific version is identified unambiguously by item number KLVP-076-076-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal connection size:</strong> 76mm</li><li><strong>Nominal hose size:</strong> 76mm</li><li><strong>Flap-cover monitoring:</strong> without</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li></ul><p>The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Klappenventil KLVP 76mm/76mm</strong> ist für die Montage mit einer Rohrkupplung ausgeführt. Das Ventil besteht aus galvanisch verzinktem Stahl und wird ohne Klappdeckelüberwachung geliefert; Rohr- und Schlauchanschlüsse sind variantenspezifisch angegeben. Die Artikelnummer KLVP-076-076-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung.</p>",
+                "nl": "<p><strong>KLVP-klepventiel 76mm/76mm</strong> is uitgevoerd voor montage met een buiskoppeling. Het ventiel bestaat uit galvanisch verzinkt staal en wordt zonder klepdekselbewaking geleverd; buis- en slangaansluitingen zijn per variant aangegeven. Artikelnummer KLVP-076-076-verz identificeert precies deze uitvoering en haar concrete technische waarden. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning.</p>",
+                "fr": "<p><strong>Clapet KLVP 76mm/76mm</strong> est conçu pour un montage avec manchon de tube. Le clapet est en acier galvanisé et fourni sans surveillance du couvercle; les raccordements de tube et de flexible sont indiqués pour chaque variante. La référence KLVP-076-076-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>KLVP flap valve 76mm/76mm</strong> is designed for installation with a pipe coupling. The valve is made of electro-galvanized steel and supplied without flap-cover monitoring; pipe and hose connections are stated for each variant. Item number KLVP-076-076-verz identifies this exact version and its specific technical values. Before ordering, carefully check the stated dimensions and connections against your existing planning.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVP 76mm/76mm",
+                "nl": "KLVP-klepventiel 76mm/76mm",
+                "fr": "Clapet KLVP 76mm/76mm",
+                "en": "KLVP flap valve 76mm/76mm"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVP 76mm/76mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "KLVP-klepventiel 76mm/76mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Clapet KLVP 76mm/76mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "KLVP flap valve 76mm/76mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluss",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß mit Typ PICO o. PICH-076 / Schlauchanschluß mit HOCO-076"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "buisaansluiting met type PICO of PICH-076 / slangaansluiting met HOCO-076"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "raccord de tube avec type PICO ou PICH-076 / raccord de flexible avec HOCO-076"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "without"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "pipe connection with type PICO or PICH-076 / hose connection with HOCO-076"
+                    }
+                ]
+            }
+        }
+    ]
+}
