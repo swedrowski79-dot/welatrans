@@ -1,0 +1,974 @@
+{
+    "artikelname": {
+        "de": "Gepresster Edelstahlbogen SSBJ",
+        "nl": "Geperste roestvaststalen SSBJ-bocht",
+        "fr": "Coude SSBJ embouti en acier inoxydable",
+        "en": "Pressed stainless-steel SSBJ elbow"
+    },
+    "werbetext": {
+        "de": "<p><strong>Gepresster Edelstahlbogen SSBJ</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Serie umfasst die tatsächlich verfügbaren Ausführungen; technische Unterschiede gelten ausschließlich für die jeweils ausgewählte Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 80mm, 100mm</li><li><strong>Winkel:</strong> 30°, 45°, 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Ausführung:</strong> Bogen gepresst</li><li><strong>Material:</strong> Edelstahl, t=1mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Prüfen Sie vor der Bestellung alle genannten Maße und Anschlusswerte gegen Ihre vorhandene technische Planung. Die getrennte Darstellung der Ausführungen ermöglicht einen direkten Vergleich innerhalb der jeweiligen Produktserie. Für eine eindeutige Zuordnung sind die konkrete Artikelnummer und die variantenspezifischen technischen Angaben maßgeblich. Modellcodes, Maßeinheiten und Größenwerte bleiben unverändert, sodass sie zuverlässig abgeglichen werden können. Berücksichtigen Sie bei der Auswahl ausschließlich die Werte, die für die gewünschte Ausführung aufgeführt sind.</p>",
+        "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. De serie omvat de werkelijk beschikbare uitvoeringen; technische verschillen gelden uitsluitend voor de gekozen variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 80mm, 100mm</li><li><strong>Hoek:</strong> 30°, 45°, 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Uitvoering:</strong> bocht geperst</li><li><strong>Materiaal:</strong> roestvast staal, t=1mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Controleer vóór de bestelling alle genoemde maten en aansluitwaarden aan de hand van uw technische planning. De afzonderlijke presentatie van de uitvoeringen maakt een directe vergelijking binnen de productserie mogelijk. Voor een eenduidige toewijzing zijn het artikelnummer en de variantspecifieke technische gegevens bepalend. Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd. Gebruik bij uw keuze uitsluitend de waarden die voor de gewenste uitvoering worden vermeld. De gestructureerde gegevenstabel vat de beschikbare kenmerken overzichtelijk samen zonder varianten te vermengen. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische parameters past.</p>",
+        "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La gamme comprend les versions réellement disponibles; les différences techniques concernent uniquement la variante sélectionnée.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 80mm, 100mm</li><li><strong>Angle:</strong> 30°, 45°, 90°</li><li><strong>Rayon:</strong> 1D</li><li><strong>Version:</strong> coude embouti</li><li><strong>Matériau:</strong> acier inoxydable, t=1mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Avant de commander, vérifiez toutes les dimensions et valeurs de raccordement par rapport à votre étude technique. La présentation séparée des versions permet une comparaison directe au sein de la gamme concernée. La référence précise et les données propres à la variante sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable.</p>",
+        "en": "<p><strong>Pressed stainless-steel SSBJ elbow</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. The series covers the versions that are actually available; technical differences apply only to the selected variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 80mm, 100mm</li><li><strong>Angle:</strong> 30°, 45°, 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Version:</strong> elbow pressed</li><li><strong>Material:</strong> stainless steel, t=1mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Before ordering, check every stated dimension and connection value against your existing technical planning. The separate presentation of the versions enables direct comparison within the relevant product series. The specific item number and variant-specific technical data are decisive for unambiguous identification. Model codes, units and dimensions remain unchanged so that they can be checked reliably. When selecting, consider only the values listed for the version you require. The structured data table summarizes the available characteristics clearly without mixing different variants. This allows you to determine before purchasing which version matches the required technical parameters.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p><strong>Gepresster Edelstahlbogen SSBJ</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Varianten werden mit ihren jeweiligen technischen Unterschieden separat dargestellt. Für eine eindeutige Zuordnung sind die konkrete Artikelnummer und die variantenspezifischen technischen Angaben maßgeblich.</p>",
+        "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. De varianten worden afzonderlijk met hun technische verschillen weergegeven. Voor een eenduidige toewijzing zijn het artikelnummer en de variantspecifieke technische gegevens bepalend. Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd.</p>",
+        "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. Les variantes sont présentées séparément avec leurs différences techniques.</p>",
+        "en": "<p><strong>Pressed stainless-steel SSBJ elbow</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. The variants are presented separately with their respective technical differences. The specific item number and variant-specific technical data are decisive for unambiguous identification.</p>"
+    },
+    "meta_title": {
+        "de": "Gepresster Edelstahlbogen SSBJ",
+        "nl": "Geperste roestvaststalen SSBJ-bocht",
+        "fr": "Coude SSBJ embouti en acier inoxydable",
+        "en": "Pressed stainless-steel SSBJ elbow"
+    },
+    "meta_description": {
+        "de": "Gepresster Edelstahlbogen SSBJ &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Geperste roestvaststalen SSBJ-bocht &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Coude SSBJ embouti en acier inoxydable &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+        "en": "Pressed stainless-steel SSBJ elbow &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite",
+                "wert": "80mm, 100mm"
+            },
+            {
+                "schluessel": "Winkel",
+                "wert": "30°, 45°, 90°"
+            },
+            {
+                "schluessel": "Radius",
+                "wert": "1D"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "Bogen gepresst"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Edelstahl, t=1mm"
+            },
+            {
+                "schluessel": "Rohranschluss",
+                "wert": "Bord für Spannschelle"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale maat",
+                "wert": "80mm, 100mm"
+            },
+            {
+                "schluessel": "Hoek",
+                "wert": "30°, 45°, 90°"
+            },
+            {
+                "schluessel": "Radius",
+                "wert": "1D"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "bocht geperst"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "roestvast staal, t=1mm"
+            },
+            {
+                "schluessel": "Buisaansluiting",
+                "wert": "kraag voor spanklem"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal",
+                "wert": "80mm, 100mm"
+            },
+            {
+                "schluessel": "Angle",
+                "wert": "30°, 45°, 90°"
+            },
+            {
+                "schluessel": "Rayon",
+                "wert": "1D"
+            },
+            {
+                "schluessel": "Version",
+                "wert": "coude embouti"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "acier inoxydable, t=1mm"
+            },
+            {
+                "schluessel": "Raccord de tube",
+                "wert": "bord pour collier de serrage"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal size",
+                "wert": "80mm, 100mm"
+            },
+            {
+                "schluessel": "Angle",
+                "wert": "30°, 45°, 90°"
+            },
+            {
+                "schluessel": "Radius",
+                "wert": "1D"
+            },
+            {
+                "schluessel": "Version",
+                "wert": "elbow pressed"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "stainless steel, t=1mm"
+            },
+            {
+                "schluessel": "Pipe connection",
+                "wert": "collar for clamping ring"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "SSBJ-080-30-R1D-Edelstahl",
+            "artikelname": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 30°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 30°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 30°",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 30°"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 80mm, 30°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-080-30-R1D-Edelstahl ordnet diese Ausführung eindeutig zu; alle genannten Werte gelten nur für diese konkrete Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 80mm</li><li><strong>Winkel:</strong> 30°</li><li><strong>Radius:</strong> 1D</li><li><strong>Ausführung:</strong> Bogen gepresst</li><li><strong>Material:</strong> Edelstahl, t=1mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Die getrennte Darstellung der Ausführungen ermöglicht einen direkten Vergleich innerhalb der jeweiligen Produktserie. Für eine eindeutige Zuordnung sind die konkrete Artikelnummer und die variantenspezifischen technischen Angaben maßgeblich. Modellcodes, Maßeinheiten und Größenwerte bleiben unverändert, sodass sie zuverlässig abgeglichen werden können. Berücksichtigen Sie bei der Auswahl ausschließlich die Werte, die für die gewünschte Ausführung aufgeführt sind. Die strukturierte Datentabelle fasst die verfügbaren Merkmale übersichtlich und ohne Vermischung verschiedener Varianten zusammen. Dadurch lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 80mm, 30°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-080-30-R1D-Edelstahl wijst deze uitvoering eenduidig toe; alle genoemde waarden gelden alleen voor deze concrete variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 80mm</li><li><strong>Hoek:</strong> 30°</li><li><strong>Radius:</strong> 1D</li><li><strong>Uitvoering:</strong> bocht geperst</li><li><strong>Materiaal:</strong> roestvast staal, t=1mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>De afzonderlijke presentatie van de uitvoeringen maakt een directe vergelijking binnen de productserie mogelijk. Voor een eenduidige toewijzing zijn het artikelnummer en de variantspecifieke technische gegevens bepalend. Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd. Gebruik bij uw keuze uitsluitend de waarden die voor de gewenste uitvoering worden vermeld. De gestructureerde gegevenstabel vat de beschikbare kenmerken overzichtelijk samen zonder varianten te vermengen. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische parameters past. Controleer vóór de bestelling alle genoemde maten en aansluitwaarden aan de hand van uw technische planning.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 80mm, 30°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-080-30-R1D-Edelstahl identifie cette version sans ambiguïté; toutes les valeurs indiquées concernent uniquement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 80mm</li><li><strong>Angle:</strong> 30°</li><li><strong>Rayon:</strong> 1D</li><li><strong>Version:</strong> coude embouti</li><li><strong>Matériau:</strong> acier inoxydable, t=1mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>La présentation séparée des versions permet une comparaison directe au sein de la gamme concernée. La référence précise et les données propres à la variante sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les valeurs indiquées pour la version souhaitée.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 80mm, 30°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-080-30-R1D-Edelstahl identifies this version unambiguously; every stated value applies only to this specific variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 80mm</li><li><strong>Angle:</strong> 30°</li><li><strong>Radius:</strong> 1D</li><li><strong>Version:</strong> elbow pressed</li><li><strong>Material:</strong> stainless steel, t=1mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The separate presentation of the versions enables direct comparison within the relevant product series. The specific item number and variant-specific technical data are decisive for unambiguous identification. Model codes, units and dimensions remain unchanged so that they can be checked reliably. When selecting, consider only the values listed for the version you require. The structured data table summarizes the available characteristics clearly without mixing different variants. This allows you to determine before purchasing which version matches the required technical parameters. Before ordering, check every stated dimension and connection value against your existing technical planning.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 80mm, 30°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-080-30-R1D-Edelstahl kennzeichnet genau diese Ausführung und ihre konkreten technischen Daten. Modellcodes, Maßeinheiten und Größenwerte bleiben unverändert, sodass sie zuverlässig abgeglichen werden können.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 80mm, 30°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-080-30-R1D-Edelstahl identificeert precies deze uitvoering en haar concrete technische gegevens. Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 80mm, 30°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-080-30-R1D-Edelstahl identifie précisément cette version et ses données techniques concrètes.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 80mm, 30°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-080-30-R1D-Edelstahl identifies this exact version and its specific technical data. Model codes, units and dimensions remain unchanged so that they can be checked reliably.</p>"
+            },
+            "meta_title": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 30°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 30°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 30°",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 30°"
+            },
+            "meta_description": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 30° &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 30° &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 30° &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 30° &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Winkel",
+                        "wert": "30°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Bogen gepresst"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=1mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Hoek",
+                        "wert": "30°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "bocht geperst"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=1mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "30°"
+                    },
+                    {
+                        "schluessel": "Rayon",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "coude embouti"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=1mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "30°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "elbow pressed"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=1mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSBJ-080-45-R1D-Edelstahl",
+            "artikelname": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 45°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 45°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 45°",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 45°"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 80mm, 45°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-080-45-R1D-Edelstahl ordnet diese Ausführung eindeutig zu; alle genannten Werte gelten nur für diese konkrete Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 80mm</li><li><strong>Winkel:</strong> 45°</li><li><strong>Radius:</strong> 1D</li><li><strong>Ausführung:</strong> Bogen gepresst</li><li><strong>Material:</strong> Edelstahl, t=1mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Für eine eindeutige Zuordnung sind die konkrete Artikelnummer und die variantenspezifischen technischen Angaben maßgeblich. Modellcodes, Maßeinheiten und Größenwerte bleiben unverändert, sodass sie zuverlässig abgeglichen werden können. Berücksichtigen Sie bei der Auswahl ausschließlich die Werte, die für die gewünschte Ausführung aufgeführt sind. Die strukturierte Datentabelle fasst die verfügbaren Merkmale übersichtlich und ohne Vermischung verschiedener Varianten zusammen. Dadurch lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 80mm, 45°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-080-45-R1D-Edelstahl wijst deze uitvoering eenduidig toe; alle genoemde waarden gelden alleen voor deze concrete variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 80mm</li><li><strong>Hoek:</strong> 45°</li><li><strong>Radius:</strong> 1D</li><li><strong>Uitvoering:</strong> bocht geperst</li><li><strong>Materiaal:</strong> roestvast staal, t=1mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Voor een eenduidige toewijzing zijn het artikelnummer en de variantspecifieke technische gegevens bepalend. Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd. Gebruik bij uw keuze uitsluitend de waarden die voor de gewenste uitvoering worden vermeld. De gestructureerde gegevenstabel vat de beschikbare kenmerken overzichtelijk samen zonder varianten te vermengen. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische parameters past. Controleer vóór de bestelling alle genoemde maten en aansluitwaarden aan de hand van uw technische planning. De afzonderlijke presentatie van de uitvoeringen maakt een directe vergelijking binnen de productserie mogelijk.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 80mm, 45°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-080-45-R1D-Edelstahl identifie cette version sans ambiguïté; toutes les valeurs indiquées concernent uniquement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 80mm</li><li><strong>Angle:</strong> 45°</li><li><strong>Rayon:</strong> 1D</li><li><strong>Version:</strong> coude embouti</li><li><strong>Matériau:</strong> acier inoxydable, t=1mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>La référence précise et les données propres à la variante sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les valeurs indiquées pour la version souhaitée. Le tableau structuré résume clairement les caractéristiques disponibles sans mélanger différentes variantes.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 80mm, 45°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-080-45-R1D-Edelstahl identifies this version unambiguously; every stated value applies only to this specific variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 80mm</li><li><strong>Angle:</strong> 45°</li><li><strong>Radius:</strong> 1D</li><li><strong>Version:</strong> elbow pressed</li><li><strong>Material:</strong> stainless steel, t=1mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The specific item number and variant-specific technical data are decisive for unambiguous identification. Model codes, units and dimensions remain unchanged so that they can be checked reliably. When selecting, consider only the values listed for the version you require. The structured data table summarizes the available characteristics clearly without mixing different variants. This allows you to determine before purchasing which version matches the required technical parameters. Before ordering, check every stated dimension and connection value against your existing technical planning. The separate presentation of the versions enables direct comparison within the relevant product series.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 80mm, 45°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-080-45-R1D-Edelstahl kennzeichnet genau diese Ausführung und ihre konkreten technischen Daten. Berücksichtigen Sie bei der Auswahl ausschließlich die Werte, die für die gewünschte Ausführung aufgeführt sind.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 80mm, 45°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-080-45-R1D-Edelstahl identificeert precies deze uitvoering en haar concrete technische gegevens. Gebruik bij uw keuze uitsluitend de waarden die voor de gewenste uitvoering worden vermeld.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 80mm, 45°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-080-45-R1D-Edelstahl identifie précisément cette version et ses données techniques concrètes.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 80mm, 45°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-080-45-R1D-Edelstahl identifies this exact version and its specific technical data. When selecting, consider only the values listed for the version you require.</p>"
+            },
+            "meta_title": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 45°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 45°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 45°",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 45°"
+            },
+            "meta_description": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 45° &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 45° &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 45° &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 45° &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Winkel",
+                        "wert": "45°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Bogen gepresst"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=1mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Hoek",
+                        "wert": "45°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "bocht geperst"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=1mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "45°"
+                    },
+                    {
+                        "schluessel": "Rayon",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "coude embouti"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=1mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "45°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "elbow pressed"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=1mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSBJ-080-90-R1D-Edelstahl",
+            "artikelname": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 90°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 90°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 90°",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 90°"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 80mm, 90°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-080-90-R1D-Edelstahl ordnet diese Ausführung eindeutig zu; alle genannten Werte gelten nur für diese konkrete Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 80mm</li><li><strong>Winkel:</strong> 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Ausführung:</strong> Bogen gepresst</li><li><strong>Material:</strong> Edelstahl, t=1mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Modellcodes, Maßeinheiten und Größenwerte bleiben unverändert, sodass sie zuverlässig abgeglichen werden können. Berücksichtigen Sie bei der Auswahl ausschließlich die Werte, die für die gewünschte Ausführung aufgeführt sind. Die strukturierte Datentabelle fasst die verfügbaren Merkmale übersichtlich und ohne Vermischung verschiedener Varianten zusammen. Dadurch lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung alle genannten Maße und Anschlusswerte gegen Ihre vorhandene technische Planung.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 80mm, 90°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-080-90-R1D-Edelstahl wijst deze uitvoering eenduidig toe; alle genoemde waarden gelden alleen voor deze concrete variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 80mm</li><li><strong>Hoek:</strong> 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Uitvoering:</strong> bocht geperst</li><li><strong>Materiaal:</strong> roestvast staal, t=1mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd. Gebruik bij uw keuze uitsluitend de waarden die voor de gewenste uitvoering worden vermeld. De gestructureerde gegevenstabel vat de beschikbare kenmerken overzichtelijk samen zonder varianten te vermengen. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische parameters past. Controleer vóór de bestelling alle genoemde maten en aansluitwaarden aan de hand van uw technische planning. De afzonderlijke presentatie van de uitvoeringen maakt een directe vergelijking binnen de productserie mogelijk. Voor een eenduidige toewijzing zijn het artikelnummer en de variantspecifieke technische gegevens bepalend.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 80mm, 90°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-080-90-R1D-Edelstahl identifie cette version sans ambiguïté; toutes les valeurs indiquées concernent uniquement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 80mm</li><li><strong>Angle:</strong> 90°</li><li><strong>Rayon:</strong> 1D</li><li><strong>Version:</strong> coude embouti</li><li><strong>Matériau:</strong> acier inoxydable, t=1mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les valeurs indiquées pour la version souhaitée. Le tableau structuré résume clairement les caractéristiques disponibles sans mélanger différentes variantes. Vous pouvez ainsi déterminer avant l’achat quelle version répond aux paramètres techniques recherchés.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 80mm, 90°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-080-90-R1D-Edelstahl identifies this version unambiguously; every stated value applies only to this specific variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 80mm</li><li><strong>Angle:</strong> 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Version:</strong> elbow pressed</li><li><strong>Material:</strong> stainless steel, t=1mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Model codes, units and dimensions remain unchanged so that they can be checked reliably. When selecting, consider only the values listed for the version you require. The structured data table summarizes the available characteristics clearly without mixing different variants. This allows you to determine before purchasing which version matches the required technical parameters. Before ordering, check every stated dimension and connection value against your existing technical planning. The separate presentation of the versions enables direct comparison within the relevant product series. The specific item number and variant-specific technical data are decisive for unambiguous identification.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 80mm, 90°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-080-90-R1D-Edelstahl kennzeichnet genau diese Ausführung und ihre konkreten technischen Daten. Die strukturierte Datentabelle fasst die verfügbaren Merkmale übersichtlich und ohne Vermischung verschiedener Varianten zusammen.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 80mm, 90°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-080-90-R1D-Edelstahl identificeert precies deze uitvoering en haar concrete technische gegevens. De gestructureerde gegevenstabel vat de beschikbare kenmerken overzichtelijk samen zonder varianten te vermengen.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 80mm, 90°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-080-90-R1D-Edelstahl identifie précisément cette version et ses données techniques concrètes.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 80mm, 90°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-080-90-R1D-Edelstahl identifies this exact version and its specific technical data. The structured data table summarizes the available characteristics clearly without mixing different variants.</p>"
+            },
+            "meta_title": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 90°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 90°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 90°",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 90°"
+            },
+            "meta_description": {
+                "de": "Gepresster Edelstahlbogen SSBJ 80mm, 90° &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 80mm, 90° &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Coude SSBJ embouti en acier inoxydable 80mm, 90° &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "Pressed stainless-steel SSBJ elbow 80mm, 90° &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Winkel",
+                        "wert": "90°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Bogen gepresst"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=1mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Hoek",
+                        "wert": "90°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "bocht geperst"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=1mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "90°"
+                    },
+                    {
+                        "schluessel": "Rayon",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "coude embouti"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=1mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "90°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "elbow pressed"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=1mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSBJ-100-30-R1D-Edelstahl",
+            "artikelname": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 30°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 30°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 30°",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 30°"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 100mm, 30°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-100-30-R1D-Edelstahl ordnet diese Ausführung eindeutig zu; alle genannten Werte gelten nur für diese konkrete Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 100mm</li><li><strong>Winkel:</strong> 30°</li><li><strong>Radius:</strong> 1D</li><li><strong>Ausführung:</strong> Bogen gepresst</li><li><strong>Material:</strong> Edelstahl, t=1mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Berücksichtigen Sie bei der Auswahl ausschließlich die Werte, die für die gewünschte Ausführung aufgeführt sind. Die strukturierte Datentabelle fasst die verfügbaren Merkmale übersichtlich und ohne Vermischung verschiedener Varianten zusammen. Dadurch lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung alle genannten Maße und Anschlusswerte gegen Ihre vorhandene technische Planung. Die getrennte Darstellung der Ausführungen ermöglicht einen direkten Vergleich innerhalb der jeweiligen Produktserie. Für eine eindeutige Zuordnung sind die konkrete Artikelnummer und die variantenspezifischen technischen Angaben maßgeblich.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 100mm, 30°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-100-30-R1D-Edelstahl wijst deze uitvoering eenduidig toe; alle genoemde waarden gelden alleen voor deze concrete variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 100mm</li><li><strong>Hoek:</strong> 30°</li><li><strong>Radius:</strong> 1D</li><li><strong>Uitvoering:</strong> bocht geperst</li><li><strong>Materiaal:</strong> roestvast staal, t=1mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Gebruik bij uw keuze uitsluitend de waarden die voor de gewenste uitvoering worden vermeld. De gestructureerde gegevenstabel vat de beschikbare kenmerken overzichtelijk samen zonder varianten te vermengen. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische parameters past. Controleer vóór de bestelling alle genoemde maten en aansluitwaarden aan de hand van uw technische planning. De afzonderlijke presentatie van de uitvoeringen maakt een directe vergelijking binnen de productserie mogelijk. Voor een eenduidige toewijzing zijn het artikelnummer en de variantspecifieke technische gegevens bepalend. Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 100mm, 30°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-100-30-R1D-Edelstahl identifie cette version sans ambiguïté; toutes les valeurs indiquées concernent uniquement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 100mm</li><li><strong>Angle:</strong> 30°</li><li><strong>Rayon:</strong> 1D</li><li><strong>Version:</strong> coude embouti</li><li><strong>Matériau:</strong> acier inoxydable, t=1mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Pour votre choix, prenez uniquement en compte les valeurs indiquées pour la version souhaitée. Le tableau structuré résume clairement les caractéristiques disponibles sans mélanger différentes variantes. Vous pouvez ainsi déterminer avant l’achat quelle version répond aux paramètres techniques recherchés. Avant de commander, vérifiez toutes les dimensions et valeurs de raccordement par rapport à votre étude technique.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 100mm, 30°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-100-30-R1D-Edelstahl identifies this version unambiguously; every stated value applies only to this specific variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 100mm</li><li><strong>Angle:</strong> 30°</li><li><strong>Radius:</strong> 1D</li><li><strong>Version:</strong> elbow pressed</li><li><strong>Material:</strong> stainless steel, t=1mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>When selecting, consider only the values listed for the version you require. The structured data table summarizes the available characteristics clearly without mixing different variants. This allows you to determine before purchasing which version matches the required technical parameters. Before ordering, check every stated dimension and connection value against your existing technical planning. The separate presentation of the versions enables direct comparison within the relevant product series. The specific item number and variant-specific technical data are decisive for unambiguous identification. Model codes, units and dimensions remain unchanged so that they can be checked reliably.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 100mm, 30°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-100-30-R1D-Edelstahl kennzeichnet genau diese Ausführung und ihre konkreten technischen Daten. Dadurch lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 100mm, 30°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-100-30-R1D-Edelstahl identificeert precies deze uitvoering en haar concrete technische gegevens. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische parameters past.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 100mm, 30°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-100-30-R1D-Edelstahl identifie précisément cette version et ses données techniques concrètes.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 100mm, 30°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-100-30-R1D-Edelstahl identifies this exact version and its specific technical data. This allows you to determine before purchasing which version matches the required technical parameters.</p>"
+            },
+            "meta_title": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 30°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 30°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 30°",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 30°"
+            },
+            "meta_description": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 30° &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 30° &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 30° &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 30° &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Winkel",
+                        "wert": "30°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Bogen gepresst"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=1mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Hoek",
+                        "wert": "30°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "bocht geperst"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=1mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "30°"
+                    },
+                    {
+                        "schluessel": "Rayon",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "coude embouti"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=1mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "30°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "elbow pressed"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=1mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSBJ-100-45-R1D-Edelstahl",
+            "artikelname": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 45°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 45°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 45°",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 45°"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 100mm, 45°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-100-45-R1D-Edelstahl ordnet diese Ausführung eindeutig zu; alle genannten Werte gelten nur für diese konkrete Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 100mm</li><li><strong>Winkel:</strong> 45°</li><li><strong>Radius:</strong> 1D</li><li><strong>Ausführung:</strong> Bogen gepresst</li><li><strong>Material:</strong> Edelstahl, t=1mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Die strukturierte Datentabelle fasst die verfügbaren Merkmale übersichtlich und ohne Vermischung verschiedener Varianten zusammen. Dadurch lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung alle genannten Maße und Anschlusswerte gegen Ihre vorhandene technische Planung. Die getrennte Darstellung der Ausführungen ermöglicht einen direkten Vergleich innerhalb der jeweiligen Produktserie. Für eine eindeutige Zuordnung sind die konkrete Artikelnummer und die variantenspezifischen technischen Angaben maßgeblich. Modellcodes, Maßeinheiten und Größenwerte bleiben unverändert, sodass sie zuverlässig abgeglichen werden können.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 100mm, 45°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-100-45-R1D-Edelstahl wijst deze uitvoering eenduidig toe; alle genoemde waarden gelden alleen voor deze concrete variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 100mm</li><li><strong>Hoek:</strong> 45°</li><li><strong>Radius:</strong> 1D</li><li><strong>Uitvoering:</strong> bocht geperst</li><li><strong>Materiaal:</strong> roestvast staal, t=1mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>De gestructureerde gegevenstabel vat de beschikbare kenmerken overzichtelijk samen zonder varianten te vermengen. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische parameters past. Controleer vóór de bestelling alle genoemde maten en aansluitwaarden aan de hand van uw technische planning. De afzonderlijke presentatie van de uitvoeringen maakt een directe vergelijking binnen de productserie mogelijk. Voor een eenduidige toewijzing zijn het artikelnummer en de variantspecifieke technische gegevens bepalend. Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd. Gebruik bij uw keuze uitsluitend de waarden die voor de gewenste uitvoering worden vermeld.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 100mm, 45°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-100-45-R1D-Edelstahl identifie cette version sans ambiguïté; toutes les valeurs indiquées concernent uniquement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 100mm</li><li><strong>Angle:</strong> 45°</li><li><strong>Rayon:</strong> 1D</li><li><strong>Version:</strong> coude embouti</li><li><strong>Matériau:</strong> acier inoxydable, t=1mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Le tableau structuré résume clairement les caractéristiques disponibles sans mélanger différentes variantes. Vous pouvez ainsi déterminer avant l’achat quelle version répond aux paramètres techniques recherchés. Avant de commander, vérifiez toutes les dimensions et valeurs de raccordement par rapport à votre étude technique. La présentation séparée des versions permet une comparaison directe au sein de la gamme concernée.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 100mm, 45°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-100-45-R1D-Edelstahl identifies this version unambiguously; every stated value applies only to this specific variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 100mm</li><li><strong>Angle:</strong> 45°</li><li><strong>Radius:</strong> 1D</li><li><strong>Version:</strong> elbow pressed</li><li><strong>Material:</strong> stainless steel, t=1mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The structured data table summarizes the available characteristics clearly without mixing different variants. This allows you to determine before purchasing which version matches the required technical parameters. Before ordering, check every stated dimension and connection value against your existing technical planning. The separate presentation of the versions enables direct comparison within the relevant product series. The specific item number and variant-specific technical data are decisive for unambiguous identification. Model codes, units and dimensions remain unchanged so that they can be checked reliably. When selecting, consider only the values listed for the version you require.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 100mm, 45°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-100-45-R1D-Edelstahl kennzeichnet genau diese Ausführung und ihre konkreten technischen Daten. Prüfen Sie vor der Bestellung alle genannten Maße und Anschlusswerte gegen Ihre vorhandene technische Planung.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 100mm, 45°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-100-45-R1D-Edelstahl identificeert precies deze uitvoering en haar concrete technische gegevens. Controleer vóór de bestelling alle genoemde maten en aansluitwaarden aan de hand van uw technische planning.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 100mm, 45°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-100-45-R1D-Edelstahl identifie précisément cette version et ses données techniques concrètes.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 100mm, 45°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-100-45-R1D-Edelstahl identifies this exact version and its specific technical data. Before ordering, check every stated dimension and connection value against your existing technical planning.</p>"
+            },
+            "meta_title": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 45°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 45°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 45°",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 45°"
+            },
+            "meta_description": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 45° &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 45° &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 45° &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 45° &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Winkel",
+                        "wert": "45°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Bogen gepresst"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=1mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Hoek",
+                        "wert": "45°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "bocht geperst"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=1mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "45°"
+                    },
+                    {
+                        "schluessel": "Rayon",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "coude embouti"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=1mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "45°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "elbow pressed"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=1mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSBJ-100-90-R1D-Edelstahl",
+            "artikelname": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 90°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 90°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 90°",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 90°"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 100mm, 90°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-100-90-R1D-Edelstahl ordnet diese Ausführung eindeutig zu; alle genannten Werte gelten nur für diese konkrete Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 100mm</li><li><strong>Winkel:</strong> 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Ausführung:</strong> Bogen gepresst</li><li><strong>Material:</strong> Edelstahl, t=1mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Dadurch lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung alle genannten Maße und Anschlusswerte gegen Ihre vorhandene technische Planung. Die getrennte Darstellung der Ausführungen ermöglicht einen direkten Vergleich innerhalb der jeweiligen Produktserie. Für eine eindeutige Zuordnung sind die konkrete Artikelnummer und die variantenspezifischen technischen Angaben maßgeblich. Modellcodes, Maßeinheiten und Größenwerte bleiben unverändert, sodass sie zuverlässig abgeglichen werden können. Berücksichtigen Sie bei der Auswahl ausschließlich die Werte, die für die gewünschte Ausführung aufgeführt sind.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 100mm, 90°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-100-90-R1D-Edelstahl wijst deze uitvoering eenduidig toe; alle genoemde waarden gelden alleen voor deze concrete variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 100mm</li><li><strong>Hoek:</strong> 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Uitvoering:</strong> bocht geperst</li><li><strong>Materiaal:</strong> roestvast staal, t=1mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische parameters past. Controleer vóór de bestelling alle genoemde maten en aansluitwaarden aan de hand van uw technische planning. De afzonderlijke presentatie van de uitvoeringen maakt een directe vergelijking binnen de productserie mogelijk. Voor een eenduidige toewijzing zijn het artikelnummer en de variantspecifieke technische gegevens bepalend. Modelcodes, eenheden en maatwaarden blijven ongewijzigd, zodat ze betrouwbaar kunnen worden gecontroleerd. Gebruik bij uw keuze uitsluitend de waarden die voor de gewenste uitvoering worden vermeld. De gestructureerde gegevenstabel vat de beschikbare kenmerken overzichtelijk samen zonder varianten te vermengen.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 100mm, 90°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-100-90-R1D-Edelstahl identifie cette version sans ambiguïté; toutes les valeurs indiquées concernent uniquement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 100mm</li><li><strong>Angle:</strong> 90°</li><li><strong>Rayon:</strong> 1D</li><li><strong>Version:</strong> coude embouti</li><li><strong>Matériau:</strong> acier inoxydable, t=1mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Vous pouvez ainsi déterminer avant l’achat quelle version répond aux paramètres techniques recherchés. Avant de commander, vérifiez toutes les dimensions et valeurs de raccordement par rapport à votre étude technique. La présentation séparée des versions permet une comparaison directe au sein de la gamme concernée. La référence précise et les données propres à la variante sont déterminantes pour une identification sans ambiguïté.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 100mm, 90°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-100-90-R1D-Edelstahl identifies this version unambiguously; every stated value applies only to this specific variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 100mm</li><li><strong>Angle:</strong> 90°</li><li><strong>Radius:</strong> 1D</li><li><strong>Version:</strong> elbow pressed</li><li><strong>Material:</strong> stainless steel, t=1mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>This allows you to determine before purchasing which version matches the required technical parameters. Before ordering, check every stated dimension and connection value against your existing technical planning. The separate presentation of the versions enables direct comparison within the relevant product series. The specific item number and variant-specific technical data are decisive for unambiguous identification. Model codes, units and dimensions remain unchanged so that they can be checked reliably. When selecting, consider only the values listed for the version you require. The structured data table summarizes the available characteristics clearly without mixing different variants.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Gepresster Edelstahlbogen SSBJ 100mm, 90°</strong> ist ein gepresster Rohrbogen aus Edelstahl mit einem Radius von 1D. Das Material besitzt die angegebene Stärke t=1mm; der Rohranschluss ist als Bord für eine Spannschelle ausgeführt. Die Artikelnummer SSBJ-100-90-R1D-Edelstahl kennzeichnet genau diese Ausführung und ihre konkreten technischen Daten. Die getrennte Darstellung der Ausführungen ermöglicht einen direkten Vergleich innerhalb der jeweiligen Produktserie.</p>",
+                "nl": "<p><strong>Geperste roestvaststalen SSBJ-bocht 100mm, 90°</strong> is een geperste buisbocht van roestvast staal met een radius van 1D. Het materiaal heeft de opgegeven dikte t=1mm en de buisaansluiting is uitgevoerd als kraag voor een spanklem. Artikelnummer SSBJ-100-90-R1D-Edelstahl identificeert precies deze uitvoering en haar concrete technische gegevens. De afzonderlijke presentatie van de uitvoeringen maakt een directe vergelijking binnen de productserie mogelijk.</p>",
+                "fr": "<p><strong>Coude SSBJ embouti en acier inoxydable 100mm, 90°</strong> est un coude embouti en acier inoxydable avec un rayon de 1D. Le matériau présente l’épaisseur indiquée t=1mm et le raccord de tube est réalisé avec un bord pour collier de serrage. La référence SSBJ-100-90-R1D-Edelstahl identifie précisément cette version et ses données techniques concrètes.</p>",
+                "en": "<p><strong>Pressed stainless-steel SSBJ elbow 100mm, 90°</strong> is a pressed stainless-steel pipe elbow with a 1D radius. The material has the stated thickness t=1mm, and the pipe connection is designed as a collar for a clamping ring. Item number SSBJ-100-90-R1D-Edelstahl identifies this exact version and its specific technical data. The separate presentation of the versions enables direct comparison within the relevant product series.</p>"
+            },
+            "meta_title": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 90°",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 90°",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 90°",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 90°"
+            },
+            "meta_description": {
+                "de": "Gepresster Edelstahlbogen SSBJ 100mm, 90° &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "Geperste roestvaststalen SSBJ-bocht 100mm, 90° &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Coude SSBJ embouti en acier inoxydable 100mm, 90° &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "Pressed stainless-steel SSBJ elbow 100mm, 90° &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Winkel",
+                        "wert": "90°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Bogen gepresst"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=1mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Hoek",
+                        "wert": "90°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "bocht geperst"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=1mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "90°"
+                    },
+                    {
+                        "schluessel": "Rayon",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "coude embouti"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=1mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Angle",
+                        "wert": "90°"
+                    },
+                    {
+                        "schluessel": "Radius",
+                        "wert": "1D"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "elbow pressed"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=1mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        }
+    ]
+}

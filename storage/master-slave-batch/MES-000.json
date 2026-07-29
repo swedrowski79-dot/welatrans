@@ -1,0 +1,398 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "MES-000",
+    "master": [
+        {
+            "artikelnummer": "MES-000",
+            "artikelname": "Metallschlauch MES mit Baumwolldichtung verzinkt",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt",
+            "afs_artikel_id": 51490,
+            "meta_title": "Metallschlauch MES mit Baumwolldichtung verzinkt",
+            "meta_description": "Metallschlauch MES mit Baumwolldichtung verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-050-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW050-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 50mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52600,
+            "meta_title": "Metallschlauch-NW050-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW050-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-050-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW050-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 50mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52598,
+            "meta_title": "Metallschlauch-NW050-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW050-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-050-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW050-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 50mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52599,
+            "meta_title": "Metallschlauch-NW050-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW050-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-060-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW060-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 60mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52603,
+            "meta_title": "Metallschlauch-NW060-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW060-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-060-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW060-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 60mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52601,
+            "meta_title": "Metallschlauch-NW060-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW060-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-060-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW060-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 60mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52602,
+            "meta_title": "Metallschlauch-NW060-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW060-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-080-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW080-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 80mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52606,
+            "meta_title": "Metallschlauch-NW080-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW080-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-080-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW080-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 80mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52604,
+            "meta_title": "Metallschlauch-NW080-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW080-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-080-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW080-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 80mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52605,
+            "meta_title": "Metallschlauch-NW080-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW080-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-090-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW090-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 90mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52609,
+            "meta_title": "Metallschlauch-NW090-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW090-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-090-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW090-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 90mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52607,
+            "meta_title": "Metallschlauch-NW090-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW090-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-090-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW090-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 90mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52608,
+            "meta_title": "Metallschlauch-NW090-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW090-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-100-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW100-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 100mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52612,
+            "meta_title": "Metallschlauch-NW100-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW100-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-100-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW100-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 100mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52610,
+            "meta_title": "Metallschlauch-NW100-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW100-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-100-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW100-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 100mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52611,
+            "meta_title": "Metallschlauch-NW100-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW100-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-120-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW120-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 120mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52615,
+            "meta_title": "Metallschlauch-NW120-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW120-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-120-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW120-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 120mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52613,
+            "meta_title": "Metallschlauch-NW120-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW120-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-120-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW120-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 120mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52614,
+            "meta_title": "Metallschlauch-NW120-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW120-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-125-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW125-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 125mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52618,
+            "meta_title": "Metallschlauch-NW125-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW125-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-125-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW125-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 125mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52616,
+            "meta_title": "Metallschlauch-NW125-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW125-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-125-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW125-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 125mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52617,
+            "meta_title": "Metallschlauch-NW125-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW125-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-140-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW140-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 140mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52621,
+            "meta_title": "Metallschlauch-NW140-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW140-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-140-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW140-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 140mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52619,
+            "meta_title": "Metallschlauch-NW140-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW140-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-140-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW140-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 140mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52620,
+            "meta_title": "Metallschlauch-NW140-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW140-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-150-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW150-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 150mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52624,
+            "meta_title": "Metallschlauch-NW150-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW150-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-150-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW150-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 150mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52622,
+            "meta_title": "Metallschlauch-NW150-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW150-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-150-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW150-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 150mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52623,
+            "meta_title": "Metallschlauch-NW150-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW150-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-160-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW160-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 160mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52627,
+            "meta_title": "Metallschlauch-NW160-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW160-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-160-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW160-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 160mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52625,
+            "meta_title": "Metallschlauch-NW160-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW160-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-160-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW160-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 160mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52626,
+            "meta_title": "Metallschlauch-NW160-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW160-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-180-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW180-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 180mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52630,
+            "meta_title": "Metallschlauch-NW180-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW180-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-180-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW180-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 180mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52628,
+            "meta_title": "Metallschlauch-NW180-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW180-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-180-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW180-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 180mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52629,
+            "meta_title": "Metallschlauch-NW180-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW180-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-200-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW200-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 200mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52633,
+            "meta_title": "Metallschlauch-NW200-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW200-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-200-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW200-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 200mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52631,
+            "meta_title": "Metallschlauch-NW200-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW200-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-200-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW200-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 200mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52632,
+            "meta_title": "Metallschlauch-NW200-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW200-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-225-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW225-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 225mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52636,
+            "meta_title": "Metallschlauch-NW225-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW225-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-225-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW225-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 225mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52634,
+            "meta_title": "Metallschlauch-NW225-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW225-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-225-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW225-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 225mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52635,
+            "meta_title": "Metallschlauch-NW225-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW225-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-250-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW250-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 250mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52639,
+            "meta_title": "Metallschlauch-NW250-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW250-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-250-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW250-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 250mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52637,
+            "meta_title": "Metallschlauch-NW250-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW250-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-250-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW250-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 250mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52638,
+            "meta_title": "Metallschlauch-NW250-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW250-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-280-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW280-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 280mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52642,
+            "meta_title": "Metallschlauch-NW280-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW280-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-280-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW280-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 280mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52640,
+            "meta_title": "Metallschlauch-NW280-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW280-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-280-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW280-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 280mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52641,
+            "meta_title": "Metallschlauch-NW280-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW280-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-300-BW-10-verz.",
+            "artikelname": "Metallschlauch-NW300-10m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 300mm Länge : 10m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52645,
+            "meta_title": "Metallschlauch-NW300-10m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW300-10m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-300-BW-2,5-verz.",
+            "artikelname": "Metallschlauch-NW300-2,5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 300mm Länge : 2,5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52643,
+            "meta_title": "Metallschlauch-NW300-2,5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW300-2,5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "MES-300-BW-5-verz.",
+            "artikelname": "Metallschlauch-NW300-5m-Baumwolldichtung",
+            "kurzbeschreibung": "Metallschlauch Typ MES mit Baumwolldichtung, verzinkt Nennweite : 300mm Länge : 5m Material : Stahl Beschichtung : verzinkt Ausführung : elektrisch leitfähig, hoch abriebsfest inkl. Dichtung Einsatztemperatur : max. 120°C",
+            "afs_artikel_id": 52644,
+            "meta_title": "Metallschlauch-NW300-5m-Baumwolldichtung",
+            "meta_description": "Metallschlauch-NW300-5m-Baumwolldichtung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

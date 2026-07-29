@@ -1,0 +1,502 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "BSPI-000",
+    "master": [
+        {
+            "artikelnummer": "BSPI-000",
+            "artikelname": "Rohr BSPI 2mm geschweisst, mit Bord, RAL7032",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032",
+            "afs_artikel_id": 51424,
+            "meta_title": "Rohr BSPI 2mm geschweisst, mit Bord, RAL7032",
+            "meta_description": "Rohr BSPI 2mm geschweisst, mit Bord, RAL7032 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-080-0,5m",
+            "artikelname": "Rohr-BSPI-NW080-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38174,
+            "meta_title": "Rohr-BSPI-NW080-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW080-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-080-1,0m",
+            "artikelname": "Rohr-BSPI-NW080-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38156,
+            "meta_title": "Rohr-BSPI-NW080-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW080-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-080-2,0m",
+            "artikelname": "Rohr-BSPI-NW080-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38175,
+            "meta_title": "Rohr-BSPI-NW080-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW080-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-100-0,5m",
+            "artikelname": "Rohr-BSPI-NW100-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 100mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38176,
+            "meta_title": "Rohr-BSPI-NW100-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW100-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-100-1,0m",
+            "artikelname": "Rohr-BSPI-NW100-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 100mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38006,
+            "meta_title": "Rohr-BSPI-NW100-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW100-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-100-2,0m",
+            "artikelname": "Rohr-BSPI-NW100-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 100mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38177,
+            "meta_title": "Rohr-BSPI-NW100-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW100-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-120-0,5m",
+            "artikelname": "Rohr-BSPI-NW120-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 120mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38179,
+            "meta_title": "Rohr-BSPI-NW120-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW120-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-120-1,0m",
+            "artikelname": "Rohr-BSPI-NW120-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 120mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38157,
+            "meta_title": "Rohr-BSPI-NW120-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW120-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-120-2,0m",
+            "artikelname": "Rohr-BSPI-NW120-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 120mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38178,
+            "meta_title": "Rohr-BSPI-NW120-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW120-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-125-0,5m",
+            "artikelname": "Rohr-BSPI-NW125-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 125mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38180,
+            "meta_title": "Rohr-BSPI-NW125-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW125-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-125-1,0m",
+            "artikelname": "Rohr-BSPI-NW125-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 125mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38160,
+            "meta_title": "Rohr-BSPI-NW125-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW125-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-125-2,0m",
+            "artikelname": "Rohr-BSPI-NW125-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 125mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38194,
+            "meta_title": "Rohr-BSPI-NW125-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW125-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-140-0,5m",
+            "artikelname": "Rohr-BSPI-NW140-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 140mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38181,
+            "meta_title": "Rohr-BSPI-NW140-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW140-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-140-1,0m",
+            "artikelname": "Rohr-BSPI-NW140-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 140mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38161,
+            "meta_title": "Rohr-BSPI-NW140-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW140-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-140-2,0m",
+            "artikelname": "Rohr-BSPI-NW140-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 140mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38195,
+            "meta_title": "Rohr-BSPI-NW140-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW140-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-150-0,5m",
+            "artikelname": "Rohr-BSPI-NW150-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 150mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38182,
+            "meta_title": "Rohr-BSPI-NW150-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW150-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-150-1,0m",
+            "artikelname": "Rohr-BSPI-NW150-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 150mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38162,
+            "meta_title": "Rohr-BSPI-NW150-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW150-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-150-2,0m",
+            "artikelname": "Rohr-BSPI-NW150-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 150mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38196,
+            "meta_title": "Rohr-BSPI-NW150-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW150-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-160-0,5m",
+            "artikelname": "Rohr-BSPI-NW160-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 160mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38183,
+            "meta_title": "Rohr-BSPI-NW160-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW160-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-160-1,0m",
+            "artikelname": "Rohr-BSPI-NW160-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 160mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38163,
+            "meta_title": "Rohr-BSPI-NW160-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW160-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-160-2,0m",
+            "artikelname": "Rohr-BSPI-NW160-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 160mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38197,
+            "meta_title": "Rohr-BSPI-NW160-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW160-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-180-0,5m",
+            "artikelname": "Rohr-BSPI-NW180-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 180mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38184,
+            "meta_title": "Rohr-BSPI-NW180-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW180-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-180-1,0m",
+            "artikelname": "Rohr-BSPI-NW180-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 180mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38164,
+            "meta_title": "Rohr-BSPI-NW180-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW180-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-180-2,0m",
+            "artikelname": "Rohr-BSPI-NW180-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 180mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38198,
+            "meta_title": "Rohr-BSPI-NW180-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW180-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-200-0,5m",
+            "artikelname": "Rohr-BSPI-NW200-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 200mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38185,
+            "meta_title": "Rohr-BSPI-NW200-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW200-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-200-1,0m",
+            "artikelname": "Rohr-BSPI-NW200-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38165,
+            "meta_title": "Rohr-BSPI-NW200-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW200-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-200-2,0m",
+            "artikelname": "Rohr-BSPI-NW200-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38199,
+            "meta_title": "Rohr-BSPI-NW200-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW200-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-225-0,5m",
+            "artikelname": "Rohr-BSPI-NW225-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38186,
+            "meta_title": "Rohr-BSPI-NW225-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW225-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-225-1,0m",
+            "artikelname": "Rohr-BSPI-NW225-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38166,
+            "meta_title": "Rohr-BSPI-NW225-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW225-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-225-2,0m",
+            "artikelname": "Rohr-BSPI-NW225-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38200,
+            "meta_title": "Rohr-BSPI-NW225-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW225-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-250-0,5m",
+            "artikelname": "Rohr-BSPI-NW250-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38187,
+            "meta_title": "Rohr-BSPI-NW250-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW250-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-250-1,0m",
+            "artikelname": "Rohr-BSPI-NW250-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38167,
+            "meta_title": "Rohr-BSPI-NW250-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW250-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-250-2,0m",
+            "artikelname": "Rohr-BSPI-NW250-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38201,
+            "meta_title": "Rohr-BSPI-NW250-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW250-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-300-0,5m",
+            "artikelname": "Rohr-BSPI-NW300-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38188,
+            "meta_title": "Rohr-BSPI-NW300-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW300-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-300-1,0m",
+            "artikelname": "Rohr-BSPI-NW300-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38168,
+            "meta_title": "Rohr-BSPI-NW300-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW300-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-300-2,0m",
+            "artikelname": "Rohr-BSPI-NW300-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38204,
+            "meta_title": "Rohr-BSPI-NW300-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW300-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-315-0,5m",
+            "artikelname": "Rohr-BSPI-NW315-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38189,
+            "meta_title": "Rohr-BSPI-NW315-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW315-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-315-1,0m",
+            "artikelname": "Rohr-BSPI-NW315-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38169,
+            "meta_title": "Rohr-BSPI-NW315-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW315-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-315-2,0m",
+            "artikelname": "Rohr-BSPI-NW315-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38205,
+            "meta_title": "Rohr-BSPI-NW315-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW315-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-350-0,5m",
+            "artikelname": "Rohr-BSPI-NW350-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38190,
+            "meta_title": "Rohr-BSPI-NW350-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW350-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-350-1,0m",
+            "artikelname": "Rohr-BSPI-NW350-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38170,
+            "meta_title": "Rohr-BSPI-NW350-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW350-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-350-2,0m",
+            "artikelname": "Rohr-BSPI-NW350-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38206,
+            "meta_title": "Rohr-BSPI-NW350-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW350-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-400-0,5m",
+            "artikelname": "Rohr-BSPI-NW400-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38191,
+            "meta_title": "Rohr-BSPI-NW400-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW400-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-400-1,0m",
+            "artikelname": "Rohr-BSPI-NW400-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38171,
+            "meta_title": "Rohr-BSPI-NW400-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW400-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-400-2,0m",
+            "artikelname": "Rohr-BSPI-NW400-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38207,
+            "meta_title": "Rohr-BSPI-NW400-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW400-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-450-0,5m",
+            "artikelname": "Rohr-BSPI-NW450-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38192,
+            "meta_title": "Rohr-BSPI-NW450-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW450-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-450-1,0m",
+            "artikelname": "Rohr-BSPI-NW450-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38172,
+            "meta_title": "Rohr-BSPI-NW450-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW450-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-450-2,0m",
+            "artikelname": "Rohr-BSPI-NW450-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38208,
+            "meta_title": "Rohr-BSPI-NW450-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW450-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-500-0,5m",
+            "artikelname": "Rohr-BSPI-NW500-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38193,
+            "meta_title": "Rohr-BSPI-NW500-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW500-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-500-1,0m",
+            "artikelname": "Rohr-BSPI-NW500-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38173,
+            "meta_title": "Rohr-BSPI-NW500-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW500-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-500-2,0m",
+            "artikelname": "Rohr-BSPI-NW500-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 38209,
+            "meta_title": "Rohr-BSPI-NW500-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW500-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-560-0,5m",
+            "artikelname": "Rohr-BSPI-NW560-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61896,
+            "meta_title": "Rohr-BSPI-NW560-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW560-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-560-1,0m",
+            "artikelname": "Rohr-BSPI-NW560-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61897,
+            "meta_title": "Rohr-BSPI-NW560-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW560-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-560-2,0m",
+            "artikelname": "Rohr-BSPI-NW560-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61898,
+            "meta_title": "Rohr-BSPI-NW560-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW560-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-630-0,5m",
+            "artikelname": "Rohr-BSPI-NW630-2mm-l=0,5m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 490mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61899,
+            "meta_title": "Rohr-BSPI-NW630-2mm-l=0,5m",
+            "meta_description": "Rohr-BSPI-NW630-2mm-l=0,5m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-630-1,0m",
+            "artikelname": "Rohr-BSPI-NW630-2mm-l=1,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61900,
+            "meta_title": "Rohr-BSPI-NW630-2mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW630-2mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSPI-630-2,0m",
+            "artikelname": "Rohr-BSPI-NW630-2mm-l=2,0m",
+            "kurzbeschreibung": "Absaugrohr Typ BSPI, t=2mm geschweisst, mit Bord für Spannschelle, lackiert RAL7032 Nennweite : 80mm Einbaulänge : 1990mm Ausführung : Absaugrohr, längsnaht geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 61901,
+            "meta_title": "Rohr-BSPI-NW630-2mm-l=2,0m",
+            "meta_description": "Rohr-BSPI-NW630-2mm-l=2,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSPI-400-1m-1,5mmRAL",
+            "artikelname": "Rohr-BSPI-NW400-1,5mm",
+            "kurzbeschreibung": "Rohr NW400 1,0m t= 1,5mm, lackiert RAL 9010, glatt ohne Bord",
+            "afs_artikel_id": 63088,
+            "meta_title": "Rohr-BSPI-NW400-1,5mm",
+            "meta_description": "Rohr-BSPI-NW400-1,5mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSPI-630-1m-1,5mmRAL",
+            "artikelname": "Rohr-BSPI-NW630-1,5mm",
+            "kurzbeschreibung": "Rohr NW630 1,0m t= 1,5mm, lackiert RAL 9010, glatt ohne Bord",
+            "afs_artikel_id": 63087,
+            "meta_title": "Rohr-BSPI-NW630-1,5mm",
+            "meta_description": "Rohr-BSPI-NW630-1,5mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSPI-650 1,0m",
+            "artikelname": "Rohr-BSPI-NW650-3mm-l=1,0m",
+            "kurzbeschreibung": "Rohr BSPI NW650 1,0m außen glatt mit Wartungsklappe t=3mm, lackiert RAL 7032",
+            "afs_artikel_id": 60291,
+            "meta_title": "Rohr-BSPI-NW650-3mm-l=1,0m",
+            "meta_description": "Rohr-BSPI-NW650-3mm-l=1,0m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSPI-650-0,6m",
+            "artikelname": "Rohr-BSPI-NW650-3mm-l=0,6m",
+            "kurzbeschreibung": "Rohr BSPI NW650 0,6m außen glatt mit Wartungsklappe t=3mm, lackiert RAL 7032",
+            "afs_artikel_id": 60292,
+            "meta_title": "Rohr-BSPI-NW650-3mm-l=0,6m",
+            "meta_description": "Rohr-BSPI-NW650-3mm-l=0,6m &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

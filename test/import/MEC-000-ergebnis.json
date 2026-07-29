@@ -1,0 +1,2586 @@
+{
+    "artikelname": {
+        "de": "Radialventilator MEC für leichte Stäube und Späne",
+        "nl": "MEC-radiaalventilator voor licht stof en spanen",
+        "fr": "Ventilateur radial MEC pour poussières légères et copeaux",
+        "en": "MEC radial fan for light dust and chips"
+    },
+    "werbetext": {
+        "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne</strong> umfasst mehrere eigenständig dokumentierte Varianten. Die Auswahl erfolgt anhand der exakten SKU und der jeweiligen technischen Werte. Verfügbar sind: MEC-311-N4A LG0, MEC-311-N4A RD0, MEC-351-N4A LG0, MEC-351-N4A RD0, MEC-401-N4A LG0, MEC-401-N4A RD0, MEC-451-N4A LG0, MEC-451-N4A RD0, MEC-452-N4A LG0, MEC-452-N4A RD0. Jede bestellbare Ausführung bleibt damit klar identifizierbar.</p><p>Die Serie bietet folgende Auswahlmerkmale: Ansaugöffnung: 225mm, 250mm, 280mm, 315mm; Ausblasöffnung: 256x183mm, 288x205mm, 322x229mm, 361x256mm; Volumenstrom: 1882m³/h, 2712m³/h, 4054m³/h, 6014m³/h, 5500m³/h; Gesamtdruck: 1262Pa, 1530Pa, 1849Pa, 2060Pa, 2000Pa. Unterschiedliche Werte werden auf Masterebene zusammengefasst. Ein Bereich beschreibt die Auswahl zwischen Varianten und gilt nicht automatisch vollständig für jeden Einzelartikel. Gemeinsame Angaben werden einmal genannt; nicht belegte Eigenschaften werden nicht ergänzt.</p><p>Für die Bestellung sollte zunächst die gewünschte Ausführung bestimmt und anschließend ihre SKU mit den eigenen Daten geprüft werden. So lassen sich Maße, Materialien, Leistungen, Anschlüsse oder Bauformen vergleichen, ohne Werte zwischen Modellen zu vermischen. Der Master bietet einen strukturierten Überblick. Jeder Slave bleibt ausschließlich mit seinen tatsächlich dokumentierten Fakten beschrieben und kann unabhängig vom Mastertext eindeutig ausgewählt werden.</p>",
+        "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen</strong> omvat meerdere zelfstandig gedocumenteerde varianten. De keuze gebeurt volgens de exacte SKU en de betreffende technische waarden. Beschikbaar zijn: MEC-311-N4A LG0, MEC-311-N4A RD0, MEC-351-N4A LG0, MEC-351-N4A RD0, MEC-401-N4A LG0, MEC-401-N4A RD0, MEC-451-N4A LG0, MEC-451-N4A RD0, MEC-452-N4A LG0, MEC-452-N4A RD0. Iedere bestelbare uitvoering blijft daarmee duidelijk herkenbaar.</p><p>De serie biedt deze selectiegegevens: Zuigopening: 225mm, 250mm, 280mm, 315mm; Uitblaasopening: 256x183mm, 288x205mm, 322x229mm, 361x256mm; Volumestroom: 1882m³/h, 2712m³/h, 4054m³/h, 6014m³/h, 5500m³/h; Totale druk: 1262Pa, 1530Pa, 1849Pa, 2060Pa, 2000Pa. Verschillende waarden worden op masterniveau samengevat. Een bereik beschrijft de keuze tussen varianten en geldt niet automatisch volledig voor ieder artikel. Gemeenschappelijke informatie wordt eenmaal genoemd en onbevestigde eigenschappen worden niet toegevoegd.</p><p>Bepaal voor bestelling eerst de gewenste uitvoering en controleer daarna de SKU met haar eigen gegevens. Zo kunnen afmetingen, materialen, prestaties, aansluitingen of vormen worden vergeleken zonder waarden tussen modellen te vermengen. Het masterartikel biedt een gestructureerd overzicht. Iedere slave blijft uitsluitend met de werkelijk gedocumenteerde feiten beschreven en kan onafhankelijk van de mastertekst eenduidig worden gekozen.</p>",
+        "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux</strong> comprend plusieurs variantes documentées séparément. La sélection repose sur la SKU exacte et les valeurs correspondantes. Références disponibles: MEC-311-N4A LG0, MEC-311-N4A RD0, MEC-351-N4A LG0, MEC-351-N4A RD0, MEC-401-N4A LG0, MEC-401-N4A RD0, MEC-451-N4A LG0, MEC-451-N4A RD0, MEC-452-N4A LG0, MEC-452-N4A RD0. Chaque exécution reste clairement identifiable.</p><p>La série propose les critères suivants: Ouverture d’aspiration: 225mm, 250mm, 280mm, 315mm; Ouverture de refoulement: 256x183mm, 288x205mm, 322x229mm, 361x256mm; Débit volumique: 1882m³/h, 2712m³/h, 4054m³/h, 6014m³/h, 5500m³/h; Pression totale: 1262Pa, 1530Pa, 1849Pa, 2060Pa, 2000Pa. Les valeurs différentes sont regroupées au niveau maître. Une plage décrit le choix entre variantes et ne s’applique pas entièrement à chaque article. Les données communes sont indiquées une fois et aucun élément non confirmé n’est ajouté.</p><p>Avant la commande, vérifiez la version souhaitée, sa SKU et ses propres données. Dimensions, matériaux, performances ou raccordements peuvent être comparés sans mélanger les modèles. Le maître fournit une vue structurée, tandis que chaque variante reste limitée aux faits documentés.</p>",
+        "en": "<p><strong>MEC radial fan for light dust and chips</strong> comprises several independently documented variants. Selection uses the exact SKU and relevant technical values. Available references are: MEC-311-N4A LG0, MEC-311-N4A RD0, MEC-351-N4A LG0, MEC-351-N4A RD0, MEC-401-N4A LG0, MEC-401-N4A RD0, MEC-451-N4A LG0, MEC-451-N4A RD0, MEC-452-N4A LG0, MEC-452-N4A RD0. Every orderable version consequently remains clearly identifiable.</p><p>The series provides these selection details: Intake opening: 225mm, 250mm, 280mm, 315mm; Outlet opening: 256x183mm, 288x205mm, 322x229mm, 361x256mm; Volume flow: 1882m³/h, 2712m³/h, 4054m³/h, 6014m³/h, 5500m³/h; Total pressure: 1262Pa, 1530Pa, 1849Pa, 2060Pa, 2000Pa. Differing values are summarized at master level. A range describes choices between variants and does not automatically apply in full to every article. Shared data are stated once, while unsupported properties are not added.</p><p>Before ordering, first determine the required version and then check its SKU with its own data. Dimensions, materials, performance figures, connections or shapes can consequently be compared without mixing values between models. The master provides a structured overview. Each variant remains limited to its actually documented facts and can be selected unambiguously without depending on the master text.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Radialventilator MEC für leichte Stäube und Späne umfasst mehrere separat dokumentierte Varianten. Die technische Auswahl enthält: Ansaugöffnung: 225mm, 250mm, 280mm, 315mm; Ausblasöffnung: 256x183mm, 288x205mm, 322x229mm, 361x256mm. Diese Angaben fassen die Serie zusammen und stellen keine vollständige Eigenschaftsliste jedes Einzelartikels dar. Für eine genaue Bestellung ist stets die konkrete SKU mit ihren eigenen Werten zu prüfen. Nicht dokumentierte Merkmale werden nicht ergänzt.</p>",
+        "nl": "<p>MEC-radiaalventilator voor licht stof en spanen omvat meerdere afzonderlijk gedocumenteerde varianten. De technische keuze bevat: Zuigopening: 225mm, 250mm, 280mm, 315mm; Uitblaasopening: 256x183mm, 288x205mm, 322x229mm, 361x256mm. Deze informatie vat de serie samen en vormt geen volledige eigenschappenlijst van ieder afzonderlijk artikel. Controleer voor een exacte bestelling steeds de concrete SKU met haar eigen waarden. Niet gedocumenteerde kenmerken worden niet toegevoegd.</p>",
+        "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux comprend plusieurs variantes documentées séparément. La sélection technique inclut: Ouverture d’aspiration: 225mm, 250mm, 280mm, 315mm; Ouverture de refoulement: 256x183mm, 288x205mm, 322x229mm, 361x256mm. Ces informations résument la série et ne constituent pas la liste complète de chaque article. Pour une commande précise, vérifiez toujours la SKU concrète avec ses propres valeurs. Aucune caractéristique absente n’est ajoutée.</p>",
+        "en": "<p>MEC radial fan for light dust and chips comprises several separately documented variants. The technical selection includes: Intake opening: 225mm, 250mm, 280mm, 315mm; Outlet opening: 256x183mm, 288x205mm, 322x229mm, 361x256mm. This information summarizes the series and is not a complete property list for every individual article. For accurate ordering, always check the specific SKU together with its own values. Undocumented characteristics are not added.</p>"
+    },
+    "meta_title": {
+        "de": "Radialventilator MEC für leichte Stäube und Späne",
+        "nl": "MEC-radiaalventilator voor licht stof en spanen",
+        "fr": "Ventilateur radial MEC pour poussières légères et copeaux",
+        "en": "MEC radial fan for light dust and chips"
+    },
+    "meta_description": {
+        "de": "Radialventilator MEC für leichte Stäube und Späne | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+        "nl": "MEC-radiaalventilator voor licht stof en spanen | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+        "fr": "Ventilateur radial MEC pour poussières légères et copeaux | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+        "en": "MEC radial fan for light dust and chips | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Ansaugöffnung",
+                "wert": "225mm, 250mm, 280mm, 315mm"
+            },
+            {
+                "schluessel": "Ausblasöffnung",
+                "wert": "256x183mm, 288x205mm, 322x229mm, 361x256mm"
+            },
+            {
+                "schluessel": "Volumenstrom",
+                "wert": "1882m³/h, 2712m³/h, 4054m³/h, 6014m³/h, 5500m³/h"
+            },
+            {
+                "schluessel": "Gesamtdruck",
+                "wert": "1262Pa, 1530Pa, 1849Pa, 2060Pa, 2000Pa"
+            },
+            {
+                "schluessel": "Motorleistung",
+                "wert": "1,5kW, 2,2kW, 4,0kW, 7,5kW, 5,5kW"
+            },
+            {
+                "schluessel": "Frequenz",
+                "wert": "50Hz"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "2-polig, direktgetrieben"
+            },
+            {
+                "schluessel": "Einsatztemperatur",
+                "wert": "max. 100°C"
+            },
+            {
+                "schluessel": "Gewicht",
+                "wert": "42Kg, 67Kg, 105Kg, 152Kg, 146Kg"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "lackiert RAL 7045"
+            },
+            {
+                "schluessel": "Drehrichtung",
+                "wert": "linksdrehend (LG0), rechtsdrehend (RD0)"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Zuigopening",
+                "wert": "225mm, 250mm, 280mm, 315mm"
+            },
+            {
+                "schluessel": "Uitblaasopening",
+                "wert": "256x183mm, 288x205mm, 322x229mm, 361x256mm"
+            },
+            {
+                "schluessel": "Volumestroom",
+                "wert": "1882m³/h, 2712m³/h, 4054m³/h, 6014m³/h, 5500m³/h"
+            },
+            {
+                "schluessel": "Totale druk",
+                "wert": "1262Pa, 1530Pa, 1849Pa, 2060Pa, 2000Pa"
+            },
+            {
+                "schluessel": "Motorvermogen",
+                "wert": "1,5kW, 2,2kW, 4,0kW, 7,5kW, 5,5kW"
+            },
+            {
+                "schluessel": "Frequentie",
+                "wert": "50Hz"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "2-polig, direktgetrieben"
+            },
+            {
+                "schluessel": "Gebruikstemperatuur",
+                "wert": "max. 100°C"
+            },
+            {
+                "schluessel": "Gewicht",
+                "wert": "42Kg, 67Kg, 105Kg, 152Kg, 146Kg"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Staal"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "gelakt RAL 7045"
+            },
+            {
+                "schluessel": "Draairichting",
+                "wert": "linksdrehend (LG0), rechtsdraaiend (RD0)"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Ouverture d’aspiration",
+                "wert": "225mm, 250mm, 280mm, 315mm"
+            },
+            {
+                "schluessel": "Ouverture de refoulement",
+                "wert": "256x183mm, 288x205mm, 322x229mm, 361x256mm"
+            },
+            {
+                "schluessel": "Débit volumique",
+                "wert": "1882m³/h, 2712m³/h, 4054m³/h, 6014m³/h, 5500m³/h"
+            },
+            {
+                "schluessel": "Pression totale",
+                "wert": "1262Pa, 1530Pa, 1849Pa, 2060Pa, 2000Pa"
+            },
+            {
+                "schluessel": "Puissance moteur",
+                "wert": "1,5kW, 2,2kW, 4,0kW, 7,5kW, 5,5kW"
+            },
+            {
+                "schluessel": "Fréquence",
+                "wert": "50Hz"
+            },
+            {
+                "schluessel": "Exécution",
+                "wert": "2-polig, direktgetrieben"
+            },
+            {
+                "schluessel": "Température d’utilisation",
+                "wert": "max. 100°C"
+            },
+            {
+                "schluessel": "Poids",
+                "wert": "42Kg, 67Kg, 105Kg, 152Kg, 146Kg"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Acier"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "peint RAL 7045"
+            },
+            {
+                "schluessel": "Sens de rotation",
+                "wert": "rotation à gauche (LG0), rotation à droite (RD0)"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Intake opening",
+                "wert": "225mm, 250mm, 280mm, 315mm"
+            },
+            {
+                "schluessel": "Outlet opening",
+                "wert": "256x183mm, 288x205mm, 322x229mm, 361x256mm"
+            },
+            {
+                "schluessel": "Volume flow",
+                "wert": "1882m³/h, 2712m³/h, 4054m³/h, 6014m³/h, 5500m³/h"
+            },
+            {
+                "schluessel": "Total pressure",
+                "wert": "1262Pa, 1530Pa, 1849Pa, 2060Pa, 2000Pa"
+            },
+            {
+                "schluessel": "Motor power",
+                "wert": "1,5kW, 2,2kW, 4,0kW, 7,5kW, 5,5kW"
+            },
+            {
+                "schluessel": "Frequency",
+                "wert": "50Hz"
+            },
+            {
+                "schluessel": "Design",
+                "wert": "2-polig, direktgetrieben"
+            },
+            {
+                "schluessel": "Operating temperature",
+                "wert": "max. 100°C"
+            },
+            {
+                "schluessel": "Weight",
+                "wert": "42Kg, 67Kg, 105Kg, 152Kg, 146Kg"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Steel"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "painted RAL 7045"
+            },
+            {
+                "schluessel": "Direction of rotation",
+                "wert": "counter-clockwise (LG0), clockwise (RD0)"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "MEC-311-N4A LG0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-311-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-311-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-311-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-311-N4A LG0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-311-N4A LG0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-311-N4A LG0: Ansaugöffnung: 225mm; Ausblasöffnung: 256x183mm; Volumenstrom: 1882m³/h; Gesamtdruck: 1262Pa; Motorleistung: 1,5kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 42Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: linksdrehend (LG0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-311-N4A LG0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-311-N4A LG0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-311-N4A LG0: Zuigopening: 225mm; Uitblaasopening: 256x183mm; Volumestroom: 1882m³/h; Totale druk: 1262Pa; Motorvermogen: 1,5kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 42Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: linksdrehend (LG0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-311-N4A LG0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-311-N4A LG0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-311-N4A LG0: Ouverture d’aspiration: 225mm; Ouverture de refoulement: 256x183mm; Débit volumique: 1882m³/h; Pression totale: 1262Pa; Puissance moteur: 1,5kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 42Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à gauche (LG0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-311-N4A LG0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-311-N4A LG0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-311-N4A LG0, the source states: Intake opening: 225mm; Outlet opening: 256x183mm; Volume flow: 1882m³/h; Total pressure: 1262Pa; Motor power: 1,5kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 42Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: counter-clockwise (LG0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-311-N4A LG0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-311-N4A LG0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 225mm; Ausblasöffnung: 256x183mm; Volumenstrom: 1882m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-311-N4A LG0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 225mm; Uitblaasopening: 256x183mm; Volumestroom: 1882m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-311-N4A LG0. La source définit cette variante ainsi: Ouverture d’aspiration: 225mm; Ouverture de refoulement: 256x183mm; Débit volumique: 1882m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-311-N4A LG0. The source defines this specific variant through: Intake opening: 225mm; Outlet opening: 256x183mm; Volume flow: 1882m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-311-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-311-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-311-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-311-N4A LG0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-311-N4A LG0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-311-N4A LG0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-311-N4A LG0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-311-N4A LG0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "256x183mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "1882m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "1262Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "1,5kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "42Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "256x183mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "1882m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "1262Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "1,5kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "42Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "256x183mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "1882m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "1262Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "1,5kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "42Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à gauche (LG0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "256x183mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "1882m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "1262Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "1,5kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "42Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "counter-clockwise (LG0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-311-N4A RD0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-311-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-311-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-311-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-311-N4A RD0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-311-N4A RD0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-311-N4A RD0: Ansaugöffnung: 225mm; Ausblasöffnung: 256x183mm; Volumenstrom: 1882m³/h; Gesamtdruck: 1262Pa; Motorleistung: 1,5kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 42Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: rechtsdrehend (RD0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-311-N4A RD0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-311-N4A RD0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-311-N4A RD0: Zuigopening: 225mm; Uitblaasopening: 256x183mm; Volumestroom: 1882m³/h; Totale druk: 1262Pa; Motorvermogen: 1,5kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 42Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: rechtsdraaiend (RD0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-311-N4A RD0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-311-N4A RD0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-311-N4A RD0: Ouverture d’aspiration: 225mm; Ouverture de refoulement: 256x183mm; Débit volumique: 1882m³/h; Pression totale: 1262Pa; Puissance moteur: 1,5kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 42Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à droite (RD0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-311-N4A RD0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-311-N4A RD0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-311-N4A RD0, the source states: Intake opening: 225mm; Outlet opening: 256x183mm; Volume flow: 1882m³/h; Total pressure: 1262Pa; Motor power: 1,5kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 42Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: clockwise (RD0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-311-N4A RD0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-311-N4A RD0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 225mm; Ausblasöffnung: 256x183mm; Volumenstrom: 1882m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-311-N4A RD0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 225mm; Uitblaasopening: 256x183mm; Volumestroom: 1882m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-311-N4A RD0. La source définit cette variante ainsi: Ouverture d’aspiration: 225mm; Ouverture de refoulement: 256x183mm; Débit volumique: 1882m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-311-N4A RD0. The source defines this specific variant through: Intake opening: 225mm; Outlet opening: 256x183mm; Volume flow: 1882m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-311-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-311-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-311-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-311-N4A RD0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-311-N4A RD0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-311-N4A RD0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-311-N4A RD0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-311-N4A RD0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "256x183mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "1882m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "1262Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "1,5kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "42Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "rechtsdrehend (RD0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "256x183mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "1882m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "1262Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "1,5kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "42Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "rechtsdraaiend (RD0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "256x183mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "1882m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "1262Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "1,5kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "42Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à droite (RD0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "256x183mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "1882m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "1262Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "1,5kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "42Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "clockwise (RD0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-351-N4A LG0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-351-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-351-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-351-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-351-N4A LG0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-351-N4A LG0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-351-N4A LG0: Ansaugöffnung: 250mm; Ausblasöffnung: 288x205mm; Volumenstrom: 2712m³/h; Gesamtdruck: 1530Pa; Motorleistung: 2,2kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 67Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: linksdrehend (LG0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-351-N4A LG0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-351-N4A LG0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-351-N4A LG0: Zuigopening: 250mm; Uitblaasopening: 288x205mm; Volumestroom: 2712m³/h; Totale druk: 1530Pa; Motorvermogen: 2,2kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 67Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: linksdrehend (LG0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-351-N4A LG0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-351-N4A LG0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-351-N4A LG0: Ouverture d’aspiration: 250mm; Ouverture de refoulement: 288x205mm; Débit volumique: 2712m³/h; Pression totale: 1530Pa; Puissance moteur: 2,2kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 67Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à gauche (LG0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-351-N4A LG0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-351-N4A LG0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-351-N4A LG0, the source states: Intake opening: 250mm; Outlet opening: 288x205mm; Volume flow: 2712m³/h; Total pressure: 1530Pa; Motor power: 2,2kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 67Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: counter-clockwise (LG0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-351-N4A LG0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-351-N4A LG0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 250mm; Ausblasöffnung: 288x205mm; Volumenstrom: 2712m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-351-N4A LG0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 250mm; Uitblaasopening: 288x205mm; Volumestroom: 2712m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-351-N4A LG0. La source définit cette variante ainsi: Ouverture d’aspiration: 250mm; Ouverture de refoulement: 288x205mm; Débit volumique: 2712m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-351-N4A LG0. The source defines this specific variant through: Intake opening: 250mm; Outlet opening: 288x205mm; Volume flow: 2712m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-351-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-351-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-351-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-351-N4A LG0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-351-N4A LG0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-351-N4A LG0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-351-N4A LG0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-351-N4A LG0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "288x205mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "2712m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "1530Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "2,2kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "67Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "288x205mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "2712m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "1530Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "2,2kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "67Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "288x205mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "2712m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "1530Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "2,2kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "67Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à gauche (LG0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "288x205mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "2712m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "1530Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "2,2kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "67Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "counter-clockwise (LG0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-351-N4A RD0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-351-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-351-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-351-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-351-N4A RD0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-351-N4A RD0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-351-N4A RD0: Ansaugöffnung: 250mm; Ausblasöffnung: 288x205mm; Volumenstrom: 2712m³/h; Gesamtdruck: 1530Pa; Motorleistung: 2,2kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 67Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: rechtsdrehend (RD0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-351-N4A RD0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-351-N4A RD0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-351-N4A RD0: Zuigopening: 250mm; Uitblaasopening: 288x205mm; Volumestroom: 2712m³/h; Totale druk: 1530Pa; Motorvermogen: 2,2kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 67Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: rechtsdraaiend (RD0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-351-N4A RD0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-351-N4A RD0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-351-N4A RD0: Ouverture d’aspiration: 250mm; Ouverture de refoulement: 288x205mm; Débit volumique: 2712m³/h; Pression totale: 1530Pa; Puissance moteur: 2,2kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 67Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à droite (RD0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-351-N4A RD0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-351-N4A RD0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-351-N4A RD0, the source states: Intake opening: 250mm; Outlet opening: 288x205mm; Volume flow: 2712m³/h; Total pressure: 1530Pa; Motor power: 2,2kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 67Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: clockwise (RD0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-351-N4A RD0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-351-N4A RD0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 250mm; Ausblasöffnung: 288x205mm; Volumenstrom: 2712m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-351-N4A RD0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 250mm; Uitblaasopening: 288x205mm; Volumestroom: 2712m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-351-N4A RD0. La source définit cette variante ainsi: Ouverture d’aspiration: 250mm; Ouverture de refoulement: 288x205mm; Débit volumique: 2712m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-351-N4A RD0. The source defines this specific variant through: Intake opening: 250mm; Outlet opening: 288x205mm; Volume flow: 2712m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-351-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-351-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-351-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-351-N4A RD0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-351-N4A RD0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-351-N4A RD0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-351-N4A RD0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-351-N4A RD0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "288x205mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "2712m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "1530Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "2,2kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "67Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "rechtsdrehend (RD0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "288x205mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "2712m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "1530Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "2,2kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "67Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "rechtsdraaiend (RD0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "288x205mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "2712m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "1530Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "2,2kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "67Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à droite (RD0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "288x205mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "2712m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "1530Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "2,2kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "67Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "clockwise (RD0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-401-N4A LG0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-401-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-401-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-401-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-401-N4A LG0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-401-N4A LG0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-401-N4A LG0: Ansaugöffnung: 280mm; Ausblasöffnung: 322x229mm; Volumenstrom: 4054m³/h; Gesamtdruck: 1849Pa; Motorleistung: 4,0kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 105Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: linksdrehend (LG0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-401-N4A LG0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-401-N4A LG0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-401-N4A LG0: Zuigopening: 280mm; Uitblaasopening: 322x229mm; Volumestroom: 4054m³/h; Totale druk: 1849Pa; Motorvermogen: 4,0kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 105Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: linksdrehend (LG0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-401-N4A LG0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-401-N4A LG0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-401-N4A LG0: Ouverture d’aspiration: 280mm; Ouverture de refoulement: 322x229mm; Débit volumique: 4054m³/h; Pression totale: 1849Pa; Puissance moteur: 4,0kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 105Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à gauche (LG0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-401-N4A LG0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-401-N4A LG0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-401-N4A LG0, the source states: Intake opening: 280mm; Outlet opening: 322x229mm; Volume flow: 4054m³/h; Total pressure: 1849Pa; Motor power: 4,0kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 105Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: counter-clockwise (LG0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-401-N4A LG0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-401-N4A LG0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 280mm; Ausblasöffnung: 322x229mm; Volumenstrom: 4054m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-401-N4A LG0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 280mm; Uitblaasopening: 322x229mm; Volumestroom: 4054m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-401-N4A LG0. La source définit cette variante ainsi: Ouverture d’aspiration: 280mm; Ouverture de refoulement: 322x229mm; Débit volumique: 4054m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-401-N4A LG0. The source defines this specific variant through: Intake opening: 280mm; Outlet opening: 322x229mm; Volume flow: 4054m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-401-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-401-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-401-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-401-N4A LG0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-401-N4A LG0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-401-N4A LG0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-401-N4A LG0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-401-N4A LG0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "322x229mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "4054m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "1849Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "4,0kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "105Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "322x229mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "4054m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "1849Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "4,0kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "105Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "322x229mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "4054m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "1849Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "4,0kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "105Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à gauche (LG0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "322x229mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "4054m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "1849Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "4,0kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "105Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "counter-clockwise (LG0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-401-N4A RD0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-401-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-401-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-401-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-401-N4A RD0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-401-N4A RD0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-401-N4A RD0: Ansaugöffnung: 280mm; Ausblasöffnung: 322x229mm; Volumenstrom: 4054m³/h; Gesamtdruck: 1849Pa; Motorleistung: 4,0kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 105Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: rechtsdrehend (RD0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-401-N4A RD0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-401-N4A RD0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-401-N4A RD0: Zuigopening: 280mm; Uitblaasopening: 322x229mm; Volumestroom: 4054m³/h; Totale druk: 1849Pa; Motorvermogen: 4,0kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 105Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: rechtsdraaiend (RD0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-401-N4A RD0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-401-N4A RD0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-401-N4A RD0: Ouverture d’aspiration: 280mm; Ouverture de refoulement: 322x229mm; Débit volumique: 4054m³/h; Pression totale: 1849Pa; Puissance moteur: 4,0kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 105Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à droite (RD0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-401-N4A RD0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-401-N4A RD0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-401-N4A RD0, the source states: Intake opening: 280mm; Outlet opening: 322x229mm; Volume flow: 4054m³/h; Total pressure: 1849Pa; Motor power: 4,0kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 105Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: clockwise (RD0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-401-N4A RD0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-401-N4A RD0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 280mm; Ausblasöffnung: 322x229mm; Volumenstrom: 4054m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-401-N4A RD0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 280mm; Uitblaasopening: 322x229mm; Volumestroom: 4054m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-401-N4A RD0. La source définit cette variante ainsi: Ouverture d’aspiration: 280mm; Ouverture de refoulement: 322x229mm; Débit volumique: 4054m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-401-N4A RD0. The source defines this specific variant through: Intake opening: 280mm; Outlet opening: 322x229mm; Volume flow: 4054m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-401-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-401-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-401-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-401-N4A RD0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-401-N4A RD0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-401-N4A RD0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-401-N4A RD0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-401-N4A RD0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "322x229mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "4054m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "1849Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "4,0kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "105Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "rechtsdrehend (RD0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "322x229mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "4054m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "1849Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "4,0kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "105Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "rechtsdraaiend (RD0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "322x229mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "4054m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "1849Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "4,0kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "105Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à droite (RD0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "322x229mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "4054m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "1849Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "4,0kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "105Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "clockwise (RD0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-451-N4A LG0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-451-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-451-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-451-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-451-N4A LG0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-451-N4A LG0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-451-N4A LG0: Ansaugöffnung: 315mm; Ausblasöffnung: 361x256mm; Volumenstrom: 6014m³/h; Gesamtdruck: 2060Pa; Motorleistung: 7,5kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 152Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: linksdrehend (LG0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-451-N4A LG0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-451-N4A LG0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-451-N4A LG0: Zuigopening: 315mm; Uitblaasopening: 361x256mm; Volumestroom: 6014m³/h; Totale druk: 2060Pa; Motorvermogen: 7,5kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 152Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: linksdrehend (LG0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-451-N4A LG0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-451-N4A LG0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-451-N4A LG0: Ouverture d’aspiration: 315mm; Ouverture de refoulement: 361x256mm; Débit volumique: 6014m³/h; Pression totale: 2060Pa; Puissance moteur: 7,5kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 152Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à gauche (LG0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-451-N4A LG0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-451-N4A LG0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-451-N4A LG0, the source states: Intake opening: 315mm; Outlet opening: 361x256mm; Volume flow: 6014m³/h; Total pressure: 2060Pa; Motor power: 7,5kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 152Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: counter-clockwise (LG0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-451-N4A LG0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-451-N4A LG0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 315mm; Ausblasöffnung: 361x256mm; Volumenstrom: 6014m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-451-N4A LG0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 315mm; Uitblaasopening: 361x256mm; Volumestroom: 6014m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-451-N4A LG0. La source définit cette variante ainsi: Ouverture d’aspiration: 315mm; Ouverture de refoulement: 361x256mm; Débit volumique: 6014m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-451-N4A LG0. The source defines this specific variant through: Intake opening: 315mm; Outlet opening: 361x256mm; Volume flow: 6014m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-451-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-451-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-451-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-451-N4A LG0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-451-N4A LG0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-451-N4A LG0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-451-N4A LG0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-451-N4A LG0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "6014m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "2060Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "7,5kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "152Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "6014m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "2060Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "7,5kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "152Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "6014m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "2060Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "7,5kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "152Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à gauche (LG0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "6014m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "2060Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "7,5kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "152Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "counter-clockwise (LG0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-451-N4A RD0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-451-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-451-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-451-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-451-N4A RD0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-451-N4A RD0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-451-N4A RD0: Ansaugöffnung: 315mm; Ausblasöffnung: 361x256mm; Volumenstrom: 6014m³/h; Gesamtdruck: 2060Pa; Motorleistung: 7,5kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 152Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: rechtsdrehend (RD0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-451-N4A RD0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-451-N4A RD0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-451-N4A RD0: Zuigopening: 315mm; Uitblaasopening: 361x256mm; Volumestroom: 6014m³/h; Totale druk: 2060Pa; Motorvermogen: 7,5kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 152Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: rechtsdraaiend (RD0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-451-N4A RD0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-451-N4A RD0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-451-N4A RD0: Ouverture d’aspiration: 315mm; Ouverture de refoulement: 361x256mm; Débit volumique: 6014m³/h; Pression totale: 2060Pa; Puissance moteur: 7,5kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 152Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à droite (RD0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-451-N4A RD0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-451-N4A RD0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-451-N4A RD0, the source states: Intake opening: 315mm; Outlet opening: 361x256mm; Volume flow: 6014m³/h; Total pressure: 2060Pa; Motor power: 7,5kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 152Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: clockwise (RD0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-451-N4A RD0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-451-N4A RD0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 315mm; Ausblasöffnung: 361x256mm; Volumenstrom: 6014m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-451-N4A RD0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 315mm; Uitblaasopening: 361x256mm; Volumestroom: 6014m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-451-N4A RD0. La source définit cette variante ainsi: Ouverture d’aspiration: 315mm; Ouverture de refoulement: 361x256mm; Débit volumique: 6014m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-451-N4A RD0. The source defines this specific variant through: Intake opening: 315mm; Outlet opening: 361x256mm; Volume flow: 6014m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-451-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-451-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-451-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-451-N4A RD0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-451-N4A RD0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-451-N4A RD0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-451-N4A RD0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-451-N4A RD0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "6014m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "2060Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "7,5kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "152Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "rechtsdrehend (RD0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "6014m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "2060Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "7,5kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "152Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "rechtsdraaiend (RD0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "6014m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "2060Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "7,5kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "152Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à droite (RD0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "6014m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "2060Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "7,5kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "152Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "clockwise (RD0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-452-N4A LG0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-452-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-452-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-452-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-452-N4A LG0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-452-N4A LG0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-452-N4A LG0: Ansaugöffnung: 315mm; Ausblasöffnung: 361x256mm; Volumenstrom: 5500m³/h; Gesamtdruck: 2000Pa; Motorleistung: 5,5kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 146Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: linksdrehend (LG0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-452-N4A LG0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-452-N4A LG0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-452-N4A LG0: Zuigopening: 315mm; Uitblaasopening: 361x256mm; Volumestroom: 5500m³/h; Totale druk: 2000Pa; Motorvermogen: 5,5kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 146Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: linksdrehend (LG0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-452-N4A LG0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-452-N4A LG0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-452-N4A LG0: Ouverture d’aspiration: 315mm; Ouverture de refoulement: 361x256mm; Débit volumique: 5500m³/h; Pression totale: 2000Pa; Puissance moteur: 5,5kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 146Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à gauche (LG0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-452-N4A LG0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-452-N4A LG0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-452-N4A LG0, the source states: Intake opening: 315mm; Outlet opening: 361x256mm; Volume flow: 5500m³/h; Total pressure: 2000Pa; Motor power: 5,5kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 146Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: counter-clockwise (LG0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-452-N4A LG0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-452-N4A LG0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 315mm; Ausblasöffnung: 361x256mm; Volumenstrom: 5500m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-452-N4A LG0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 315mm; Uitblaasopening: 361x256mm; Volumestroom: 5500m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-452-N4A LG0. La source définit cette variante ainsi: Ouverture d’aspiration: 315mm; Ouverture de refoulement: 361x256mm; Débit volumique: 5500m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-452-N4A LG0. The source defines this specific variant through: Intake opening: 315mm; Outlet opening: 361x256mm; Volume flow: 5500m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-452-N4A LG0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-452-N4A LG0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-452-N4A LG0",
+                "en": "MEC radial fan for light dust and chips – MEC-452-N4A LG0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-452-N4A LG0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-452-N4A LG0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-452-N4A LG0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-452-N4A LG0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "5500m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "2000Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "5,5kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "146Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "5500m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "2000Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "5,5kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "146Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "linksdrehend (LG0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "5500m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "2000Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "5,5kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "146Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à gauche (LG0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "5500m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "2000Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "5,5kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "146Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "counter-clockwise (LG0)"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "MEC-452-N4A RD0",
+            "artikelname": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-452-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-452-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-452-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-452-N4A RD0"
+            },
+            "werbetext": {
+                "de": "<p><strong>Radialventilator MEC für leichte Stäube und Späne – MEC-452-N4A RD0</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für MEC-452-N4A RD0: Ansaugöffnung: 315mm; Ausblasöffnung: 361x256mm; Volumenstrom: 5500m³/h; Gesamtdruck: 2000Pa; Motorleistung: 5,5kW; Frequenz: 50Hz; Ausführung: 2-polig, direktgetrieben; Einsatztemperatur: max. 100°C; Gewicht: 146Kg; Material: Stahl; Beschichtung: lackiert RAL 7045; Drehrichtung: rechtsdrehend (RD0). Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich MEC-452-N4A RD0 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>MEC-radiaalventilator voor licht stof en spanen – MEC-452-N4A RD0</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor MEC-452-N4A RD0: Zuigopening: 315mm; Uitblaasopening: 361x256mm; Volumestroom: 5500m³/h; Totale druk: 2000Pa; Motorvermogen: 5,5kW; Frequentie: 50Hz; Uitvoering: 2-polig, direktgetrieben; Gebruikstemperatuur: max. 100°C; Gewicht: 146Kg; Materiaal: Staal; Coating: gelakt RAL 7045; Draairichting: rechtsdraaiend (RD0). Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is MEC-452-N4A RD0 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Ventilateur radial MEC pour poussières légères et copeaux – MEC-452-N4A RD0</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour MEC-452-N4A RD0: Ouverture d’aspiration: 315mm; Ouverture de refoulement: 361x256mm; Débit volumique: 5500m³/h; Pression totale: 2000Pa; Puissance moteur: 5,5kW; Fréquence: 50Hz; Exécution: 2-polig, direktgetrieben; Température d’utilisation: max. 100°C; Poids: 146Kg; Matériau: Acier; Revêtement: peint RAL 7045; Sens de rotation: rotation à droite (RD0). Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi MEC-452-N4A RD0 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>MEC radial fan for light dust and chips – MEC-452-N4A RD0</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For MEC-452-N4A RD0, the source states: Intake opening: 315mm; Outlet opening: 361x256mm; Volume flow: 5500m³/h; Total pressure: 2000Pa; Motor power: 5,5kW; Frequency: 50Hz; Design: 2-polig, direktgetrieben; Operating temperature: max. 100°C; Weight: 146Kg; Material: Steel; Coating: painted RAL 7045; Direction of rotation: clockwise (RD0). This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes MEC-452-N4A RD0 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Radialventilator MEC für leichte Stäube und Späne wird exakt unter der SKU MEC-452-N4A RD0 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Ansaugöffnung: 315mm; Ausblasöffnung: 361x256mm; Volumenstrom: 5500m³/h. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>MEC-radiaalventilator voor licht stof en spanen wordt exact onder SKU MEC-452-N4A RD0 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Zuigopening: 315mm; Uitblaasopening: 361x256mm; Volumestroom: 5500m³/h. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Ventilateur radial MEC pour poussières légères et copeaux porte exactement la SKU MEC-452-N4A RD0. La source définit cette variante ainsi: Ouverture d’aspiration: 315mm; Ouverture de refoulement: 361x256mm; Débit volumique: 5500m³/h. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>MEC radial fan for light dust and chips is listed exactly under SKU MEC-452-N4A RD0. The source defines this specific variant through: Intake opening: 315mm; Outlet opening: 361x256mm; Volume flow: 5500m³/h. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-452-N4A RD0",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-452-N4A RD0",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-452-N4A RD0",
+                "en": "MEC radial fan for light dust and chips – MEC-452-N4A RD0"
+            },
+            "meta_description": {
+                "de": "Radialventilator MEC für leichte Stäube und Späne – MEC-452-N4A RD0 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "MEC-radiaalventilator voor licht stof en spanen – MEC-452-N4A RD0 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Ventilateur radial MEC pour poussières légères et copeaux – MEC-452-N4A RD0 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "MEC radial fan for light dust and chips – MEC-452-N4A RD0 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Ansaugöffnung",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Ausblasöffnung",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volumenstrom",
+                        "wert": "5500m³/h"
+                    },
+                    {
+                        "schluessel": "Gesamtdruck",
+                        "wert": "2000Pa"
+                    },
+                    {
+                        "schluessel": "Motorleistung",
+                        "wert": "5,5kW"
+                    },
+                    {
+                        "schluessel": "Frequenz",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Einsatztemperatur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "146Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert RAL 7045"
+                    },
+                    {
+                        "schluessel": "Drehrichtung",
+                        "wert": "rechtsdrehend (RD0)"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Zuigopening",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Uitblaasopening",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volumestroom",
+                        "wert": "5500m³/h"
+                    },
+                    {
+                        "schluessel": "Totale druk",
+                        "wert": "2000Pa"
+                    },
+                    {
+                        "schluessel": "Motorvermogen",
+                        "wert": "5,5kW"
+                    },
+                    {
+                        "schluessel": "Frequentie",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Gebruikstemperatuur",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Gewicht",
+                        "wert": "146Kg"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt RAL 7045"
+                    },
+                    {
+                        "schluessel": "Draairichting",
+                        "wert": "rechtsdraaiend (RD0)"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Ouverture d’aspiration",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Ouverture de refoulement",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Débit volumique",
+                        "wert": "5500m³/h"
+                    },
+                    {
+                        "schluessel": "Pression totale",
+                        "wert": "2000Pa"
+                    },
+                    {
+                        "schluessel": "Puissance moteur",
+                        "wert": "5,5kW"
+                    },
+                    {
+                        "schluessel": "Fréquence",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Température d’utilisation",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Poids",
+                        "wert": "146Kg"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint RAL 7045"
+                    },
+                    {
+                        "schluessel": "Sens de rotation",
+                        "wert": "rotation à droite (RD0)"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Intake opening",
+                        "wert": "315mm"
+                    },
+                    {
+                        "schluessel": "Outlet opening",
+                        "wert": "361x256mm"
+                    },
+                    {
+                        "schluessel": "Volume flow",
+                        "wert": "5500m³/h"
+                    },
+                    {
+                        "schluessel": "Total pressure",
+                        "wert": "2000Pa"
+                    },
+                    {
+                        "schluessel": "Motor power",
+                        "wert": "5,5kW"
+                    },
+                    {
+                        "schluessel": "Frequency",
+                        "wert": "50Hz"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "2-polig, direktgetrieben"
+                    },
+                    {
+                        "schluessel": "Operating temperature",
+                        "wert": "max. 100°C"
+                    },
+                    {
+                        "schluessel": "Weight",
+                        "wert": "146Kg"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted RAL 7045"
+                    },
+                    {
+                        "schluessel": "Direction of rotation",
+                        "wert": "clockwise (RD0)"
+                    }
+                ]
+            }
+        }
+    ]
+}

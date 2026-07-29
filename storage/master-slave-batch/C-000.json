@@ -1,304 +1,166 @@
 {
-  "artikelname": {
-    "de": "Spannschelle C mit PVC-Dichtung für 2mm Blechstärke",
-    "nl": "Klembeugel C met PVC-afdichting voor 2mm plaatdikte",
-    "fr": "Collier de serrage C avec joint en PVC pour épaisseur de tôle 2mm",
-    "en": "Clamp C with PVC gasket for 2mm sheet thickness"
-  },
-  "werbetext": {
-    "de": "<p><strong>Maximale Sicherheit und zuverlässiger Halt – mit der Spannschelle C von Welafix!</strong> Unsere Spannschelle mit PVC-Dichtung ist die perfekte Lösung, wenn es um die sichere Verbindung von Bauteilen bei 2mm Blechstärke geht. Sie sorgt für festen Sitz und schützt gleichzeitig vor Undichtigkeiten.</p><p>Ideal für industrielle Absaugsysteme und Entstaubungstechnik, garantiert die Spannschelle eine einfache Montage und langlebige Funktion. Ob bei der Installation neuer Anlagen oder der Erweiterung bestehender Systeme – mit dieser Spannschelle setzen Sie auf Qualität und Sicherheit.</p><ul><li>Robuste Verzinkung für lange Lebensdauer</li><li>Hebelverschluss für schnelle und sichere Handhabung</li><li>Effektive PVC-Dichtung schützt vor Luft- und Staubaustritt</li><li>Passgenau für 2mm Blechstärke</li></ul>",
-    "nl": "<p><strong>Maximale veiligheid en betrouwbare bevestiging – met de klembeugel C van Welafix!</strong> Onze klembeugel met PVC-afdichting is de perfecte oplossing voor het veilig verbinden van onderdelen bij een plaatdikte van 2mm. Het zorgt voor een stevige pasvorm en beschermt tegen lekkages.</p><p>Ideaal voor industriële afzuig- en stofafzuigsystemen, garandeert de klembeugel een eenvoudige montage en duurzame werking. Of het nu gaat om het installeren van nieuwe systemen of het uitbreiden van bestaande – met deze klembeugel kiest u voor kwaliteit en veiligheid.</p><ul><li>Robuuste verzinking voor een lange levensduur</li><li>Sluitingshendel voor snelle en veilige bediening</li><li>Effectieve PVC-afdichting beschermt tegen lucht- en stoflekken</li><li>Perfect passend voor 2mm plaatdikte</li></ul>",
-    "fr": "<p><strong>Sécurité maximale et fixation fiable – avec la collier de serrage C de Welafix !</strong> Notre collier avec joint en PVC est la solution idéale pour une connexion sûre des pièces avec une épaisseur de tôle de 2 mm. Il assure un maintien ferme tout en protégeant contre les fuites.</p><p>Parfait pour les systèmes industriels d'aspiration et de dépoussiérage, ce collier garantit un montage facile et une durabilité optimale. Que ce soit pour l'installation de nouvelles installations ou l'extension de systèmes existants – choisissez la qualité et la sécurité avec ce collier.</p><ul><li>Revêtement galvanisé robuste pour une longue durée de vie</li><li>Fermeture à levier pour une manipulation rapide et sûre</li><li>Joint en PVC efficace contre les fuites d'air et de poussière</li><li>Adapté pour une épaisseur de tôle de 2 mm</li></ul>",
-    "en": "<p><strong>Maximum safety and reliable fastening – with the Welafix Clamp C!</strong> Our clamp with PVC gasket is the perfect solution for securely connecting components with 2mm sheet thickness. It ensures a firm fit while protecting against leaks.</p><p>Ideal for industrial extraction and dust removal systems, the clamp guarantees easy installation and long-lasting performance. Whether installing new systems or expanding existing ones – choose quality and safety with this clamp.</p><ul><li>Robust galvanized coating for durability</li><li>Lever closure for quick and secure handling</li><li>Effective PVC gasket prevents air and dust leaks</li><li>Precisely fits 2mm sheet thickness</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die Spannschelle C mit PVC-Dichtung ist Ihr zuverlässiger Partner für sichere Verbindungen bei 2mm Blechstärke. Dank verzinktem Stahl und praktischem Hebelverschluss lässt sie sich schnell montieren und bietet dauerhaften Schutz gegen Luft- und Staubaustritt. Perfekt geeignet für industrielle Absauganlagen und Entstaubungssysteme.</p>",
-    "nl": "<p>De klembeugel C met PVC-afdichting is uw betrouwbare partner voor veilige verbindingen bij 2mm plaatdikte. Dankzij verzinkt staal en praktische sluitingshendel is hij snel te monteren en biedt hij duurzame bescherming tegen lucht- en stoflekken. Perfect geschikt voor industriële afzuig- en stofafzuigsystemen.</p>",
-    "fr": "<p>Le collier de serrage C avec joint en PVC est votre partenaire fiable pour des connexions sûres avec une épaisseur de tôle de 2 mm. Grâce à son acier galvanisé et sa fermeture à levier pratique, il s'installe rapidement et offre une protection durable contre les fuites d'air et de poussière. Parfait pour les systèmes industriels d'aspiration et de dépoussiérage.</p>",
-    "en": "<p>The Clamp C with PVC gasket is your reliable partner for secure connections on 2mm sheet thickness. Made of galvanized steel with a practical lever closure, it allows quick installation and provides lasting protection against air and dust leaks. Ideal for industrial extraction and dust removal systems.</p>"
-  },
-  "meta_title": {
-    "de": "Spannschelle C mit PVC-Dichtung | Welafix Industrietechnik",
-    "nl": "Klembeugel C met PVC-afdichting | Welafix Industrietechniek",
-    "fr": "Collier de serrage C avec joint PVC | Welafix Industrie",
-    "en": "Clamp C with PVC Gasket | Welafix Industrial Technology"
-  },
-  "meta_description": {
-    "de": "Spannschelle C mit PVC-Dichtung für 2mm Blechstärke – robust, verzinkt und mit Hebelverschluss. Jetzt bei Welafix kaufen!",
-    "nl": "Klembeugel C met PVC-afdichting voor 2mm plaatdikte – robuust, verzinkt en met sluitingshendel. Nu kopen bij Welafix!",
-    "fr": "Collier de serrage C avec joint PVC pour tôle de 2 mm – robuste, galvanisé avec fermeture à levier. Achetez maintenant chez Welafix !",
-    "en": "Clamp C with PVC gasket for 2mm sheet thickness – sturdy, galvanized with lever closure. Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "C-080-verz.",
-      "artikelname": {
-        "de": "Spannschelle C NW080 verzinkt mit Hebelverschluss",
-        "nl": "Klembeugel C NW080 verzinkt met sluitingshendel",
-        "fr": "Collier de serrage C NW080 galvanisé avec fermeture à levier",
-        "en": "Clamp C NW080 galvanized with lever closure"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle C NW080 ist ideal für Rohrverbindungen mit einem Nennweite von 80 mm. Verzinkter Stahl und PVC-Dichtung sorgen für langlebige Sicherheit und eine einfache Montage dank Hebelverschluss. Perfekt für Ihre Absauganlage.</p>",
-        "nl": "<p>De klembeugel C NW080 is ideaal voor buisverbindingen met een nominale diameter van 80 mm. Verzinkt staal en PVC-afdichting zorgen voor duurzame veiligheid en eenvoudige montage dankzij de sluitingshendel. Perfect voor uw afzuigsysteem.</p>",
-        "fr": "<p>Le collier de serrage C NW080 est idéal pour les raccords de tuyaux de 80 mm de diamètre nominal. Acier galvanisé et joint PVC offrent une sécurité durable et une installation facile grâce à la fermeture à levier. Parfait pour votre système d'aspiration.</p>",
-        "en": "<p>The Clamp C NW080 is ideal for pipe connections with a nominal diameter of 80 mm. Galvanized steel and PVC gasket provide lasting safety and easy installation thanks to the lever closure. Perfect for your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "80 mm" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Dichtung", "wert": "PVC" },
-          { "schluessel": "Blechstärke", "wert": "2 mm" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "80 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Afdichting", "wert": "PVC" },
-          { "schluessel": "Plaatdikte", "wert": "2 mm" },
-          { "schluessel": "Sluitingstype", "wert": "sluitingshendel" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "80 mm" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Joint", "wert": "PVC" },
-          { "schluessel": "Épaisseur de tôle", "wert": "2 mm" },
-          { "schluessel": "Type de fermeture", "wert": "fermeture à levier" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "80 mm" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Gasket", "wert": "PVC" },
-          { "schluessel": "Sheet thickness", "wert": "2 mm" },
-          { "schluessel": "Closure type", "wert": "lever closure" }
-        ]
-      }
-    },
-    {
-      "sku": "C-100-verz.",
-      "artikelname": {
-        "de": "Spannschelle C NW100 verzinkt mit Hebelverschluss",
-        "nl": "Klembeugel C NW100 verzinkt met sluitingshendel",
-        "fr": "Collier de serrage C NW100 galvanisé avec fermeture à levier",
-        "en": "Clamp C NW100 galvanized with lever closure"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle C NW100 bietet sichere Verbindung bei 100 mm Nennweite. Verzinkter Stahl, PVC-Dichtung und Hebelverschluss garantieren einfache Montage und zuverlässigen Halt in Absauganlagen.</p>",
-        "nl": "<p>De klembeugel C NW100 biedt veilige verbinding bij een nominale diameter van 100 mm. Verzinkt staal, PVC-afdichting en sluitingshendel zorgen voor eenvoudige montage en betrouwbare bevestiging in afzuigsystemen.</p>",
-        "fr": "<p>Le collier de serrage C NW100 assure une connexion sûre avec un diamètre nominal de 100 mm. Acier galvanisé, joint PVC et fermeture à levier garantissent une installation facile et une fixation fiable dans les systèmes d'aspiration.</p>",
-        "en": "<p>The Clamp C NW100 provides secure connections at 100 mm nominal diameter. Galvanized steel, PVC gasket, and lever closure ensure easy installation and reliable hold in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "100 mm" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Dichtung", "wert": "PVC" },
-          { "schluessel": "Blechstärke", "wert": "2 mm" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "100 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Afdichting", "wert": "PVC" },
-          { "schluessel": "Plaatdikte", "wert": "2 mm" },
-          { "schluessel": "Sluitingstype", "wert": "sluitingshendel" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "100 mm" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Joint", "wert": "PVC" },
-          { "schluessel": "Épaisseur de tôle", "wert": "2 mm" },
-          { "schluessel": "Type de fermeture", "wert": "fermeture à levier" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "100 mm" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Gasket", "wert": "PVC" },
-          { "schluessel": "Sheet thickness", "wert": "2 mm" },
-          { "schluessel": "Closure type", "wert": "lever closure" }
-        ]
-      }
-    },
-    {
-      "sku": "C-120-verz.",
-      "artikelname": {
-        "de": "Spannschelle C NW120 verzinkt mit Hebelverschluss",
-        "nl": "Klembeugel C NW120 verzinkt met sluitingshendel",
-        "fr": "Collier de serrage C NW120 galvanisé avec fermeture à levier",
-        "en": "Clamp C NW120 galvanized with lever closure"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle C NW120 verbindet Rohre mit 120 mm Nennweite sicher und dicht. Verzinkter Stahl und PVC-Dichtung sorgen für Langlebigkeit, der Hebelverschluss für schnelle Montage.</p>",
-        "nl": "<p>De klembeugel C NW120 verbindt buizen met een nominale diameter van 120 mm veilig en lekvrij. Verzinkt staal en PVC-afdichting zorgen voor duurzaamheid, de sluitingshendel voor snelle montage.</p>",
-        "fr": "<p>Le collier de serrage C NW120 relie les tuyaux de 120 mm de diamètre nominal de manière sûre et étanche. L'acier galvanisé et le joint PVC assurent la durabilité, la fermeture à levier facilite l'installation rapide.</p>",
-        "en": "<p>The Clamp C NW120 securely and tightly connects pipes with 120 mm nominal diameter. Galvanized steel and PVC gasket ensure durability, lever closure allows quick installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "120 mm" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Dichtung", "wert": "PVC" },
-          { "schluessel": "Blechstärke", "wert": "2 mm" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "120 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Afdichting", "wert": "PVC" },
-          { "schluessel": "Plaatdikte", "wert": "2 mm" },
-          { "schluessel": "Sluitingstype", "wert": "sluitingshendel" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "120 mm" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Joint", "wert": "PVC" },
-          { "schluessel": "Épaisseur de tôle", "wert": "2 mm" },
-          { "schluessel": "Type de fermeture", "wert": "fermeture à levier" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "120 mm" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Gasket", "wert": "PVC" },
-          { "schluessel": "Sheet thickness", "wert": "2 mm" },
-          { "schluessel": "Closure type", "wert": "lever closure" }
-        ]
-      }
-    },
-    {
-      "sku": "C-125-verz.",
-      "artikelname": {
-        "de": "Spannschelle C NW125 verzinkt mit Hebelverschluss",
-        "nl": "Klembeugel C NW125 verzinkt met sluitingshendel",
-        "fr": "Collier de serrage C NW125 galvanisé avec fermeture à levier",
-        "en": "Clamp C NW125 galvanized with lever closure"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit der Spannschelle C NW125 erhalten Sie eine sichere und dichte Verbindung für 125 mm Nennweite. Verzinkter Stahl, PVC-Dichtung und Hebelverschluss sorgen für einfache Montage und dauerhaften Schutz.</p>",
-        "nl": "<p>De klembeugel C NW125 biedt een veilige en lekvrije verbinding voor een nominale diameter van 125 mm. Verzinkt staal, PVC-afdichting en sluitingshendel zorgen voor eenvoudige montage en duurzame bescherming.</p>",
-        "fr": "<p>Le collier de serrage C NW125 assure une connexion sûre et étanche pour un diamètre nominal de 125 mm. Acier galvanisé, joint PVC et fermeture à levier garantissent une installation facile et une protection durable.</p>",
-        "en": "<p>The Clamp C NW125 provides a secure and tight connection for 125 mm nominal diameter. Galvanized steel, PVC gasket, and lever closure ensure easy installation and lasting protection.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "125 mm" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Dichtung", "wert": "PVC" },
-          { "schluessel": "Blechstärke", "wert": "2 mm" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "125 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Afdichting", "wert": "PVC" },
-          { "schluessel": "Plaatdikte", "wert": "2 mm" },
-          { "schluessel": "Sluitingstype", "wert": "sluitingshendel" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "125 mm" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Joint", "wert": "PVC" },
-          { "schluessel": "Épaisseur de tôle", "wert": "2 mm" },
-          { "schluessel": "Type de fermeture", "wert": "fermeture à levier" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "125 mm" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Gasket", "wert": "PVC" },
-          { "schluessel": "Sheet thickness", "wert": "2 mm" },
-          { "schluessel": "Closure type", "wert": "lever closure" }
-        ]
-      }
-    },
-    {
-      "sku": "C-140-verz.",
-      "artikelname": {
-        "de": "Spannschelle C NW140 verzinkt mit Hebelverschluss",
-        "nl": "Klembeugel C NW140 verzinkt met sluitingshendel",
-        "fr": "Collier de serrage C NW140 galvanisé avec fermeture à levier",
-        "en": "Clamp C NW140 galvanized with lever closure"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle C NW140 verbindet Rohre mit 140 mm Nennweite sicher und dicht. Verzinkter Stahl und PVC-Dichtung bieten Langlebigkeit, der Hebelverschluss ermöglicht schnelle Montage.</p>",
-        "nl": "<p>De klembeugel C NW140 verbindt buizen met een nominale diameter van 140 mm veilig en lekvrij. Verzinkt staal en PVC-afdichting zorgen voor duurzaamheid, de sluitingshendel maakt snelle montage mogelijk.</p>",
-        "fr": "<p>Le collier de serrage C NW140 relie les tuyaux de 140 mm de diamètre nominal de manière sûre et étanche. L'acier galvanisé et le joint PVC assurent la durabilité, la fermeture à levier permet une installation rapide.</p>",
-        "en": "<p>The Clamp C NW140 securely connects pipes with 140 mm nominal diameter. Galvanized steel and PVC gasket ensure durability, lever closure allows quick installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "140 mm" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Dichtung", "wert": "PVC" },
-          { "schluessel": "Blechstärke", "wert": "2 mm" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "140 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Afdichting", "wert": "PVC" },
-          { "schluessel": "Plaatdikte", "wert": "2 mm" },
-          { "schluessel": "Sluitingstype", "wert": "sluitingshendel" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "140 mm" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Joint", "wert": "PVC" },
-          { "schluessel": "Épaisseur de tôle", "wert": "2 mm" },
-          { "schluessel": "Type de fermeture", "wert": "fermeture à levier" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "140 mm" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Gasket", "wert": "PVC" },
-          { "schluessel": "Sheet thickness", "wert": "2 mm" },
-          { "schluessel": "Closure type", "wert": "lever closure" }
-        ]
-      }
-    },
-    {
-      "sku": "C-150-verz.",
-      "artikelname": {
-        "de": "Spannschelle C NW150 verzinkt mit Hebelverschluss",
-        "nl": "Klembeugel C NW150 verzinkt met sluitingshendel",
-        "fr": "Collier de serrage C NW150 galvanisé avec fermeture à levier",
-        "en": "Clamp C NW150 galvanized with lever closure"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle C NW150 ist perfekt für Rohrverbindungen mit 150 mm Nennweite. Verzinkter Stahl und PVC-Dichtung sorgen für dauerhaften Schutz, der Hebelverschluss für schnelle Montage.</p>",
-        "nl": "<p>De klembeugel C NW150 is perfect voor buisverbindingen met een nominale diameter van 150 mm. Verzinkt staal en PVC-afdichting zorgen voor duurzame bescherming, de sluitingshendel maakt snelle montage mogelijk.</p>",
-        "fr": "<p>Le collier de serrage C NW150 est parfait pour les raccords de tuyaux de 150 mm de diamètre nominal. Acier galvanisé et joint PVC assurent une protection durable, la fermeture à levier permet une installation rapide.</p>",
-        "en": "<p>The Clamp C NW150 is perfect for pipe connections with 150 mm nominal diameter. Galvanized steel and PVC gasket provide lasting protection, lever closure enables quick installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "150 mm" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Dichtung", "wert": "PVC" },
-          { "schluessel": "Blechstärke", "wert": "2 mm" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "150 mm" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Afdichting", "wert": "PVC" },
-          { "schluessel": "Plaatdikte", "wert": "2 mm" },
-          { "schluessel": "Sluitingstype", "wert": "sluitingshendel" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "150 mm" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Joint", "wert": "PVC" },
-          { "schluessel": "Épaisseur de tôle", "wert": "2 mm" },
-          { "schluessel": "Type de fermeture", "wert": "fermeture à levier" }
-        ],
-        "en": [
-          { "schluessel": "Nominal diameter", "wert": "150 mm" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Gasket", "wert": "PVC" },
-          { "schluessel": "Sheet thickness", "wert": "2 mm" },
-          { "schluessel": "Closure type", "wert": "lever closure" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "C-000",
+    "master": [
+        {
+            "artikelnummer": "C-000",
+            "artikelname": "Spannschelle C mit PVC-Dichtung für 2mm Blechstärke",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm",
+            "afs_artikel_id": 51587,
+            "meta_title": "Spannschelle C mit PVC-Dichtung für 2mm Blechstärke",
+            "meta_description": "Spannschelle C mit PVC-Dichtung für 2mm Blechstärke &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-080-verz.",
+            "artikelname": "Spannschelle-C-NW080-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 800mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37115,
+            "meta_title": "Spannschelle-C-NW080-verzinkt",
+            "meta_description": "Spannschelle-C-NW080-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-100-verz.",
+            "artikelname": "Spannschelle-C-NW100-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 100mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37116,
+            "meta_title": "Spannschelle-C-NW100-verzinkt",
+            "meta_description": "Spannschelle-C-NW100-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-120-verz.",
+            "artikelname": "Spannschelle-C-NW120-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 120mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37117,
+            "meta_title": "Spannschelle-C-NW120-verzinkt",
+            "meta_description": "Spannschelle-C-NW120-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-125-verz.",
+            "artikelname": "Spannschelle-C-NW125-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 125mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37118,
+            "meta_title": "Spannschelle-C-NW125-verzinkt",
+            "meta_description": "Spannschelle-C-NW125-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-140-verz.",
+            "artikelname": "Spannschelle-C-NW140-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 140mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37119,
+            "meta_title": "Spannschelle-C-NW140-verzinkt",
+            "meta_description": "Spannschelle-C-NW140-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-150-verz.",
+            "artikelname": "Spannschelle-C-NW150-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 150mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37120,
+            "meta_title": "Spannschelle-C-NW150-verzinkt",
+            "meta_description": "Spannschelle-C-NW150-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-160-verz.",
+            "artikelname": "Spannschelle-C-NW160-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 160mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 36360,
+            "meta_title": "Spannschelle-C-NW160-verzinkt",
+            "meta_description": "Spannschelle-C-NW160-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-180-verz.",
+            "artikelname": "Spannschelle-C-NW180-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 180mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37121,
+            "meta_title": "Spannschelle-C-NW180-verzinkt",
+            "meta_description": "Spannschelle-C-NW180-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-200-verz.",
+            "artikelname": "Spannschelle-C-NW200-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 200mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 36361,
+            "meta_title": "Spannschelle-C-NW200-verzinkt",
+            "meta_description": "Spannschelle-C-NW200-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-225-verz.",
+            "artikelname": "Spannschelle-C-NW225-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 225mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37122,
+            "meta_title": "Spannschelle-C-NW225-verzinkt",
+            "meta_description": "Spannschelle-C-NW225-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-250-verz.",
+            "artikelname": "Spannschelle-C-NW250-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 250mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37123,
+            "meta_title": "Spannschelle-C-NW250-verzinkt",
+            "meta_description": "Spannschelle-C-NW250-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-280-verz.",
+            "artikelname": "Spannschelle-C-NW280-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 280mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37124,
+            "meta_title": "Spannschelle-C-NW280-verzinkt",
+            "meta_description": "Spannschelle-C-NW280-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-300-verz.",
+            "artikelname": "Spannschelle-C-NW300-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 300mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37125,
+            "meta_title": "Spannschelle-C-NW300-verzinkt",
+            "meta_description": "Spannschelle-C-NW300-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-315-verz.",
+            "artikelname": "Spannschelle-C-NW315-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 315mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37126,
+            "meta_title": "Spannschelle-C-NW315-verzinkt",
+            "meta_description": "Spannschelle-C-NW315-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-350-verz.",
+            "artikelname": "Spannschelle-C-NW350-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 350mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37127,
+            "meta_title": "Spannschelle-C-NW350-verzinkt",
+            "meta_description": "Spannschelle-C-NW350-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-355-verz",
+            "artikelname": "Spannschelle-C-NW355-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 355mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 60156,
+            "meta_title": "Spannschelle-C-NW355-verzinkt",
+            "meta_description": "Spannschelle-C-NW355-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-400-verz.",
+            "artikelname": "Spannschelle-C-NW400-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 400mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit Spannhebel Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37128,
+            "meta_title": "Spannschelle-C-NW400-verzinkt",
+            "meta_description": "Spannschelle-C-NW400-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-450-verz.",
+            "artikelname": "Spannschelle-C-NW450-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 450mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit 2x M8 Imbuss Schrauben und Muttern Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37129,
+            "meta_title": "Spannschelle-C-NW450-verzinkt",
+            "meta_description": "Spannschelle-C-NW450-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "C-500-verz.",
+            "artikelname": "Spannschelle-C-NW500-verzinkt",
+            "kurzbeschreibung": "Rohr-Spannschelle Typ C mit PVC-Dichtung für Rohre t=2mm Nennweite : 500mm Dichtung : PVC (schwarz) Material : Stahl Beschichtung : galvanisch verzinkt Auführung : mit 2x M8 Imbuss Schrauben und Muttern Temperaturbereich : -30°C bis 80°C",
+            "afs_artikel_id": 37130,
+            "meta_title": "Spannschelle-C-NW500-verzinkt",
+            "meta_description": "Spannschelle-C-NW500-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

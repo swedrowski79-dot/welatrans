@@ -1,586 +1,134 @@
 {
-  "artikelname": {
-    "de": "Abdeckplatte GAEA verstellbar verzinkt",
-    "nl": "Verstelbare afdekplaat GAEA verzinkt",
-    "fr": "Plaque de recouvrement GAEA réglable galvanisée",
-    "en": "Adjustable GAEA Cover Plate Galvanized"
-  },
-  "werbetext": {
-    "de": "<p><strong>Perfekter Schutz für Ihre Absauganlage – die verstellbare Abdeckplatte GAEA verzinkt.</strong> Diese robuste und flexibel einsetzbare Abdeckplatte sichert Ihre Anlagenkomponenten zuverlässig gegen Schmutz und Beschädigungen. Dank der verzinkten Oberfläche ist sie besonders widerstandsfähig gegen Korrosion und garantiert eine lange Lebensdauer.</p><p>Profitieren Sie von der einfachen Verstellbarkeit, die eine passgenaue Anpassung an verschiedene Rohrdurchmesser ermöglicht. So schaffen Sie optimale Voraussetzungen für eine effiziente Absaugung und saubere Luft in Ihrem Betrieb.</p><p>Ideal geeignet für den Einsatz in Industrie und Handwerk, wo Zuverlässigkeit und Sicherheit oberste Priorität haben. Die Abdeckplatte GAEA ist ein unverzichtbarer Baustein für den Schutz und die Erweiterung Ihrer Absauganlage.</p><ul><li>Verzinkte Oberfläche für langlebigen Korrosionsschutz</li><li>Flexible Verstellbarkeit für verschiedene Rohrgrößen</li><li>Einfache Montage und Anpassung</li><li>Schützt Ihre Anlage vor Schmutz und Beschädigungen</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die verstellbare Abdeckplatte GAEA verzinkt schützt Ihre Absauganlage effektiv vor Schmutz und mechanischen Einflüssen. Mit ihrer robusten, verzinkten Oberfläche bietet sie optimalen Korrosionsschutz und eine lange Lebensdauer. Die flexible Verstellbarkeit ermöglicht eine einfache Anpassung an unterschiedliche Rohrdurchmesser, was die Montage erleichtert und für eine perfekte Passform sorgt. So gewährleisten Sie eine zuverlässige Funktion Ihrer Absauganlage und saubere Luft am Arbeitsplatz.</p>",
-    "nl": "<p>De verstelbare GAEA afdekplaat verzinkt beschermt uw afzuigsysteem effectief tegen vuil en mechanische invloeden. Met zijn robuuste, verzinkte oppervlak biedt hij optimale corrosiebescherming en een lange levensduur. De flexibele verstelbaarheid maakt eenvoudige aanpassing aan verschillende buisdiameters mogelijk, wat montage vergemakkelijkt en een perfecte pasvorm garandeert. Zo zorgt u voor een betrouwbare werking van uw afzuigsysteem en schone lucht op de werkplek.</p>",
-    "fr": "<p>La plaque de recouvrement GAEA réglable galvanisée protège efficacement votre système d'aspiration contre la saleté et les influences mécaniques. Grâce à sa surface robuste galvanisée, elle offre une protection optimale contre la corrosion et une longue durée de vie. La réglabilité flexible permet une adaptation facile à différents diamètres de tuyaux, facilitant ainsi le montage et garantissant un ajustement parfait. Vous assurez ainsi un fonctionnement fiable de votre système d'aspiration et un air propre sur le lieu de travail.</p>",
-    "en": "<p>The adjustable galvanized GAEA cover plate effectively protects your extraction system from dirt and mechanical impacts. Its robust galvanized surface provides optimal corrosion resistance and long service life. The flexible adjustability allows easy adaptation to different pipe diameters, facilitating installation and ensuring a perfect fit. This ensures reliable operation of your extraction system and clean air at the workplace.</p>"
-  },
-  "meta_title": {
-    "de": "Abdeckplatte GAEA verstellbar verzinkt – langlebiger Schutz | Welafix",
-    "nl": "Verstelbare GAEA afdekplaat verzinkt – duurzame bescherming | Welafix",
-    "fr": "Plaque de recouvrement GAEA réglable galvanisée – protection durable | Welafix",
-    "en": "Adjustable GAEA Cover Plate Galvanized – Durable Protection | Welafix"
-  },
-  "meta_description": {
-    "de": "GAEA-000 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "GAEA-000 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "GAEA-000 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
-    "en": "GAEA-000 &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "GAEA-080-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW080 verzinkt",
-        "nl": "Afdekplaat GAEA NW080 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW080 galvanisée",
-        "en": "GAEA Cover Plate NW080 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW080 schützt Ihre Absauganlage zuverlässig. Sie ist verstellbar und passt sich optimal an den Rohrdurchmesser NW080 an. So sichern Sie eine einfache Montage und langlebigen Schutz vor Korrosion und Verschmutzung.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW080 beschermt uw afzuigsysteem betrouwbaar. Hij is verstelbaar en past perfect op de buisdiameter NW080. Zo zorgt u voor eenvoudige montage en duurzame bescherming tegen corrosie en vervuiling.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW080 protège efficacement votre système d'aspiration. Elle est réglable et s'adapte parfaitement au diamètre de tuyau NW080. Vous assurez ainsi un montage facile et une protection durable contre la corrosion et la saleté.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW080 reliably protects your extraction system. It is adjustable and fits perfectly to the NW080 pipe diameter. This ensures easy installation and long-lasting protection against corrosion and dirt.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW080" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW080" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW080" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW080" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-100-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW100 verzinkt",
-        "nl": "Afdekplaat GAEA NW100 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW100 galvanisée",
-        "en": "GAEA Cover Plate NW100 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW100 bietet zuverlässigen Schutz und flexible Verstellbarkeit für Rohrdurchmesser NW100. Sie ist robust, korrosionsbeständig und sorgt für eine einfache Montage in Ihrer Absauganlage.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW100 biedt betrouwbare bescherming en flexibele verstelbaarheid voor buisdiameter NW100. Hij is robuust, corrosiebestendig en zorgt voor eenvoudige montage in uw afzuigsysteem.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW100 offre une protection fiable et une réglabilité flexible pour le diamètre de tuyau NW100. Elle est robuste, résistante à la corrosion et facilite le montage dans votre système d'aspiration.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW100 provides reliable protection and flexible adjustability for pipe diameter NW100. It is robust, corrosion-resistant, and ensures easy installation in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW100" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW100" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW100" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW100" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-120-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW120 verzinkt",
-        "nl": "Afdekplaat GAEA NW120 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW120 galvanisée",
-        "en": "GAEA Cover Plate NW120 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit der verzinkten Abdeckplatte GAEA NW120 schützen Sie Ihre Absauganlage optimal. Die Platte ist verstellbar und passt sich flexibel dem Rohrdurchmesser NW120 an. So gewährleisten Sie eine einfache Montage und zuverlässigen Korrosionsschutz.</p>",
-        "nl": "<p>Met de verzinkte afdekplaat GAEA NW120 beschermt u uw afzuigsysteem optimaal. De plaat is verstelbaar en past zich flexibel aan de buisdiameter NW120 aan. Zo zorgt u voor eenvoudige montage en betrouwbare corrosiebescherming.</p>",
-        "fr": "<p>Avec la plaque de recouvrement galvanisée GAEA NW120, vous protégez parfaitement votre système d'aspiration. La plaque est réglable et s'adapte de manière flexible au diamètre de tuyau NW120. Vous assurez ainsi un montage facile et une protection fiable contre la corrosion.</p>",
-        "en": "<p>With the galvanized GAEA cover plate NW120, you optimally protect your extraction system. The plate is adjustable and flexibly adapts to the NW120 pipe diameter. This ensures easy installation and reliable corrosion protection.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW120" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW120" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW120" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW120" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-125-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW125 verzinkt",
-        "nl": "Afdekplaat GAEA NW125 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW125 galvanisée",
-        "en": "GAEA Cover Plate NW125 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW125 ist verstellbar und schützt Ihre Absauganlage vor Verschmutzung und Korrosion. Sie passt sich ideal an den Rohrdurchmesser NW125 an und erleichtert die Montage durch ihre flexible Bauweise.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW125 is verstelbaar en beschermt uw afzuigsysteem tegen vervuiling en corrosie. Hij past perfect op de buisdiameter NW125 en vergemakkelijkt de montage door zijn flexibele ontwerp.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW125 est réglable et protège votre système d'aspiration contre la saleté et la corrosion. Elle s'adapte parfaitement au diamètre de tuyau NW125 et facilite le montage grâce à sa conception flexible.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW125 is adjustable and protects your extraction system from dirt and corrosion. It fits perfectly to the NW125 pipe diameter and facilitates installation through its flexible design.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW125" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW125" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW125" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW125" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-140-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW140 verzinkt",
-        "nl": "Afdekplaat GAEA NW140 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW140 galvanisée",
-        "en": "GAEA Cover Plate NW140 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW140 bietet flexiblen Schutz für Rohrdurchmesser NW140. Sie ist verstellbar, korrosionsbeständig und sorgt für eine einfache Montage in Ihrer Absauganlage.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW140 biedt flexibele bescherming voor buisdiameter NW140. Hij is verstelbaar, corrosiebestendig en zorgt voor eenvoudige montage in uw afzuigsysteem.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW140 offre une protection flexible pour le diamètre de tuyau NW140. Elle est réglable, résistante à la corrosion et facilite le montage dans votre système d'aspiration.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW140 offers flexible protection for pipe diameter NW140. It is adjustable, corrosion-resistant, and ensures easy installation in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW140" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW140" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW140" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW140" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-150-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW150 verzinkt",
-        "nl": "Afdekplaat GAEA NW150 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW150 galvanisée",
-        "en": "GAEA Cover Plate NW150 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW150 schützt Ihre Absauganlage mit flexibler Verstellbarkeit für Rohrdurchmesser NW150. Sie ist robust, langlebig und einfach zu montieren.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW150 beschermt uw afzuigsysteem met flexibele verstelbaarheid voor buisdiameter NW150. Hij is robuust, duurzaam en eenvoudig te monteren.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW150 protège votre système d'aspiration avec une réglabilité flexible pour le diamètre de tuyau NW150. Elle est robuste, durable et facile à monter.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW150 protects your extraction system with flexible adjustability for pipe diameter NW150. It is robust, durable, and easy to install.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW150" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW150" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW150" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW150" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-160-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW160 verzinkt",
-        "nl": "Afdekplaat GAEA NW160 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW160 galvanisée",
-        "en": "GAEA Cover Plate NW160 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW160 ist verstellbar und bietet zuverlässigen Schutz für Rohrdurchmesser NW160. Sie überzeugt durch ihre Langlebigkeit und einfache Montage.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW160 is verstelbaar en biedt betrouwbare bescherming voor buisdiameter NW160. Hij overtuigt door zijn duurzaamheid en eenvoudige montage.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW160 est réglable et offre une protection fiable pour le diamètre de tuyau NW160. Elle séduit par sa durabilité et sa facilité de montage.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW160 is adjustable and provides reliable protection for pipe diameter NW160. It impresses with its durability and easy installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW160" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW160" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW160" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW160" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-180-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW180 verzinkt",
-        "nl": "Afdekplaat GAEA NW180 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW180 galvanisée",
-        "en": "GAEA Cover Plate NW180 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW180 schützt Ihre Anlage flexibel und langlebig. Sie ist verstellbar für Rohrdurchmesser NW180 und sorgt für eine einfache Montage und optimalen Korrosionsschutz.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW180 beschermt uw systeem flexibel en duurzaam. Hij is verstelbaar voor buisdiameter NW180 en zorgt voor eenvoudige montage en optimale corrosiebescherming.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW180 protège votre système de manière flexible et durable. Elle est réglable pour le diamètre de tuyau NW180 et assure un montage facile ainsi qu'une protection optimale contre la corrosion.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW180 protects your system flexibly and durably. It is adjustable for pipe diameter NW180 and ensures easy installation and optimal corrosion protection.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW180" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW180" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW180" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW180" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-200-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW200 verzinkt",
-        "nl": "Afdekplaat GAEA NW200 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW200 galvanisée",
-        "en": "GAEA Cover Plate NW200 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW200 ist verstellbar und bietet zuverlässigen Schutz für Rohrdurchmesser NW200. Sie ist robust, langlebig und einfach zu montieren.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW200 is verstelbaar en biedt betrouwbare bescherming voor buisdiameter NW200. Hij is robuust, duurzaam en eenvoudig te monteren.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW200 est réglable et offre une protection fiable pour le diamètre de tuyau NW200. Elle est robuste, durable et facile à monter.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW200 is adjustable and provides reliable protection for pipe diameter NW200. It is robust, durable, and easy to install.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW200" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW200" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW200" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW200" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-225-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW225 verzinkt",
-        "nl": "Afdekplaat GAEA NW225 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW225 galvanisée",
-        "en": "GAEA Cover Plate NW225 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW225 schützt Ihre Absauganlage mit flexibler Verstellbarkeit für Rohrdurchmesser NW225. Sie ist robust, langlebig und einfach zu montieren.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW225 beschermt uw afzuigsysteem met flexibele verstelbaarheid voor buisdiameter NW225. Hij is robuust, duurzaam en eenvoudig te monteren.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW225 protège votre système d'aspiration avec une réglabilité flexible pour le diamètre de tuyau NW225. Elle est robuste, durable et facile à monter.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW225 protects your extraction system with flexible adjustability for pipe diameter NW225. It is robust, durable, and easy to install.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW225" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW225" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW225" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW225" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-250-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW250 verzinkt",
-        "nl": "Afdekplaat GAEA NW250 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW250 galvanisée",
-        "en": "GAEA Cover Plate NW250 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW250 ist verstellbar und bietet zuverlässigen Schutz für Rohrdurchmesser NW250. Sie überzeugt durch ihre Langlebigkeit und einfache Montage.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW250 is verstelbaar en biedt betrouwbare bescherming voor buisdiameter NW250. Hij overtuigt door zijn duurzaamheid en eenvoudige montage.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW250 est réglable et offre une protection fiable pour le diamètre de tuyau NW250. Elle séduit par sa durabilité et sa facilité de montage.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW250 is adjustable and provides reliable protection for pipe diameter NW250. It impresses with its durability and easy installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW250" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW250" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW250" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW250" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-300-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW300 verzinkt",
-        "nl": "Afdekplaat GAEA NW300 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW300 galvanisée",
-        "en": "GAEA Cover Plate NW300 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW300 schützt Ihre Absauganlage mit flexibler Verstellbarkeit für Rohrdurchmesser NW300. Sie ist robust, langlebig und einfach zu montieren.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW300 beschermt uw afzuigsysteem met flexibele verstelbaarheid voor buisdiameter NW300. Hij is robuust, duurzaam en eenvoudig te monteren.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW300 protège votre système d'aspiration avec une réglabilité flexible pour le diamètre de tuyau NW300. Elle est robuste, durable et facile à monter.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW300 protects your extraction system with flexible adjustability for pipe diameter NW300. It is robust, durable, and easy to install.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW300" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW300" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW300" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW300" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-315-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW315 verzinkt",
-        "nl": "Afdekplaat GAEA NW315 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW315 galvanisée",
-        "en": "GAEA Cover Plate NW315 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW315 ist verstellbar und bietet zuverlässigen Schutz für Rohrdurchmesser NW315. Sie überzeugt durch ihre Langlebigkeit und einfache Montage.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW315 is verstelbaar en biedt betrouwbare bescherming voor buisdiameter NW315. Hij overtuigt door zijn duurzaamheid en eenvoudige montage.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW315 est réglable et offre une protection fiable pour le diamètre de tuyau NW315. Elle séduit par sa durabilité et sa facilité de montage.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW315 is adjustable and provides reliable protection for pipe diameter NW315. It impresses with its durability and easy installation.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW315" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW315" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW315" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW315" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-350-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW350 verzinkt",
-        "nl": "Afdekplaat GAEA NW350 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW350 galvanisée",
-        "en": "GAEA Cover Plate NW350 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW350 schützt Ihre Absauganlage mit flexibler Verstellbarkeit für Rohrdurchmesser NW350. Sie ist robust, langlebig und einfach zu montieren.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW350 beschermt uw afzuigsysteem met flexibele verstelbaarheid voor buisdiameter NW350. Hij is robuust, duurzaam en eenvoudig te monteren.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW350 protège votre système d'aspiration avec une réglabilité flexible pour le diamètre de tuyau NW350. Elle est robuste, durable et facile à monter.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW350 protects your extraction system with flexible adjustability for pipe diameter NW350. It is robust, durable, and easy to install.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW350" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW350" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW350" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW350" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    },
-    {
-      "sku": "GAEA-400-verz",
-      "artikelname": {
-        "de": "Abdeckplatte GAEA NW400 verzinkt",
-        "nl": "Afdekplaat GAEA NW400 verzinkt",
-        "fr": "Plaque de recouvrement GAEA NW400 galvanisée",
-        "en": "GAEA Cover Plate NW400 Galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die verzinkte Abdeckplatte GAEA NW400 bietet verstellbaren Schutz für Rohrdurchmesser NW400. Sie ist langlebig, korrosionsbeständig und einfach zu montieren – ideal für Ihre Absauganlage.</p>",
-        "nl": "<p>De verzinkte afdekplaat GAEA NW400 biedt verstelbare bescherming voor buisdiameter NW400. Hij is duurzaam, corrosiebestendig en eenvoudig te monteren – ideaal voor uw afzuigsysteem.</p>",
-        "fr": "<p>La plaque de recouvrement galvanisée GAEA NW400 offre une protection réglable pour le diamètre de tuyau NW400. Elle est durable, résistante à la corrosion et facile à monter – idéale pour votre système d'aspiration.</p>",
-        "en": "<p>The galvanized GAEA cover plate NW400 offers adjustable protection for pipe diameter NW400. It is durable, corrosion-resistant, and easy to install – ideal for your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Rohrdurchmesser", "wert": "NW400" },
-          { "schluessel": "Material", "wert": "verzinkter Stahl" },
-          { "schluessel": "Verstellbar", "wert": "ja" }
-        ],
-        "nl": [
-          { "schluessel": "Buisdiameter", "wert": "NW400" },
-          { "schluessel": "Materiaal", "wert": "verzinkt staal" },
-          { "schluessel": "Verstelbaar", "wert": "ja" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre du tuyau", "wert": "NW400" },
-          { "schluessel": "Matériau", "wert": "acier galvanisé" },
-          { "schluessel": "Réglable", "wert": "oui" }
-        ],
-        "en": [
-          { "schluessel": "Pipe diameter", "wert": "NW400" },
-          { "schluessel": "Material", "wert": "galvanized steel" },
-          { "schluessel": "Adjustable", "wert": "yes" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GAEA-000",
+    "master": [
+        {
+            "artikelnummer": "GAEA-000",
+            "artikelname": "Abdeckplatte GAEA verstellbar verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt",
+            "afs_artikel_id": 56902,
+            "meta_title": "Abdeckplatte GAEA verstellbar verzinkt",
+            "meta_description": "Abdeckplatte GAEA verstellbar verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-080-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW080-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 80mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56901,
+            "meta_title": "Abdeckplatte-GAEA-NW080-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW080-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-100-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW100-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 100mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56903,
+            "meta_title": "Abdeckplatte-GAEA-NW100-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW100-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-120-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW120-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 120mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56904,
+            "meta_title": "Abdeckplatte-GAEA-NW120-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW120-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-125-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW125-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 125mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56905,
+            "meta_title": "Abdeckplatte-GAEA-NW125-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW125-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-140-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW140-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 140mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56906,
+            "meta_title": "Abdeckplatte-GAEA-NW140-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW140-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-150-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW150-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 150mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56909,
+            "meta_title": "Abdeckplatte-GAEA-NW150-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW150-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-160-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW160-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 160mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56910,
+            "meta_title": "Abdeckplatte-GAEA-NW160-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW160-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-180-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW180-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 180mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56911,
+            "meta_title": "Abdeckplatte-GAEA-NW180-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW180-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-200-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW200-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 200mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56912,
+            "meta_title": "Abdeckplatte-GAEA-NW200-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW200-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-225-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW225-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 225mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56913,
+            "meta_title": "Abdeckplatte-GAEA-NW225-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW225-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-250-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW250-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 250mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56914,
+            "meta_title": "Abdeckplatte-GAEA-NW250-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW250-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-300-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW300-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 300mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56915,
+            "meta_title": "Abdeckplatte-GAEA-NW300-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW300-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-315-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW315-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 315mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56916,
+            "meta_title": "Abdeckplatte-GAEA-NW315-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW315-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-350-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW350-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 350mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56917,
+            "meta_title": "Abdeckplatte-GAEA-NW350-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW350-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAEA-400-verz",
+            "artikelname": "Abdeckplatte-GAEA-NW400-verzinkt",
+            "kurzbeschreibung": "verstellbare Volumenstrom Blende Typ GAEA, verzinkt Nennweite : 400mm Material : Stahl, t=1,5mm Beschichtung : verzinkt Ausführung : verstellbar mittels Rändelschraube Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 56918,
+            "meta_title": "Abdeckplatte-GAEA-NW400-verzinkt",
+            "meta_description": "Abdeckplatte-GAEA-NW400-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

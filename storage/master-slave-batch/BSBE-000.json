@@ -1,0 +1,630 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "BSBE-000",
+    "master": [
+        {
+            "artikelnummer": "BSBE-000",
+            "artikelname": "Segmentbogen BSBE 2mm geschweisst, mit Bord, RAL7032",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032",
+            "afs_artikel_id": 51419,
+            "meta_title": "Segmentbogen BSBE 2mm geschweisst, mit Bord, RAL7032",
+            "meta_description": "Segmentbogen BSBE 2mm geschweisst, mit Bord, RAL7032 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-125-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW125-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 125mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45126,
+            "meta_title": "Bogen-BSBE-NW125-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW125-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-125-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW125-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 125mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45127,
+            "meta_title": "Bogen-BSBE-NW125-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW125-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-125-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW125-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 125mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45128,
+            "meta_title": "Bogen-BSBE-NW125-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW125-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-125-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW125-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 125mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45129,
+            "meta_title": "Bogen-BSBE-NW125-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW125-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-125-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW125-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 125mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45130,
+            "meta_title": "Bogen-BSBE-NW125-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW125-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-140-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW140-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 140mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37025,
+            "meta_title": "Bogen-BSBE-NW140-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW140-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-140-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW140-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 140mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37018,
+            "meta_title": "Bogen-BSBE-NW140-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW140-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-140-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW140-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 140mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37011,
+            "meta_title": "Bogen-BSBE-NW140-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW140-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-140-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW140-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 140mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37004,
+            "meta_title": "Bogen-BSBE-NW140-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW140-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-140-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW140-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 140mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 36938,
+            "meta_title": "Bogen-BSBE-NW140-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW140-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-150-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW150-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 150mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45131,
+            "meta_title": "Bogen-BSBE-NW150-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW150-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-150-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW150-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 150mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45132,
+            "meta_title": "Bogen-BSBE-NW150-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW150-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-150-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW150-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 150mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45133,
+            "meta_title": "Bogen-BSBE-NW150-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW150-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-150-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW150-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 150mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45134,
+            "meta_title": "Bogen-BSBE-NW150-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW150-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-150-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW150-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 150mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45135,
+            "meta_title": "Bogen-BSBE-NW150-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW150-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-160-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW160-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 160mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45136,
+            "meta_title": "Bogen-BSBE-NW160-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW160-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-160-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW160-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 160mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45137,
+            "meta_title": "Bogen-BSBE-NW160-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW160-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-160-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW160-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 160mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45138,
+            "meta_title": "Bogen-BSBE-NW160-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW160-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-160-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW160-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 160mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45139,
+            "meta_title": "Bogen-BSBE-NW160-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW160-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-160-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW160-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 160mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45140,
+            "meta_title": "Bogen-BSBE-NW160-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW160-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-180-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW180-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 180mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45141,
+            "meta_title": "Bogen-BSBE-NW180-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW180-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-180-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW180-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 180mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45142,
+            "meta_title": "Bogen-BSBE-NW180-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW180-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-180-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW180-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 180mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45143,
+            "meta_title": "Bogen-BSBE-NW180-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW180-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-180-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW180-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 180mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45144,
+            "meta_title": "Bogen-BSBE-NW180-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW180-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-180-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW180-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 180mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45145,
+            "meta_title": "Bogen-BSBE-NW180-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW180-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-200-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW200-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 200mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45146,
+            "meta_title": "Bogen-BSBE-NW200-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW200-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-200-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW200-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 200mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45147,
+            "meta_title": "Bogen-BSBE-NW200-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW200-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-200-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW200-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 200mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45148,
+            "meta_title": "Bogen-BSBE-NW200-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW200-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-200-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW200-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 200mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45149,
+            "meta_title": "Bogen-BSBE-NW200-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW200-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-200-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW200-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 200mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45150,
+            "meta_title": "Bogen-BSBE-NW200-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW200-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-225-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW225-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 225mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37026,
+            "meta_title": "Bogen-BSBE-NW225-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW225-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-225-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW225-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 225mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37019,
+            "meta_title": "Bogen-BSBE-NW225-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW225-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-225-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW225-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 225mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37012,
+            "meta_title": "Bogen-BSBE-NW225-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW225-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-225-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW225-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 225mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 36998,
+            "meta_title": "Bogen-BSBE-NW225-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW225-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-250-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW250-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 250mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45151,
+            "meta_title": "Bogen-BSBE-NW250-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW250-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-250-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW250-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 250mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45152,
+            "meta_title": "Bogen-BSBE-NW250-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW250-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-250-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW250-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 250mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45153,
+            "meta_title": "Bogen-BSBE-NW250-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW250-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-250-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW250-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 250mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45154,
+            "meta_title": "Bogen-BSBE-NW250-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW250-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-250-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW250-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 250mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45155,
+            "meta_title": "Bogen-BSBE-NW250-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW250-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-280-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW280-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 280mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45125,
+            "meta_title": "Bogen-BSBE-NW280-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW280-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-300-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW300-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 300mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45156,
+            "meta_title": "Bogen-BSBE-NW300-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW300-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-300-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW300-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 300mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45157,
+            "meta_title": "Bogen-BSBE-NW300-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW300-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-300-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW300-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 300mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45158,
+            "meta_title": "Bogen-BSBE-NW300-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW300-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-300-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW300-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 300mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45159,
+            "meta_title": "Bogen-BSBE-NW300-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW300-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-300-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW300-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 300mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45160,
+            "meta_title": "Bogen-BSBE-NW300-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW300-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-315-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW315-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 315mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37027,
+            "meta_title": "Bogen-BSBE-NW315-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW315-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-315-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW315-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 315mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37020,
+            "meta_title": "Bogen-BSBE-NW315-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW315-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-315-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW315-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 315mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37013,
+            "meta_title": "Bogen-BSBE-NW315-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW315-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-315-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW315-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 315mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37006,
+            "meta_title": "Bogen-BSBE-NW315-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW315-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-315-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW315-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 315mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 36999,
+            "meta_title": "Bogen-BSBE-NW315-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW315-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-350-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW350-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 350mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45161,
+            "meta_title": "Bogen-BSBE-NW350-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW350-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-350-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW350-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 350mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45162,
+            "meta_title": "Bogen-BSBE-NW350-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW350-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-350-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW350-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 350mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45163,
+            "meta_title": "Bogen-BSBE-NW350-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW350-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-350-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW350-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 350mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45164,
+            "meta_title": "Bogen-BSBE-NW350-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW350-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-350-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW350-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 350mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45165,
+            "meta_title": "Bogen-BSBE-NW350-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW350-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-355-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW355-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 355mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 63241,
+            "meta_title": "Bogen-BSBE-NW355-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW355-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-355-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW355-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 355mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 63243,
+            "meta_title": "Bogen-BSBE-NW355-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW355-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-400-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW400-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 400mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45166,
+            "meta_title": "Bogen-BSBE-NW400-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW400-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-400-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW400-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 400mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45167,
+            "meta_title": "Bogen-BSBE-NW400-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW400-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-400-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW400-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 400mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45168,
+            "meta_title": "Bogen-BSBE-NW400-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW400-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-400-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW400-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 400mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45169,
+            "meta_title": "Bogen-BSBE-NW400-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW400-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-400-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW400-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 400mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 45170,
+            "meta_title": "Bogen-BSBE-NW400-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW400-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-450-15°-Segment",
+            "artikelname": "Bogen-BSBE-NW450-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 450mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37028,
+            "meta_title": "Bogen-BSBE-NW450-15°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW450-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-450-30°-Segment",
+            "artikelname": "Bogen-BSBE-NW450-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 450mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37021,
+            "meta_title": "Bogen-BSBE-NW450-30°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW450-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-450-45°-Segment",
+            "artikelname": "Bogen-BSBE-NW450-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 450mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37014,
+            "meta_title": "Bogen-BSBE-NW450-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW450-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-450-60°-Segment",
+            "artikelname": "Bogen-BSBE-NW450-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 450mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37007,
+            "meta_title": "Bogen-BSBE-NW450-60°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW450-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-450-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW450-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 450mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 37000,
+            "meta_title": "Bogen-BSBE-NW450-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW450-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBE-800-90°-Segment",
+            "artikelname": "Bogen-BSBE-NW800-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBE t=2mm geschweisst, mit Bord für Spannschelle, lackikert RAL7032 Nennweite : 800mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 63235,
+            "meta_title": "Bogen-BSBE-NW800-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW800-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-120-45-1xD",
+            "artikelname": "Bogen-BSBE-NW120-45°- t-2mm",
+            "kurzbeschreibung": "Bogen BSBE NW120 45°,Segmentbogen, t= 2mm, lackiert RAL 7032, mit Bord für Spannschelle, Radius=1xD",
+            "afs_artikel_id": 63897,
+            "meta_title": "Bogen-BSBE-NW120-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW120-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-120-45°",
+            "artikelname": "Bogen-BSBE-NW120-45°- t-2mm",
+            "kurzbeschreibung": "Bogen BSBE NW120 45°,Segmentbogen, t= 2mm, lackiert RAL 7032, mit Bord für Spannschelle, Radius=1,5xD",
+            "afs_artikel_id": 61760,
+            "meta_title": "Bogen-BSBE-NW120-45°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW120-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-120-90",
+            "artikelname": "Bogen-BSBE-NW120-90°- t-2mm",
+            "kurzbeschreibung": "Bogen BSBE NW120 90°,Segmentbogen, t= 2mm, lackiert RAL 7032, mit Bord für Spannschelle, Radius=1,5xD",
+            "afs_artikel_id": 63959,
+            "meta_title": "Bogen-BSBE-NW120-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW120-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-120-90 1xD",
+            "artikelname": "Bogen-BSBE-NW120-90°- t-2mm",
+            "kurzbeschreibung": "Bogen BSBE NW120 90°,Segmentbogen, t= 2mm, lackiert RAL 7032, mit Bord für Spannschelle, Radius=1xD",
+            "afs_artikel_id": 60287,
+            "meta_title": "Bogen-BSBE-NW120-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW120-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-120-90°-5xD",
+            "artikelname": "Bogen-BSBE-NW120-90°- t-2mm",
+            "kurzbeschreibung": "Bogen BSBE NW120 90°,Segmentbogen, t= 2mm, lackiert RAL 7032, mit Bord für Spannschelle, Radius=5xD",
+            "afs_artikel_id": 63896,
+            "meta_title": "Bogen-BSBE-NW120-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW120-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-125-90 1xD",
+            "artikelname": "Bogen-BSBE-NW125-90°- t-2mm",
+            "kurzbeschreibung": "Bogen BSBE NW125 90°,Segmentbogen, t= 2mm, lackiert RAL 7032, mit Bord für Spannschelle, Radius=1xD",
+            "afs_artikel_id": 60288,
+            "meta_title": "Bogen-BSBE-NW125-90°- t-2mm",
+            "meta_description": "Bogen-BSBE-NW125-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-650 30° t=3mm",
+            "artikelname": "Bogen-BSBE-NW650-30°- t-3mm",
+            "kurzbeschreibung": "Bogen BSBE NW650 30°,Segmentbogen, t= 3mm, lackiert RAL 7032, außen glatt Radius=1,5xD",
+            "afs_artikel_id": 60296,
+            "meta_title": "Bogen-BSBE-NW650-30°- t-3mm",
+            "meta_description": "Bogen-BSBE-NW650-30°- t-3mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-650 45° t=3mm",
+            "artikelname": "Bogen-BSBE-NW650-45°- t-3mm",
+            "kurzbeschreibung": "Bogen BSBE NW650 45°,Segmentbogen, t= 3mm, lackiert RAL 7032, außen glatt Radius=1,5xD",
+            "afs_artikel_id": 60295,
+            "meta_title": "Bogen-BSBE-NW650-45°- t-3mm",
+            "meta_description": "Bogen-BSBE-NW650-45°- t-3mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-BSBE-650 90° R=3xD",
+            "artikelname": "Bogen-BSBE-NW650-90°- t-3mm",
+            "kurzbeschreibung": "Bogen BSBE NW650 90°,Segmentbogen, t= 3mm, lackiert RAL 7032, außen glatt Radius=3xD",
+            "afs_artikel_id": 60294,
+            "meta_title": "Bogen-BSBE-NW650-90°- t-3mm",
+            "meta_description": "Bogen-BSBE-NW650-90°- t-3mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

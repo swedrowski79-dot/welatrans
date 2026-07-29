@@ -1,236 +1,166 @@
 {
-  "artikelname": {
-    "de": "Spannschelle A-S ohne Dichtung aus Edelstahl",
-    "nl": "Spannbeugel A-S zonder afdichting van roestvrij staal",
-    "fr": "Collier de serrage A-S sans joint en acier inoxydable",
-    "en": "Clamp A-S without Gasket made of Stainless Steel"
-  },
-  "werbetext": {
-    "de": "<p><strong>Robust, zuverlässig und flexibel – die Spannschelle A-S aus Edelstahl</strong></p><p>Mit der Spannschelle A-S sichern Sie Ihre Verbindungen schnell und sicher – ganz ohne Dichtung. Dank hochwertigem Edelstahl ist sie besonders langlebig und widerstandsfähig gegen Korrosion. So profitieren Sie von einer wartungsarmen Lösung, die auch unter anspruchsvollen Bedingungen standhält.</p><p>Ideal geeignet für industrielle Absauganlagen, Rohrsysteme und viele weitere Anwendungen, bei denen eine stabile Verbindung gefragt ist. Die Hebelverschluss-Technik ermöglicht Ihnen ein einfaches und schnelles Öffnen und Schließen, was die Montage und Wartung deutlich erleichtert.</p><ul><li>Hochwertiger Edelstahl für maximale Langlebigkeit</li><li>Hebelverschluss für schnelle Handhabung</li><li>Ohne Dichtung – flexibel einsetzbar</li><li>Perfekt für industrielle Absaug- und Rohrsysteme</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die Spannschelle A-S aus Edelstahl bietet Ihnen eine robuste und langlebige Verbindungslösung ohne Dichtung. Sie überzeugt durch ihren praktischen Hebelverschluss, der eine schnelle Montage und Demontage ermöglicht. Perfekt für industrielle Absaug- und Rohrsysteme, wo Zuverlässigkeit und einfache Handhabung gefragt sind.</p>",
-    "nl": "<p>De A-S spannbeugel van roestvrij staal biedt een robuuste en duurzame verbindingsoplossing zonder afdichting. Dankzij de praktische hefboomsluiting monteert en demonteert u snel en eenvoudig. Ideaal voor industriële afzuig- en buissystemen waar betrouwbaarheid en gebruiksgemak centraal staan.</p>",
-    "fr": "<p>Le collier de serrage A-S en acier inoxydable vous offre une solution de fixation robuste et durable sans joint. Son verrou à levier pratique permet un montage et un démontage rapides. Parfait pour les systèmes d'aspiration industrielle et les réseaux de tuyauterie, où fiabilité et facilité d'utilisation sont essentielles.</p>",
-    "en": "<p>The A-S clamp made of stainless steel provides a robust and durable connection solution without a gasket. Its practical lever closure ensures quick and easy assembly and disassembly. Ideal for industrial extraction and piping systems where reliability and ease of use are key.</p>"
-  },
-  "meta_title": {
-    "de": "Spannschelle A-S Edelstahl ohne Dichtung | Welafix",
-    "nl": "Spannbeugel A-S roestvrij staal zonder afdichting | Welafix",
-    "fr": "Collier de serrage A-S acier inoxydable sans joint | Welafix",
-    "en": "Clamp A-S Stainless Steel without Gasket | Welafix"
-  },
-  "meta_description": {
-    "de": "Spannschelle A-S aus Edelstahl ohne Dichtung – langlebig, korrosionsbeständig und mit praktischem Hebelverschluss. Jetzt bei Welafix kaufen!",
-    "nl": "A-S spannbeugel van roestvrij staal zonder afdichting – duurzaam, corrosiebestendig en met handige hefboomsluiting. Nu kopen bij Welafix!",
-    "fr": "Collier de serrage A-S en acier inoxydable sans joint – durable, résistant à la corrosion et avec verrou à levier pratique. Achetez maintenant chez Welafix !",
-    "en": "A-S clamp made of stainless steel without gasket – durable, corrosion-resistant and with practical lever closure. Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "A-S-080-Edelstahl",
-      "artikelname": {
-        "de": "Spannschelle A-S NW080 Edelstahl ohne Dichtung",
-        "nl": "Spannbeugel A-S NW080 roestvrij staal zonder afdichting",
-        "fr": "Collier de serrage A-S NW080 acier inoxydable sans joint",
-        "en": "Clamp A-S NW080 Stainless Steel without Gasket"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle A-S NW080 aus Edelstahl verbindet Ihre Rohre sicher und schnell. Mit Hebelverschluss und ohne Dichtung ist sie besonders wartungsarm und vielseitig einsetzbar. Ideal für Absauganlagen mit einem Nennweite von 80 mm.</p>",
-        "nl": "<p>De A-S NW080 spannbeugel van roestvrij staal verbindt uw buizen snel en veilig. Met hefboomsluiting en zonder afdichting is hij onderhoudsarm en veelzijdig inzetbaar. Ideaal voor afzuigsystemen met een nominale diameter van 80 mm.</p>",
-        "fr": "<p>Le collier de serrage A-S NW080 en acier inoxydable assure une connexion rapide et sûre. Avec verrou à levier et sans joint, il est peu exigeant en entretien et polyvalent. Idéal pour les systèmes d'aspiration de diamètre nominal 80 mm.</p>",
-        "en": "<p>The A-S NW080 clamp made of stainless steel connects your pipes securely and quickly. Featuring a lever closure and no gasket, it is low-maintenance and versatile. Ideal for extraction systems with a nominal diameter of 80 mm.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "80 mm" },
-          { "schluessel": "Material", "wert": "Edelstahl" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "Keine" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "80 mm" },
-          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
-          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "Geen" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "80 mm" },
-          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
-          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
-          { "schluessel": "Joint", "wert": "Aucun" }
-        ],
-        "en": [
-          { "schluessel": "Nominal Diameter", "wert": "80 mm" },
-          { "schluessel": "Material", "wert": "Stainless Steel" },
-          { "schluessel": "Closure Type", "wert": "Lever Closure" },
-          { "schluessel": "Gasket", "wert": "None" }
-        ]
-      }
-    },
-    {
-      "sku": "A-S-100-Edelstahl",
-      "artikelname": {
-        "de": "Spannschelle A-S NW100 Edelstahl ohne Dichtung",
-        "nl": "Spannbeugel A-S NW100 roestvrij staal zonder afdichting",
-        "fr": "Collier de serrage A-S NW100 acier inoxydable sans joint",
-        "en": "Clamp A-S NW100 Stainless Steel without Gasket"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit der Spannschelle A-S NW100 aus Edelstahl sichern Sie Ihre Rohrverbindungen schnell und zuverlässig. Der Hebelverschluss sorgt für einfache Handhabung, ohne dass eine Dichtung benötigt wird. Optimal für Rohrsysteme mit 100 mm Nennweite.</p>",
-        "nl": "<p>Met de A-S NW100 spannbeugel van roestvrij staal bevestigt u uw buisverbindingen snel en betrouwbaar. De hefboomsluiting zorgt voor eenvoudige bediening zonder afdichting. Perfect voor buissystemen met een nominale diameter van 100 mm.</p>",
-        "fr": "<p>Le collier de serrage A-S NW100 en acier inoxydable assure une fixation rapide et fiable. Le verrou à levier facilite la manipulation sans joint. Idéal pour les réseaux de tuyauterie de 100 mm de diamètre nominal.</p>",
-        "en": "<p>The A-S NW100 clamp made of stainless steel secures your pipe connections quickly and reliably. The lever closure allows easy handling without a gasket. Perfect for piping systems with 100 mm nominal diameter.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "100 mm" },
-          { "schluessel": "Material", "wert": "Edelstahl" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "Keine" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "100 mm" },
-          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
-          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "Geen" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "100 mm" },
-          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
-          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
-          { "schluessel": "Joint", "wert": "Aucun" }
-        ],
-        "en": [
-          { "schluessel": "Nominal Diameter", "wert": "100 mm" },
-          { "schluessel": "Material", "wert": "Stainless Steel" },
-          { "schluessel": "Closure Type", "wert": "Lever Closure" },
-          { "schluessel": "Gasket", "wert": "None" }
-        ]
-      }
-    },
-    {
-      "sku": "A-S-120-Edelstahl",
-      "artikelname": {
-        "de": "Spannschelle A-S NW120 Edelstahl ohne Dichtung",
-        "nl": "Spannbeugel A-S NW120 roestvrij staal zonder afdichting",
-        "fr": "Collier de serrage A-S NW120 acier inoxydable sans joint",
-        "en": "Clamp A-S NW120 Stainless Steel without Gasket"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle A-S NW120 aus Edelstahl bietet eine schnelle und sichere Verbindung ohne Dichtung. Der Hebelverschluss erleichtert die Montage, ideal für Rohrsysteme mit 120 mm Nennweite in Absauganlagen.</p>",
-        "nl": "<p>De A-S NW120 spannbeugel van roestvrij staal zorgt voor een snelle en veilige verbinding zonder afdichting. De hefboomsluiting maakt montage eenvoudig, ideaal voor buissystemen van 120 mm in afzuigsystemen.</p>",
-        "fr": "<p>Le collier de serrage A-S NW120 en acier inoxydable assure une connexion rapide et sûre sans joint. Le verrou à levier facilite le montage, idéal pour les réseaux de tuyauterie de 120 mm dans les systèmes d'aspiration.</p>",
-        "en": "<p>The A-S NW120 clamp made of stainless steel provides a quick and secure connection without a gasket. The lever closure simplifies assembly, ideal for 120 mm piping systems in extraction units.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "120 mm" },
-          { "schluessel": "Material", "wert": "Edelstahl" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "Keine" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "120 mm" },
-          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
-          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "Geen" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "120 mm" },
-          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
-          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
-          { "schluessel": "Joint", "wert": "Aucun" }
-        ],
-        "en": [
-          { "schluessel": "Nominal Diameter", "wert": "120 mm" },
-          { "schluessel": "Material", "wert": "Stainless Steel" },
-          { "schluessel": "Closure Type", "wert": "Lever Closure" },
-          { "schluessel": "Gasket", "wert": "None" }
-        ]
-      }
-    },
-    {
-      "sku": "A-S-125-Edelstahl",
-      "artikelname": {
-        "de": "Spannschelle A-S NW125 Edelstahl ohne Dichtung",
-        "nl": "Spannbeugel A-S NW125 roestvrij staal zonder afdichting",
-        "fr": "Collier de serrage A-S NW125 acier inoxydable sans joint",
-        "en": "Clamp A-S NW125 Stainless Steel without Gasket"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit der Spannschelle A-S NW125 aus Edelstahl erhalten Sie eine langlebige Verbindung ohne Dichtung. Der Hebelverschluss sorgt für eine unkomplizierte Montage, perfekt für Rohrsysteme mit 125 mm Nennweite.</p>",
-        "nl": "<p>Met de A-S NW125 spannbeugel van roestvrij staal krijgt u een duurzame verbinding zonder afdichting. De hefboomsluiting zorgt voor eenvoudige montage, perfect voor buissystemen van 125 mm.</p>",
-        "fr": "<p>Le collier de serrage A-S NW125 en acier inoxydable offre une fixation durable sans joint. Le verrou à levier facilite le montage, idéal pour les réseaux de tuyauterie de 125 mm.</p>",
-        "en": "<p>The A-S NW125 clamp made of stainless steel provides a durable connection without gasket. The lever closure allows easy assembly, perfect for 125 mm piping systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "125 mm" },
-          { "schluessel": "Material", "wert": "Edelstahl" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "Keine" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "125 mm" },
-          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
-          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "Geen" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "125 mm" },
-          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
-          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
-          { "schluessel": "Joint", "wert": "Aucun" }
-        ],
-        "en": [
-          { "schluessel": "Nominal Diameter", "wert": "125 mm" },
-          { "schluessel": "Material", "wert": "Stainless Steel" },
-          { "schluessel": "Closure Type", "wert": "Lever Closure" },
-          { "schluessel": "Gasket", "wert": "None" }
-        ]
-      }
-    },
-    {
-      "sku": "A-S-140-Edelstahl",
-      "artikelname": {
-        "de": "Spannschelle A-S NW140 Edelstahl ohne Dichtung",
-        "nl": "Spannbeugel A-S NW140 roestvrij staal zonder afdichting",
-        "fr": "Collier de serrage A-S NW140 acier inoxydable sans joint",
-        "en": "Clamp A-S NW140 Stainless Steel without Gasket"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Spannschelle A-S NW140 aus Edelstahl verbindet Ihre Rohre sicher und wartungsarm. Der Hebelverschluss ermöglicht eine schnelle Montage, ideal für Absaugsysteme mit 140 mm Nennweite.</p>",
-        "nl": "<p>De A-S NW140 spannbeugel van roestvrij staal verbindt uw buizen veilig en onderhoudsarm. De hefboomsluiting zorgt voor snelle montage, ideaal voor afzuigsystemen met 140 mm nominale diameter.</p>",
-        "fr": "<p>Le collier de serrage A-S NW140 en acier inoxydable assure une connexion sûre et peu exigeante en entretien. Le verrou à levier permet un montage rapide, idéal pour les systèmes d'aspiration de 140 mm.</p>",
-        "en": "<p>The A-S NW140 clamp made of stainless steel connects your pipes securely and with low maintenance. The lever closure allows quick assembly, ideal for extraction systems with 140 mm nominal diameter.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Nennweite", "wert": "140 mm" },
-          { "schluessel": "Material", "wert": "Edelstahl" },
-          { "schluessel": "Verschlussart", "wert": "Hebelverschluss" },
-          { "schluessel": "Dichtung", "wert": "Keine" }
-        ],
-        "nl": [
-          { "schluessel": "Nominale diameter", "wert": "140 mm" },
-          { "schluessel": "Materiaal", "wert": "Roestvrij staal" },
-          { "schluessel": "Sluitingstype", "wert": "Hefboomsluiting" },
-          { "schluessel": "Afdichting", "wert": "Geen" }
-        ],
-        "fr": [
-          { "schluessel": "Diamètre nominal", "wert": "140 mm" },
-          { "schluessel": "Matériau", "wert": "Acier inoxydable" },
-          { "schluessel": "Type de fermeture", "wert": "Verrou à levier" },
-          { "schluessel": "Joint", "wert": "Aucun" }
-        ],
-        "en": [
-          { "schluessel": "Nominal Diameter", "wert": "140 mm" },
-          { "schluessel": "Material", "wert": "Stainless Steel" },
-          { "schluessel": "Closure Type", "wert": "Lever Closure" },
-          { "schluessel": "Gasket", "wert": "None" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "AS-000",
+    "master": [
+        {
+            "artikelnummer": "AS-000",
+            "artikelname": "Spannschelle A-S ohne Dichtung aus Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301)",
+            "afs_artikel_id": 51590,
+            "meta_title": "Spannschelle A-S ohne Dichtung aus Edelstahl",
+            "meta_description": "Spannschelle A-S ohne Dichtung aus Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-080-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW080-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 80mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 43296,
+            "meta_title": "Spannschelle-A-S-NW080-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-100-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW100-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 100mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 43293,
+            "meta_title": "Spannschelle-A-S-NW100-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-120-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW120-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 120mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1687,
+            "meta_title": "Spannschelle-A-S-NW120-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-125-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW125-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 125mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1688,
+            "meta_title": "Spannschelle-A-S-NW125-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-140-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW140-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 140mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1689,
+            "meta_title": "Spannschelle-A-S-NW140-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-150-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW150-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 150mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1690,
+            "meta_title": "Spannschelle-A-S-NW150-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-160-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW160-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 160mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1691,
+            "meta_title": "Spannschelle-A-S-NW160-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-180-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW180-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 180mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1692,
+            "meta_title": "Spannschelle-A-S-NW180-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-200-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW200-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 200mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1693,
+            "meta_title": "Spannschelle-A-S-NW200-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-225-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW225-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 225mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1694,
+            "meta_title": "Spannschelle-A-S-NW225-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-250-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW250-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 250mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1695,
+            "meta_title": "Spannschelle-A-S-NW250-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-280-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW280-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 280mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1696,
+            "meta_title": "Spannschelle-A-S-NW280-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW280-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-300-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW300-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 300mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1697,
+            "meta_title": "Spannschelle-A-S-NW300-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-315-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW315-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 315mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1698,
+            "meta_title": "Spannschelle-A-S-NW315-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW315-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-350-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW350-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 350mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1699,
+            "meta_title": "Spannschelle-A-S-NW350-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-355-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW355-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 355mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 22023,
+            "meta_title": "Spannschelle-A-S-NW355-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW355-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-400-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW400-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 400mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 1700,
+            "meta_title": "Spannschelle-A-S-NW400-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW400-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-450-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW450-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 450mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 21924,
+            "meta_title": "Spannschelle-A-S-NW450-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW450-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "A-S-500-Edelstahl",
+            "artikelname": "Spannschelle-A-S-NW500-Edelstahl",
+            "kurzbeschreibung": "Spannschelle Typ A-S ohne Dichtung, Edelstahl (1.4301) Nennweite : 500mm Dichtung : ohne Material : Edelstahl (1.4301) Auführung : mit Spannhebel Zubehör : Justierschraube",
+            "afs_artikel_id": 15693,
+            "meta_title": "Spannschelle-A-S-NW500-Edelstahl",
+            "meta_description": "Spannschelle-A-S-NW500-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

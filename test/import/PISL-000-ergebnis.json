@@ -1,0 +1,862 @@
+{
+    "artikelname": {
+        "de": "Halter PISL für PISU-Rohrschellen, verzinkt",
+        "nl": "PISL-houders voor PISU-buisklemmen, verzinkt",
+        "fr": "Supports PISL pour colliers PISU, galvanisés",
+        "en": "PISL holders for PISU pipe clamps, galvanised"
+    },
+    "werbetext": {
+        "de": "<p><strong>Halter PISL für PISU-Rohrschellen, verzinkt</strong> fasst die verfügbaren Ausführungen dieser Produktserie übersichtlich zusammen. Die Stahlhalter sind für PISU-Schellen in den Bereichen 80–160mm und 180–315mm sowie den Größen 350, 400, 450 und 500mm erhältlich. Die zwei Bereichsausführungen sind V-förmig, die vier größeren Einzelgrößen zweiteilig. Alle Varianten sind verzinkt. Die Varianten werden getrennt dargestellt, damit Größen, Materialien, Ausführungen und weitere technische Angaben nicht miteinander vermischt werden.</p><p>Für eine sichere Produktauswahl vergleichen Sie zuerst die benötigte Ausführung mit den dokumentierten Merkmalen. Berücksichtigen Sie dabei insbesondere die konkret genannten Maße, Anschlüsse, Werkstoffe und Modellbezeichnungen. Ein Wertebereich beschreibt ausschließlich die Auswahl zwischen den angebotenen Varianten; er bedeutet nicht, dass jede einzelne Ausführung alle Werte des Bereichs besitzt. Die technischen Daten zeigen deshalb sowohl gemeinsame Eigenschaften als auch die tatsächlich vorhandenen Unterschiede.</p><p>Jeder Varianteneintrag nennt seine eigene SKU und ausschließlich seine eigenen Werte. So können Sie den passenden Artikel anhand nachvollziehbarer Angaben bestimmen und ihn klar von benachbarten Größen oder Ausstattungen abgrenzen. Nicht dokumentierte Eigenschaften, Leistungswerte, Einsatzgebiete oder Lieferbestandteile werden nicht vorausgesetzt. Die Entscheidung bleibt damit auf die Quelldaten konzentriert und lässt sich vor der Bestellung transparent prüfen.</p>",
+        "nl": "<p><strong>PISL-houders voor PISU-buisklemmen, verzinkt</strong> geeft een duidelijk overzicht van de beschikbare uitvoeringen in deze productserie. De stalen houders zijn verkrijgbaar voor PISU-klemmen in de bereiken 80–160mm en 180–315mm en de maten 350, 400, 450 en 500mm. De twee bereikuitvoeringen zijn V-vormig en de vier grotere afzonderlijke maten tweedelig. Alle varianten zijn verzinkt. De varianten worden afzonderlijk beschreven, zodat maten, materialen, uitvoeringen en andere technische gegevens niet met elkaar worden vermengd.</p><p>Vergelijk voor een zorgvuldige productkeuze eerst de benodigde uitvoering met de gedocumenteerde kenmerken. Let daarbij vooral op de concreet genoemde afmetingen, aansluitingen, materialen en modelaanduidingen. Een waardebereik beschrijft uitsluitend de keuze tussen de aangeboden varianten; het betekent niet dat elke afzonderlijke uitvoering alle waarden uit dat bereik bezit. De technische gegevens tonen daarom zowel gemeenschappelijke kenmerken als de werkelijk beschikbare verschillen.</p><p>Elke variantvermelding noemt de eigen SKU en uitsluitend de eigen waarden. Zo kunt u het passende artikel bepalen aan de hand van controleerbare informatie en het duidelijk onderscheiden van aangrenzende maten of uitrustingen. Niet-gedocumenteerde eigenschappen, prestaties, gebruiksgebieden of leveringsonderdelen worden niet verondersteld. De beslissing blijft daardoor gericht op de brongegevens en kan vóór de bestelling transparant worden gecontroleerd.</p>",
+        "fr": "<p><strong>Supports PISL pour colliers PISU, galvanisés</strong> présente clairement les différentes versions disponibles dans cette série de produits. Supports en acier pour colliers PISU : plages 80–160mm et 180–315mm, plus 350, 400, 450 et 500mm. Les deux versions par plage sont en V ; les quatre grandes dimensions sont en deux parties. Toutes sont galvanisées. Les variantes sont décrites séparément afin de ne pas mélanger les dimensions, matériaux, exécutions et autres caractéristiques techniques.</p><p>Pour effectuer une sélection rigoureuse, comparez d’abord la version requise aux caractéristiques documentées. Tenez notamment compte des dimensions, raccords, matériaux et références de modèle explicitement indiqués. Une plage de valeurs décrit uniquement le choix entre les variantes proposées ; elle ne signifie pas que chaque version possède toutes les valeurs de cette plage. Les données techniques montrent donc les propriétés communes et les différences réellement disponibles.</p><p>Chaque variante comporte sa propre SKU et exclusivement ses propres valeurs. Vous pouvez ainsi identifier l’article approprié à partir d’informations vérifiables et le distinguer clairement des dimensions ou équipements voisins. Aucune propriété, performance, utilisation ou pièce livrée non documentée n’est supposée. La décision reste ainsi fondée sur les données sources et peut être contrôlée de manière transparente avant la commande.</p>",
+        "en": "<p><strong>PISL holders for PISU pipe clamps, galvanised</strong> provides a clear overview of the available versions in this product series. The steel holders are available for PISU clamps in ranges 80–160mm and 180–315mm and in sizes 350, 400, 450 and 500mm. The two range versions are V-shaped, while the four larger individual sizes are two-piece. Every variant is galvanised. The variants are described separately so that dimensions, materials, designs and other technical details are not mixed.</p><p>For a careful product choice, first compare the required version with the documented characteristics. Pay particular attention to the specifically stated dimensions, connections, materials and model designations. A value range describes only the choice among the offered variants; it does not mean that every individual version has all values in that range. The technical data therefore show both shared properties and the differences that are actually available.</p><p>Every variant entry states its own SKU and exclusively its own values. You can consequently identify the appropriate item from verifiable information and distinguish it clearly from neighbouring sizes or equipment options. Undocumented properties, performance figures, applications or supplied components are not assumed. The decision remains focused on the source data and can be checked transparently before ordering.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Halter PISL für PISU-Rohrschellen, verzinkt beschreibt die verfügbare Produktserie mit ihren belegten Auswahlmöglichkeiten. Die Stahlhalter sind für PISU-Schellen in den Bereichen 80–160mm und 180–315mm sowie den Größen 350, 400, 450 und 500mm erhältlich. Die zwei Bereichsausführungen sind V-förmig, die vier größeren Einzelgrößen zweiteilig. Alle Varianten sind verzinkt. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und verfügbaren Unterschieden ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+        "nl": "<p>PISL-houders voor PISU-buisklemmen, verzinkt beschrijft de beschikbare productserie met de bevestigde keuzemogelijkheden. De stalen houders zijn verkrijgbaar voor PISU-klemmen in de bereiken 80–160mm en 180–315mm en de maten 350, 400, 450 en 500mm. De twee bereikuitvoeringen zijn V-vormig en de vier grotere afzonderlijke maten tweedelig. Alle varianten zijn verzinkt. De gestructureerde weergave van artikelnaam, technische gegevens en beschikbare verschillen maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+        "fr": "<p>Supports PISL pour colliers PISU, galvanisés décrit la série disponible avec ses choix confirmés. Supports en acier pour colliers PISU : plages 80–160mm et 180–315mm, plus 350, 400, 450 et 500mm. Les deux versions par plage sont en V ; les quatre grandes dimensions sont en deux parties. Toutes sont galvanisées. La présentation structurée du nom, des données techniques et des différences disponibles permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+        "en": "<p>PISL holders for PISU pipe clamps, galvanised describes the available product series and its confirmed choices. The steel holders are available for PISU clamps in ranges 80–160mm and 180–315mm and in sizes 350, 400, 450 and 500mm. The two range versions are V-shaped, while the four larger individual sizes are two-piece. Every variant is galvanised. The structured presentation of item name, technical data and available differences enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+    },
+    "meta_title": {
+        "de": "Halter PISL für PISU-Rohrschellen, verzinkt",
+        "nl": "PISL-houders voor PISU-buisklemmen, verzinkt",
+        "fr": "Supports PISL pour colliers PISU, galvanisés",
+        "en": "PISL holders for PISU pipe clamps, galvanised"
+    },
+    "meta_description": {
+        "de": "Halter PISL für PISU-Rohrschellen, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+        "nl": "PISL-houders voor PISU-buisklemmen, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+        "fr": "Supports PISL pour colliers PISU, galvanisés | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+        "en": "PISL holders for PISU pipe clamps, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Typ",
+                "wert": "PISL"
+            },
+            {
+                "schluessel": "Für PISU-Schellen",
+                "wert": "80–160mm, 180–315mm, 350mm, 400mm, 450mm und 500mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Ausführungen",
+                "wert": "V-Form und zweiteilig"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Type",
+                "wert": "PISL"
+            },
+            {
+                "schluessel": "Voor PISU-klemmen",
+                "wert": "80–160mm, 180–315mm, 350mm, 400mm, 450mm en 500mm"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Staal"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Uitvoeringen",
+                "wert": "V-vorm en tweedelig"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Type",
+                "wert": "PISL"
+            },
+            {
+                "schluessel": "Pour colliers PISU",
+                "wert": "80–160mm, 180–315mm, 350mm, 400mm, 450mm et 500mm"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Acier"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "galvanisé"
+            },
+            {
+                "schluessel": "Exécutions",
+                "wert": "forme en V et deux parties"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Type",
+                "wert": "PISL"
+            },
+            {
+                "schluessel": "For PISU clamps",
+                "wert": "80–160mm, 180–315mm, 350mm, 400mm, 450mm and 500mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Steel"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanised"
+            },
+            {
+                "schluessel": "Designs",
+                "wert": "V-shaped and two-piece"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "PISL-080-160 verz",
+            "artikelname": {
+                "de": "Halter PISL für PISU-Rohrschelle 80mm-160mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 80mm-160mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 80mm-160mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 80mm-160mm, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Halter PISL für PISU-Rohrschelle 80mm-160mm, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU PISL-080-160 verz. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 80mm-160mm angegeben. Seine konkrete Ausführung ist V-Form. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit PISL-080-160 verz genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>PISL-houder voor PISU-buisklem 80mm-160mm, verzinkt</strong> is de concreet aangeduide uitvoering met SKU PISL-080-160 verz. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 80mm-160mm. De concrete uitvoering is V-vorm. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met PISL-080-160 verz precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Support PISL pour collier PISU 80mm-160mm, galvanisé</strong> est la version précisément désignée par la SKU PISL-080-160 verz. Support en acier galvanisé pour collier PISU 80mm-160mm. Exécution : forme en V. Type, dimension, matériau et construction sont clairement associés à cette SKU. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence PISL-080-160 verz représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>PISL holder for PISU pipe clamp 80mm-160mm, galvanised</strong> is the specifically designated version with SKU PISL-080-160 verz. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 80mm-160mm. Its concrete design is V-shaped. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, PISL-080-160 verz is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Halter PISL für PISU-Rohrschelle 80mm-160mm, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 80mm-160mm angegeben. Seine konkrete Ausführung ist V-Form. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>PISL-houder voor PISU-buisklem 80mm-160mm, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 80mm-160mm. De concrete uitvoering is V-vorm. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Support PISL pour collier PISU 80mm-160mm, galvanisé est une variante clairement désignée pour une sélection technique précise. Support en acier galvanisé pour collier PISU 80mm-160mm. Exécution : forme en V. Type, dimension, matériau et construction sont clairement associés à cette SKU. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>PISL holder for PISU pipe clamp 80mm-160mm, galvanised is an unambiguously designated variant for specific technical selection. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 80mm-160mm. Its concrete design is V-shaped. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Halter PISL für PISU-Rohrschelle 80mm-160mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 80mm-160mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 80mm-160mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 80mm-160mm, galvanised"
+            },
+            "meta_description": {
+                "de": "Halter PISL für PISU-Rohrschelle 80mm-160mm, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "PISL-houder voor PISU-buisklem 80mm-160mm, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Support PISL pour collier PISU 80mm-160mm, galvanisé | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "PISL holder for PISU pipe clamp 80mm-160mm, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Für PISU-Schellen, Nennweite",
+                        "wert": "80mm-160mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "V-Form"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Voor PISU-klemmen, nominale maat",
+                        "wert": "80mm-160mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "V-vorm"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Pour colliers PISU, diamètre nominal",
+                        "wert": "80mm-160mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "forme en V"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "For PISU clamps, nominal diameter",
+                        "wert": "80mm-160mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "V-shaped"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PISL-180-315 verz",
+            "artikelname": {
+                "de": "Halter PISL für PISU-Rohrschelle 180mm-315mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 180mm-315mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 180mm-315mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 180mm-315mm, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Halter PISL für PISU-Rohrschelle 180mm-315mm, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU PISL-180-315 verz. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 180mm-315mm angegeben. Seine konkrete Ausführung ist V-Form. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit PISL-180-315 verz genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>PISL-houder voor PISU-buisklem 180mm-315mm, verzinkt</strong> is de concreet aangeduide uitvoering met SKU PISL-180-315 verz. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 180mm-315mm. De concrete uitvoering is V-vorm. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met PISL-180-315 verz precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Support PISL pour collier PISU 180mm-315mm, galvanisé</strong> est la version précisément désignée par la SKU PISL-180-315 verz. Support en acier galvanisé pour collier PISU 180mm-315mm. Exécution : forme en V. Type, dimension, matériau et construction sont clairement associés à cette SKU. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence PISL-180-315 verz représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>PISL holder for PISU pipe clamp 180mm-315mm, galvanised</strong> is the specifically designated version with SKU PISL-180-315 verz. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 180mm-315mm. Its concrete design is V-shaped. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, PISL-180-315 verz is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Halter PISL für PISU-Rohrschelle 180mm-315mm, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 180mm-315mm angegeben. Seine konkrete Ausführung ist V-Form. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>PISL-houder voor PISU-buisklem 180mm-315mm, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 180mm-315mm. De concrete uitvoering is V-vorm. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Support PISL pour collier PISU 180mm-315mm, galvanisé est une variante clairement désignée pour une sélection technique précise. Support en acier galvanisé pour collier PISU 180mm-315mm. Exécution : forme en V. Type, dimension, matériau et construction sont clairement associés à cette SKU. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>PISL holder for PISU pipe clamp 180mm-315mm, galvanised is an unambiguously designated variant for specific technical selection. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 180mm-315mm. Its concrete design is V-shaped. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Halter PISL für PISU-Rohrschelle 180mm-315mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 180mm-315mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 180mm-315mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 180mm-315mm, galvanised"
+            },
+            "meta_description": {
+                "de": "Halter PISL für PISU-Rohrschelle 180mm-315mm, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "PISL-houder voor PISU-buisklem 180mm-315mm, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Support PISL pour collier PISU 180mm-315mm, galvanisé | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "PISL holder for PISU pipe clamp 180mm-315mm, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Für PISU-Schellen, Nennweite",
+                        "wert": "180mm-315mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "V-Form"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Voor PISU-klemmen, nominale maat",
+                        "wert": "180mm-315mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "V-vorm"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Pour colliers PISU, diamètre nominal",
+                        "wert": "180mm-315mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "forme en V"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "For PISU clamps, nominal diameter",
+                        "wert": "180mm-315mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "V-shaped"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PISL-350-verz",
+            "artikelname": {
+                "de": "Halter PISL für PISU-Rohrschelle 350mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 350mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 350mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 350mm, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Halter PISL für PISU-Rohrschelle 350mm, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU PISL-350-verz. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 350mm angegeben. Seine konkrete Ausführung ist zweiteilig. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit PISL-350-verz genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>PISL-houder voor PISU-buisklem 350mm, verzinkt</strong> is de concreet aangeduide uitvoering met SKU PISL-350-verz. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 350mm. De concrete uitvoering is tweedelig. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met PISL-350-verz precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Support PISL pour collier PISU 350mm, galvanisé</strong> est la version précisément désignée par la SKU PISL-350-verz. Support en acier galvanisé pour collier PISU 350mm. Exécution : deux parties. Type, dimension, matériau et construction sont clairement associés à cette SKU. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence PISL-350-verz représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>PISL holder for PISU pipe clamp 350mm, galvanised</strong> is the specifically designated version with SKU PISL-350-verz. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 350mm. Its concrete design is two-piece. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, PISL-350-verz is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Halter PISL für PISU-Rohrschelle 350mm, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 350mm angegeben. Seine konkrete Ausführung ist zweiteilig. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>PISL-houder voor PISU-buisklem 350mm, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 350mm. De concrete uitvoering is tweedelig. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Support PISL pour collier PISU 350mm, galvanisé est une variante clairement désignée pour une sélection technique précise. Support en acier galvanisé pour collier PISU 350mm. Exécution : deux parties. Type, dimension, matériau et construction sont clairement associés à cette SKU. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>PISL holder for PISU pipe clamp 350mm, galvanised is an unambiguously designated variant for specific technical selection. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 350mm. Its concrete design is two-piece. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Halter PISL für PISU-Rohrschelle 350mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 350mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 350mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 350mm, galvanised"
+            },
+            "meta_description": {
+                "de": "Halter PISL für PISU-Rohrschelle 350mm, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "PISL-houder voor PISU-buisklem 350mm, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Support PISL pour collier PISU 350mm, galvanisé | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "PISL holder for PISU pipe clamp 350mm, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Für PISU-Schellen, Nennweite",
+                        "wert": "350mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "zweiteilig"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Voor PISU-klemmen, nominale maat",
+                        "wert": "350mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "tweedelig"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Pour colliers PISU, diamètre nominal",
+                        "wert": "350mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "deux parties"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "For PISU clamps, nominal diameter",
+                        "wert": "350mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "two-piece"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PISL-400-verz",
+            "artikelname": {
+                "de": "Halter PISL für PISU-Rohrschelle 400mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 400mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 400mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 400mm, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Halter PISL für PISU-Rohrschelle 400mm, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU PISL-400-verz. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 400mm angegeben. Seine konkrete Ausführung ist zweiteilig. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit PISL-400-verz genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>PISL-houder voor PISU-buisklem 400mm, verzinkt</strong> is de concreet aangeduide uitvoering met SKU PISL-400-verz. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 400mm. De concrete uitvoering is tweedelig. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met PISL-400-verz precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Support PISL pour collier PISU 400mm, galvanisé</strong> est la version précisément désignée par la SKU PISL-400-verz. Support en acier galvanisé pour collier PISU 400mm. Exécution : deux parties. Type, dimension, matériau et construction sont clairement associés à cette SKU. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence PISL-400-verz représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>PISL holder for PISU pipe clamp 400mm, galvanised</strong> is the specifically designated version with SKU PISL-400-verz. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 400mm. Its concrete design is two-piece. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, PISL-400-verz is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Halter PISL für PISU-Rohrschelle 400mm, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 400mm angegeben. Seine konkrete Ausführung ist zweiteilig. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>PISL-houder voor PISU-buisklem 400mm, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 400mm. De concrete uitvoering is tweedelig. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Support PISL pour collier PISU 400mm, galvanisé est une variante clairement désignée pour une sélection technique précise. Support en acier galvanisé pour collier PISU 400mm. Exécution : deux parties. Type, dimension, matériau et construction sont clairement associés à cette SKU. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>PISL holder for PISU pipe clamp 400mm, galvanised is an unambiguously designated variant for specific technical selection. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 400mm. Its concrete design is two-piece. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Halter PISL für PISU-Rohrschelle 400mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 400mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 400mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 400mm, galvanised"
+            },
+            "meta_description": {
+                "de": "Halter PISL für PISU-Rohrschelle 400mm, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "PISL-houder voor PISU-buisklem 400mm, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Support PISL pour collier PISU 400mm, galvanisé | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "PISL holder for PISU pipe clamp 400mm, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Für PISU-Schellen, Nennweite",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "zweiteilig"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Voor PISU-klemmen, nominale maat",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "tweedelig"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Pour colliers PISU, diamètre nominal",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "deux parties"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "For PISU clamps, nominal diameter",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "two-piece"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PISL-450-verz",
+            "artikelname": {
+                "de": "Halter PISL für PISU-Rohrschelle 450mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 450mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 450mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 450mm, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Halter PISL für PISU-Rohrschelle 450mm, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU PISL-450-verz. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 450mm angegeben. Seine konkrete Ausführung ist zweiteilig. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit PISL-450-verz genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>PISL-houder voor PISU-buisklem 450mm, verzinkt</strong> is de concreet aangeduide uitvoering met SKU PISL-450-verz. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 450mm. De concrete uitvoering is tweedelig. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met PISL-450-verz precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Support PISL pour collier PISU 450mm, galvanisé</strong> est la version précisément désignée par la SKU PISL-450-verz. Support en acier galvanisé pour collier PISU 450mm. Exécution : deux parties. Type, dimension, matériau et construction sont clairement associés à cette SKU. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence PISL-450-verz représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>PISL holder for PISU pipe clamp 450mm, galvanised</strong> is the specifically designated version with SKU PISL-450-verz. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 450mm. Its concrete design is two-piece. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, PISL-450-verz is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Halter PISL für PISU-Rohrschelle 450mm, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 450mm angegeben. Seine konkrete Ausführung ist zweiteilig. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>PISL-houder voor PISU-buisklem 450mm, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 450mm. De concrete uitvoering is tweedelig. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Support PISL pour collier PISU 450mm, galvanisé est une variante clairement désignée pour une sélection technique précise. Support en acier galvanisé pour collier PISU 450mm. Exécution : deux parties. Type, dimension, matériau et construction sont clairement associés à cette SKU. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>PISL holder for PISU pipe clamp 450mm, galvanised is an unambiguously designated variant for specific technical selection. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 450mm. Its concrete design is two-piece. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Halter PISL für PISU-Rohrschelle 450mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 450mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 450mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 450mm, galvanised"
+            },
+            "meta_description": {
+                "de": "Halter PISL für PISU-Rohrschelle 450mm, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "PISL-houder voor PISU-buisklem 450mm, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Support PISL pour collier PISU 450mm, galvanisé | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "PISL holder for PISU pipe clamp 450mm, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Für PISU-Schellen, Nennweite",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "zweiteilig"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Voor PISU-klemmen, nominale maat",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "tweedelig"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Pour colliers PISU, diamètre nominal",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "deux parties"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "For PISU clamps, nominal diameter",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "two-piece"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "PISL-500-verz",
+            "artikelname": {
+                "de": "Halter PISL für PISU-Rohrschelle 500mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 500mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 500mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 500mm, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Halter PISL für PISU-Rohrschelle 500mm, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU PISL-500-verz. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 500mm angegeben. Seine konkrete Ausführung ist zweiteilig. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit PISL-500-verz genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>PISL-houder voor PISU-buisklem 500mm, verzinkt</strong> is de concreet aangeduide uitvoering met SKU PISL-500-verz. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 500mm. De concrete uitvoering is tweedelig. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met PISL-500-verz precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Support PISL pour collier PISU 500mm, galvanisé</strong> est la version précisément désignée par la SKU PISL-500-verz. Support en acier galvanisé pour collier PISU 500mm. Exécution : deux parties. Type, dimension, matériau et construction sont clairement associés à cette SKU. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence PISL-500-verz représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>PISL holder for PISU pipe clamp 500mm, galvanised</strong> is the specifically designated version with SKU PISL-500-verz. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 500mm. Its concrete design is two-piece. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, PISL-500-verz is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Halter PISL für PISU-Rohrschelle 500mm, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Der verzinkte Stahlhalter ist für eine PISU-Rohrschelle mit der Nennweite 500mm angegeben. Seine konkrete Ausführung ist zweiteilig. Damit sind Schellentyp, Größenbereich beziehungsweise Einzelgröße, Material und Bauform eindeutig dieser SKU zugeordnet. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>PISL-houder voor PISU-buisklem 500mm, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. De verzinkte stalen houder is opgegeven voor een PISU-buisklem met nominale maat 500mm. De concrete uitvoering is tweedelig. Klemtype, maatbereik of afzonderlijke maat, materiaal en constructie zijn daarmee eenduidig aan deze SKU gekoppeld. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Support PISL pour collier PISU 500mm, galvanisé est une variante clairement désignée pour une sélection technique précise. Support en acier galvanisé pour collier PISU 500mm. Exécution : deux parties. Type, dimension, matériau et construction sont clairement associés à cette SKU. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>PISL holder for PISU pipe clamp 500mm, galvanised is an unambiguously designated variant for specific technical selection. The galvanised steel holder is specified for a PISU pipe clamp with nominal diameter 500mm. Its concrete design is two-piece. Clamp type, size range or individual size, material and construction are therefore assigned unambiguously to this SKU. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Halter PISL für PISU-Rohrschelle 500mm, verzinkt",
+                "nl": "PISL-houder voor PISU-buisklem 500mm, verzinkt",
+                "fr": "Support PISL pour collier PISU 500mm, galvanisé",
+                "en": "PISL holder for PISU pipe clamp 500mm, galvanised"
+            },
+            "meta_description": {
+                "de": "Halter PISL für PISU-Rohrschelle 500mm, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "PISL-houder voor PISU-buisklem 500mm, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Support PISL pour collier PISU 500mm, galvanisé | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "PISL holder for PISU pipe clamp 500mm, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Für PISU-Schellen, Nennweite",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "zweiteilig"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Voor PISU-klemmen, nominale maat",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "tweedelig"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "Pour colliers PISU, diamètre nominal",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "deux parties"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "PISL"
+                    },
+                    {
+                        "schluessel": "For PISU clamps, nominal diameter",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "two-piece"
+                    }
+                ]
+            }
+        }
+    ]
+}

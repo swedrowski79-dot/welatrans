@@ -4,160 +4,102 @@ declare(strict_types=1);
 
 $config = require __DIR__ . '/../config/config.php';
 $db = $config['db'];
-
-$host = (string) ($db['host'] ?? '127.0.0.1');
-$port = (string) ($db['port'] ?? '3306');
-$database = (string) ($db['database'] ?? '');
-$username = (string) ($db['username'] ?? '');
-$password = (string) ($db['password'] ?? '');
-$charset = (string) ($db['charset'] ?? 'utf8mb4');
-$options = $db['options'] ?? [];
-
-if ($database === '') {
-    fwrite(STDERR, "DB_NAME darf nicht leer sein.\n");
-    exit(1);
-}
-
-$schemaPath = __DIR__ . '/../schema.sql';
-if (!is_file($schemaPath)) {
-    fwrite(STDERR, "schema.sql wurde nicht gefunden: {$schemaPath}\n");
-    exit(1);
-}
+$host=(string)($db['host']??'mysql'); $port=(string)($db['port']??'3306');
+$database=(string)($db['database']??'afs_extras'); $username=(string)($db['username']??'stage');
+$password=(string)($db['password']??'stage'); $charset=(string)($db['charset']??'utf8mb4');
+$options=$db['options']??[];
 
 try {
-    $serverDsn = sprintf('mysql:host=%s;port=%s;charset=%s', $host, $port, $charset);
-    $pdo = new PDO($serverDsn, $username, $password, $options);
+    $pdo=connectWithRetry($host,$port,$username,$password,$charset,$options);
+    $quoted='`'.str_replace('`','``',$database).'`';
+    $pdo->exec("CREATE DATABASE IF NOT EXISTS {$quoted} CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
+    $pdo->exec("USE {$quoted}");
+    importSchema($pdo, (string)file_get_contents(__DIR__.'/../schema.sql'));
+    migrateAttributeTranslationTable($pdo);
 
-    $databaseExists = databaseExists($pdo, $database);
-    if (!$databaseExists) {
-        $pdo->exec(sprintf(
-            'CREATE DATABASE `%s` CHARACTER SET %s COLLATE %s',
-            str_replace('`', '``', $database),
-            validateMysqlName($charset, 'DB_CHARSET'),
-            resolveCollation($pdo, $charset)
-        ));
-        output("Datenbank erstellt: {$database}");
-    } else {
-        output("Datenbank existiert bereits: {$database}");
-    }
+    ensureColumn($pdo,'category_translations','description','MEDIUMTEXT NULL AFTER `translated_name`');
+    ensureColumn($pdo,'attribute_name_translations','attribute_value',"VARCHAR(255) NOT NULL DEFAULT '' AFTER `attribute_name`");
+    ensureColumn($pdo,'attribute_name_translations','translated_value','VARCHAR(255) NULL AFTER `translated_name`');
+    ensureIndex($pdo,'attribute_name_translations','idx_attribute_translations_name',['attribute_name','attribute_value'],false);
+    ensureIndex($pdo,'attribute_name_translations','uniq_afs_extras_attribute_name_translation',['attribute_name','attribute_value','language'],true);
 
-    $pdo->exec(sprintf('USE `%s`', str_replace('`', '``', $database)));
-
-    $schema = file_get_contents($schemaPath);
-    if ($schema === false) {
-        throw new RuntimeException('schema.sql konnte nicht gelesen werden.');
-    }
-
-    importSchema($pdo, normalizeSchema($pdo, $schema, $charset));
-    output('Tabellen aus schema.sql wurden angelegt/aktualisiert.');
-    output('Setup abgeschlossen.');
-} catch (Throwable $exception) {
-    fwrite(STDERR, 'Setup fehlgeschlagen: ' . $exception->getMessage() . "\n");
+    echo "[db-setup] afs_extras vollständig geprüft.\n";
+    exit(0);
+} catch(Throwable $e) {
+    fwrite(STDERR,"[db-setup] FEHLER: {$e->getMessage()}\n");
     exit(1);
 }
 
-function databaseExists(PDO $pdo, string $database): bool
-{
-    $statement = $pdo->prepare('SELECT SCHEMA_NAME FROM INFORMATION_SCHEMA.SCHEMATA WHERE SCHEMA_NAME = :database');
-    $statement->execute(['database' => $database]);
-
-    return $statement->fetchColumn() !== false;
-}
-
-function resolveCollation(PDO $pdo, string $charset): string
-{
-    $preferred = $charset === 'utf8mb4' ? 'utf8mb4_0900_ai_ci' : '';
-    if ($preferred !== '' && collationExists($pdo, $preferred)) {
-        return validateMysqlName($preferred, 'Collation');
+function connectWithRetry(string $h,string $p,string $u,string $pw,string $c,array $o): PDO {
+    $last=null;
+    for($i=1;$i<=60;$i++){
+        try{return new PDO("mysql:host={$h};port={$p};charset={$c}",$u,$pw,$o+[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_TIMEOUT=>5]);}
+        catch(PDOException $e){$last=$e;echo "[db-setup] Warte auf MySQL ({$i}/60) ...\n";sleep(2);}
     }
-
-    $fallback = $charset === 'utf8mb4' ? 'utf8mb4_unicode_ci' : '';
-    if ($fallback !== '' && collationExists($pdo, $fallback)) {
-        return validateMysqlName($fallback, 'Collation');
-    }
-
-    return validateMysqlName($charset . '_general_ci', 'Collation');
+    throw new RuntimeException($last?->getMessage()??'MySQL nicht erreichbar');
 }
-
-function collationExists(PDO $pdo, string $collation): bool
-{
-    $statement = $pdo->prepare('SELECT COLLATION_NAME FROM INFORMATION_SCHEMA.COLLATIONS WHERE COLLATION_NAME = :collation');
-    $statement->execute(['collation' => $collation]);
-
-    return $statement->fetchColumn() !== false;
+function ensureColumn(PDO $pdo,string $t,string $c,string $d):void{
+    $s=$pdo->prepare('SELECT 1 FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND COLUMN_NAME=?');$s->execute([$t,$c]);
+    if($s->fetchColumn()){echo "[db-setup] OK Spalte {$t}.{$c}\n";return;}
+    safe($pdo,"ALTER TABLE `{$t}` ADD COLUMN `{$c}` {$d}","Spalte {$t}.{$c}");
 }
-
-function normalizeSchema(PDO $pdo, string $schema, string $charset): string
-{
-    if ($charset !== 'utf8mb4' || collationExists($pdo, 'utf8mb4_0900_ai_ci')) {
-        return $schema;
-    }
-
-    return str_replace('utf8mb4_0900_ai_ci', 'utf8mb4_unicode_ci', $schema);
+function ensureIndex(PDO $pdo,string $t,string $i,array $cols,bool $unique):void{
+    $s=$pdo->prepare('SELECT 1 FROM information_schema.STATISTICS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=? AND INDEX_NAME=?');$s->execute([$t,$i]);
+    if($s->fetchColumn())return;
+    $q=implode(', ',array_map(fn($c)=>"`{$c}`",$cols)); $kind=$unique?'UNIQUE KEY':'KEY';
+    safe($pdo,"ALTER TABLE `{$t}` ADD {$kind} `{$i}` ({$q})","Index {$i}");
 }
-
-function importSchema(PDO $pdo, string $schema): void
-{
-    $statement = '';
-    $length = strlen($schema);
-    $quote = null;
-
-    for ($i = 0; $i < $length; $i++) {
-        $char = $schema[$i];
-        $next = $schema[$i + 1] ?? '';
-
-        if ($quote === null && $char === '-' && $next === '-') {
-            while ($i < $length && $schema[$i] !== "\n") {
-                $i++;
-            }
-            continue;
-        }
-
-        if ($quote === null && $char === '/' && $next === '*') {
-            $i += 2;
-            while ($i < $length && !($schema[$i] === '*' && ($schema[$i + 1] ?? '') === '/')) {
-                $i++;
-            }
-            $i++;
-            continue;
-        }
-
-        if (($char === '\'' || $char === '"' || $char === '`') && ($i === 0 || $schema[$i - 1] !== '\\')) {
-            $quote = $quote === $char ? null : ($quote ?? $char);
-        }
-
-        if ($char === ';' && $quote === null) {
-            executeStatement($pdo, $statement);
-            $statement = '';
-            continue;
-        }
-
-        $statement .= $char;
-    }
-
-    executeStatement($pdo, $statement);
+function safe(PDO $pdo,string $sql,string $label):void{
+    try{$pdo->exec($sql);echo "[db-setup] OK {$label}\n";}
+    catch(PDOException $e){$code=(int)($e->errorInfo[1]??0);if(in_array($code,[1050,1060,1061,1091,1826],true)){echo "[db-setup] Hinweis {$label} bereits vorhanden.\n";return;}echo "[db-setup] WARNUNG {$label}: {$e->getMessage()}\n";}
 }
-
-function executeStatement(PDO $pdo, string $statement): void
-{
-    $statement = trim($statement);
-    if ($statement === '') {
+function importSchema(PDO $pdo,string $schema):void{
+    foreach(splitSql($schema) as $sql){$sql=trim($sql);if($sql==='')continue;safe($pdo,$sql,'Schema-Statement');}
+}
+function migrateAttributeTranslationTable(PDO $pdo): void {
+    $s=$pdo->prepare('SELECT COLUMN_NAME FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=?');
+    $s->execute(['attribute_translations']);
+    $columns=array_map(static fn($row)=>$row['COLUMN_NAME']??'', $s->fetchAll(PDO::FETCH_ASSOC));
+    if ($columns===[]) {
         return;
     }
 
-    $pdo->exec($statement);
-}
-
-function validateMysqlName(string $value, string $label): string
-{
-    if (!preg_match('/^[A-Za-z0-9_]+$/', $value)) {
-        throw new RuntimeException($label . ' enthaelt ungueltige Zeichen.');
+    if (in_array('normalized_key', $columns, true)) {
+        return;
     }
 
-    return $value;
-}
+    if (!in_array('article_id', $columns, true)) {
+        return;
+    }
 
-function output(string $message): void
-{
-    fwrite(STDOUT, $message . "\n");
+    $backup='attribute_translations_legacy_'.date('Ymd');
+    $exists=$pdo->prepare('SELECT COUNT(*) FROM information_schema.TABLES WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=?');
+    $exists->execute([$backup]);
+    if ((int)$exists->fetchColumn() === 0) {
+        safe($pdo, "RENAME TABLE `attribute_translations` TO `{$backup}`", "Backup legacy attribute_translations");
+    } else {
+        safe($pdo, 'DROP TABLE IF EXISTS `attribute_translations`', 'Entferne altes attribute_translations');
+    }
+
+    safe($pdo, "CREATE TABLE `attribute_translations` (
+        `id` int NOT NULL AUTO_INCREMENT,
+        `source_text` varchar(255) NOT NULL,
+        `normalized_key` varchar(255) NOT NULL,
+        `de` varchar(255) DEFAULT NULL,
+        `en` varchar(255) DEFAULT NULL,
+        `fr` varchar(255) DEFAULT NULL,
+        `nl` varchar(255) DEFAULT NULL,
+        `source_directory` varchar(255) DEFAULT NULL,
+        `is_active` tinyint(1) NOT NULL DEFAULT '1',
+        PRIMARY KEY (`id`),
+        UNIQUE KEY `uniq_attribute_translations_normalized_key` (`normalized_key`),
+        KEY `idx_attribute_translations_is_active` (`is_active`),
+        KEY `idx_attribute_translations_source_text` (`source_text`)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci", 'Erstelle neues attribute_translations');
+}
+function splitSql(string $sql):array{
+    $sql=preg_replace('/\/\*.*?\*\//s','',$sql)??$sql;$sql=preg_replace('/^\s*--.*$/m','',$sql)??$sql;
+    $out=[];$buf='';$quote=null;$n=strlen($sql);
+    for($i=0;$i<$n;$i++){$ch=$sql[$i];$prev=$i?$sql[$i-1]:'';if(($ch==="'"||$ch==='"'||$ch==='`')&&$prev!=='\\')$quote=$quote===$ch?null:($quote??$ch);if($ch===';'&&$quote===null){$out[]=$buf;$buf='';}else{$buf.=$ch;}}
+    if(trim($buf)!=='')$out[]=$buf;return $out;
 }

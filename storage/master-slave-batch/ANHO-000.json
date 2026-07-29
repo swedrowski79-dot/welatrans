@@ -1,626 +1,142 @@
 {
-  "artikelname": {
-    "de": "Absaugschlauch ANHO, antistatisch",
-    "nl": "Afszuigslang ANHO, antistatisch",
-    "fr": "Tuyau d'aspiration ANHO, antistatique",
-    "en": "Extraction Hose ANHO, Antistatic"
-  },
-  "werbetext": {
-    "de": "<p><strong>Setzen Sie auf Sicherheit und Effizienz mit dem antistatischen Absaugschlauch ANHO!</strong> Ideal für die Erfassung von Staub, Rauch und Dämpfen in industriellen Absauganlagen, sorgt dieser Schlauch für zuverlässigen Schutz vor elektrostatischer Aufladung. Dank hochwertiger Materialien und flexibler Bauweise passt er sich optimal Ihrer Absauganlage an und garantiert lange Lebensdauer.</p><p>Perfekt geeignet für Werkstätten, Produktionshallen und alle Bereiche, in denen saubere Luft und sichere Arbeitsbedingungen oberste Priorität haben. Profitieren Sie von einfacher Handhabung, hoher Beständigkeit und einem durchdachten Baukastensystem, das Ihnen maximale Flexibilität bietet.</p><ul><li>Antistatisch für erhöhte Sicherheit</li><li>Robust und langlebig</li><li>Flexible Längen und Durchmesser verfügbar</li><li>Kompatibel mit gängigen Absauganlagen</li></ul>",
-    "nl": "<p><strong>Kies voor veiligheid en efficiëntie met de antistatische afzuigslang ANHO!</strong> Ideaal voor het afzuigen van stof, rook en dampen in industriële afzuigsystemen, biedt deze slang betrouwbare bescherming tegen elektrostatische oplading. Dankzij hoogwaardige materialen en flexibele constructie past hij perfect in uw afzuigsysteem en garandeert een lange levensduur.</p><p>Uitstekend geschikt voor werkplaatsen, productiehallen en alle gebieden waar schone lucht en veilige werkomstandigheden essentieel zijn. Profiteer van eenvoudige bediening, hoge duurzaamheid en een doordacht modulair systeem dat maximale flexibiliteit biedt.</p><ul><li>Antistatisch voor verhoogde veiligheid</li><li>Robuust en duurzaam</li><li>Flexibele lengtes en diameters beschikbaar</li><li>Compatibel met gangbare afzuigsystemen</li></ul>",
-    "fr": "<p><strong>Optez pour la sécurité et l'efficacité avec le tuyau d'aspiration antistatique ANHO !</strong> Idéal pour la capture de poussières, fumées et vapeurs dans les systèmes d'aspiration industriels, ce tuyau assure une protection fiable contre les charges électrostatiques. Grâce à des matériaux de haute qualité et une construction flexible, il s'adapte parfaitement à votre installation et garantit une longue durée de vie.</p><p>Parfait pour les ateliers, les halls de production et tous les environnements où l'air propre et la sécurité au travail sont essentiels. Profitez d'une manipulation facile, d'une grande résistance et d'un système modulaire conçu pour une flexibilité maximale.</p><ul><li>Antistatique pour une sécurité accrue</li><li>Robuste et durable</li><li>Longueurs et diamètres flexibles disponibles</li><li>Compatible avec les systèmes d'aspiration courants</li></ul>",
-    "en": "<p><strong>Choose safety and efficiency with the antistatic extraction hose ANHO!</strong> Perfect for capturing dust, smoke, and fumes in industrial extraction systems, this hose provides reliable protection against electrostatic discharge. Made from high-quality materials and designed for flexibility, it fits seamlessly into your extraction setup and ensures long-lasting performance.</p><p>Ideal for workshops, production halls, and any environment where clean air and safe working conditions matter most. Benefit from easy handling, robust durability, and a modular system offering maximum flexibility.</p><ul><li>Antistatic for enhanced safety</li><li>Robust and durable</li><li>Available in flexible lengths and diameters</li><li>Compatible with standard extraction systems</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Der antistatische Absaugschlauch ANHO ist Ihr zuverlässiger Partner für sichere und effektive Absauganlagen. Er verhindert elektrostatische Aufladungen und sorgt so für mehr Sicherheit in Ihrem Betrieb. Verfügbar in verschiedenen Durchmessern und Längen, passt er sich flexibel Ihren Anforderungen an und garantiert eine lange Lebensdauer durch robuste Materialien.</p>",
-    "nl": "<p>De antistatische afzuigslang ANHO is uw betrouwbare partner voor veilige en efficiënte afzuigsystemen. Hij voorkomt elektrostatische ladingen en zorgt zo voor meer veiligheid in uw bedrijf. Verkrijgbaar in verschillende diameters en lengtes, past hij zich flexibel aan uw behoeften aan en garandeert een lange levensduur dankzij robuuste materialen.</p>",
-    "fr": "<p>Le tuyau d'aspiration antistatique ANHO est votre partenaire fiable pour des systèmes d'aspiration sûrs et efficaces. Il empêche les charges électrostatiques, assurant ainsi une sécurité accrue dans votre entreprise. Disponible en différents diamètres et longueurs, il s'adapte à vos besoins et garantit une longue durée de vie grâce à ses matériaux robustes.</p>",
-    "en": "<p>The antistatic extraction hose ANHO is your reliable partner for safe and effective extraction systems. It prevents electrostatic charges, enhancing safety in your workplace. Available in various diameters and lengths, it flexibly adapts to your needs and ensures long-lasting durability through robust materials.</p>"
-  },
-  "meta_title": {
-    "de": "Absaugschlauch ANHO antistatisch – sicher & langlebig | Welafix",
-    "nl": "Antistatische afzuigslang ANHO – veilig & duurzaam | Welafix",
-    "fr": "Tuyau d'aspiration ANHO antistatique – sûr & durable | Welafix",
-    "en": "Antistatic Extraction Hose ANHO – Safe & Durable | Welafix"
-  },
-  "meta_description": {
-    "de": "Absaugschlauch ANHO antistatisch für sichere Absauganlagen. Flexibel, robust und in verschiedenen Größen. Jetzt bei Welafix kaufen!",
-    "nl": "Antistatische afzuigslang ANHO voor veilige afzuigsystemen. Flexibel, robuust en in verschillende maten. Nu kopen bij Welafix!",
-    "fr": "Tuyau d'aspiration ANHO antistatique pour des systèmes sûrs. Flexible, robuste et disponible en plusieurs tailles. Achetez chez Welafix !",
-    "en": "Antistatic extraction hose ANHO for safe extraction systems. Flexible, durable, available in various sizes. Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "ANHO-038-5",
-      "artikelname": {
-        "de": "Absaugschlauch-NW038-5m-antistatisch",
-        "nl": "Afszuigslang-NW038-5m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW038-5m-antistatique",
-        "en": "Extraction Hose-NW038-5m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 5 Meter lange Absaugschlauch ANHO mit NW038 Durchmesser bietet flexible Einsatzmöglichkeiten bei der Absaugung von Staub und Dämpfen. Antistatische Eigenschaften sorgen für sichere Arbeitsbedingungen und schützen Ihre Anlage vor elektrostatischen Entladungen.</p>",
-        "nl": "<p>De 5 meter lange afzuigslang ANHO met NW038 diameter biedt flexibele toepassingen voor het afzuigen van stof en dampen. Antistatische eigenschappen zorgen voor veilige werkomstandigheden en beschermen uw installatie tegen elektrostatische ontladingen.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 5 mètres ANHO avec un diamètre NW038 offre des applications flexibles pour l'aspiration de poussières et vapeurs. Les propriétés antistatiques garantissent des conditions de travail sûres et protègent votre installation contre les décharges électrostatiques.</p>",
-        "en": "<p>The 5-meter ANHO extraction hose with NW038 diameter offers flexible use for dust and fume extraction. Antistatic properties ensure safe working conditions and protect your system from electrostatic discharge.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "5 m" },
-          { "schluessel": "Nennweite", "wert": "NW038" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "5 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW038" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "5 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW038" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "5 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW038" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-038-10",
-      "artikelname": {
-        "de": "Absaugschlauch-NW038-10m-antistatisch",
-        "nl": "Afszuigslang-NW038-10m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW038-10m-antistatique",
-        "en": "Extraction Hose-NW038-10m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 10 Metern Länge bietet der Absaugschlauch ANHO NW038 antistatisch eine größere Reichweite für Ihre Absauganlage. Perfekt für flexible Arbeitsplätze, die zuverlässigen Schutz vor elektrostatischer Aufladung und eine lange Lebensdauer benötigen.</p>",
-        "nl": "<p>Met een lengte van 10 meter biedt de afzuigslang ANHO NW038 antistatisch een groter bereik voor uw afzuigsysteem. Perfect voor flexibele werkplekken die betrouwbare bescherming tegen elektrostatische lading en een lange levensduur vereisen.</p>",
-        "fr": "<p>Avec une longueur de 10 mètres, le tuyau d'aspiration ANHO NW038 antistatique offre une plus grande portée pour votre système d'aspiration. Parfait pour les postes de travail flexibles nécessitant une protection fiable contre les charges électrostatiques et une longue durée de vie.</p>",
-        "en": "<p>With a length of 10 meters, the ANHO NW038 antistatic extraction hose offers greater reach for your extraction system. Perfect for flexible workstations needing reliable protection against electrostatic charge and long durability.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "10 m" },
-          { "schluessel": "Nennweite", "wert": "NW038" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "10 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW038" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "10 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW038" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "10 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW038" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-038-15",
-      "artikelname": {
-        "de": "Absaugschlauch-NW038-15m-antistatisch",
-        "nl": "Afszuigslang-NW038-15m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW038-15m-antistatique",
-        "en": "Extraction Hose-NW038-15m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 15 Meter lange Absaugschlauch ANHO NW038 antistatisch erweitert Ihre Absauganlage um eine noch größere Reichweite. Antistatische Eigenschaften garantieren dabei maximale Sicherheit bei der Erfassung von Staub und Dämpfen.</p>",
-        "nl": "<p>De 15 meter lange afzuigslang ANHO NW038 antistatisch vergroot het bereik van uw afzuigsysteem. Antistatische eigenschappen garanderen maximale veiligheid bij het afzuigen van stof en dampen.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 15 mètres ANHO NW038 antistatique étend la portée de votre système d'aspiration. Les propriétés antistatiques garantissent une sécurité maximale lors de la capture de poussières et vapeurs.</p>",
-        "en": "<p>The 15-meter ANHO NW038 antistatic extraction hose extends the reach of your extraction system. Antistatic properties ensure maximum safety when capturing dust and fumes.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "15 m" },
-          { "schluessel": "Nennweite", "wert": "NW038" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "15 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW038" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "15 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW038" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "15 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW038" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-038-30",
-      "artikelname": {
-        "de": "Absaugschlauch-NW038-30m-antistatisch",
-        "nl": "Afszuigslang-NW038-30m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW038-30m-antistatique",
-        "en": "Extraction Hose-NW038-30m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 30 Metern Länge bietet der Absaugschlauch ANHO NW038 antistatisch maximale Flexibilität für große Absauganlagen. Er schützt zuverlässig vor elektrostatischer Aufladung und ist besonders robust für den Dauereinsatz.</p>",
-        "nl": "<p>Met een lengte van 30 meter biedt de afzuigslang ANHO NW038 antistatisch maximale flexibiliteit voor grote afzuigsystemen. Hij beschermt betrouwbaar tegen elektrostatische lading en is bijzonder robuust voor continu gebruik.</p>",
-        "fr": "<p>Avec une longueur de 30 mètres, le tuyau d'aspiration ANHO NW038 antistatique offre une flexibilité maximale pour les grands systèmes d'aspiration. Il protège efficacement contre les charges électrostatiques et est particulièrement robuste pour une utilisation continue.</p>",
-        "en": "<p>With a length of 30 meters, the ANHO NW038 antistatic extraction hose offers maximum flexibility for large extraction systems. It reliably protects against electrostatic discharge and is especially robust for continuous use.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "30 m" },
-          { "schluessel": "Nennweite", "wert": "NW038" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "30 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW038" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "30 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW038" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "30 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW038" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-050-5",
-      "artikelname": {
-        "de": "Absaugschlauch-NW050-5m-antistatisch",
-        "nl": "Afszuigslang-NW050-5m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW050-5m-antistatique",
-        "en": "Extraction Hose-NW050-5m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 5 Meter lange Absaugschlauch ANHO NW050 antistatisch ist ideal für Anwendungen mit größerem Durchmesser. Er bietet sicheren Schutz vor elektrostatischer Aufladung und passt flexibel in Ihre Absauganlage.</p>",
-        "nl": "<p>De 5 meter lange afzuigslang ANHO NW050 antistatisch is ideaal voor toepassingen met een grotere diameter. Hij biedt veilige bescherming tegen elektrostatische lading en past flexibel in uw afzuigsysteem.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 5 mètres ANHO NW050 antistatique est idéal pour les applications avec un diamètre plus grand. Il offre une protection sûre contre les charges électrostatiques et s'adapte facilement à votre installation d'aspiration.</p>",
-        "en": "<p>The 5-meter ANHO NW050 antistatic extraction hose is ideal for applications with a larger diameter. It provides safe protection against electrostatic discharge and fits flexibly into your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "5 m" },
-          { "schluessel": "Nennweite", "wert": "NW050" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "5 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW050" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "5 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW050" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "5 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW050" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-050-10",
-      "artikelname": {
-        "de": "Absaugschlauch-NW050-10m-antistatisch",
-        "nl": "Afszuigslang-NW050-10m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW050-10m-antistatique",
-        "en": "Extraction Hose-NW050-10m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 10 Metern Länge und NW050 Durchmesser ist dieser antistatische Absaugschlauch optimal für vielfältige industrielle Anwendungen. Er schützt vor elektrostatischer Aufladung und bietet flexible Einsatzmöglichkeiten.</p>",
-        "nl": "<p>Met een lengte van 10 meter en NW050 diameter is deze antistatische afzuigslang ideaal voor diverse industriële toepassingen. Hij beschermt tegen elektrostatische lading en biedt flexibele gebruiksmogelijkheden.</p>",
-        "fr": "<p>Avec une longueur de 10 mètres et un diamètre NW050, ce tuyau d'aspiration antistatique est optimal pour diverses applications industrielles. Il protège contre les charges électrostatiques et offre une utilisation flexible.</p>",
-        "en": "<p>With 10 meters length and NW050 diameter, this antistatic extraction hose is perfect for various industrial applications. It protects against electrostatic discharge and offers flexible usage options.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "10 m" },
-          { "schluessel": "Nennweite", "wert": "NW050" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "10 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW050" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "10 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW050" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "10 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW050" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-050-15",
-      "artikelname": {
-        "de": "Absaugschlauch-NW050-15m-antistatisch",
-        "nl": "Afszuigslang-NW050-15m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW050-15m-antistatique",
-        "en": "Extraction Hose-NW050-15m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 15 Meter lange Absaugschlauch ANHO NW050 antistatisch bietet Ihnen eine sichere und flexible Lösung für Ihre Absauganlage. Er schützt vor elektrostatischer Aufladung und ist robust für den Dauereinsatz.</p>",
-        "nl": "<p>De 15 meter lange afzuigslang ANHO NW050 antistatisch biedt een veilige en flexibele oplossing voor uw afzuigsysteem. Hij beschermt tegen elektrostatische lading en is robuust voor continu gebruik.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 15 mètres ANHO NW050 antistatique vous offre une solution sûre et flexible pour votre système d'aspiration. Il protège contre les charges électrostatiques et est robuste pour une utilisation continue.</p>",
-        "en": "<p>The 15-meter ANHO NW050 antistatic extraction hose provides a safe and flexible solution for your extraction system. It protects against electrostatic discharge and is robust for continuous use.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "15 m" },
-          { "schluessel": "Nennweite", "wert": "NW050" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "15 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW050" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "15 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW050" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "15 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW050" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-050-30",
-      "artikelname": {
-        "de": "Absaugschlauch-NW050-30m-antistatisch",
-        "nl": "Afszuigslang-NW050-30m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW050-30m-antistatique",
-        "en": "Extraction Hose-NW050-30m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 30 Metern Länge bietet der Absaugschlauch ANHO NW050 antistatisch maximale Reichweite und Flexibilität. Er ist antistatisch beschichtet und besonders widerstandsfähig für den industriellen Einsatz.</p>",
-        "nl": "<p>Met een lengte van 30 meter biedt de afzuigslang ANHO NW050 antistatisch maximale reikwijdte en flexibiliteit. Hij is antistatisch gecoat en bijzonder bestand tegen industrieel gebruik.</p>",
-        "fr": "<p>Avec une longueur de 30 mètres, le tuyau d'aspiration ANHO NW050 antistatique offre une portée et une flexibilité maximales. Il est revêtu antistatique et particulièrement résistant pour une utilisation industrielle.</p>",
-        "en": "<p>With 30 meters length, the ANHO NW050 antistatic extraction hose offers maximum reach and flexibility. It is antistatically coated and especially durable for industrial use.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "30 m" },
-          { "schluessel": "Nennweite", "wert": "NW050" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "30 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW050" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "30 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW050" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "30 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW050" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-063-5",
-      "artikelname": {
-        "de": "Absaugschlauch-NW063-5m-antistatisch",
-        "nl": "Afszuigslang-NW063-5m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW063-5m-antistatique",
-        "en": "Extraction Hose-NW063-5m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 5 Meter lange Absaugschlauch ANHO NW063 antistatisch ist ideal für größere Absaugsysteme. Er schützt zuverlässig vor elektrostatischer Aufladung und ist robust für den täglichen Einsatz.</p>",
-        "nl": "<p>De 5 meter lange afzuigslang ANHO NW063 antistatisch is ideaal voor grotere afzuigsystemen. Hij biedt betrouwbare bescherming tegen elektrostatische lading en is robuust voor dagelijks gebruik.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 5 mètres ANHO NW063 antistatique est idéal pour les grands systèmes d'aspiration. Il protège efficacement contre les charges électrostatiques et est robuste pour un usage quotidien.</p>",
-        "en": "<p>The 5-meter ANHO NW063 antistatic extraction hose is ideal for larger extraction systems. It reliably protects against electrostatic discharge and is robust for daily use.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "5 m" },
-          { "schluessel": "Nennweite", "wert": "NW063" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "5 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW063" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "5 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW063" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "5 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW063" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-063-10",
-      "artikelname": {
-        "de": "Absaugschlauch-NW063-10m-antistatisch",
-        "nl": "Afszuigslang-NW063-10m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW063-10m-antistatique",
-        "en": "Extraction Hose-NW063-10m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 10 Meter lange Absaugschlauch ANHO NW063 antistatisch bietet mehr Reichweite für größere Absauganlagen. Antistatische Eigenschaften sorgen für sichere und zuverlässige Absaugung.</p>",
-        "nl": "<p>De 10 meter lange afzuigslang ANHO NW063 antistatisch biedt meer bereik voor grotere afzuigsystemen. Antistatische eigenschappen zorgen voor veilige en betrouwbare afzuiging.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 10 mètres ANHO NW063 antistatique offre une plus grande portée pour les grands systèmes d'aspiration. Les propriétés antistatiques garantissent une aspiration sûre et fiable.</p>",
-        "en": "<p>The 10-meter ANHO NW063 antistatic extraction hose offers greater reach for larger extraction systems. Antistatic properties ensure safe and reliable extraction.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "10 m" },
-          { "schluessel": "Nennweite", "wert": "NW063" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "10 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW063" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "10 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW063" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "10 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW063" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-063-15",
-      "artikelname": {
-        "de": "Absaugschlauch-NW063-15m-antistatisch",
-        "nl": "Afszuigslang-NW063-15m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW063-15m-antistatique",
-        "en": "Extraction Hose-NW063-15m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 15 Metern Länge ist der Absaugschlauch ANHO NW063 antistatisch ideal für flexible und sichere Absauganlagen. Er schützt vor elektrostatischer Aufladung und ist robust für den Industrieeinsatz.</p>",
-        "nl": "<p>Met een lengte van 15 meter is de afzuigslang ANHO NW063 antistatisch ideaal voor flexibele en veilige afzuigsystemen. Hij beschermt tegen elektrostatische lading en is robuust voor industrieel gebruik.</p>",
-        "fr": "<p>Avec une longueur de 15 mètres, le tuyau d'aspiration ANHO NW063 antistatique est idéal pour des systèmes d'aspiration flexibles et sûrs. Il protège contre les charges électrostatiques et est robuste pour une utilisation industrielle.</p>",
-        "en": "<p>With 15 meters length, the ANHO NW063 antistatic extraction hose is ideal for flexible and safe extraction systems. It protects against electrostatic discharge and is robust for industrial use.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "15 m" },
-          { "schluessel": "Nennweite", "wert": "NW063" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "15 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW063" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "15 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW063" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "15 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW063" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-063-30",
-      "artikelname": {
-        "de": "Absaugschlauch-NW063-30m-antistatisch",
-        "nl": "Afszuigslang-NW063-30m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW063-30m-antistatique",
-        "en": "Extraction Hose-NW063-30m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 30 Meter lange Absaugschlauch ANHO NW063 antistatisch bietet maximale Flexibilität und Sicherheit für große Absauganlagen. Er ist antistatisch beschichtet und für den Dauereinsatz konzipiert.</p>",
-        "nl": "<p>De 30 meter lange afzuigslang ANHO NW063 antistatisch biedt maximale flexibiliteit en veiligheid voor grote afzuigsystemen. Hij is antistatisch gecoat en ontworpen voor continu gebruik.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 30 mètres ANHO NW063 antistatique offre une flexibilité et une sécurité maximales pour les grands systèmes d'aspiration. Il est revêtu antistatique et conçu pour une utilisation continue.</p>",
-        "en": "<p>The 30-meter ANHO NW063 antistatic extraction hose offers maximum flexibility and safety for large extraction systems. It is antistatically coated and designed for continuous use.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "30 m" },
-          { "schluessel": "Nennweite", "wert": "NW063" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "30 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW063" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "30 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW063" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "30 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW063" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-076-5",
-      "artikelname": {
-        "de": "Absaugschlauch-NW076-5m-antistatisch",
-        "nl": "Afszuigslang-NW076-5m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW076-5m-antistatique",
-        "en": "Extraction Hose-NW076-5m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 5 Meter lange Absaugschlauch ANHO NW076 antistatisch ist ideal für besonders große Absaugsysteme. Er schützt vor elektrostatischer Aufladung und ist robust für den Industrieeinsatz.</p>",
-        "nl": "<p>De 5 meter lange afzuigslang ANHO NW076 antistatisch is ideaal voor zeer grote afzuigsystemen. Hij beschermt tegen elektrostatische lading en is robuust voor industrieel gebruik.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 5 mètres ANHO NW076 antistatique est idéal pour les très grands systèmes d'aspiration. Il protège contre les charges électrostatiques et est robuste pour une utilisation industrielle.</p>",
-        "en": "<p>The 5-meter ANHO NW076 antistatic extraction hose is ideal for very large extraction systems. It protects against electrostatic discharge and is robust for industrial use.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "5 m" },
-          { "schluessel": "Nennweite", "wert": "NW076" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "5 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW076" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "5 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW076" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "5 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW076" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-076-10",
-      "artikelname": {
-        "de": "Absaugschlauch-NW076-10m-antistatisch",
-        "nl": "Afszuigslang-NW076-10m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW076-10m-antistatique",
-        "en": "Extraction Hose-NW076-10m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 10 Meter lange Absaugschlauch ANHO NW076 antistatisch ist perfekt für große industrielle Absaugsysteme. Er bietet sicheren Schutz vor elektrostatischer Aufladung und ist langlebig.</p>",
-        "nl": "<p>De 10 meter lange afzuigslang ANHO NW076 antistatisch is perfect voor grote industriële afzuigsystemen. Hij biedt veilige bescherming tegen elektrostatische lading en is duurzaam.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 10 mètres ANHO NW076 antistatique est parfait pour les grands systèmes d'aspiration industriels. Il offre une protection sûre contre les charges électrostatiques et est durable.</p>",
-        "en": "<p>The 10-meter ANHO NW076 antistatic extraction hose is perfect for large industrial extraction systems. It provides safe protection against electrostatic discharge and is durable.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "10 m" },
-          { "schluessel": "Nennweite", "wert": "NW076" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "10 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW076" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "10 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW076" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "10 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW076" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-076-15",
-      "artikelname": {
-        "de": "Absaugschlauch-NW076-15m-antistatisch",
-        "nl": "Afszuigslang-NW076-15m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW076-15m-antistatique",
-        "en": "Extraction Hose-NW076-15m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit 15 Metern Länge ist der Absaugschlauch ANHO NW076 antistatisch ideal für flexible und sichere Absauganlagen in der Industrie. Er schützt zuverlässig vor elektrostatischer Aufladung.</p>",
-        "nl": "<p>Met een lengte van 15 meter is de afzuigslang ANHO NW076 antistatisch ideaal voor flexibele en veilige afzuigsystemen in de industrie. Hij beschermt betrouwbaar tegen elektrostatische lading.</p>",
-        "fr": "<p>Avec une longueur de 15 mètres, le tuyau d'aspiration ANHO NW076 antistatique est idéal pour des systèmes d'aspiration flexibles et sûrs dans l'industrie. Il protège efficacement contre les charges électrostatiques.</p>",
-        "en": "<p>With 15 meters length, the ANHO NW076 antistatic extraction hose is ideal for flexible and safe industrial extraction systems. It reliably protects against electrostatic discharge.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "15 m" },
-          { "schluessel": "Nennweite", "wert": "NW076" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "15 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW076" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "15 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW076" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "15 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW076" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    },
-    {
-      "sku": "ANHO-076-30",
-      "artikelname": {
-        "de": "Absaugschlauch-NW076-30m-antistatisch",
-        "nl": "Afszuigslang-NW076-30m-antistatisch",
-        "fr": "Tuyau d'aspiration-NW076-30m-antistatique",
-        "en": "Extraction Hose-NW076-30m-Antistatic"
-      },
-      "einleitungstext": {
-        "de": "<p>Der 30 Meter lange Absaugschlauch ANHO NW076 antistatisch bietet maximale Reichweite und Sicherheit für große industrielle Absauganlagen. Er ist robust und antistatisch beschichtet.</p>",
-        "nl": "<p>De 30 meter lange afzuigslang ANHO NW076 antistatisch biedt maximale reikwijdte en veiligheid voor grote industriële afzuigsystemen. Hij is robuust en antistatisch gecoat.</p>",
-        "fr": "<p>Le tuyau d'aspiration de 30 mètres ANHO NW076 antistatique offre une portée et une sécurité maximales pour les grands systèmes industriels d'aspiration. Il est robuste et revêtu antistatique.</p>",
-        "en": "<p>The 30-meter ANHO NW076 antistatic extraction hose offers maximum reach and safety for large industrial extraction systems. It is robust and antistatically coated.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Länge", "wert": "30 m" },
-          { "schluessel": "Nennweite", "wert": "NW076" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "nl": [
-          { "schluessel": "Lengte", "wert": "30 m" },
-          { "schluessel": "Nominale diameter", "wert": "NW076" },
-          { "schluessel": "Antistatisch", "wert": "Ja" }
-        ],
-        "fr": [
-          { "schluessel": "Longueur", "wert": "30 m" },
-          { "schluessel": "Diamètre nominal", "wert": "NW076" },
-          { "schluessel": "Antistatique", "wert": "Oui" }
-        ],
-        "en": [
-          { "schluessel": "Length", "wert": "30 m" },
-          { "schluessel": "Nominal Diameter", "wert": "NW076" },
-          { "schluessel": "Antistatic", "wert": "Yes" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "ANHO-000",
+    "master": [
+        {
+            "artikelnummer": "ANHO-000",
+            "artikelname": "Absaugschlauch ANHO, antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ ?, Temperaturbereich -25°C bis 65°C",
+            "afs_artikel_id": 51553,
+            "meta_title": "Absaugschlauch ANHO, antistatisch",
+            "meta_description": "Absaugschlauch ANHO, antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-038-10",
+            "artikelname": "Absaugschlauch ANHO NW038-10m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 38mm Länge : 10m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52870,
+            "meta_title": "Absaugschlauch ANHO NW038-10m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW038-10m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-038-15",
+            "artikelname": "Absaugschlauch ANHO NW038-15m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 38mm Länge : 15m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52871,
+            "meta_title": "Absaugschlauch ANHO NW038-15m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW038-15m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-038-30",
+            "artikelname": "Absaugschlauch ANHO NW038-30m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 38mm Länge : 30m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52872,
+            "meta_title": "Absaugschlauch ANHO NW038-30m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW038-30m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-038-5",
+            "artikelname": "Absaugschlauch ANHO NW038-5m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 38mm Länge : 5m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52869,
+            "meta_title": "Absaugschlauch ANHO NW038-5m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW038-5m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-050-10",
+            "artikelname": "Absaugschlauch ANHO NW050-10m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 50mm Länge : 10m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52874,
+            "meta_title": "Absaugschlauch ANHO NW050-10m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW050-10m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-050-15",
+            "artikelname": "Absaugschlauch ANHO NW050-15m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 50mm Länge : 15m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52875,
+            "meta_title": "Absaugschlauch ANHO NW050-15m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW050-15m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-050-30",
+            "artikelname": "Absaugschlauch ANHO NW050-30m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 50mm Länge : 30m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52876,
+            "meta_title": "Absaugschlauch ANHO NW050-30m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW050-30m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-050-5",
+            "artikelname": "Absaugschlauch ANHO NW050-5m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 50mm Länge : 5m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52873,
+            "meta_title": "Absaugschlauch ANHO NW050-5m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW050-5m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-063-10",
+            "artikelname": "Absaugschlauch ANHO NW063-10m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 63mm Länge : 10m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52878,
+            "meta_title": "Absaugschlauch ANHO NW063-10m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW063-10m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-063-15",
+            "artikelname": "Absaugschlauch ANHO NW063-15m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 63mm Länge : 15m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52879,
+            "meta_title": "Absaugschlauch ANHO NW063-15m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW063-15m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-063-30",
+            "artikelname": "Absaugschlauch ANHO NW063-30m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 63mm Länge : 30m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52880,
+            "meta_title": "Absaugschlauch ANHO NW063-30m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW063-30m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-063-5",
+            "artikelname": "Absaugschlauch ANHO NW063-5m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 63mm Länge : 5m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52877,
+            "meta_title": "Absaugschlauch ANHO NW063-5m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW063-5m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-076-10",
+            "artikelname": "Absaugschlauch ANHO NW076-10m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 76mm Länge : 10m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52882,
+            "meta_title": "Absaugschlauch ANHO NW076-10m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW076-10m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-076-15",
+            "artikelname": "Absaugschlauch ANHO NW076-15m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ Ohm, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 76mm Länge : 15m antistatisch : <10¹¹ Ohm Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52883,
+            "meta_title": "Absaugschlauch ANHO NW076-15m-antistatisch",
+            "meta_description": "Absaugschlauch ANHO NW076-15m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-076-30",
+            "artikelname": "Absaugschlauch-NW076-30m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ ?, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 76mm Länge : 30m antistatisch : <10¹¹ ? Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52884,
+            "meta_title": "Absaugschlauch-NW076-30m-antistatisch",
+            "meta_description": "Absaugschlauch-NW076-30m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "ANHO-076-5",
+            "artikelname": "Absaugschlauch-NW076-5m-antistatisch",
+            "kurzbeschreibung": "Staubsaugerschlauch Typ ANHO, antistatisch <10¹¹ ?, Temperaturbereich -25°C bis 65°C Nennweite (innen) : 76mm Länge : 5m antistatisch : <10¹¹ ? Temperaturbereich : -25°C bis 65°C",
+            "afs_artikel_id": 52881,
+            "meta_title": "Absaugschlauch-NW076-5m-antistatisch",
+            "meta_description": "Absaugschlauch-NW076-5m-antistatisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

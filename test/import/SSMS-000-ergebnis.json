@@ -1,0 +1,1820 @@
+{
+    "artikelname": {
+        "de": "Maschinenstutzen SSMS mit Bord, Edelstahl",
+        "nl": "SSMS-machineaansluitstuk met kraag, roestvast staal",
+        "fr": "Embout de machine SSMS avec bord, acier inoxydable",
+        "en": "SSMS machine spigot with collar, stainless steel"
+    },
+    "werbetext": {
+        "de": "<p><strong>Maschinenstutzen SSMS mit Bord, Edelstahl</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Serie beschreibt die verfügbaren Ausführungen; technische Unterschiede gelten nur für die ausgewählte Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 80mm, 100mm, 120mm, 125mm, 140mm, 150mm, 160mm, 180mm, 200mm, 220mm, 225mm, 250mm, 280mm, 300mm, 400mm, 450mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,6mm, Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar.</p>",
+        "nl": "<p><strong>SSMS-machineaansluitstuk met kraag, roestvast staal</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. De serie beschrijft de beschikbare uitvoeringen; technische verschillen gelden alleen voor de gekozen variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 80mm, 100mm, 120mm, 125mm, 140mm, 150mm, 160mm, 180mm, 200mm, 220mm, 225mm, 250mm, 280mm, 300mm, 400mm, 450mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,6mm, roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past.</p>",
+        "fr": "<p><strong>Embout de machine SSMS avec bord, acier inoxydable</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La gamme décrit les versions disponibles; les différences techniques concernent uniquement la variante choisie.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 80mm, 100mm, 120mm, 125mm, 140mm, 150mm, 160mm, 180mm, 200mm, 220mm, 225mm, 250mm, 280mm, 300mm, 400mm, 450mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,6mm, acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable.</p>",
+        "en": "<p><strong>SSMS machine spigot with collar, stainless steel</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. The series describes the available versions; technical differences apply only to the selected variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 80mm, 100mm, 120mm, 125mm, 140mm, 150mm, 160mm, 180mm, 200mm, 220mm, 225mm, 250mm, 280mm, 300mm, 400mm, 450mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,6mm, stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p><strong>Maschinenstutzen SSMS mit Bord, Edelstahl</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Varianten werden mit ihren technischen Unterschieden getrennt dargestellt. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden.</p>",
+        "nl": "<p><strong>SSMS-machineaansluitstuk met kraag, roestvast staal</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. De varianten worden afzonderlijk met hun technische verschillen weergegeven. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd.</p>",
+        "fr": "<p><strong>Embout de machine SSMS avec bord, acier inoxydable</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. Les variantes sont présentées séparément avec leurs différences techniques. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire.</p>",
+        "en": "<p><strong>SSMS machine spigot with collar, stainless steel</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. The variants are presented separately with their technical differences. The item number and variant-specific values are decisive for clear identification.</p>"
+    },
+    "meta_title": {
+        "de": "Maschinenstutzen SSMS mit Bord, Edelstahl",
+        "nl": "SSMS-machineaansluitstuk met kraag, roestvast staal",
+        "fr": "Embout de machine SSMS avec bord, acier inoxydable",
+        "en": "SSMS machine spigot with collar, stainless steel"
+    },
+    "meta_description": {
+        "de": "Maschinenstutzen SSMS mit Bord, Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "SSMS-machineaansluitstuk met kraag, roestvast staal &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Embout de machine SSMS avec bord, acier inoxydable &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+        "en": "SSMS machine spigot with collar, stainless steel &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite",
+                "wert": "80mm, 100mm, 120mm, 125mm, 140mm, 150mm, 160mm, 180mm, 200mm, 220mm, 225mm, 250mm, 280mm, 300mm, 400mm, 450mm"
+            },
+            {
+                "schluessel": "Länge",
+                "wert": "100mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Edelstahl, t=0,6mm, Edelstahl, t=0,8mm"
+            },
+            {
+                "schluessel": "Rohranschluss",
+                "wert": "Bord für Spannschelle"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale maat",
+                "wert": "80mm, 100mm, 120mm, 125mm, 140mm, 150mm, 160mm, 180mm, 200mm, 220mm, 225mm, 250mm, 280mm, 300mm, 400mm, 450mm"
+            },
+            {
+                "schluessel": "Lengte",
+                "wert": "100mm"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "roestvast staal, t=0,6mm, roestvast staal, t=0,8mm"
+            },
+            {
+                "schluessel": "Buisaansluiting",
+                "wert": "kraag voor spanklem"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal",
+                "wert": "80mm, 100mm, 120mm, 125mm, 140mm, 150mm, 160mm, 180mm, 200mm, 220mm, 225mm, 250mm, 280mm, 300mm, 400mm, 450mm"
+            },
+            {
+                "schluessel": "Longueur",
+                "wert": "100mm"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "acier inoxydable, t=0,6mm, acier inoxydable, t=0,8mm"
+            },
+            {
+                "schluessel": "Raccord de tube",
+                "wert": "bord pour collier de serrage"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal size",
+                "wert": "80mm, 100mm, 120mm, 125mm, 140mm, 150mm, 160mm, 180mm, 200mm, 220mm, 225mm, 250mm, 280mm, 300mm, 400mm, 450mm"
+            },
+            {
+                "schluessel": "Length",
+                "wert": "100mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "stainless steel, t=0,6mm, stainless steel, t=0,8mm"
+            },
+            {
+                "schluessel": "Pipe connection",
+                "wert": "collar for clamping ring"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "SSMS-080",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 80mm",
+                "nl": "SSMS-machineaansluitstuk 80mm",
+                "fr": "Embout de machine SSMS 80mm",
+                "en": "SSMS machine spigot 80mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 80mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-080 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 80mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,6mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 80mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-080 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 80mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,6mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 80mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-080 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 80mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,6mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés.</p>",
+                "en": "<p><strong>SSMS machine spigot 80mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-080 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 80mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,6mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 80mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-080 kennzeichnet diese Ausführung und ihre konkreten Werte. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 80mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-080 identificeert deze uitvoering en haar concrete waarden. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 80mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-080 identifie cette version et ses valeurs concrètes. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable.</p>",
+                "en": "<p><strong>SSMS machine spigot 80mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-080 identifies this version and its specific values. Model codes, units and dimensions remain unchanged and can therefore be checked reliably.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 80mm",
+                "nl": "SSMS-machineaansluitstuk 80mm",
+                "fr": "Embout de machine SSMS 80mm",
+                "en": "SSMS machine spigot 80mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 80mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 80mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 80mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 80mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,6mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,6mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,6mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "80mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,6mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-100",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 100mm",
+                "nl": "SSMS-machineaansluitstuk 100mm",
+                "fr": "Embout de machine SSMS 100mm",
+                "en": "SSMS machine spigot 100mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 100mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-100 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 100mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,6mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 100mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-100 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 100mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,6mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 100mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-100 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 100mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,6mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire.</p>",
+                "en": "<p><strong>SSMS machine spigot 100mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-100 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 100mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,6mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 100mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-100 kennzeichnet diese Ausführung und ihre konkreten Werte. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 100mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-100 identificeert deze uitvoering en haar concrete waarden. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 100mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-100 identifie cette version et ses valeurs concrètes. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée.</p>",
+                "en": "<p><strong>SSMS machine spigot 100mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-100 identifies this version and its specific values. When selecting, use only the data stated for the exact version you require.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 100mm",
+                "nl": "SSMS-machineaansluitstuk 100mm",
+                "fr": "Embout de machine SSMS 100mm",
+                "en": "SSMS machine spigot 100mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 100mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 100mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 100mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 100mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,6mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,6mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,6mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,6mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-120",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 120mm",
+                "nl": "SSMS-machineaansluitstuk 120mm",
+                "fr": "Embout de machine SSMS 120mm",
+                "en": "SSMS machine spigot 120mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 120mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-120 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 120mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 120mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-120 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 120mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 120mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-120 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 120mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante.</p>",
+                "en": "<p><strong>SSMS machine spigot 120mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-120 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 120mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 120mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-120 kennzeichnet diese Ausführung und ihre konkreten Werte. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 120mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-120 identificeert deze uitvoering en haar concrete waarden. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 120mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-120 identifie cette version et ses valeurs concrètes. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques.</p>",
+                "en": "<p><strong>SSMS machine spigot 120mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-120 identifies this version and its specific values. The structured table presents material, dimensions and other characteristics in a clear overview.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 120mm",
+                "nl": "SSMS-machineaansluitstuk 120mm",
+                "fr": "Embout de machine SSMS 120mm",
+                "en": "SSMS machine spigot 120mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 120mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 120mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 120mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 120mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "120mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "120mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "120mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "120mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-125",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 125mm",
+                "nl": "SSMS-machineaansluitstuk 125mm",
+                "fr": "Embout de machine SSMS 125mm",
+                "en": "SSMS machine spigot 125mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 125mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-125 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 125mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 125mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-125 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 125mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 125mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-125 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 125mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique.</p>",
+                "en": "<p><strong>SSMS machine spigot 125mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-125 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 125mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 125mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-125 kennzeichnet diese Ausführung und ihre konkreten Werte. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 125mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-125 identificeert deze uitvoering en haar concrete waarden. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 125mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-125 identifie cette version et ses valeurs concrètes. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés.</p>",
+                "en": "<p><strong>SSMS machine spigot 125mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-125 identifies this version and its specific values. This allows you to determine before purchasing which variant matches the required parameters.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 125mm",
+                "nl": "SSMS-machineaansluitstuk 125mm",
+                "fr": "Embout de machine SSMS 125mm",
+                "en": "SSMS machine spigot 125mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 125mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 125mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 125mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 125mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "125mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "125mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "125mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "125mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-140",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 140mm",
+                "nl": "SSMS-machineaansluitstuk 140mm",
+                "fr": "Embout de machine SSMS 140mm",
+                "en": "SSMS machine spigot 140mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 140mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-140 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 140mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 140mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-140 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 140mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 140mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-140 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 140mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme.</p>",
+                "en": "<p><strong>SSMS machine spigot 140mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-140 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 140mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 140mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-140 kennzeichnet diese Ausführung und ihre konkreten Werte. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 140mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-140 identificeert deze uitvoering en haar concrete waarden. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 140mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-140 identifie cette version et ses valeurs concrètes. Même avec des désignations proches, la référence concernée reste le repère obligatoire.</p>",
+                "en": "<p><strong>SSMS machine spigot 140mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-140 identifies this version and its specific values. Even where names are similar, the relevant SKU remains the binding reference point.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 140mm",
+                "nl": "SSMS-machineaansluitstuk 140mm",
+                "fr": "Embout de machine SSMS 140mm",
+                "en": "SSMS machine spigot 140mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 140mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 140mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 140mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 140mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "140mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "140mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "140mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "140mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-150",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 150mm",
+                "nl": "SSMS-machineaansluitstuk 150mm",
+                "fr": "Embout de machine SSMS 150mm",
+                "en": "SSMS machine spigot 150mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 150mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-150 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 150mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 150mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-150 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 150mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 150mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-150 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 150mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire.</p>",
+                "en": "<p><strong>SSMS machine spigot 150mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-150 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 150mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 150mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-150 kennzeichnet diese Ausführung und ihre konkreten Werte. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 150mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-150 identificeert deze uitvoering en haar concrete waarden. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 150mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-150 identifie cette version et ses valeurs concrètes. Les valeurs d’autres versions ne sont pas transférées à cette variante.</p>",
+                "en": "<p><strong>SSMS machine spigot 150mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-150 identifies this version and its specific values. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 150mm",
+                "nl": "SSMS-machineaansluitstuk 150mm",
+                "fr": "Embout de machine SSMS 150mm",
+                "en": "SSMS machine spigot 150mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 150mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 150mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 150mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 150mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "150mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-160",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 160mm",
+                "nl": "SSMS-machineaansluitstuk 160mm",
+                "fr": "Embout de machine SSMS 160mm",
+                "en": "SSMS machine spigot 160mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 160mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-160 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 160mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 160mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-160 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 160mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 160mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-160 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 160mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable.</p>",
+                "en": "<p><strong>SSMS machine spigot 160mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-160 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 160mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 160mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-160 kennzeichnet diese Ausführung und ihre konkreten Werte. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 160mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-160 identificeert deze uitvoering en haar concrete waarden. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 160mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-160 identifie cette version et ses valeurs concrètes. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique.</p>",
+                "en": "<p><strong>SSMS machine spigot 160mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-160 identifies this version and its specific values. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 160mm",
+                "nl": "SSMS-machineaansluitstuk 160mm",
+                "fr": "Embout de machine SSMS 160mm",
+                "en": "SSMS machine spigot 160mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 160mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 160mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 160mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 160mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "160mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "160mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "160mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "160mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-180",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 180mm",
+                "nl": "SSMS-machineaansluitstuk 180mm",
+                "fr": "Embout de machine SSMS 180mm",
+                "en": "SSMS machine spigot 180mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 180mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-180 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 180mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 180mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-180 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 180mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 180mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-180 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 180mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée.</p>",
+                "en": "<p><strong>SSMS machine spigot 180mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-180 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 180mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 180mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-180 kennzeichnet diese Ausführung und ihre konkreten Werte. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 180mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-180 identificeert deze uitvoering en haar concrete waarden. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 180mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-180 identifie cette version et ses valeurs concrètes. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme.</p>",
+                "en": "<p><strong>SSMS machine spigot 180mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-180 identifies this version and its specific values. The separate presentation of each variant makes direct comparison within the product series easier.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 180mm",
+                "nl": "SSMS-machineaansluitstuk 180mm",
+                "fr": "Embout de machine SSMS 180mm",
+                "en": "SSMS machine spigot 180mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 180mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 180mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 180mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 180mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "180mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "180mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "180mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "180mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-200",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 200mm",
+                "nl": "SSMS-machineaansluitstuk 200mm",
+                "fr": "Embout de machine SSMS 200mm",
+                "en": "SSMS machine spigot 200mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 200mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-200 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 200mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 200mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-200 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 200mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 200mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-200 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 200mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques.</p>",
+                "en": "<p><strong>SSMS machine spigot 200mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-200 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 200mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 200mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-200 kennzeichnet diese Ausführung und ihre konkreten Werte. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 200mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-200 identificeert deze uitvoering en haar concrete waarden. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 200mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-200 identifie cette version et ses valeurs concrètes. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire.</p>",
+                "en": "<p><strong>SSMS machine spigot 200mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-200 identifies this version and its specific values. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 200mm",
+                "nl": "SSMS-machineaansluitstuk 200mm",
+                "fr": "Embout de machine SSMS 200mm",
+                "en": "SSMS machine spigot 200mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 200mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 200mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 200mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 200mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "200mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "200mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "200mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "200mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-220",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 220mm",
+                "nl": "SSMS-machineaansluitstuk 220mm",
+                "fr": "Embout de machine SSMS 220mm",
+                "en": "SSMS machine spigot 220mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 220mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-220 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 220mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 220mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-220 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 220mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 220mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-220 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 220mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés.</p>",
+                "en": "<p><strong>SSMS machine spigot 220mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-220 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 220mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 220mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-220 kennzeichnet diese Ausführung und ihre konkreten Werte. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 220mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-220 identificeert deze uitvoering en haar concrete waarden. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 220mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-220 identifie cette version et ses valeurs concrètes. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable.</p>",
+                "en": "<p><strong>SSMS machine spigot 220mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-220 identifies this version and its specific values. Model codes, units and dimensions remain unchanged and can therefore be checked reliably.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 220mm",
+                "nl": "SSMS-machineaansluitstuk 220mm",
+                "fr": "Embout de machine SSMS 220mm",
+                "en": "SSMS machine spigot 220mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 220mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 220mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 220mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 220mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "220mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "220mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "220mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "220mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-225",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 225mm",
+                "nl": "SSMS-machineaansluitstuk 225mm",
+                "fr": "Embout de machine SSMS 225mm",
+                "en": "SSMS machine spigot 225mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 225mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-225 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 225mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 225mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-225 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 225mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 225mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-225 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 225mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire.</p>",
+                "en": "<p><strong>SSMS machine spigot 225mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-225 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 225mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 225mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-225 kennzeichnet diese Ausführung und ihre konkreten Werte. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 225mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-225 identificeert deze uitvoering en haar concrete waarden. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 225mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-225 identifie cette version et ses valeurs concrètes. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée.</p>",
+                "en": "<p><strong>SSMS machine spigot 225mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-225 identifies this version and its specific values. When selecting, use only the data stated for the exact version you require.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 225mm",
+                "nl": "SSMS-machineaansluitstuk 225mm",
+                "fr": "Embout de machine SSMS 225mm",
+                "en": "SSMS machine spigot 225mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 225mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 225mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 225mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 225mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "225mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-250",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 250mm",
+                "nl": "SSMS-machineaansluitstuk 250mm",
+                "fr": "Embout de machine SSMS 250mm",
+                "en": "SSMS machine spigot 250mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 250mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-250 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 250mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 250mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-250 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 250mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 250mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-250 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 250mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable. Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante.</p>",
+                "en": "<p><strong>SSMS machine spigot 250mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-250 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 250mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 250mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-250 kennzeichnet diese Ausführung und ihre konkreten Werte. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 250mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-250 identificeert deze uitvoering en haar concrete waarden. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 250mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-250 identifie cette version et ses valeurs concrètes. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques.</p>",
+                "en": "<p><strong>SSMS machine spigot 250mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-250 identifies this version and its specific values. The structured table presents material, dimensions and other characteristics in a clear overview.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 250mm",
+                "nl": "SSMS-machineaansluitstuk 250mm",
+                "fr": "Embout de machine SSMS 250mm",
+                "en": "SSMS machine spigot 250mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 250mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 250mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 250mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 250mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-280",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 280mm",
+                "nl": "SSMS-machineaansluitstuk 280mm",
+                "fr": "Embout de machine SSMS 280mm",
+                "en": "SSMS machine spigot 280mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 280mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-280 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 280mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 280mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-280 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 280mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 280mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-280 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 280mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Pour votre choix, prenez uniquement en compte les données de la version précise souhaitée. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique.</p>",
+                "en": "<p><strong>SSMS machine spigot 280mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-280 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 280mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 280mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-280 kennzeichnet diese Ausführung und ihre konkreten Werte. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 280mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-280 identificeert deze uitvoering en haar concrete waarden. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 280mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-280 identifie cette version et ses valeurs concrètes. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés.</p>",
+                "en": "<p><strong>SSMS machine spigot 280mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-280 identifies this version and its specific values. This allows you to determine before purchasing which variant matches the required parameters.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 280mm",
+                "nl": "SSMS-machineaansluitstuk 280mm",
+                "fr": "Embout de machine SSMS 280mm",
+                "en": "SSMS machine spigot 280mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 280mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 280mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 280mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 280mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "280mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-300",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 300mm",
+                "nl": "SSMS-machineaansluitstuk 300mm",
+                "fr": "Embout de machine SSMS 300mm",
+                "en": "SSMS machine spigot 300mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 300mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-300 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 300mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar. So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 300mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-300 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 300mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 300mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-300 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 300mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques. Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme.</p>",
+                "en": "<p><strong>SSMS machine spigot 300mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-300 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 300mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 300mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-300 kennzeichnet diese Ausführung und ihre konkreten Werte. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 300mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-300 identificeert deze uitvoering en haar concrete waarden. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 300mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-300 identifie cette version et ses valeurs concrètes. Même avec des désignations proches, la référence concernée reste le repère obligatoire.</p>",
+                "en": "<p><strong>SSMS machine spigot 300mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-300 identifies this version and its specific values. Even where names are similar, the relevant SKU remains the binding reference point.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 300mm",
+                "nl": "SSMS-machineaansluitstuk 300mm",
+                "fr": "Embout de machine SSMS 300mm",
+                "en": "SSMS machine spigot 300mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 300mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 300mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 300mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 300mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "300mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "300mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "300mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "300mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-400",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 400mm",
+                "nl": "SSMS-machineaansluitstuk 400mm",
+                "fr": "Embout de machine SSMS 400mm",
+                "en": "SSMS machine spigot 400mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 400mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-400 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 400mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>So lässt sich vor dem Kauf bestimmen, welche Variante zu den geforderten Eckdaten passt. Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 400mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-400 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 400mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past. Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 400mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-400 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 400mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Vous pouvez ainsi déterminer avant l’achat quelle variante répond aux paramètres recherchés. Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire.</p>",
+                "en": "<p><strong>SSMS machine spigot 400mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-400 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 400mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>This allows you to determine before purchasing which variant matches the required parameters. Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 400mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-400 kennzeichnet diese Ausführung und ihre konkreten Werte. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 400mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-400 identificeert deze uitvoering en haar concrete waarden. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 400mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-400 identifie cette version et ses valeurs concrètes. Les valeurs d’autres versions ne sont pas transférées à cette variante.</p>",
+                "en": "<p><strong>SSMS machine spigot 400mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-400 identifies this version and its specific values. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 400mm",
+                "nl": "SSMS-machineaansluitstuk 400mm",
+                "fr": "Embout de machine SSMS 400mm",
+                "en": "SSMS machine spigot 400mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 400mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 400mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 400mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 400mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSMS-450",
+            "artikelname": {
+                "de": "Maschinenstutzen SSMS 450mm",
+                "nl": "SSMS-machineaansluitstuk 450mm",
+                "fr": "Embout de machine SSMS 450mm",
+                "en": "SSMS machine spigot 450mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 450mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-450 ordnet diese Ausführung eindeutig zu; ihre Daten gelten ausschließlich für diese Variante.</p><p>Wichtige technische Angaben:</p><ul><li><strong>Nennweite:</strong> 450mm</li><li><strong>Länge:</strong> 100mm</li><li><strong>Material:</strong> Edelstahl, t=0,8mm</li><li><strong>Rohranschluss:</strong> Bord für Spannschelle</li></ul><p>Auch bei ähnlichen Bezeichnungen bleibt die jeweilige SKU der verbindliche Bezugspunkt. Werte anderer Ausführungen werden nicht auf diese Variante übertragen. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung. Die getrennte Darstellung jeder Variante erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind Artikelnummer und variantenspezifische Werte maßgeblich. Modellcodes, Einheiten und Größenangaben bleiben unverändert und können zuverlässig abgeglichen werden. Berücksichtigen Sie bei der Auswahl ausschließlich die Angaben der gewünschten konkreten Ausführung. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere Merkmale übersichtlich dar.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 450mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-450 wijst deze uitvoering eenduidig toe; haar gegevens gelden uitsluitend voor deze variant.</p><p>Belangrijke technische gegevens:</p><ul><li><strong>Nominale maat:</strong> 450mm</li><li><strong>Lengte:</strong> 100mm</li><li><strong>Materiaal:</strong> roestvast staal, t=0,8mm</li><li><strong>Buisaansluiting:</strong> kraag voor spanklem</li></ul><p>Ook bij vergelijkbare namen blijft de betreffende SKU het bindende uitgangspunt. Waarden van andere uitvoeringen worden niet op deze variant overgedragen. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn artikelnummer en variantspecifieke waarden bepalend. Modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen betrouwbaar worden gecontroleerd. Gebruik bij uw keuze uitsluitend de gegevens van de gewenste concrete uitvoering. De gestructureerde tabel toont materiaal, afmetingen en andere kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke variant bij de vereiste parameters past.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 450mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-450 identifie cette version; ses données concernent exclusivement cette variante.</p><p>Principales données techniques :</p><ul><li><strong>Diamètre nominal:</strong> 450mm</li><li><strong>Longueur:</strong> 100mm</li><li><strong>Matériau:</strong> acier inoxydable, t=0,8mm</li><li><strong>Raccord de tube:</strong> bord pour collier de serrage</li></ul><p>Même avec des désignations proches, la référence concernée reste le repère obligatoire. Les valeurs d’autres versions ne sont pas transférées à cette variante. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique. La présentation séparée de chaque variante facilite une comparaison directe au sein de la gamme. La référence et les valeurs propres à la variante sont déterminantes pour une identification claire. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable.</p>",
+                "en": "<p><strong>SSMS machine spigot 450mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-450 identifies this version unambiguously; its data applies exclusively to this variant.</p><p>Key technical specifications:</p><ul><li><strong>Nominal size:</strong> 450mm</li><li><strong>Length:</strong> 100mm</li><li><strong>Material:</strong> stainless steel, t=0,8mm</li><li><strong>Pipe connection:</strong> collar for clamping ring</li></ul><p>Even where names are similar, the relevant SKU remains the binding reference point. Values from other versions are not transferred to this variant. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier. The item number and variant-specific values are decisive for clear identification. Model codes, units and dimensions remain unchanged and can therefore be checked reliably. When selecting, use only the data stated for the exact version you require. The structured table presents material, dimensions and other characteristics in a clear overview. This allows you to determine before purchasing which variant matches the required parameters.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Maschinenstutzen SSMS 450mm</strong> ist ein Maschinenstutzen aus Edelstahl mit Bord für eine Spannschelle. Die Länge beträgt laut Quelldaten 100mm; Nennweite und Materialstärke werden für jede Ausführung separat ausgewiesen. Die Artikelnummer SSMS-450 kennzeichnet diese Ausführung und ihre konkreten Werte. Prüfen Sie vor der Bestellung die genannten Maße und Anschlüsse gegen Ihre technische Planung.</p>",
+                "nl": "<p><strong>SSMS-machineaansluitstuk 450mm</strong> is een machineaansluitstuk van roestvast staal met een kraag voor een spanklem. Volgens de brongegevens bedraagt de lengte 100mm; nominale maat en materiaaldikte worden per uitvoering vermeld. Artikelnummer SSMS-450 identificeert deze uitvoering en haar concrete waarden. Controleer vóór de bestelling de genoemde maten en aansluitingen aan de hand van uw technische planning. De afzonderlijke presentatie van elke variant maakt een directe vergelijking binnen de productserie eenvoudiger.</p>",
+                "fr": "<p><strong>Embout de machine SSMS 450mm</strong> est un embout de machine en acier inoxydable avec bord pour collier de serrage. Selon les données source, la longueur est de 100mm; diamètre et épaisseur sont indiqués pour chaque version. La référence SSMS-450 identifie cette version et ses valeurs concrètes. Avant de commander, vérifiez les dimensions et raccordements indiqués par rapport à votre étude technique.</p>",
+                "en": "<p><strong>SSMS machine spigot 450mm</strong> is a stainless-steel machine spigot with a collar for a clamping ring. According to the source data, its length is 100mm, while nominal size and material thickness are stated per version. Item number SSMS-450 identifies this version and its specific values. Before ordering, check the stated dimensions and connections against your technical planning. The separate presentation of each variant makes direct comparison within the product series easier.</p>"
+            },
+            "meta_title": {
+                "de": "Maschinenstutzen SSMS 450mm",
+                "nl": "SSMS-machineaansluitstuk 450mm",
+                "fr": "Embout de machine SSMS 450mm",
+                "en": "SSMS machine spigot 450mm"
+            },
+            "meta_description": {
+                "de": "Maschinenstutzen SSMS 450mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "SSMS-machineaansluitstuk 450mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Embout de machine SSMS 450mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "SSMS machine spigot 450mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "roestvast staal, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "kraag voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier inoxydable, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "100mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "stainless steel, t=0,8mm"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "collar for clamping ring"
+                    }
+                ]
+            }
+        }
+    ]
+}

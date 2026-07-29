@@ -420,6 +420,7 @@ try {
                         'original_name' => $categoryName,
                         'language' => $supportedLanguage,
                         'translated_name' => $translationData['translated_name'] ?? null,
+                        'description' => $translationData['description'] ?? null,
                         'meta_title' => $translationData['meta_title'] ?? null,
                         'meta_description' => $translationData['meta_description'] ?? null,
                     ]);
@@ -475,50 +476,44 @@ try {
         }
 
         if ($page === 'attribute-edit') {
-            $articleId = request_post('article_id');
-            $sortOrder = request_post('sort_order');
+            $attributeId = request_post('attribute_id');
             $language = request_post('return_language', 'de');
             $action = request_post('action');
-            $articleNumber = request_post('article_number');
+            $sourceText = request_post('source_text');
             $sourceDirectory = request_post('source_directory');
             $postedTranslations = $_POST['translations'] ?? [];
 
-            if ($articleId === '' || $sortOrder === '' || $language === '') {
-                throw new RuntimeException('Attribut, Sortierung oder Sprache fehlen.');
+            if ($attributeId === '' || $language === '') {
+                throw new RuntimeException('Attribut oder Sprache fehlen.');
+            }
+
+            if ($action === 'delete') {
+                $attributeRepository->deleteById($attributeId);
+                set_flash('success', 'Attribut wurde gelöscht.');
+                redirect(url('missing-attributes'));
             }
 
             if (in_array($action, ['save', 'save_next'], true)) {
+                $savePayload = [
+                    'id' => $attributeId,
+                    'source_text' => $sourceText,
+                    'source_directory' => $sourceDirectory,
+                ];
                 foreach ($supportedLanguages as $supportedLanguage) {
                     $translationData = $postedTranslations[$supportedLanguage] ?? [];
 
-                    if (!$hasTranslationContent($translationData)) {
-                        continue;
-                    }
-
-                    $attributeRepository->save([
-                        'article_id' => $articleId,
-                        'article_number' => $articleNumber,
-                        'sort_order' => $sortOrder,
-                        'language' => $supportedLanguage,
-                        'attribute_name' => $translationData['attribute_name'] ?? null,
-                        'attribute_value' => $translationData['attribute_value'] ?? null,
-                        'source_directory' => $sourceDirectory,
-                    ]);
-
-                    if ($missingRepository->findMissingAttribute($articleId, $sortOrder, $supportedLanguage) !== null) {
-                        $missingRepository->updateAttributeStatus($articleId, $sortOrder, $supportedLanguage, 'done');
-                    }
+                    $savePayload[$supportedLanguage] = $translationData['attribute_name'] ?? null;
                 }
+                $attributeRepository->save($savePayload);
 
                 if ($action === 'save_next') {
-                    $next = $missingRepository->findNextAttribute($articleId, $sortOrder, $language);
+                    $next = $attributeRepository->findNextIncompleteId($attributeId, $language);
 
                     set_flash('success', 'Attributübersetzung gespeichert.');
 
                     if ($next !== null) {
                         redirect(url('attribute-edit', [
-                            'article_id' => $next['article_id'],
-                            'sort_order' => $next['sort_order'],
+                            'id' => $next['id'],
                             'language' => $next['language'],
                         ]));
                     }
@@ -526,25 +521,7 @@ try {
 
                 set_flash('success', 'Attribut wurde gespeichert.');
                 redirect(url('attribute-edit', [
-                    'article_id' => $articleId,
-                    'sort_order' => $sortOrder,
-                    'language' => $language,
-                ]));
-            }
-
-            if ($action === 'mark_in_progress' || $action === 'mark_done' || $action === 'mark_ignored') {
-                $status = match ($action) {
-                    'mark_in_progress' => 'in_progress',
-                    'mark_done' => 'done',
-                    'mark_ignored' => 'ignored',
-                    default => 'missing',
-                };
-
-                $missingRepository->updateAttributeStatusByKey($articleId, $sortOrder, $status);
-                set_flash('success', 'Status aktualisiert.');
-                redirect(url('attribute-edit', [
-                    'article_id' => $articleId,
-                    'sort_order' => $sortOrder,
+                    'id' => $attributeId,
                     'language' => $language,
                 ]));
             }
@@ -638,9 +615,13 @@ try {
                 'article_number' => request_query('article_number'),
                 'article_name' => request_query('article_name'),
                 'overall_status' => request_query('overall_status'),
+                'online_status' => request_query('online_status', 'online'),
                 'sort_by' => request_query('sort_by', 'overall_status'),
                 'sort_dir' => request_query('sort_dir', 'asc'),
             ];
+            if (!in_array($filters['online_status'], ['', 'online', 'offline', 'not_in_stage'], true)) {
+                $filters['online_status'] = 'online';
+            }
             $allowedSortBy = ['master_article_number', 'article_id', 'article_number', 'article_name', 'overall_status', 'detected_at', 'last_checked_at', 'last_edited_at'];
             if (!in_array($filters['sort_by'], $allowedSortBy, true)) {
                 $filters['sort_by'] = 'overall_status';
@@ -710,10 +691,7 @@ try {
 
         case 'missing-attributes':
             $filters = [
-                'article_id' => request_query('article_id'),
-                'article_number' => request_query('article_number'),
-                'attribute_name' => request_query('attribute_name'),
-                'attribute_value' => request_query('attribute_value'),
+                'source_text' => request_query('source_text'),
                 'overall_status' => request_query('overall_status'),
             ];
             $pageNumber = max(1, (int) request_query('p', '1'));
@@ -723,7 +701,7 @@ try {
                 $pageSize = '20';
             }
 
-            $allItems = $missingRepository->getAttributeOverview($filters);
+            $allItems = $attributeRepository->getOverview($filters);
             $totalItems = count($allItems);
             $perPage = $pageSize === 'all' ? $totalItems : (int) $pageSize;
             if ($perPage <= 0) {
@@ -740,8 +718,6 @@ try {
                 'title' => 'Attributübersicht',
                 'flash' => $flash,
                 'setupIssues' => $setupIssues,
-                'languages' => $languages,
-                'statuses' => $statuses,
                 'filters' => $filters,
                 'items' => $pageItems,
                 'attributeNameExport' => $attributeNameRepository->buildChatGptExport(),
@@ -822,7 +798,51 @@ try {
             }
 
             $translation = $articleRepository->findByArticleAndLanguage($articleId, $language);
-            $item = $missingItem ?? $articleRepository->findArticleBaseData($articleId);
+            $baseItem = $articleRepository->findArticleBaseData($articleId);
+            $overviewItem = $missingRepository->findArticleOverviewItem($articleId);
+            $fallbackTranslation = $translation;
+            if ($fallbackTranslation === null && $translationsByLanguage !== []) {
+                $fallbackTranslation = reset($translationsByLanguage) ?: null;
+            }
+
+            $item = [
+                'article_id' => (string) (
+                    $overviewItem['article_id']
+                    ?? $baseItem['article_id']
+                    ?? $missingItem['article_id']
+                    ?? $fallbackTranslation['artikel_id']
+                    ?? $articleId
+                ),
+                'article_number' => (string) (
+                    $overviewItem['article_number']
+                    ?? $baseItem['article_number']
+                    ?? $missingItem['article_number']
+                    ?? $fallbackTranslation['article_number']
+                    ?? ''
+                ),
+                'article_name' => (string) (
+                    $overviewItem['article_name']
+                    ?? $baseItem['article_name']
+                    ?? $missingItem['article_name']
+                    ?? $fallbackTranslation['article_name']
+                    ?? ''
+                ),
+                'language' => (string) (
+                    $missingItem['language']
+                    ?? $overviewItem['edit_language']
+                    ?? $baseItem['language']
+                    ?? $fallbackTranslation['language']
+                    ?? $language
+                ),
+                'status' => (string) ($missingItem['status'] ?? $overviewItem['overall_status'] ?? $baseItem['status'] ?? 'completed'),
+                'detected_at' => (string) ($missingItem['detected_at'] ?? $overviewItem['detected_at'] ?? $baseItem['detected_at'] ?? ''),
+                'last_checked_at' => (string) ($missingItem['last_checked_at'] ?? $overviewItem['last_checked_at'] ?? $baseItem['last_checked_at'] ?? ''),
+                'is_master' => $overviewItem['is_master']
+                    ?? $baseItem['is_master']
+                    ?? $missingItem['is_master']
+                    ?? $fallbackTranslation['is_master']
+                    ?? false,
+            ];
 
             $view->render('article_edit', [
                 'page' => $page,
@@ -884,23 +904,18 @@ try {
             break;
 
         case 'attribute-edit':
-            $articleId = request_query('article_id');
-            $sortOrder = request_query('sort_order');
+            $attributeId = request_query('id');
             $language = request_query('language');
-            $missingItem = $missingRepository->findMissingAttribute($articleId, $sortOrder, $language);
-            $missingItems = $missingRepository->findMissingAttributesByKey($articleId, $sortOrder);
-            $translationsByLanguage = $attributeRepository->findAllByAttributeKey($articleId, $sortOrder);
+            $translationsByLanguage = $attributeRepository->findAllById($attributeId);
 
-            if ($missingItem === null && $translationsByLanguage === []) {
+            if ($translationsByLanguage === []) {
                 throw new RuntimeException(
-                    $setupIssues !== []
-                        ? 'Die Tracking-Tabellen für fehlende Attributübersetzungen fehlen in der aktuell verbundenen Datenbank.'
-                        : 'Eintrag für fehlende Attributübersetzung nicht gefunden.'
+                    'Attributeintrag nicht gefunden.'
                 );
             }
 
-            $translation = $attributeRepository->findByAttributeAndLanguage($articleId, $sortOrder, $language);
-            $item = $missingItem ?? $attributeRepository->findAttributeBaseData($articleId, $sortOrder);
+            $translation = $translationsByLanguage[$language] ?? null;
+            $item = $attributeRepository->findBaseData($attributeId);
 
             $view->render('attribute_edit', [
                 'page' => $page,
@@ -910,7 +925,6 @@ try {
                 'item' => $item,
                 'translation' => $translation,
                 'translationsByLanguage' => $translationsByLanguage,
-                'missingItemsByLanguage' => $missingItems,
                 'supportedLanguages' => $supportedLanguages,
                 'activeLanguage' => $language,
             ]);

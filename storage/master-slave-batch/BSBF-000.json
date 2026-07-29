@@ -1,0 +1,574 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "BSBF-000",
+    "master": [
+        {
+            "artikelnummer": "BSBF-000",
+            "artikelname": "Segmentbogen BSBF 2mm geschweisst, mit Losflanschen, RAL7032",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032",
+            "afs_artikel_id": 51421,
+            "meta_title": "Segmentbogen BSBF 2mm geschweisst, mit Losflanschen, RAL7032",
+            "meta_description": "Segmentbogen BSBF 2mm geschweisst, mit Losflanschen, RAL7032 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-125-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW125-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 125mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45181,
+            "meta_title": "Bogen-BSBF-NW125-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW125-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-125-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW125-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 125mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45182,
+            "meta_title": "Bogen-BSBF-NW125-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW125-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-125-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW125-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 125mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45183,
+            "meta_title": "Bogen-BSBF-NW125-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW125-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-125-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW125-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 125mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45184,
+            "meta_title": "Bogen-BSBF-NW125-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW125-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-125-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW125-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 125mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45185,
+            "meta_title": "Bogen-BSBF-NW125-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW125-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-140-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW140-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 140mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38342,
+            "meta_title": "Bogen-BSBF-NW140-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW140-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-140-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW140-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 140mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38408,
+            "meta_title": "Bogen-BSBF-NW140-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW140-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-140-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW140-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 140mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38415,
+            "meta_title": "Bogen-BSBF-NW140-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW140-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-140-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW140-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 140mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38421,
+            "meta_title": "Bogen-BSBF-NW140-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW140-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-140-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW140-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 140mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38427,
+            "meta_title": "Bogen-BSBF-NW140-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW140-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-150-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW150-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 150mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45186,
+            "meta_title": "Bogen-BSBF-NW150-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW150-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-150-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW150-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 150mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45187,
+            "meta_title": "Bogen-BSBF-NW150-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW150-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-150-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW150-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 150mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45188,
+            "meta_title": "Bogen-BSBF-NW150-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW150-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-150-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW150-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 150mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45189,
+            "meta_title": "Bogen-BSBF-NW150-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW150-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-150-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW150-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 150mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45190,
+            "meta_title": "Bogen-BSBF-NW150-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW150-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-160-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW160-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 160mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45191,
+            "meta_title": "Bogen-BSBF-NW160-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW160-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-160-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW160-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 160mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45192,
+            "meta_title": "Bogen-BSBF-NW160-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW160-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-160-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW160-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 160mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45193,
+            "meta_title": "Bogen-BSBF-NW160-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW160-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-160-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW160-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 160mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45194,
+            "meta_title": "Bogen-BSBF-NW160-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW160-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-160-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW160-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 160mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45195,
+            "meta_title": "Bogen-BSBF-NW160-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW160-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-180-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW180-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 180mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45196,
+            "meta_title": "Bogen-BSBF-NW180-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW180-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-180-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW180-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 180mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45197,
+            "meta_title": "Bogen-BSBF-NW180-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW180-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-180-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW180-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 180mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45198,
+            "meta_title": "Bogen-BSBF-NW180-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW180-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-180-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW180-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 180mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45199,
+            "meta_title": "Bogen-BSBF-NW180-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW180-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-180-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW180-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 180mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45200,
+            "meta_title": "Bogen-BSBF-NW180-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW180-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-200-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW200-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 200mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45201,
+            "meta_title": "Bogen-BSBF-NW200-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW200-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-200-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW200-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 200mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45202,
+            "meta_title": "Bogen-BSBF-NW200-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW200-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-200-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW200-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 200mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45203,
+            "meta_title": "Bogen-BSBF-NW200-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW200-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-200-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW200-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 200mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45204,
+            "meta_title": "Bogen-BSBF-NW200-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW200-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-200-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW200-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 200mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45205,
+            "meta_title": "Bogen-BSBF-NW200-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW200-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-225-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW225-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 225mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38403,
+            "meta_title": "Bogen-BSBF-NW225-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW225-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-225-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW225-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 225mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38409,
+            "meta_title": "Bogen-BSBF-NW225-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW225-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-225-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW225-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 225mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38416,
+            "meta_title": "Bogen-BSBF-NW225-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW225-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-225-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW225-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 225mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38422,
+            "meta_title": "Bogen-BSBF-NW225-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW225-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-225-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW225-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 225mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38428,
+            "meta_title": "Bogen-BSBF-NW225-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW225-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-250-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW250-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 250mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45206,
+            "meta_title": "Bogen-BSBF-NW250-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW250-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-250-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW250-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 250mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45207,
+            "meta_title": "Bogen-BSBF-NW250-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW250-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-250-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW250-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 250mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45208,
+            "meta_title": "Bogen-BSBF-NW250-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW250-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-250-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW250-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 250mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45209,
+            "meta_title": "Bogen-BSBF-NW250-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW250-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-250-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW250-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 250mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45210,
+            "meta_title": "Bogen-BSBF-NW250-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW250-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-300-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW300-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 300mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45211,
+            "meta_title": "Bogen-BSBF-NW300-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW300-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-300-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW300-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 300mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45212,
+            "meta_title": "Bogen-BSBF-NW300-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW300-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-300-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW300-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 300mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45213,
+            "meta_title": "Bogen-BSBF-NW300-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW300-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-300-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW300-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 300mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45214,
+            "meta_title": "Bogen-BSBF-NW300-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW300-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-300-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW300-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 300mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45215,
+            "meta_title": "Bogen-BSBF-NW300-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW300-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-315-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW315-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 315mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38405,
+            "meta_title": "Bogen-BSBF-NW315-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW315-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-315-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW315-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 315mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38411,
+            "meta_title": "Bogen-BSBF-NW315-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW315-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-315-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW315-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 315mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38418,
+            "meta_title": "Bogen-BSBF-NW315-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW315-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-315-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW315-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 315mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38424,
+            "meta_title": "Bogen-BSBF-NW315-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW315-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-315-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW315-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 315mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38430,
+            "meta_title": "Bogen-BSBF-NW315-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW315-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-350-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW350-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 350mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45216,
+            "meta_title": "Bogen-BSBF-NW350-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW350-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-350-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW350-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 350mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45217,
+            "meta_title": "Bogen-BSBF-NW350-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW350-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-350-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW350-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 350mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45218,
+            "meta_title": "Bogen-BSBF-NW350-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW350-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-350-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW350-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 350mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45219,
+            "meta_title": "Bogen-BSBF-NW350-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW350-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-350-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW350-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 350mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45220,
+            "meta_title": "Bogen-BSBF-NW350-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW350-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-355-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW355-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 355mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 50009,
+            "meta_title": "Bogen-BSBF-NW355-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW355-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-355-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW355-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 355mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 50010,
+            "meta_title": "Bogen-BSBF-NW355-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW355-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-355-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW355-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 355mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 50011,
+            "meta_title": "Bogen-BSBF-NW355-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW355-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-355-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW355-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 355mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 50012,
+            "meta_title": "Bogen-BSBF-NW355-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW355-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-355-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW355-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 355mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 50013,
+            "meta_title": "Bogen-BSBF-NW355-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW355-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-400-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW400-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 400mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45221,
+            "meta_title": "Bogen-BSBF-NW400-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW400-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-400-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW400-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 400mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45222,
+            "meta_title": "Bogen-BSBF-NW400-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW400-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-400-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW400-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 400mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45223,
+            "meta_title": "Bogen-BSBF-NW400-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW400-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-400-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW400-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 400mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45224,
+            "meta_title": "Bogen-BSBF-NW400-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW400-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-400-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW400-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 400mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 45225,
+            "meta_title": "Bogen-BSBF-NW400-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW400-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-450-15°-Segment",
+            "artikelname": "Bogen-BSBF-NW450-15°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 450mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38406,
+            "meta_title": "Bogen-BSBF-NW450-15°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW450-15°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-450-30°-Segment",
+            "artikelname": "Bogen-BSBF-NW450-30°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 450mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38413,
+            "meta_title": "Bogen-BSBF-NW450-30°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW450-30°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-450-45°-Segment",
+            "artikelname": "Bogen-BSBF-NW450-45°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 450mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38419,
+            "meta_title": "Bogen-BSBF-NW450-45°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW450-45°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-450-60°-Segment",
+            "artikelname": "Bogen-BSBF-NW450-60°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 450mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38425,
+            "meta_title": "Bogen-BSBF-NW450-60°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW450-60°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSBF-450-90°-Segment",
+            "artikelname": "Bogen-BSBF-NW450-90°- t-2mm",
+            "kurzbeschreibung": "Segmentbogen Typ BSBF, t=2mm geschweisst, mit Losflanschen, lackiert RAL7032 Nennweite : 450mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL7032 Rohranschluss : Flansch hinter Bord (Losflansch)",
+            "afs_artikel_id": 38431,
+            "meta_title": "Bogen-BSBF-NW450-90°- t-2mm",
+            "meta_description": "Bogen-BSBF-NW450-90°- t-2mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

@@ -1,0 +1,835 @@
+{
+    "artikelname": {
+        "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt",
+        "nl": "KLVA insteek-klepventiel, galvanisch verzinkt",
+        "fr": "Clapet KLVA à emboîter, galvanisé",
+        "en": "KLVA push-fit flap valve, galvanized"
+    },
+    "werbetext": {
+        "de": "<p><strong>Klappenventil KLVA zum Einstecken, galvanisch verzinkt</strong> bezeichnet eine Produktserie mit mehreren klar abgegrenzten Ausführungen. Die Varianten werden über ihre exakten Artikelnummern und individuellen technischen Daten ausgewählt. Verfügbar sind: KLVA-050-050-C-verz, KLVA-063-050-C-verz, KLVA-063-063-C-verz, KLVA-076-063-C-verz, KLVA-076-076-C-verz. Damit bleibt jede bestellbare Ausführung eindeutig identifizierbar.</p><p>Über die gesamte Serie sind folgende dokumentierte Auswahlwerte vorhanden: Nennweite Anschluß: 50–76 mm; Nennweite Schlauch: 50–76 mm; Klappdeckelüberwachung: ohne; Material: Stahl; Beschichtung: galvanisch verzinkt. Unterschiedliche Angaben werden auf Masterebene zusammengefasst; ein genannter Bereich beschreibt daher die Auswahl zwischen Varianten und nicht automatisch jeden einzelnen Artikel. Gemeinsam vorhandene Werte werden nur einmal ausgewiesen. Nicht dokumentierte Eigenschaften werden nicht ergänzt.</p><p>Für die Bestellung sollten zuerst Produktserie und gewünschte Ausführung bestimmt und anschließend die konkrete SKU mit ihren Variantendaten geprüft werden. Die einzelnen Einträge enthalten ausschließlich ihre jeweils gültigen Werte. So lassen sich Größen, Materialien, Leistungen, Anschlüsse oder Bauformen anhand der tatsächlich gelieferten Daten vergleichen, ohne Werte zwischen Modellen zu vermischen. Der Masterartikel bietet damit einen strukturierten Überblick, während jede Variante eigenständig und präzise beschrieben bleibt.</p>",
+        "nl": "<p><strong>KLVA insteek-klepventiel, galvanisch verzinkt</strong> duidt een productserie met meerdere duidelijk afgebakende uitvoeringen aan. De varianten worden via hun exacte artikelnummers en individuele technische gegevens gekozen. Beschikbaar zijn: KLVA-050-050-C-verz, KLVA-063-050-C-verz, KLVA-063-063-C-verz, KLVA-076-063-C-verz, KLVA-076-076-C-verz. Iedere bestelbare uitvoering blijft daardoor eenduidig herkenbaar.</p><p>Over de volledige serie zijn de volgende gedocumenteerde selectiewaarden aanwezig: Nominale aansluitmaat: 50–76 mm; Nominale slangmaat: 50–76 mm; Klepdekselbewaking: zonder; Materiaal: Staal; Coating: galvanisch verzinkt. Verschillende gegevens worden op masterniveau samengevat; een genoemd bereik beschrijft dus de keuze tussen varianten en geldt niet automatisch volledig voor ieder afzonderlijk artikel. Gemeenschappelijke waarden worden slechts eenmaal vermeld. Niet gedocumenteerde eigenschappen worden niet toegevoegd.</p><p>Bepaal vóór bestelling eerst de productserie en gewenste uitvoering en controleer daarna de concrete SKU met haar variantgegevens. De afzonderlijke vermeldingen bevatten uitsluitend hun eigen geldige waarden. Zo kunnen maten, materialen, prestaties, aansluitingen of vormen volgens de werkelijk aangeleverde gegevens worden vergeleken, zonder waarden tussen modellen te vermengen. Het masterartikel biedt daarmee een gestructureerd overzicht, terwijl iedere variant zelfstandig en nauwkeurig beschreven blijft.</p>",
+        "fr": "<p><strong>Clapet KLVA à emboîter, galvanisé</strong> désigne une série comprenant plusieurs versions distinctes. La sélection repose sur les références exactes et les données individuelles. Références disponibles: KLVA-050-050-C-verz, KLVA-063-050-C-verz, KLVA-063-063-C-verz, KLVA-076-063-C-verz, KLVA-076-076-C-verz. Chaque version reste ainsi identifiable clairement.</p><p>La série présente les valeurs documentées suivantes: Diamètre nominal du raccord: 50–76 mm; Diamètre nominal du flexible: 50–76 mm; Surveillance du couvercle: sans; Matériau: Acier; Revêtement: galvanisch galvanisé. Les indications différentes sont regroupées au niveau maître. Une plage décrit donc le choix entre variantes et ne s’applique pas entièrement à chaque article. Les valeurs communes sont indiquées une seule fois et aucune propriété absente n’est ajoutée.</p><p>Avant la commande, déterminez la version souhaitée, puis vérifiez sa SKU et ses propres données. Dimensions, matériaux, performances, raccordements ou formes peuvent être comparés sans mélanger les modèles. Le produit maître fournit une vue structurée, tandis que chaque variante conserve une description autonome, précise et limitée aux informations de la source.</p>",
+        "en": "<p><strong>KLVA push-fit flap valve, galvanized</strong> identifies a product series with several clearly separated versions. Variants are selected through their exact article numbers and individual technical data. Available references are: KLVA-050-050-C-verz, KLVA-063-050-C-verz, KLVA-063-063-C-verz, KLVA-076-063-C-verz, KLVA-076-076-C-verz. Every orderable version consequently remains unambiguous.</p><p>Across the series, the following documented selection values are available: Nominal connection size: 50–76 mm; Nominal hose size: 50–76 mm; Flap-cover monitoring: none; Material: Steel; Coating: galvanisch galvanized. Differing specifications are summarized at master level; a stated range therefore describes choices between variants and does not automatically apply in full to every single article. Shared values are listed only once. Undocumented properties are not added.</p><p>Before ordering, first determine the product series and required version, then check the specific SKU with its variant data. Individual entries contain only their respective valid values. Dimensions, materials, performance figures, connections or shapes can therefore be compared from the information actually supplied without mixing values between models. The master product provides a structured overview, while each variant remains independently and precisely described.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Klappenventil KLVA zum Einstecken, galvanisch verzinkt umfasst mehrere eigenständig dokumentierte Varianten. Die Serie bietet folgende technische Auswahl: Nennweite Anschluß: 50–76 mm; Nennweite Schlauch: 50–76 mm; Klappdeckelüberwachung: ohne. Diese Angaben fassen die gelieferten Variantendaten zusammen und stellen keine vollständige Eigenschaftsliste jedes Einzelartikels dar. Für eine genaue Bestellung ist deshalb stets die konkrete SKU mit ihren eigenen Werten zu prüfen.</p>",
+        "nl": "<p>KLVA insteek-klepventiel, galvanisch verzinkt omvat meerdere zelfstandig gedocumenteerde varianten. De serie biedt de volgende technische keuze: Nominale aansluitmaat: 50–76 mm; Nominale slangmaat: 50–76 mm; Klepdekselbewaking: zonder. Deze informatie vat de aangeleverde variantgegevens samen en vormt geen volledige eigenschappenlijst van ieder afzonderlijk artikel. Controleer daarom voor een exacte bestelling steeds de concrete SKU met haar eigen waarden.</p>",
+        "fr": "<p>Clapet KLVA à emboîter, galvanisé comprend plusieurs variantes documentées séparément. La sélection technique inclut: Diamètre nominal du raccord: 50–76 mm; Diamètre nominal du flexible: 50–76 mm; Surveillance du couvercle: sans. Ces indications résument les variantes et ne décrivent pas entièrement chaque article. Pour une commande précise, vérifiez toujours la SKU concrète avec ses propres valeurs. Les données manquantes ne sont pas ajoutées.</p>",
+        "en": "<p>KLVA push-fit flap valve, galvanized comprises several independently documented variants. The series offers the following technical selection: Nominal connection size: 50–76 mm; Nominal hose size: 50–76 mm; Flap-cover monitoring: none. This information summarizes the supplied variant data and is not a complete property list for every individual article. For accurate ordering, always check the specific SKU together with its own values.</p>"
+    },
+    "meta_title": {
+        "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt",
+        "nl": "KLVA insteek-klepventiel, galvanisch verzinkt",
+        "fr": "Clapet KLVA à emboîter, galvanisé",
+        "en": "KLVA push-fit flap valve, galvanized"
+    },
+    "meta_description": {
+        "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+        "nl": "KLVA insteek-klepventiel, galvanisch verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+        "fr": "Clapet KLVA à emboîter, galvanisé | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+        "en": "KLVA push-fit flap valve, galvanized | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite Anschluß",
+                "wert": "50–76 mm"
+            },
+            {
+                "schluessel": "Nennweite Schlauch",
+                "wert": "50–76 mm"
+            },
+            {
+                "schluessel": "Klappdeckelüberwachung",
+                "wert": "ohne"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "galvanisch verzinkt"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "Rohranschluß NW050 / Schlauchanschluß mit HOCO-050, Rohranschluß NW063 / Schlauchanschluß mit HOCO-050, Rohranschluß NW063 / Schlauchanschluß mit HOCO-063, Rohranschluß NW076 / Schlauchanschluß mit HOCO-063, Rohranschluß NW076 / Schlauchanschluß mit HOCO-076"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale aansluitmaat",
+                "wert": "50–76 mm"
+            },
+            {
+                "schluessel": "Nominale slangmaat",
+                "wert": "50–76 mm"
+            },
+            {
+                "schluessel": "Klepdekselbewaking",
+                "wert": "zonder"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Staal"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanisch verzinkt"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "Rohranschluß NW050 / Schlauchanschluß mit HOCO-050, Rohranschluß NW063 / Schlauchanschluß mit HOCO-050, Rohranschluß NW063 / Schlauchanschluß mit HOCO-063, Rohranschluß NW076 / Schlauchanschluß mit HOCO-063, Rohranschluß NW076 / Schlauchanschluß mit HOCO-076"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal du raccord",
+                "wert": "50–76 mm"
+            },
+            {
+                "schluessel": "Diamètre nominal du flexible",
+                "wert": "50–76 mm"
+            },
+            {
+                "schluessel": "Surveillance du couvercle",
+                "wert": "sans"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Acier"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "galvanisch galvanisé"
+            },
+            {
+                "schluessel": "Exécution",
+                "wert": "Rohranschluß NW050 / Schlauchanschluß mit HOCO-050, Rohranschluß NW063 / Schlauchanschluß mit HOCO-050, Rohranschluß NW063 / Schlauchanschluß mit HOCO-063, Rohranschluß NW076 / Schlauchanschluß mit HOCO-063, Rohranschluß NW076 / Schlauchanschluß mit HOCO-076"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal connection size",
+                "wert": "50–76 mm"
+            },
+            {
+                "schluessel": "Nominal hose size",
+                "wert": "50–76 mm"
+            },
+            {
+                "schluessel": "Flap-cover monitoring",
+                "wert": "none"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Steel"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanisch galvanized"
+            },
+            {
+                "schluessel": "Design",
+                "wert": "Rohranschluß NW050 / Schlauchanschluß mit HOCO-050, Rohranschluß NW063 / Schlauchanschluß mit HOCO-050, Rohranschluß NW063 / Schlauchanschluß mit HOCO-063, Rohranschluß NW076 / Schlauchanschluß mit HOCO-063, Rohranschluß NW076 / Schlauchanschluß mit HOCO-076"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "KLVA-050-050-C-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-050-050-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-050-050-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-050-050-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-050-050-C-verz"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-050-050-C-verz</strong> ist die unter der SKU KLVA-050-050-C-verz geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für KLVA-050-050-C-verz folgende Angaben: Nennweite Anschluß: 50mm; Nennweite Schlauch: 50mm; Klappdeckelüberwachung: ohne; Material: Stahl; Beschichtung: galvanisch verzinkt; Ausführung: Rohranschluß NW050 / Schlauchanschluß mit HOCO-050. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich KLVA-050-050-C-verz sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-050-050-C-verz</strong> is de concreet gedocumenteerde uitvoering die onder SKU KLVA-050-050-C-verz wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor KLVA-050-050-C-verz de volgende informatie: Nominale aansluitmaat: 50mm; Nominale slangmaat: 50mm; Klepdekselbewaking: zonder; Materiaal: Staal; Coating: galvanisch verzinkt; Uitvoering: Rohranschluß NW050 / Schlauchanschluß mit HOCO-050. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is KLVA-050-050-C-verz betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Clapet KLVA à emboîter, galvanisé – KLVA-050-050-C-verz</strong> est la version documentée sous la SKU KLVA-050-050-C-verz. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour KLVA-050-050-C-verz: Diamètre nominal du raccord: 50mm; Diamètre nominal du flexible: 50mm; Surveillance du couvercle: sans; Matériau: Acier; Revêtement: galvanisch galvanisé; Exécution: Rohranschluß NW050 / Schlauchanschluß mit HOCO-050. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi KLVA-050-050-C-verz des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>KLVA push-fit flap valve, galvanized – KLVA-050-050-C-verz</strong> is the specifically documented version listed under SKU KLVA-050-050-C-verz. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For KLVA-050-050-C-verz, the source states the following information: Nominal connection size: 50mm; Nominal hose size: 50mm; Flap-cover monitoring: none; Material: Steel; Coating: galvanisch galvanized; Design: Rohranschluß NW050 / Schlauchanschluß mit HOCO-050. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes KLVA-050-050-C-verz from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-050-050-C-verz wird exakt unter der SKU KLVA-050-050-C-verz geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite Anschluß: 50mm; Nennweite Schlauch: 50mm; Klappdeckelüberwachung: ohne. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-050-050-C-verz wordt exact onder SKU KLVA-050-050-C-verz gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale aansluitmaat: 50mm; Nominale slangmaat: 50mm; Klepdekselbewaking: zonder. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Clapet KLVA à emboîter, galvanisé – KLVA-050-050-C-verz porte exactement la SKU KLVA-050-050-C-verz. La source définit cette version ainsi: Diamètre nominal du raccord: 50mm; Diamètre nominal du flexible: 50mm; Surveillance du couvercle: sans. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>KLVA push-fit flap valve, galvanized – KLVA-050-050-C-verz is listed exactly under SKU KLVA-050-050-C-verz. Its specific version is defined by the following source data: Nominal connection size: 50mm; Nominal hose size: 50mm; Flap-cover monitoring: none. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-050-050-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-050-050-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-050-050-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-050-050-C-verz"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-050-050-C-verz | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-050-050-C-verz | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-050-050-C-verz | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-050-050-C-verz | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluß",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß NW050 / Schlauchanschluß mit HOCO-050"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "Rohranschluß NW050 / Schlauchanschluß mit HOCO-050"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisch galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "Rohranschluß NW050 / Schlauchanschluß mit HOCO-050"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "none"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "Rohranschluß NW050 / Schlauchanschluß mit HOCO-050"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "KLVA-063-050-C-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-050-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-050-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-063-050-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-063-050-C-verz"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-050-C-verz</strong> ist die unter der SKU KLVA-063-050-C-verz geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für KLVA-063-050-C-verz folgende Angaben: Nennweite Anschluß: 63mm; Nennweite Schlauch: 50mm; Klappdeckelüberwachung: ohne; Material: Stahl; Beschichtung: galvanisch verzinkt; Ausführung: Rohranschluß NW063 / Schlauchanschluß mit HOCO-050. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich KLVA-063-050-C-verz sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-050-C-verz</strong> is de concreet gedocumenteerde uitvoering die onder SKU KLVA-063-050-C-verz wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor KLVA-063-050-C-verz de volgende informatie: Nominale aansluitmaat: 63mm; Nominale slangmaat: 50mm; Klepdekselbewaking: zonder; Materiaal: Staal; Coating: galvanisch verzinkt; Uitvoering: Rohranschluß NW063 / Schlauchanschluß mit HOCO-050. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is KLVA-063-050-C-verz betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Clapet KLVA à emboîter, galvanisé – KLVA-063-050-C-verz</strong> est la version documentée sous la SKU KLVA-063-050-C-verz. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour KLVA-063-050-C-verz: Diamètre nominal du raccord: 63mm; Diamètre nominal du flexible: 50mm; Surveillance du couvercle: sans; Matériau: Acier; Revêtement: galvanisch galvanisé; Exécution: Rohranschluß NW063 / Schlauchanschluß mit HOCO-050. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi KLVA-063-050-C-verz des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>KLVA push-fit flap valve, galvanized – KLVA-063-050-C-verz</strong> is the specifically documented version listed under SKU KLVA-063-050-C-verz. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For KLVA-063-050-C-verz, the source states the following information: Nominal connection size: 63mm; Nominal hose size: 50mm; Flap-cover monitoring: none; Material: Steel; Coating: galvanisch galvanized; Design: Rohranschluß NW063 / Schlauchanschluß mit HOCO-050. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes KLVA-063-050-C-verz from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-050-C-verz wird exakt unter der SKU KLVA-063-050-C-verz geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite Anschluß: 63mm; Nennweite Schlauch: 50mm; Klappdeckelüberwachung: ohne. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-050-C-verz wordt exact onder SKU KLVA-063-050-C-verz gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale aansluitmaat: 63mm; Nominale slangmaat: 50mm; Klepdekselbewaking: zonder. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Clapet KLVA à emboîter, galvanisé – KLVA-063-050-C-verz porte exactement la SKU KLVA-063-050-C-verz. La source définit cette version ainsi: Diamètre nominal du raccord: 63mm; Diamètre nominal du flexible: 50mm; Surveillance du couvercle: sans. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>KLVA push-fit flap valve, galvanized – KLVA-063-050-C-verz is listed exactly under SKU KLVA-063-050-C-verz. Its specific version is defined by the following source data: Nominal connection size: 63mm; Nominal hose size: 50mm; Flap-cover monitoring: none. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-050-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-050-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-063-050-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-063-050-C-verz"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-050-C-verz | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-050-C-verz | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-063-050-C-verz | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-063-050-C-verz | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluß",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß NW063 / Schlauchanschluß mit HOCO-050"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "Rohranschluß NW063 / Schlauchanschluß mit HOCO-050"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisch galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "Rohranschluß NW063 / Schlauchanschluß mit HOCO-050"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "50mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "none"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "Rohranschluß NW063 / Schlauchanschluß mit HOCO-050"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "KLVA-063-063-C-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-063-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-063-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-063-063-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-063-063-C-verz"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-063-C-verz</strong> ist die unter der SKU KLVA-063-063-C-verz geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für KLVA-063-063-C-verz folgende Angaben: Nennweite Anschluß: 63mm; Nennweite Schlauch: 63mm; Klappdeckelüberwachung: ohne; Material: Stahl; Beschichtung: galvanisch verzinkt; Ausführung: Rohranschluß NW063 / Schlauchanschluß mit HOCO-063. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich KLVA-063-063-C-verz sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-063-C-verz</strong> is de concreet gedocumenteerde uitvoering die onder SKU KLVA-063-063-C-verz wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor KLVA-063-063-C-verz de volgende informatie: Nominale aansluitmaat: 63mm; Nominale slangmaat: 63mm; Klepdekselbewaking: zonder; Materiaal: Staal; Coating: galvanisch verzinkt; Uitvoering: Rohranschluß NW063 / Schlauchanschluß mit HOCO-063. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is KLVA-063-063-C-verz betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Clapet KLVA à emboîter, galvanisé – KLVA-063-063-C-verz</strong> est la version documentée sous la SKU KLVA-063-063-C-verz. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour KLVA-063-063-C-verz: Diamètre nominal du raccord: 63mm; Diamètre nominal du flexible: 63mm; Surveillance du couvercle: sans; Matériau: Acier; Revêtement: galvanisch galvanisé; Exécution: Rohranschluß NW063 / Schlauchanschluß mit HOCO-063. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi KLVA-063-063-C-verz des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>KLVA push-fit flap valve, galvanized – KLVA-063-063-C-verz</strong> is the specifically documented version listed under SKU KLVA-063-063-C-verz. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For KLVA-063-063-C-verz, the source states the following information: Nominal connection size: 63mm; Nominal hose size: 63mm; Flap-cover monitoring: none; Material: Steel; Coating: galvanisch galvanized; Design: Rohranschluß NW063 / Schlauchanschluß mit HOCO-063. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes KLVA-063-063-C-verz from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-063-C-verz wird exakt unter der SKU KLVA-063-063-C-verz geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite Anschluß: 63mm; Nennweite Schlauch: 63mm; Klappdeckelüberwachung: ohne. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-063-C-verz wordt exact onder SKU KLVA-063-063-C-verz gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale aansluitmaat: 63mm; Nominale slangmaat: 63mm; Klepdekselbewaking: zonder. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Clapet KLVA à emboîter, galvanisé – KLVA-063-063-C-verz porte exactement la SKU KLVA-063-063-C-verz. La source définit cette version ainsi: Diamètre nominal du raccord: 63mm; Diamètre nominal du flexible: 63mm; Surveillance du couvercle: sans. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>KLVA push-fit flap valve, galvanized – KLVA-063-063-C-verz is listed exactly under SKU KLVA-063-063-C-verz. Its specific version is defined by the following source data: Nominal connection size: 63mm; Nominal hose size: 63mm; Flap-cover monitoring: none. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-063-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-063-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-063-063-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-063-063-C-verz"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-063-063-C-verz | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-063-063-C-verz | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-063-063-C-verz | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-063-063-C-verz | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluß",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß NW063 / Schlauchanschluß mit HOCO-063"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "Rohranschluß NW063 / Schlauchanschluß mit HOCO-063"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisch galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "Rohranschluß NW063 / Schlauchanschluß mit HOCO-063"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "none"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "Rohranschluß NW063 / Schlauchanschluß mit HOCO-063"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "KLVA-076-063-C-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-063-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-063-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-076-063-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-076-063-C-verz"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-063-C-verz</strong> ist die unter der SKU KLVA-076-063-C-verz geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für KLVA-076-063-C-verz folgende Angaben: Nennweite Anschluß: 76mm; Nennweite Schlauch: 63mm; Klappdeckelüberwachung: ohne; Material: Stahl; Beschichtung: galvanisch verzinkt; Ausführung: Rohranschluß NW076 / Schlauchanschluß mit HOCO-063. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich KLVA-076-063-C-verz sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-063-C-verz</strong> is de concreet gedocumenteerde uitvoering die onder SKU KLVA-076-063-C-verz wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor KLVA-076-063-C-verz de volgende informatie: Nominale aansluitmaat: 76mm; Nominale slangmaat: 63mm; Klepdekselbewaking: zonder; Materiaal: Staal; Coating: galvanisch verzinkt; Uitvoering: Rohranschluß NW076 / Schlauchanschluß mit HOCO-063. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is KLVA-076-063-C-verz betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Clapet KLVA à emboîter, galvanisé – KLVA-076-063-C-verz</strong> est la version documentée sous la SKU KLVA-076-063-C-verz. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour KLVA-076-063-C-verz: Diamètre nominal du raccord: 76mm; Diamètre nominal du flexible: 63mm; Surveillance du couvercle: sans; Matériau: Acier; Revêtement: galvanisch galvanisé; Exécution: Rohranschluß NW076 / Schlauchanschluß mit HOCO-063. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi KLVA-076-063-C-verz des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>KLVA push-fit flap valve, galvanized – KLVA-076-063-C-verz</strong> is the specifically documented version listed under SKU KLVA-076-063-C-verz. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For KLVA-076-063-C-verz, the source states the following information: Nominal connection size: 76mm; Nominal hose size: 63mm; Flap-cover monitoring: none; Material: Steel; Coating: galvanisch galvanized; Design: Rohranschluß NW076 / Schlauchanschluß mit HOCO-063. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes KLVA-076-063-C-verz from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-063-C-verz wird exakt unter der SKU KLVA-076-063-C-verz geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite Anschluß: 76mm; Nennweite Schlauch: 63mm; Klappdeckelüberwachung: ohne. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-063-C-verz wordt exact onder SKU KLVA-076-063-C-verz gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale aansluitmaat: 76mm; Nominale slangmaat: 63mm; Klepdekselbewaking: zonder. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Clapet KLVA à emboîter, galvanisé – KLVA-076-063-C-verz porte exactement la SKU KLVA-076-063-C-verz. La source définit cette version ainsi: Diamètre nominal du raccord: 76mm; Diamètre nominal du flexible: 63mm; Surveillance du couvercle: sans. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>KLVA push-fit flap valve, galvanized – KLVA-076-063-C-verz is listed exactly under SKU KLVA-076-063-C-verz. Its specific version is defined by the following source data: Nominal connection size: 76mm; Nominal hose size: 63mm; Flap-cover monitoring: none. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-063-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-063-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-076-063-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-076-063-C-verz"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-063-C-verz | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-063-C-verz | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-076-063-C-verz | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-076-063-C-verz | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluß",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß NW076 / Schlauchanschluß mit HOCO-063"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "Rohranschluß NW076 / Schlauchanschluß mit HOCO-063"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisch galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "Rohranschluß NW076 / Schlauchanschluß mit HOCO-063"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "63mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "none"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "Rohranschluß NW076 / Schlauchanschluß mit HOCO-063"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "KLVA-076-076-C-verz",
+            "artikelname": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-076-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-076-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-076-076-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-076-076-C-verz"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-076-C-verz</strong> ist die unter der SKU KLVA-076-076-C-verz geführte, konkret dokumentierte Ausführung dieser Produktserie. Für die Auswahl stehen die individuellen Werte dieses Artikels im Mittelpunkt. Die genaue Artikelnummer bleibt unverändert und ermöglicht eine eindeutige Zuordnung, ohne technische Merkmale anderer Varianten zu übernehmen.</p><p>Die Quelldaten nennen für KLVA-076-076-C-verz folgende Angaben: Nennweite Anschluß: 76mm; Nennweite Schlauch: 76mm; Klappdeckelüberwachung: ohne; Material: Stahl; Beschichtung: galvanisch verzinkt; Ausführung: Rohranschluß NW076 / Schlauchanschluß mit HOCO-076. Diese Werte beschreiben ausschließlich dieses Modell. Maße, Werkstoffe, Oberflächen, Leistungen oder Ausführungsmerkmale werden nur genannt, wenn sie in der Quelle vorhanden sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung empfiehlt sich ein gemeinsamer Abgleich von SKU, Produktbezeichnung und sämtlichen aufgeführten technischen Daten. Dadurch lässt sich KLVA-076-076-C-verz sicher von den weiteren Größen und Ausführungen der Serie unterscheiden. Die konkrete Kombination der genannten Werte bildet die sachliche Grundlage für die Auswahl. Bereiche des Masterartikels sind keine zusätzlichen Eigenschaften dieser Variante. So bleibt der Eintrag eigenständig verständlich, transparent und vollständig auf die gelieferten Artikeldaten begrenzt.</p>",
+                "nl": "<p><strong>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-076-C-verz</strong> is de concreet gedocumenteerde uitvoering die onder SKU KLVA-076-076-C-verz wordt gevoerd. Voor de keuze staan de individuele waarden van dit artikel centraal. Het exacte artikelnummer blijft ongewijzigd en maakt een eenduidige toewijzing mogelijk, zonder technische kenmerken van andere varianten over te nemen.</p><p>De brongegevens vermelden voor KLVA-076-076-C-verz de volgende informatie: Nominale aansluitmaat: 76mm; Nominale slangmaat: 76mm; Klepdekselbewaking: zonder; Materiaal: Staal; Coating: galvanisch verzinkt; Uitvoering: Rohranschluß NW076 / Schlauchanschluß mit HOCO-076. Deze waarden beschrijven uitsluitend dit model. Afmetingen, materialen, oppervlakken, prestaties of uitvoeringskenmerken worden alleen genoemd wanneer ze in de bron aanwezig zijn. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de SKU, productbenaming en alle vermelde technische gegevens. Daardoor is KLVA-076-076-C-verz betrouwbaar van de andere maten en uitvoeringen binnen de serie te onderscheiden. De concrete combinatie van de genoemde waarden vormt de feitelijke basis voor de keuze. Bereiken van het masterartikel zijn geen aanvullende eigenschappen van deze variant. De vermelding blijft zo zelfstandig begrijpelijk, transparant en volledig beperkt tot de aangeleverde artikelgegevens.</p>",
+                "fr": "<p><strong>Clapet KLVA à emboîter, galvanisé – KLVA-076-076-C-verz</strong> est la version documentée sous la SKU KLVA-076-076-C-verz. La référence exacte reste inchangée et permet une affectation claire, sans reprendre les caractéristiques d’autres variantes.</p><p>La source indique pour KLVA-076-076-C-verz: Diamètre nominal du raccord: 76mm; Diamètre nominal du flexible: 76mm; Surveillance du couvercle: sans; Matériau: Acier; Revêtement: galvanisch galvanisé; Exécution: Rohranschluß NW076 / Schlauchanschluß mit HOCO-076. Ces valeurs concernent uniquement ce modèle. Dimensions, matériaux, surfaces, performances et particularités ne sont mentionnés que lorsqu’ils figurent dans les données. Aucune propriété manquante n’est ajoutée ou déduite.</p><p>Avant la commande, vérifiez la SKU, la désignation et toutes les données techniques. Vous distinguerez ainsi KLVA-076-076-C-verz des autres tailles et versions de la série. La combinaison des valeurs citées constitue la base factuelle du choix. Les plages du produit maître ne sont pas des propriétés supplémentaires de cette variante. La fiche reste autonome, transparente et limitée aux informations fournies.</p>",
+                "en": "<p><strong>KLVA push-fit flap valve, galvanized – KLVA-076-076-C-verz</strong> is the specifically documented version listed under SKU KLVA-076-076-C-verz. Selection centres on the individual values of this article. The exact article number remains unchanged and provides unambiguous assignment without transferring technical characteristics from other variants.</p><p>For KLVA-076-076-C-verz, the source states the following information: Nominal connection size: 76mm; Nominal hose size: 76mm; Flap-cover monitoring: none; Material: Steel; Coating: galvanisch galvanized; Design: Rohranschluß NW076 / Schlauchanschluß mit HOCO-076. These values describe this model only. Dimensions, materials, finishes, performance figures or design features are mentioned solely when supplied by the source. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the SKU, product designation and every listed technical value together. This reliably distinguishes KLVA-076-076-C-verz from the other sizes and versions in the series. The specific combination of stated values forms the factual basis for selection. Ranges shown for the master product are not additional properties of this variant. The entry consequently remains understandable on its own, transparent and completely limited to the supplied product data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-076-C-verz wird exakt unter der SKU KLVA-076-076-C-verz geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite Anschluß: 76mm; Nennweite Schlauch: 76mm; Klappdeckelüberwachung: ohne. Damit lässt sich der Artikel gezielt von anderen Größen oder Versionen der Serie unterscheiden. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt, sodass die Auswahl ausschließlich auf den bereitgestellten technischen Angaben beruht.</p>",
+                "nl": "<p>KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-076-C-verz wordt exact onder SKU KLVA-076-076-C-verz gevoerd. De concrete uitvoering wordt door de volgende brongegevens bepaald: Nominale aansluitmaat: 76mm; Nominale slangmaat: 76mm; Klepdekselbewaking: zonder. Daardoor is het artikel gericht van andere maten of versies binnen de serie te onderscheiden. Niet gedocumenteerde eigenschappen blijven bewust onvermeld, zodat de keuze uitsluitend op de verstrekte technische informatie berust.</p>",
+                "fr": "<p>Clapet KLVA à emboîter, galvanisé – KLVA-076-076-C-verz porte exactement la SKU KLVA-076-076-C-verz. La source définit cette version ainsi: Diamètre nominal du raccord: 76mm; Diamètre nominal du flexible: 76mm; Surveillance du couvercle: sans. Ces valeurs permettent de la distinguer directement des autres tailles ou versions de la série. Les propriétés absentes des données ne sont pas ajoutées. La sélection repose donc uniquement sur les informations techniques fournies et sur la référence exacte.</p>",
+                "en": "<p>KLVA push-fit flap valve, galvanized – KLVA-076-076-C-verz is listed exactly under SKU KLVA-076-076-C-verz. Its specific version is defined by the following source data: Nominal connection size: 76mm; Nominal hose size: 76mm; Flap-cover monitoring: none. This allows the article to be distinguished directly from other sizes or versions in the series. Undocumented properties are deliberately omitted, ensuring that selection rests exclusively on the technical information provided.</p>"
+            },
+            "meta_title": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-076-C-verz",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-076-C-verz",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-076-076-C-verz",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-076-076-C-verz"
+            },
+            "meta_description": {
+                "de": "Klappenventil KLVA zum Einstecken, galvanisch verzinkt – KLVA-076-076-C-verz | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "KLVA insteek-klepventiel, galvanisch verzinkt – KLVA-076-076-C-verz | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Clapet KLVA à emboîter, galvanisé – KLVA-076-076-C-verz | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "KLVA push-fit flap valve, galvanized – KLVA-076-076-C-verz | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite Anschluß",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nennweite Schlauch",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Klappdeckelüberwachung",
+                        "wert": "ohne"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Rohranschluß NW076 / Schlauchanschluß mit HOCO-076"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale aansluitmaat",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nominale slangmaat",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Klepdekselbewaking",
+                        "wert": "zonder"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "Rohranschluß NW076 / Schlauchanschluß mit HOCO-076"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal du raccord",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal du flexible",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Surveillance du couvercle",
+                        "wert": "sans"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisch galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "Rohranschluß NW076 / Schlauchanschluß mit HOCO-076"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal connection size",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Nominal hose size",
+                        "wert": "76mm"
+                    },
+                    {
+                        "schluessel": "Flap-cover monitoring",
+                        "wert": "none"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "Rohranschluß NW076 / Schlauchanschluß mit HOCO-076"
+                    }
+                ]
+            }
+        }
+    ]
+}

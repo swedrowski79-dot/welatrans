@@ -9,7 +9,7 @@ Ein schlankes PHP-Webprojekt zur Verwaltung fehlender Artikel-, Kategorie- und A
 - Suche sowie Filter nach Sprache und Status
 - Bearbeitungsseiten für Artikel-, Kategorie- und Attributübersetzungen
 - Artikelbearbeitung inkl. Einleitungstext pro Sprache
-- Export/Import-Overlay für Attribute, um Attributname und Attributwert als JSON-Batch für ChatGPT zu erzeugen und die Antwort aus einem JSON-Codeblock wieder einzuspielen
+- Export/Import-Overlay für Attribute, um Attributnamen als JSON-Batch für ChatGPT zu erzeugen und die Antwort aus einem JSON-Codeblock wieder einzuspielen
 - Datei-Export und Datei-Import für komplette Attribut-Batches inklusive ChatGPT-Anweisung
 - Master/Slave-JSON-Export und -Import auf Masterartikeln inklusive RAW-Kurzbeschreibung aus `stage_sync.raw_afs_articles`, technischem Datenimport pro Variante und global editierbaren Meta-Vorlagen mit Platzhaltern
 - Eigene Settings-Seite für Artikel Translation Master/Slave mit ChatGPT-Prompt, Standard Meta Title und Standard Meta Description
@@ -61,7 +61,7 @@ TranslationTool/
 
 1. PHP mit aktivierter `pdo_mysql`-Erweiterung installieren.
 2. Die MySQL-Tabellen mit `schema.sql` anlegen.
-3. Für Attribute wird die deutsche Vorbelegung aus `article_translations` in `afs_extras` gelesen. Ein Attribut gilt als fehlend, wenn für einen deutschen Attribut-Slot (`attribute_name1..4` / `attribute_value1..4`) die Übersetzung in `en`, `fr` oder `nl` noch nicht manuell in `attribute_translations` gepflegt wurde.
+3. Für Attribute wird die deutsche Vorbelegung aus `article_translations` gelesen. Übersetzt wird nur der Attributname, zentral textbasiert in `attribute_translations` mit `source_text`, `normalized_key` und den Sprachspalten `de`, `en`, `fr`, `nl`.
 4. Die Datenbankverbindung in `config/config.php` anpassen:
    - `host`
    - `port`
@@ -109,6 +109,26 @@ docker compose exec translationtool php scripts/setup-database.php
 ```
 
 Das Script erstellt `DB_NAME`, falls die Datenbank noch nicht existiert. Bestehende Tabellen bleiben erhalten, weil `schema.sql` mit `CREATE TABLE IF NOT EXISTS` arbeitet.
+
+## Master-Artikel einzeln als JSON verarbeiten
+
+Fuer Master-Artikel gibt es ein CLI-Script, das bewusst Datei fuer Datei arbeitet:
+
+```bash
+php scripts/master-article-translations.php export-all
+php scripts/master-article-translations.php import-dir
+```
+
+- `export-all` erstellt pro Master-Artikel genau eine JSON-Datei in `storage/master-slave-batch/`
+- `import-dir` liest diese Dateien danach nacheinander einzeln ein und ruft fuer jede Datei separat den Master/Slave-Import auf
+- es wird kein Sammel-JSON ueber mehrere Master-Artikel aufgebaut oder importiert
+
+Optional kann ein anderes Verzeichnis uebergeben werden:
+
+```bash
+php scripts/master-article-translations.php export-all /pfad/zum/export
+php scripts/master-article-translations.php import-dir /pfad/zum/import
+```
 
 ## Docker
 

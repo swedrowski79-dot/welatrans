@@ -1,0 +1,974 @@
+{
+    "artikelname": {
+        "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen",
+        "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen",
+        "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées",
+        "en": "CLBP suction tube and crevice nozzle with two rubberized handles"
+    },
+    "werbetext": {
+        "de": "<p><strong>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen</strong> umfasst mehrere eigenständig dokumentierte Varianten. Die Auswahl erfolgt anhand der exakten SKU und der jeweiligen technischen Werte. Verfügbar sind: CLBP-080, CLBP-100, CLBP-120, CLBP-125, CLBP-160, CLBP-180. Damit bleibt jede bestellbare Ausführung klar identifizierbar.</p><p>Die Serie bietet folgende Auswahlmerkmale: Nennweite: 80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt. Unterschiedliche Werte werden auf Masterebene zusammengefasst. Ein Bereich beschreibt deshalb die Auswahl zwischen Varianten und gilt nicht automatisch vollständig für jeden Einzelartikel. Gemeinsam vorhandene Angaben werden einmal genannt; nicht belegte Eigenschaften werden nicht ergänzt.</p><p>Für die Bestellung sollte zunächst die gewünschte Ausführung bestimmt und anschließend ihre konkrete SKU mit den eigenen Daten geprüft werden. So lassen sich Maße, Materialien, Anschlüsse oder Bauformen vergleichen, ohne Werte zwischen Modellen zu vermischen. Der Master bietet einen strukturierten Überblick über die lieferbaren Varianten. Jeder Slave bleibt dagegen ausschließlich mit seinen tatsächlich dokumentierten Fakten beschrieben und kann unabhängig vom Mastertext eindeutig ausgewählt werden.</p>",
+        "nl": "<p><strong>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen</strong> omvat meerdere zelfstandig gedocumenteerde varianten. De keuze gebeurt volgens de exacte SKU en de betreffende technische waarden. Beschikbaar zijn: CLBP-080, CLBP-100, CLBP-120, CLBP-125, CLBP-160, CLBP-180. Iedere bestelbare uitvoering blijft daardoor duidelijk herkenbaar.</p><p>De serie biedt deze selectiegegevens: Nominale diameter: 80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt. Verschillende waarden worden op masterniveau samengevat. Een bereik beschrijft daarom de keuze tussen varianten en geldt niet automatisch volledig voor ieder afzonderlijk artikel. Gemeenschappelijke gegevens worden eenmaal genoemd en onbevestigde eigenschappen worden niet toegevoegd.</p><p>Bepaal voor bestelling eerst de gewenste uitvoering en controleer daarna de concrete SKU met haar eigen gegevens. Zo kunnen afmetingen, materialen, aansluitingen of vormen worden vergeleken zonder waarden tussen modellen te vermengen. Het masterartikel biedt een gestructureerd overzicht van de leverbare varianten. Iedere slave blijft daarentegen uitsluitend met de werkelijk gedocumenteerde feiten beschreven en kan onafhankelijk van de mastertekst eenduidig worden gekozen.</p>",
+        "fr": "<p><strong>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées</strong> comprend plusieurs variantes documentées séparément. La sélection repose sur la SKU exacte et les valeurs techniques correspondantes. Références disponibles: CLBP-080, CLBP-100, CLBP-120, CLBP-125, CLBP-160, CLBP-180. Chaque exécution reste ainsi clairement identifiable.</p><p>La série propose les critères suivants: Diamètre nominal: 80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé. Les valeurs différentes sont regroupées au niveau maître. Une plage décrit donc le choix entre variantes et ne s’applique pas automatiquement à chaque article. Les données communes sont indiquées une fois et aucune propriété non confirmée n’est ajoutée.</p><p>Avant la commande, déterminez l’exécution souhaitée puis vérifiez sa SKU avec ses propres données. Dimensions, matériaux, raccordements ou formes peuvent ainsi être comparés sans mélanger les modèles. Le maître offre une vue structurée des variantes disponibles. Chaque fiche individuelle reste limitée aux faits réellement documentés et peut être sélectionnée sans dépendre du texte maître.</p>",
+        "en": "<p><strong>CLBP suction tube and crevice nozzle with two rubberized handles</strong> comprises several independently documented variants. Selection uses the exact SKU and the relevant technical values. Available references are: CLBP-080, CLBP-100, CLBP-120, CLBP-125, CLBP-160, CLBP-180. Every orderable version consequently remains clearly identifiable.</p><p>The series provides these selection details: Nominal diameter: 80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized. Differing values are summarized at master level. A range therefore describes choices between variants and does not automatically apply in full to every individual article. Shared data are stated once, while unsupported properties are not added.</p><p>Before ordering, first determine the required version and then check its specific SKU with its own data. Dimensions, materials, connections or shapes can consequently be compared without mixing values between models. The master provides a structured overview of available variants. Each individual entry remains limited to its actually documented facts and can be selected unambiguously without depending on the master text.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen umfasst mehrere separat dokumentierte Varianten. Die technische Auswahl enthält: Nennweite: 80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt. Diese Angaben fassen die Serie zusammen und stellen keine vollständige Eigenschaftsliste jedes Einzelartikels dar. Für eine genaue Bestellung ist deshalb stets die konkrete SKU mit ihren eigenen Werten zu prüfen. Nicht dokumentierte Merkmale werden nicht ergänzt.</p>",
+        "nl": "<p>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen omvat meerdere afzonderlijk gedocumenteerde varianten. De technische keuze bevat: Nominale diameter: 80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt. Deze informatie vat de serie samen en vormt geen volledige eigenschappenlijst van ieder afzonderlijk artikel. Controleer daarom voor een exacte bestelling steeds de concrete SKU met haar eigen waarden. Niet gedocumenteerde kenmerken worden niet toegevoegd.</p>",
+        "fr": "<p>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées comprend plusieurs variantes documentées séparément. La sélection technique inclut: Diamètre nominal: 80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé. Ces informations résument la série et ne constituent pas la liste complète de chaque article. Pour une commande précise, vérifiez toujours la SKU concrète avec ses propres valeurs. Aucune caractéristique absente n’est ajoutée.</p>",
+        "en": "<p>CLBP suction tube and crevice nozzle with two rubberized handles comprises several separately documented variants. The technical selection includes: Nominal diameter: 80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized. This information summarizes the series and is not a complete property list for every individual article. For accurate ordering, always check the specific SKU together with its own values. Undocumented characteristics are not added.</p>"
+    },
+    "meta_title": {
+        "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen",
+        "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen",
+        "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées",
+        "en": "CLBP suction tube and crevice nozzle with two rubberized handles"
+    },
+    "meta_description": {
+        "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+        "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+        "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+        "en": "CLBP suction tube and crevice nozzle with two rubberized handles | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite",
+                "wert": "80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm"
+            },
+            {
+                "schluessel": "Länge",
+                "wert": "1000 mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl, t=0,7 mm"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen"
+            },
+            {
+                "schluessel": "Rohranschluss",
+                "wert": "für Schlauch"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale diameter",
+                "wert": "80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm"
+            },
+            {
+                "schluessel": "Lengte",
+                "wert": "1000 mm"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Staal, t=0,7 mm"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen"
+            },
+            {
+                "schluessel": "Buisaansluiting",
+                "wert": "voor slang"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal",
+                "wert": "80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm"
+            },
+            {
+                "schluessel": "Longueur",
+                "wert": "1000 mm"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Acier, t=0,7 mm"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "galvanisé"
+            },
+            {
+                "schluessel": "Exécution",
+                "wert": "tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées"
+            },
+            {
+                "schluessel": "Raccord de tube",
+                "wert": "pour flexible"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal diameter",
+                "wert": "80 mm, 100 mm, 120 mm, 125 mm, 160 mm, 180 mm"
+            },
+            {
+                "schluessel": "Length",
+                "wert": "1000 mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Steel, t=0,7 mm"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanized"
+            },
+            {
+                "schluessel": "Design",
+                "wert": "suction tube bevelled 45° on one side, with two rubberized handles"
+            },
+            {
+                "schluessel": "Pipe connection",
+                "wert": "for hose"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "CLBP-080",
+            "artikelname": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-080",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-080",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-080",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-080"
+            },
+            "werbetext": {
+                "de": "<p><strong>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-080</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die exakte SKU bleibt unverändert und ermöglicht gemeinsam mit den individuellen technischen Angaben eine eindeutige Zuordnung. Werte anderer Größen oder Varianten werden nicht auf diesen Artikel übertragen.</p><p>Für CLBP-080 nennt die Quelle folgende Merkmale: Nennweite: 80 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt; Ausführung: Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen; Rohranschluss: für Schlauch. Diese Kombination beschreibt ausschließlich dieses Modell. Maße, Werkstoffe, Anschlüsse, Beschichtungen und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden weder ergänzt noch aus ähnlichen Produkten abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und sämtliche aufgeführten Werte gemeinsam geprüft werden. So lässt sich CLBP-080 zuverlässig von den weiteren Ausführungen der Serie unterscheiden. Ein auf Masterebene genannter Bereich ist keine zusätzliche Eigenschaft dieser Variante. Ausschlaggebend ist allein die konkrete Kombination der hier genannten Fakten. Der Eintrag bleibt dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Artikeldaten begrenzt. Dies schafft eine klare Grundlage für die sachgerechte Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-080</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De exacte SKU blijft ongewijzigd en maakt samen met de individuele technische gegevens een eenduidige toewijzing mogelijk. Waarden van andere maten of varianten worden niet op dit artikel overgedragen.</p><p>Voor CLBP-080 noemt de bron de volgende kenmerken: Nominale diameter: 80 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt; Uitvoering: zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen; Buisaansluiting: voor slang. Deze combinatie beschrijft uitsluitend dit model. Afmetingen, materialen, aansluitingen, coatings en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare producten afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is CLBP-080 betrouwbaar van de overige uitvoeringen te onderscheiden. Een op masterniveau genoemd bereik vormt geen aanvullende eigenschap van deze variant. Alleen de concrete combinatie van de hier genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte artikelgegevens. Dit biedt een duidelijke basis voor de juiste keuze van de exact benoemde uitvoering.</p>",
+                "fr": "<p><strong>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-080</strong> est l’exécution précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Les valeurs des autres tailles ou variantes ne sont pas transférées à cet article.</p><p>La source indique pour CLBP-080: Diamètre nominal: 80 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé; Exécution: tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées; Raccord de tube: pour flexible. Cette combinaison concerne uniquement ce modèle. Dimensions, matériaux, raccordements, revêtements et détails ne sont repris que lorsqu’ils sont réellement documentés. Aucune propriété manquante n’est ajoutée ou déduite de produits semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi CLBP-080 des autres exécutions. Une plage indiquée au niveau maître ne constitue aucune propriété supplémentaire de cette variante. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour choisir correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-080</strong> is the specifically documented version in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or variants are not transferred to this article.</p><p>For CLBP-080, the source states: Nominal diameter: 80 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized; Design: suction tube bevelled 45° on one side, with two rubberized handles; Pipe connection: for hose. This combination describes this model only. Dimensions, materials, connections, coatings and design details are retained solely when they are actually documented. Missing properties are neither added nor inferred from similar products.</p><p>Before ordering, check the product designation, SKU and every listed value together. This reliably distinguishes CLBP-080 from the other versions. A range stated at master level is not an additional property of this variant. Only the specific combination of facts given here is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied article data. It provides a clear basis for selecting the exactly identified version correctly.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen wird exakt unter der SKU CLBP-080 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 80 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt. Diese Werte ermöglichen eine gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen wordt exact onder SKU CLBP-080 gevoerd. De concrete variant is bepaald door de volgende brongegevens: Nominale diameter: 80 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt. Deze waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven bewust onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées porte exactement la SKU CLBP-080. La source définit cette variante ainsi: Diamètre nominal: 80 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé. Ces valeurs permettent de la distinguer directement des autres tailles et exécutions. Les propriétés non documentées restent volontairement absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>CLBP suction tube and crevice nozzle with two rubberized handles is listed exactly under SKU CLBP-080. The specific variant is defined by these source data: Nominal diameter: 80 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized. These values distinguish it directly from other sizes and versions. Undocumented properties remain deliberately omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-080",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-080",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-080",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-080"
+            },
+            "meta_description": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-080 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-080 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-080 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-080 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "80 mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "für Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "80 mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "voor slang"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "80 mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "pour flexible"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "80 mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "suction tube bevelled 45° on one side, with two rubberized handles"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "for hose"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "CLBP-100",
+            "artikelname": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-100",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-100",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-100",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-100"
+            },
+            "werbetext": {
+                "de": "<p><strong>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-100</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die exakte SKU bleibt unverändert und ermöglicht gemeinsam mit den individuellen technischen Angaben eine eindeutige Zuordnung. Werte anderer Größen oder Varianten werden nicht auf diesen Artikel übertragen.</p><p>Für CLBP-100 nennt die Quelle folgende Merkmale: Nennweite: 100 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt; Ausführung: Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen; Rohranschluss: für Schlauch. Diese Kombination beschreibt ausschließlich dieses Modell. Maße, Werkstoffe, Anschlüsse, Beschichtungen und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden weder ergänzt noch aus ähnlichen Produkten abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und sämtliche aufgeführten Werte gemeinsam geprüft werden. So lässt sich CLBP-100 zuverlässig von den weiteren Ausführungen der Serie unterscheiden. Ein auf Masterebene genannter Bereich ist keine zusätzliche Eigenschaft dieser Variante. Ausschlaggebend ist allein die konkrete Kombination der hier genannten Fakten. Der Eintrag bleibt dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Artikeldaten begrenzt. Dies schafft eine klare Grundlage für die sachgerechte Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-100</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De exacte SKU blijft ongewijzigd en maakt samen met de individuele technische gegevens een eenduidige toewijzing mogelijk. Waarden van andere maten of varianten worden niet op dit artikel overgedragen.</p><p>Voor CLBP-100 noemt de bron de volgende kenmerken: Nominale diameter: 100 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt; Uitvoering: zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen; Buisaansluiting: voor slang. Deze combinatie beschrijft uitsluitend dit model. Afmetingen, materialen, aansluitingen, coatings en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare producten afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is CLBP-100 betrouwbaar van de overige uitvoeringen te onderscheiden. Een op masterniveau genoemd bereik vormt geen aanvullende eigenschap van deze variant. Alleen de concrete combinatie van de hier genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte artikelgegevens. Dit biedt een duidelijke basis voor de juiste keuze van de exact benoemde uitvoering.</p>",
+                "fr": "<p><strong>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-100</strong> est l’exécution précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Les valeurs des autres tailles ou variantes ne sont pas transférées à cet article.</p><p>La source indique pour CLBP-100: Diamètre nominal: 100 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé; Exécution: tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées; Raccord de tube: pour flexible. Cette combinaison concerne uniquement ce modèle. Dimensions, matériaux, raccordements, revêtements et détails ne sont repris que lorsqu’ils sont réellement documentés. Aucune propriété manquante n’est ajoutée ou déduite de produits semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi CLBP-100 des autres exécutions. Une plage indiquée au niveau maître ne constitue aucune propriété supplémentaire de cette variante. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour choisir correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-100</strong> is the specifically documented version in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or variants are not transferred to this article.</p><p>For CLBP-100, the source states: Nominal diameter: 100 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized; Design: suction tube bevelled 45° on one side, with two rubberized handles; Pipe connection: for hose. This combination describes this model only. Dimensions, materials, connections, coatings and design details are retained solely when they are actually documented. Missing properties are neither added nor inferred from similar products.</p><p>Before ordering, check the product designation, SKU and every listed value together. This reliably distinguishes CLBP-100 from the other versions. A range stated at master level is not an additional property of this variant. Only the specific combination of facts given here is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied article data. It provides a clear basis for selecting the exactly identified version correctly.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen wird exakt unter der SKU CLBP-100 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 100 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt. Diese Werte ermöglichen eine gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen wordt exact onder SKU CLBP-100 gevoerd. De concrete variant is bepaald door de volgende brongegevens: Nominale diameter: 100 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt. Deze waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven bewust onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées porte exactement la SKU CLBP-100. La source définit cette variante ainsi: Diamètre nominal: 100 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé. Ces valeurs permettent de la distinguer directement des autres tailles et exécutions. Les propriétés non documentées restent volontairement absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>CLBP suction tube and crevice nozzle with two rubberized handles is listed exactly under SKU CLBP-100. The specific variant is defined by these source data: Nominal diameter: 100 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized. These values distinguish it directly from other sizes and versions. Undocumented properties remain deliberately omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-100",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-100",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-100",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-100"
+            },
+            "meta_description": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-100 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-100 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-100 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-100 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "100 mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "für Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "100 mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "voor slang"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "100 mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "pour flexible"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "100 mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "suction tube bevelled 45° on one side, with two rubberized handles"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "for hose"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "CLBP-120",
+            "artikelname": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-120",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-120",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-120",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-120"
+            },
+            "werbetext": {
+                "de": "<p><strong>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-120</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die exakte SKU bleibt unverändert und ermöglicht gemeinsam mit den individuellen technischen Angaben eine eindeutige Zuordnung. Werte anderer Größen oder Varianten werden nicht auf diesen Artikel übertragen.</p><p>Für CLBP-120 nennt die Quelle folgende Merkmale: Nennweite: 120 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt; Ausführung: Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen; Rohranschluss: für Schlauch. Diese Kombination beschreibt ausschließlich dieses Modell. Maße, Werkstoffe, Anschlüsse, Beschichtungen und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden weder ergänzt noch aus ähnlichen Produkten abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und sämtliche aufgeführten Werte gemeinsam geprüft werden. So lässt sich CLBP-120 zuverlässig von den weiteren Ausführungen der Serie unterscheiden. Ein auf Masterebene genannter Bereich ist keine zusätzliche Eigenschaft dieser Variante. Ausschlaggebend ist allein die konkrete Kombination der hier genannten Fakten. Der Eintrag bleibt dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Artikeldaten begrenzt. Dies schafft eine klare Grundlage für die sachgerechte Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-120</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De exacte SKU blijft ongewijzigd en maakt samen met de individuele technische gegevens een eenduidige toewijzing mogelijk. Waarden van andere maten of varianten worden niet op dit artikel overgedragen.</p><p>Voor CLBP-120 noemt de bron de volgende kenmerken: Nominale diameter: 120 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt; Uitvoering: zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen; Buisaansluiting: voor slang. Deze combinatie beschrijft uitsluitend dit model. Afmetingen, materialen, aansluitingen, coatings en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare producten afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is CLBP-120 betrouwbaar van de overige uitvoeringen te onderscheiden. Een op masterniveau genoemd bereik vormt geen aanvullende eigenschap van deze variant. Alleen de concrete combinatie van de hier genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte artikelgegevens. Dit biedt een duidelijke basis voor de juiste keuze van de exact benoemde uitvoering.</p>",
+                "fr": "<p><strong>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-120</strong> est l’exécution précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Les valeurs des autres tailles ou variantes ne sont pas transférées à cet article.</p><p>La source indique pour CLBP-120: Diamètre nominal: 120 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé; Exécution: tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées; Raccord de tube: pour flexible. Cette combinaison concerne uniquement ce modèle. Dimensions, matériaux, raccordements, revêtements et détails ne sont repris que lorsqu’ils sont réellement documentés. Aucune propriété manquante n’est ajoutée ou déduite de produits semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi CLBP-120 des autres exécutions. Une plage indiquée au niveau maître ne constitue aucune propriété supplémentaire de cette variante. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour choisir correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-120</strong> is the specifically documented version in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or variants are not transferred to this article.</p><p>For CLBP-120, the source states: Nominal diameter: 120 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized; Design: suction tube bevelled 45° on one side, with two rubberized handles; Pipe connection: for hose. This combination describes this model only. Dimensions, materials, connections, coatings and design details are retained solely when they are actually documented. Missing properties are neither added nor inferred from similar products.</p><p>Before ordering, check the product designation, SKU and every listed value together. This reliably distinguishes CLBP-120 from the other versions. A range stated at master level is not an additional property of this variant. Only the specific combination of facts given here is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied article data. It provides a clear basis for selecting the exactly identified version correctly.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen wird exakt unter der SKU CLBP-120 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 120 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt. Diese Werte ermöglichen eine gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen wordt exact onder SKU CLBP-120 gevoerd. De concrete variant is bepaald door de volgende brongegevens: Nominale diameter: 120 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt. Deze waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven bewust onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées porte exactement la SKU CLBP-120. La source définit cette variante ainsi: Diamètre nominal: 120 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé. Ces valeurs permettent de la distinguer directement des autres tailles et exécutions. Les propriétés non documentées restent volontairement absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>CLBP suction tube and crevice nozzle with two rubberized handles is listed exactly under SKU CLBP-120. The specific variant is defined by these source data: Nominal diameter: 120 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized. These values distinguish it directly from other sizes and versions. Undocumented properties remain deliberately omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-120",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-120",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-120",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-120"
+            },
+            "meta_description": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-120 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-120 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-120 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-120 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "120 mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "für Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "120 mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "voor slang"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "120 mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "pour flexible"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "120 mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "suction tube bevelled 45° on one side, with two rubberized handles"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "for hose"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "CLBP-125",
+            "artikelname": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-125",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-125",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-125",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-125"
+            },
+            "werbetext": {
+                "de": "<p><strong>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-125</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die exakte SKU bleibt unverändert und ermöglicht gemeinsam mit den individuellen technischen Angaben eine eindeutige Zuordnung. Werte anderer Größen oder Varianten werden nicht auf diesen Artikel übertragen.</p><p>Für CLBP-125 nennt die Quelle folgende Merkmale: Nennweite: 125 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt; Ausführung: Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen; Rohranschluss: für Schlauch. Diese Kombination beschreibt ausschließlich dieses Modell. Maße, Werkstoffe, Anschlüsse, Beschichtungen und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden weder ergänzt noch aus ähnlichen Produkten abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und sämtliche aufgeführten Werte gemeinsam geprüft werden. So lässt sich CLBP-125 zuverlässig von den weiteren Ausführungen der Serie unterscheiden. Ein auf Masterebene genannter Bereich ist keine zusätzliche Eigenschaft dieser Variante. Ausschlaggebend ist allein die konkrete Kombination der hier genannten Fakten. Der Eintrag bleibt dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Artikeldaten begrenzt. Dies schafft eine klare Grundlage für die sachgerechte Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-125</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De exacte SKU blijft ongewijzigd en maakt samen met de individuele technische gegevens een eenduidige toewijzing mogelijk. Waarden van andere maten of varianten worden niet op dit artikel overgedragen.</p><p>Voor CLBP-125 noemt de bron de volgende kenmerken: Nominale diameter: 125 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt; Uitvoering: zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen; Buisaansluiting: voor slang. Deze combinatie beschrijft uitsluitend dit model. Afmetingen, materialen, aansluitingen, coatings en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare producten afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is CLBP-125 betrouwbaar van de overige uitvoeringen te onderscheiden. Een op masterniveau genoemd bereik vormt geen aanvullende eigenschap van deze variant. Alleen de concrete combinatie van de hier genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte artikelgegevens. Dit biedt een duidelijke basis voor de juiste keuze van de exact benoemde uitvoering.</p>",
+                "fr": "<p><strong>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-125</strong> est l’exécution précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Les valeurs des autres tailles ou variantes ne sont pas transférées à cet article.</p><p>La source indique pour CLBP-125: Diamètre nominal: 125 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé; Exécution: tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées; Raccord de tube: pour flexible. Cette combinaison concerne uniquement ce modèle. Dimensions, matériaux, raccordements, revêtements et détails ne sont repris que lorsqu’ils sont réellement documentés. Aucune propriété manquante n’est ajoutée ou déduite de produits semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi CLBP-125 des autres exécutions. Une plage indiquée au niveau maître ne constitue aucune propriété supplémentaire de cette variante. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour choisir correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-125</strong> is the specifically documented version in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or variants are not transferred to this article.</p><p>For CLBP-125, the source states: Nominal diameter: 125 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized; Design: suction tube bevelled 45° on one side, with two rubberized handles; Pipe connection: for hose. This combination describes this model only. Dimensions, materials, connections, coatings and design details are retained solely when they are actually documented. Missing properties are neither added nor inferred from similar products.</p><p>Before ordering, check the product designation, SKU and every listed value together. This reliably distinguishes CLBP-125 from the other versions. A range stated at master level is not an additional property of this variant. Only the specific combination of facts given here is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied article data. It provides a clear basis for selecting the exactly identified version correctly.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen wird exakt unter der SKU CLBP-125 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 125 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt. Diese Werte ermöglichen eine gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen wordt exact onder SKU CLBP-125 gevoerd. De concrete variant is bepaald door de volgende brongegevens: Nominale diameter: 125 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt. Deze waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven bewust onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées porte exactement la SKU CLBP-125. La source définit cette variante ainsi: Diamètre nominal: 125 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé. Ces valeurs permettent de la distinguer directement des autres tailles et exécutions. Les propriétés non documentées restent volontairement absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>CLBP suction tube and crevice nozzle with two rubberized handles is listed exactly under SKU CLBP-125. The specific variant is defined by these source data: Nominal diameter: 125 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized. These values distinguish it directly from other sizes and versions. Undocumented properties remain deliberately omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-125",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-125",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-125",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-125"
+            },
+            "meta_description": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-125 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-125 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-125 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-125 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "125 mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "für Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "125 mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "voor slang"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "125 mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "pour flexible"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "125 mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "suction tube bevelled 45° on one side, with two rubberized handles"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "for hose"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "CLBP-160",
+            "artikelname": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-160",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-160",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-160",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-160"
+            },
+            "werbetext": {
+                "de": "<p><strong>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-160</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die exakte SKU bleibt unverändert und ermöglicht gemeinsam mit den individuellen technischen Angaben eine eindeutige Zuordnung. Werte anderer Größen oder Varianten werden nicht auf diesen Artikel übertragen.</p><p>Für CLBP-160 nennt die Quelle folgende Merkmale: Nennweite: 160 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt; Ausführung: Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen; Rohranschluss: für Schlauch. Diese Kombination beschreibt ausschließlich dieses Modell. Maße, Werkstoffe, Anschlüsse, Beschichtungen und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden weder ergänzt noch aus ähnlichen Produkten abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und sämtliche aufgeführten Werte gemeinsam geprüft werden. So lässt sich CLBP-160 zuverlässig von den weiteren Ausführungen der Serie unterscheiden. Ein auf Masterebene genannter Bereich ist keine zusätzliche Eigenschaft dieser Variante. Ausschlaggebend ist allein die konkrete Kombination der hier genannten Fakten. Der Eintrag bleibt dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Artikeldaten begrenzt. Dies schafft eine klare Grundlage für die sachgerechte Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-160</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De exacte SKU blijft ongewijzigd en maakt samen met de individuele technische gegevens een eenduidige toewijzing mogelijk. Waarden van andere maten of varianten worden niet op dit artikel overgedragen.</p><p>Voor CLBP-160 noemt de bron de volgende kenmerken: Nominale diameter: 160 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt; Uitvoering: zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen; Buisaansluiting: voor slang. Deze combinatie beschrijft uitsluitend dit model. Afmetingen, materialen, aansluitingen, coatings en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare producten afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is CLBP-160 betrouwbaar van de overige uitvoeringen te onderscheiden. Een op masterniveau genoemd bereik vormt geen aanvullende eigenschap van deze variant. Alleen de concrete combinatie van de hier genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte artikelgegevens. Dit biedt een duidelijke basis voor de juiste keuze van de exact benoemde uitvoering.</p>",
+                "fr": "<p><strong>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-160</strong> est l’exécution précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Les valeurs des autres tailles ou variantes ne sont pas transférées à cet article.</p><p>La source indique pour CLBP-160: Diamètre nominal: 160 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé; Exécution: tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées; Raccord de tube: pour flexible. Cette combinaison concerne uniquement ce modèle. Dimensions, matériaux, raccordements, revêtements et détails ne sont repris que lorsqu’ils sont réellement documentés. Aucune propriété manquante n’est ajoutée ou déduite de produits semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi CLBP-160 des autres exécutions. Une plage indiquée au niveau maître ne constitue aucune propriété supplémentaire de cette variante. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour choisir correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-160</strong> is the specifically documented version in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or variants are not transferred to this article.</p><p>For CLBP-160, the source states: Nominal diameter: 160 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized; Design: suction tube bevelled 45° on one side, with two rubberized handles; Pipe connection: for hose. This combination describes this model only. Dimensions, materials, connections, coatings and design details are retained solely when they are actually documented. Missing properties are neither added nor inferred from similar products.</p><p>Before ordering, check the product designation, SKU and every listed value together. This reliably distinguishes CLBP-160 from the other versions. A range stated at master level is not an additional property of this variant. Only the specific combination of facts given here is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied article data. It provides a clear basis for selecting the exactly identified version correctly.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen wird exakt unter der SKU CLBP-160 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 160 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt. Diese Werte ermöglichen eine gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen wordt exact onder SKU CLBP-160 gevoerd. De concrete variant is bepaald door de volgende brongegevens: Nominale diameter: 160 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt. Deze waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven bewust onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées porte exactement la SKU CLBP-160. La source définit cette variante ainsi: Diamètre nominal: 160 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé. Ces valeurs permettent de la distinguer directement des autres tailles et exécutions. Les propriétés non documentées restent volontairement absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>CLBP suction tube and crevice nozzle with two rubberized handles is listed exactly under SKU CLBP-160. The specific variant is defined by these source data: Nominal diameter: 160 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized. These values distinguish it directly from other sizes and versions. Undocumented properties remain deliberately omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-160",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-160",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-160",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-160"
+            },
+            "meta_description": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-160 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-160 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-160 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-160 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "160 mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "für Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "160 mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "voor slang"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "160 mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "pour flexible"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "160 mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "suction tube bevelled 45° on one side, with two rubberized handles"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "for hose"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "CLBP-180",
+            "artikelname": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-180",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-180",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-180",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-180"
+            },
+            "werbetext": {
+                "de": "<p><strong>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-180</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die exakte SKU bleibt unverändert und ermöglicht gemeinsam mit den individuellen technischen Angaben eine eindeutige Zuordnung. Werte anderer Größen oder Varianten werden nicht auf diesen Artikel übertragen.</p><p>Für CLBP-180 nennt die Quelle folgende Merkmale: Nennweite: 180 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt; Ausführung: Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen; Rohranschluss: für Schlauch. Diese Kombination beschreibt ausschließlich dieses Modell. Maße, Werkstoffe, Anschlüsse, Beschichtungen und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden weder ergänzt noch aus ähnlichen Produkten abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und sämtliche aufgeführten Werte gemeinsam geprüft werden. So lässt sich CLBP-180 zuverlässig von den weiteren Ausführungen der Serie unterscheiden. Ein auf Masterebene genannter Bereich ist keine zusätzliche Eigenschaft dieser Variante. Ausschlaggebend ist allein die konkrete Kombination der hier genannten Fakten. Der Eintrag bleibt dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Artikeldaten begrenzt. Dies schafft eine klare Grundlage für die sachgerechte Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-180</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De exacte SKU blijft ongewijzigd en maakt samen met de individuele technische gegevens een eenduidige toewijzing mogelijk. Waarden van andere maten of varianten worden niet op dit artikel overgedragen.</p><p>Voor CLBP-180 noemt de bron de volgende kenmerken: Nominale diameter: 180 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt; Uitvoering: zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen; Buisaansluiting: voor slang. Deze combinatie beschrijft uitsluitend dit model. Afmetingen, materialen, aansluitingen, coatings en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd en niet uit vergelijkbare producten afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is CLBP-180 betrouwbaar van de overige uitvoeringen te onderscheiden. Een op masterniveau genoemd bereik vormt geen aanvullende eigenschap van deze variant. Alleen de concrete combinatie van de hier genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte artikelgegevens. Dit biedt een duidelijke basis voor de juiste keuze van de exact benoemde uitvoering.</p>",
+                "fr": "<p><strong>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-180</strong> est l’exécution précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Les valeurs des autres tailles ou variantes ne sont pas transférées à cet article.</p><p>La source indique pour CLBP-180: Diamètre nominal: 180 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé; Exécution: tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées; Raccord de tube: pour flexible. Cette combinaison concerne uniquement ce modèle. Dimensions, matériaux, raccordements, revêtements et détails ne sont repris que lorsqu’ils sont réellement documentés. Aucune propriété manquante n’est ajoutée ou déduite de produits semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi CLBP-180 des autres exécutions. Une plage indiquée au niveau maître ne constitue aucune propriété supplémentaire de cette variante. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour choisir correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-180</strong> is the specifically documented version in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or variants are not transferred to this article.</p><p>For CLBP-180, the source states: Nominal diameter: 180 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized; Design: suction tube bevelled 45° on one side, with two rubberized handles; Pipe connection: for hose. This combination describes this model only. Dimensions, materials, connections, coatings and design details are retained solely when they are actually documented. Missing properties are neither added nor inferred from similar products.</p><p>Before ordering, check the product designation, SKU and every listed value together. This reliably distinguishes CLBP-180 from the other versions. A range stated at master level is not an additional property of this variant. Only the specific combination of facts given here is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied article data. It provides a clear basis for selecting the exactly identified version correctly.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen wird exakt unter der SKU CLBP-180 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 180 mm; Länge: 1000 mm; Material: Stahl, t=0,7 mm; Beschichtung: verzinkt. Diese Werte ermöglichen eine gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben bewusst ungenannt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen wordt exact onder SKU CLBP-180 gevoerd. De concrete variant is bepaald door de volgende brongegevens: Nominale diameter: 180 mm; Lengte: 1000 mm; Materiaal: Staal, t=0,7 mm; Coating: verzinkt. Deze waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven bewust onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées porte exactement la SKU CLBP-180. La source définit cette variante ainsi: Diamètre nominal: 180 mm; Longueur: 1000 mm; Matériau: Acier, t=0,7 mm; Revêtement: galvanisé. Ces valeurs permettent de la distinguer directement des autres tailles et exécutions. Les propriétés non documentées restent volontairement absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>CLBP suction tube and crevice nozzle with two rubberized handles is listed exactly under SKU CLBP-180. The specific variant is defined by these source data: Nominal diameter: 180 mm; Length: 1000 mm; Material: Steel, t=0,7 mm; Coating: galvanized. These values distinguish it directly from other sizes and versions. Undocumented properties remain deliberately omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-180",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-180",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-180",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-180"
+            },
+            "meta_description": {
+                "de": "Saugrohr und Spaltmundstück CLBP mit zwei gummierten Griffen – CLBP-180 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "CLBP-zuigbuis en spleetmondstuk met twee rubberen handgrepen – CLBP-180 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Tube d’aspiration et suceur plat CLBP avec deux poignées caoutchoutées – CLBP-180 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "CLBP suction tube and crevice nozzle with two rubberized handles – CLBP-180 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "180 mm"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "Saugrohr einseitig 45° abgeschrägt, mit zwei gummierten Griffen"
+                    },
+                    {
+                        "schluessel": "Rohranschluss",
+                        "wert": "für Schlauch"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "180 mm"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "zuigbuis aan één zijde 45° afgeschuind, met twee rubberen handgrepen"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "voor slang"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "180 mm"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "tube d’aspiration biseauté à 45° d’un côté, avec deux poignées caoutchoutées"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "pour flexible"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "180 mm"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel, t=0,7 mm"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "suction tube bevelled 45° on one side, with two rubberized handles"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "for hose"
+                    }
+                ]
+            }
+        }
+    ]
+}

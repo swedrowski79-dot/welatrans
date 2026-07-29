@@ -1,0 +1,899 @@
+{
+    "artikelname": {
+        "de": "Gewindestangen GAST und SSST, 1000mm",
+        "nl": "Draadstangen GAST en SSST, 1000mm",
+        "fr": "Tiges filetées GAST et SSST, 1000mm",
+        "en": "GAST and SSST threaded rods, 1000mm"
+    },
+    "werbetext": {
+        "de": "<p><strong>Gewindestangen GAST und SSST, 1000mm</strong> fasst die verfügbaren Ausführungen dieser Produktserie übersichtlich zusammen. Der Master GAST enthält drei verzinkte GAST-Stahlvarianten in M8, M10 und M16 sowie zwei SSST-Varianten aus Edelstahl A2 in M8 und M10. Alle sind 1000mm lang und tragen die Normangabe 976-1. GAST hat Güte 4.8; SSST ist mit 700 N/mm² Zugfestigkeit angegeben. Die Varianten werden getrennt dargestellt, damit Größen, Materialien, Ausführungen und weitere technische Angaben nicht miteinander vermischt werden.</p><p>Für eine sichere Produktauswahl vergleichen Sie zuerst die benötigte Ausführung mit den dokumentierten Merkmalen. Berücksichtigen Sie dabei insbesondere die konkret genannten Maße, Anschlüsse, Werkstoffe und Modellbezeichnungen. Ein Wertebereich beschreibt ausschließlich die Auswahl zwischen den angebotenen Varianten; er bedeutet nicht, dass jede einzelne Ausführung alle Werte des Bereichs besitzt. Die technischen Daten zeigen deshalb sowohl gemeinsame Eigenschaften als auch die tatsächlich vorhandenen Unterschiede.</p><p>Jeder Varianteneintrag nennt seine eigene SKU und ausschließlich seine eigenen Werte. So können Sie den passenden Artikel anhand nachvollziehbarer Angaben bestimmen und ihn klar von benachbarten Größen oder Ausstattungen abgrenzen. Nicht dokumentierte Eigenschaften, Leistungswerte, Einsatzgebiete oder Lieferbestandteile werden nicht vorausgesetzt. Die Entscheidung bleibt damit auf die Quelldaten konzentriert und lässt sich vor der Bestellung transparent prüfen.</p>",
+        "nl": "<p><strong>Draadstangen GAST en SSST, 1000mm</strong> geeft een duidelijk overzicht van de beschikbare uitvoeringen in deze productserie. De GAST-master bevat drie verzinkte stalen GAST-varianten in M8, M10 en M16 en twee SSST-varianten van roestvast staal A2 in M8 en M10. Alle zijn 1000mm lang en dragen normaanduiding 976-1. GAST heeft klasse 4.8; SSST is opgegeven met 700 N/mm² treksterkte. De varianten worden afzonderlijk beschreven, zodat maten, materialen, uitvoeringen en andere technische gegevens niet met elkaar worden vermengd.</p><p>Vergelijk voor een zorgvuldige productkeuze eerst de benodigde uitvoering met de gedocumenteerde kenmerken. Let daarbij vooral op de concreet genoemde afmetingen, aansluitingen, materialen en modelaanduidingen. Een waardebereik beschrijft uitsluitend de keuze tussen de aangeboden varianten; het betekent niet dat elke afzonderlijke uitvoering alle waarden uit dat bereik bezit. De technische gegevens tonen daarom zowel gemeenschappelijke kenmerken als de werkelijk beschikbare verschillen.</p><p>Elke variantvermelding noemt de eigen SKU en uitsluitend de eigen waarden. Zo kunt u het passende artikel bepalen aan de hand van controleerbare informatie en het duidelijk onderscheiden van aangrenzende maten of uitrustingen. Niet-gedocumenteerde eigenschappen, prestaties, gebruiksgebieden of leveringsonderdelen worden niet verondersteld. De beslissing blijft daardoor gericht op de brongegevens en kan vóór de bestelling transparant worden gecontroleerd.</p>",
+        "fr": "<p><strong>Tiges filetées GAST et SSST, 1000mm</strong> présente clairement les différentes versions disponibles dans cette série de produits. Le master GAST contient trois variantes GAST en acier galvanisé M8, M10 et M16, plus deux versions SSST en acier inoxydable A2 M8 et M10. Toutes mesurent 1000mm et indiquent la norme 976-1. GAST est en classe 4.8 ; SSST affiche 700 N/mm². Les variantes sont décrites séparément afin de ne pas mélanger les dimensions, matériaux, exécutions et autres caractéristiques techniques.</p><p>Pour effectuer une sélection rigoureuse, comparez d’abord la version requise aux caractéristiques documentées. Tenez notamment compte des dimensions, raccords, matériaux et références de modèle explicitement indiqués. Une plage de valeurs décrit uniquement le choix entre les variantes proposées ; elle ne signifie pas que chaque version possède toutes les valeurs de cette plage. Les données techniques montrent donc les propriétés communes et les différences réellement disponibles.</p><p>Chaque variante comporte sa propre SKU et exclusivement ses propres valeurs. Vous pouvez ainsi identifier l’article approprié à partir d’informations vérifiables et le distinguer clairement des dimensions ou équipements voisins. Aucune propriété, performance, utilisation ou pièce livrée non documentée n’est supposée. La décision reste ainsi fondée sur les données sources et peut être contrôlée de manière transparente avant la commande.</p>",
+        "en": "<p><strong>GAST and SSST threaded rods, 1000mm</strong> provides a clear overview of the available versions in this product series. The GAST master contains three galvanised steel GAST variants in M8, M10 and M16 plus two A2 stainless-steel SSST variants in M8 and M10. All are 1000mm long and state standard 976-1. GAST has property class 4.8, while SSST is rated at 700 N/mm² tensile strength. The variants are described separately so that dimensions, materials, designs and other technical details are not mixed.</p><p>For a careful product choice, first compare the required version with the documented characteristics. Pay particular attention to the specifically stated dimensions, connections, materials and model designations. A value range describes only the choice among the offered variants; it does not mean that every individual version has all values in that range. The technical data therefore show both shared properties and the differences that are actually available.</p><p>Every variant entry states its own SKU and exclusively its own values. You can consequently identify the appropriate item from verifiable information and distinguish it clearly from neighbouring sizes or equipment options. Undocumented properties, performance figures, applications or supplied components are not assumed. The decision remains focused on the source data and can be checked transparently before ordering.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Gewindestangen GAST und SSST, 1000mm beschreibt die verfügbare Produktserie mit ihren belegten Auswahlmöglichkeiten. Der Master GAST enthält drei verzinkte GAST-Stahlvarianten in M8, M10 und M16 sowie zwei SSST-Varianten aus Edelstahl A2 in M8 und M10. Alle sind 1000mm lang und tragen die Normangabe 976-1. GAST hat Güte 4.8; SSST ist mit 700 N/mm² Zugfestigkeit angegeben. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und verfügbaren Unterschieden ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+        "nl": "<p>Draadstangen GAST en SSST, 1000mm beschrijft de beschikbare productserie met de bevestigde keuzemogelijkheden. De GAST-master bevat drie verzinkte stalen GAST-varianten in M8, M10 en M16 en twee SSST-varianten van roestvast staal A2 in M8 en M10. Alle zijn 1000mm lang en dragen normaanduiding 976-1. GAST heeft klasse 4.8; SSST is opgegeven met 700 N/mm² treksterkte. De gestructureerde weergave van artikelnaam, technische gegevens en beschikbare verschillen maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+        "fr": "<p>Tiges filetées GAST et SSST, 1000mm décrit la série disponible avec ses choix confirmés. Le master GAST contient trois variantes GAST en acier galvanisé M8, M10 et M16, plus deux versions SSST en acier inoxydable A2 M8 et M10. Toutes mesurent 1000mm et indiquent la norme 976-1. GAST est en classe 4.8 ; SSST affiche 700 N/mm². La présentation structurée du nom, des données techniques et des différences disponibles permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+        "en": "<p>GAST and SSST threaded rods, 1000mm describes the available product series and its confirmed choices. The GAST master contains three galvanised steel GAST variants in M8, M10 and M16 plus two A2 stainless-steel SSST variants in M8 and M10. All are 1000mm long and state standard 976-1. GAST has property class 4.8, while SSST is rated at 700 N/mm² tensile strength. The structured presentation of item name, technical data and available differences enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+    },
+    "meta_title": {
+        "de": "Gewindestangen GAST und SSST, 1000mm",
+        "nl": "Draadstangen GAST en SSST, 1000mm",
+        "fr": "Tiges filetées GAST et SSST, 1000mm",
+        "en": "GAST and SSST threaded rods, 1000mm"
+    },
+    "meta_description": {
+        "de": "Gewindestangen GAST und SSST, 1000mm | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+        "nl": "Draadstangen GAST en SSST, 1000mm | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+        "fr": "Tiges filetées GAST et SSST, 1000mm | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+        "en": "GAST and SSST threaded rods, 1000mm | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Typen",
+                "wert": "GAST und SSST"
+            },
+            {
+                "schluessel": "Gewindegrößen",
+                "wert": "M8, M10 und M16"
+            },
+            {
+                "schluessel": "Länge",
+                "wert": "1000mm"
+            },
+            {
+                "schluessel": "Norm",
+                "wert": "976-1"
+            },
+            {
+                "schluessel": "Materialien",
+                "wert": "Stahl und Edelstahl A2"
+            },
+            {
+                "schluessel": "GAST",
+                "wert": "Güte 4.8, verzinkt blau passiviert"
+            },
+            {
+                "schluessel": "SSST",
+                "wert": "Zugfestigkeit 700 N/mm²"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Typen",
+                "wert": "GAST en SSST"
+            },
+            {
+                "schluessel": "Draadmaten",
+                "wert": "M8, M10 en M16"
+            },
+            {
+                "schluessel": "Lengte",
+                "wert": "1000mm"
+            },
+            {
+                "schluessel": "Norm",
+                "wert": "976-1"
+            },
+            {
+                "schluessel": "Materialen",
+                "wert": "Staal en roestvast staal A2"
+            },
+            {
+                "schluessel": "GAST",
+                "wert": "klasse 4.8, verzinkt en blauw gepassiveerd"
+            },
+            {
+                "schluessel": "SSST",
+                "wert": "treksterkte 700 N/mm²"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Types",
+                "wert": "GAST et SSST"
+            },
+            {
+                "schluessel": "Dimensions de filetage",
+                "wert": "M8, M10 et M16"
+            },
+            {
+                "schluessel": "Longueur",
+                "wert": "1000mm"
+            },
+            {
+                "schluessel": "Norme",
+                "wert": "976-1"
+            },
+            {
+                "schluessel": "Matériaux",
+                "wert": "Acier et acier inoxydable A2"
+            },
+            {
+                "schluessel": "GAST",
+                "wert": "classe 4.8, galvanisé et passivé bleu"
+            },
+            {
+                "schluessel": "SSST",
+                "wert": "résistance à la traction 700 N/mm²"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Types",
+                "wert": "GAST and SSST"
+            },
+            {
+                "schluessel": "Thread sizes",
+                "wert": "M8, M10 and M16"
+            },
+            {
+                "schluessel": "Length",
+                "wert": "1000mm"
+            },
+            {
+                "schluessel": "Standard",
+                "wert": "976-1"
+            },
+            {
+                "schluessel": "Materials",
+                "wert": "Steel and A2 stainless steel"
+            },
+            {
+                "schluessel": "GAST",
+                "wert": "property class 4.8, galvanised and blue passivated"
+            },
+            {
+                "schluessel": "SSST",
+                "wert": "tensile strength 700 N/mm²"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "GAST-M10-1m",
+            "artikelname": {
+                "de": "Gewindestange GAST M10, 1m, verzinkt",
+                "nl": "Draadstang GAST M10, 1m, verzinkt",
+                "fr": "Tige filetée GAST M10, 1m, galvanisée",
+                "en": "GAST M10 threaded rod, 1m, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gewindestange GAST M10, 1m, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU GAST-M10-1m. Diese Gewindestange des Typs GAST besteht aus Stahl und ist verzinkt sowie blau passiviert. Sie hat das Gewinde M10, eine Länge von 1000mm, die Normangabe 976-1 und die Güte 4.8. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit GAST-M10-1m genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>Draadstang GAST M10, 1m, verzinkt</strong> is de concreet aangeduide uitvoering met SKU GAST-M10-1m. Deze draadstang van type GAST bestaat uit staal en is verzinkt en blauw gepassiveerd. Zij heeft draad M10, een lengte van 1000mm, normaanduiding 976-1 en kwaliteitsklasse 4.8. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met GAST-M10-1m precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Tige filetée GAST M10, 1m, galvanisée</strong> est la version précisément désignée par la SKU GAST-M10-1m. Cette tige filetée de type GAST est en acier galvanisé et passivé bleu. Elle possède un filetage M10, une longueur de 1000mm, la norme 976-1 et la classe de qualité 4.8. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence GAST-M10-1m représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>GAST M10 threaded rod, 1m, galvanised</strong> is the specifically designated version with SKU GAST-M10-1m. This GAST threaded rod is made of steel and is galvanised and blue passivated. It has a M10 thread, a length of 1000mm, the standard designation 976-1 and property class 4.8. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, GAST-M10-1m is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Gewindestange GAST M10, 1m, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Diese Gewindestange des Typs GAST besteht aus Stahl und ist verzinkt sowie blau passiviert. Sie hat das Gewinde M10, eine Länge von 1000mm, die Normangabe 976-1 und die Güte 4.8. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>Draadstang GAST M10, 1m, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. Deze draadstang van type GAST bestaat uit staal en is verzinkt en blauw gepassiveerd. Zij heeft draad M10, een lengte van 1000mm, normaanduiding 976-1 en kwaliteitsklasse 4.8. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Tige filetée GAST M10, 1m, galvanisée est une variante clairement désignée pour une sélection technique précise. Cette tige filetée de type GAST est en acier galvanisé et passivé bleu. Elle possède un filetage M10, une longueur de 1000mm, la norme 976-1 et la classe de qualité 4.8. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>GAST M10 threaded rod, 1m, galvanised is an unambiguously designated variant for specific technical selection. This GAST threaded rod is made of steel and is galvanised and blue passivated. It has a M10 thread, a length of 1000mm, the standard designation 976-1 and property class 4.8. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Gewindestange GAST M10, 1m, verzinkt",
+                "nl": "Draadstang GAST M10, 1m, verzinkt",
+                "fr": "Tige filetée GAST M10, 1m, galvanisée",
+                "en": "GAST M10 threaded rod, 1m, galvanised"
+            },
+            "meta_description": {
+                "de": "Gewindestange GAST M10, 1m, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "Draadstang GAST M10, 1m, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Tige filetée GAST M10, 1m, galvanisée | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "GAST M10 threaded rod, 1m, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Gewindegröße",
+                        "wert": "M10"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Güte",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt blau passiviert"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Draadmaat",
+                        "wert": "M10"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Kwaliteitsklasse",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt, blauw gepassiveerd"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Dimension de filetage",
+                        "wert": "M10"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norme",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Classe",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé, passivé bleu"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Thread size",
+                        "wert": "M10"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Standard",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Property class",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised, blue passivated"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "GAST-M16-1m",
+            "artikelname": {
+                "de": "Gewindestange GAST M16, 1m, verzinkt",
+                "nl": "Draadstang GAST M16, 1m, verzinkt",
+                "fr": "Tige filetée GAST M16, 1m, galvanisée",
+                "en": "GAST M16 threaded rod, 1m, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gewindestange GAST M16, 1m, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU GAST-M16-1m. Diese Gewindestange des Typs GAST besteht aus Stahl und ist verzinkt sowie blau passiviert. Sie hat das Gewinde M16, eine Länge von 1000mm, die Normangabe 976-1 und die Güte 4.8. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit GAST-M16-1m genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>Draadstang GAST M16, 1m, verzinkt</strong> is de concreet aangeduide uitvoering met SKU GAST-M16-1m. Deze draadstang van type GAST bestaat uit staal en is verzinkt en blauw gepassiveerd. Zij heeft draad M16, een lengte van 1000mm, normaanduiding 976-1 en kwaliteitsklasse 4.8. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met GAST-M16-1m precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Tige filetée GAST M16, 1m, galvanisée</strong> est la version précisément désignée par la SKU GAST-M16-1m. Cette tige filetée de type GAST est en acier galvanisé et passivé bleu. Elle possède un filetage M16, une longueur de 1000mm, la norme 976-1 et la classe de qualité 4.8. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence GAST-M16-1m représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>GAST M16 threaded rod, 1m, galvanised</strong> is the specifically designated version with SKU GAST-M16-1m. This GAST threaded rod is made of steel and is galvanised and blue passivated. It has a M16 thread, a length of 1000mm, the standard designation 976-1 and property class 4.8. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, GAST-M16-1m is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Gewindestange GAST M16, 1m, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Diese Gewindestange des Typs GAST besteht aus Stahl und ist verzinkt sowie blau passiviert. Sie hat das Gewinde M16, eine Länge von 1000mm, die Normangabe 976-1 und die Güte 4.8. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>Draadstang GAST M16, 1m, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. Deze draadstang van type GAST bestaat uit staal en is verzinkt en blauw gepassiveerd. Zij heeft draad M16, een lengte van 1000mm, normaanduiding 976-1 en kwaliteitsklasse 4.8. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Tige filetée GAST M16, 1m, galvanisée est une variante clairement désignée pour une sélection technique précise. Cette tige filetée de type GAST est en acier galvanisé et passivé bleu. Elle possède un filetage M16, une longueur de 1000mm, la norme 976-1 et la classe de qualité 4.8. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>GAST M16 threaded rod, 1m, galvanised is an unambiguously designated variant for specific technical selection. This GAST threaded rod is made of steel and is galvanised and blue passivated. It has a M16 thread, a length of 1000mm, the standard designation 976-1 and property class 4.8. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Gewindestange GAST M16, 1m, verzinkt",
+                "nl": "Draadstang GAST M16, 1m, verzinkt",
+                "fr": "Tige filetée GAST M16, 1m, galvanisée",
+                "en": "GAST M16 threaded rod, 1m, galvanised"
+            },
+            "meta_description": {
+                "de": "Gewindestange GAST M16, 1m, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "Draadstang GAST M16, 1m, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Tige filetée GAST M16, 1m, galvanisée | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "GAST M16 threaded rod, 1m, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Gewindegröße",
+                        "wert": "M16"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Güte",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt blau passiviert"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Draadmaat",
+                        "wert": "M16"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Kwaliteitsklasse",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt, blauw gepassiveerd"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Dimension de filetage",
+                        "wert": "M16"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norme",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Classe",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé, passivé bleu"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Thread size",
+                        "wert": "M16"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Standard",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Property class",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised, blue passivated"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "GAST-M8-1m",
+            "artikelname": {
+                "de": "Gewindestange GAST M8, 1m, verzinkt",
+                "nl": "Draadstang GAST M8, 1m, verzinkt",
+                "fr": "Tige filetée GAST M8, 1m, galvanisée",
+                "en": "GAST M8 threaded rod, 1m, galvanised"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gewindestange GAST M8, 1m, verzinkt</strong> ist die konkret bezeichnete Ausführung mit der SKU GAST-M8-1m. Diese Gewindestange des Typs GAST besteht aus Stahl und ist verzinkt sowie blau passiviert. Sie hat das Gewinde M8, eine Länge von 1000mm, die Normangabe 976-1 und die Güte 4.8. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit GAST-M8-1m genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>Draadstang GAST M8, 1m, verzinkt</strong> is de concreet aangeduide uitvoering met SKU GAST-M8-1m. Deze draadstang van type GAST bestaat uit staal en is verzinkt en blauw gepassiveerd. Zij heeft draad M8, een lengte van 1000mm, normaanduiding 976-1 en kwaliteitsklasse 4.8. Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met GAST-M8-1m precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Tige filetée GAST M8, 1m, galvanisée</strong> est la version précisément désignée par la SKU GAST-M8-1m. Cette tige filetée de type GAST est en acier galvanisé et passivé bleu. Elle possède un filetage M8, une longueur de 1000mm, la norme 976-1 et la classe de qualité 4.8. Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence GAST-M8-1m représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>GAST M8 threaded rod, 1m, galvanised</strong> is the specifically designated version with SKU GAST-M8-1m. This GAST threaded rod is made of steel and is galvanised and blue passivated. It has a M8 thread, a length of 1000mm, the standard designation 976-1 and property class 4.8. The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, GAST-M8-1m is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Gewindestange GAST M8, 1m, verzinkt ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Diese Gewindestange des Typs GAST besteht aus Stahl und ist verzinkt sowie blau passiviert. Sie hat das Gewinde M8, eine Länge von 1000mm, die Normangabe 976-1 und die Güte 4.8. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>Draadstang GAST M8, 1m, verzinkt is een eenduidig aangeduide variant voor een gerichte technische keuze. Deze draadstang van type GAST bestaat uit staal en is verzinkt en blauw gepassiveerd. Zij heeft draad M8, een lengte van 1000mm, normaanduiding 976-1 en kwaliteitsklasse 4.8. De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Tige filetée GAST M8, 1m, galvanisée est une variante clairement désignée pour une sélection technique précise. Cette tige filetée de type GAST est en acier galvanisé et passivé bleu. Elle possède un filetage M8, une longueur de 1000mm, la norme 976-1 et la classe de qualité 4.8. La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>GAST M8 threaded rod, 1m, galvanised is an unambiguously designated variant for specific technical selection. This GAST threaded rod is made of steel and is galvanised and blue passivated. It has a M8 thread, a length of 1000mm, the standard designation 976-1 and property class 4.8. The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Gewindestange GAST M8, 1m, verzinkt",
+                "nl": "Draadstang GAST M8, 1m, verzinkt",
+                "fr": "Tige filetée GAST M8, 1m, galvanisée",
+                "en": "GAST M8 threaded rod, 1m, galvanised"
+            },
+            "meta_description": {
+                "de": "Gewindestange GAST M8, 1m, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "Draadstang GAST M8, 1m, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Tige filetée GAST M8, 1m, galvanisée | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "GAST M8 threaded rod, 1m, galvanised | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Gewindegröße",
+                        "wert": "M8"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Güte",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt blau passiviert"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Draadmaat",
+                        "wert": "M8"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Kwaliteitsklasse",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt, blauw gepassiveerd"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Dimension de filetage",
+                        "wert": "M8"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norme",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Classe",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé, passivé bleu"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "GAST"
+                    },
+                    {
+                        "schluessel": "Thread size",
+                        "wert": "M8"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Standard",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Property class",
+                        "wert": "4.8"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanised, blue passivated"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSST-M10-1m",
+            "artikelname": {
+                "de": "Gewindestange SSST M10, 1m, Edelstahl A2",
+                "nl": "Draadstang SSST M10, 1m, roestvast staal A2",
+                "fr": "Tige filetée SSST M10, 1m, acier inoxydable A2",
+                "en": "SSST M10 threaded rod, 1m, A2 stainless steel"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gewindestange SSST M10, 1m, Edelstahl A2</strong> ist die konkret bezeichnete Ausführung mit der SKU SSST-M10-1m. Diese Gewindestange ist als Typ SSST aus Edelstahl A2 ausgeführt. Sie hat das Gewinde M10, eine Länge von 1000mm und die Normangabe 976-1. Die Zugfestigkeit ist mit 700 N/mm² dokumentiert. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit SSST-M10-1m genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>Draadstang SSST M10, 1m, roestvast staal A2</strong> is de concreet aangeduide uitvoering met SKU SSST-M10-1m. Deze draadstang is uitgevoerd als type SSST van roestvast staal A2. Zij heeft draad M10, een lengte van 1000mm en normaanduiding 976-1. De treksterkte is gedocumenteerd als 700 N/mm². Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met SSST-M10-1m precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Tige filetée SSST M10, 1m, acier inoxydable A2</strong> est la version précisément désignée par la SKU SSST-M10-1m. Cette tige filetée de type SSST est en acier inoxydable A2. Elle possède un filetage M10, une longueur de 1000mm et la norme 976-1. Sa résistance à la traction est documentée à 700 N/mm². Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence SSST-M10-1m représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>SSST M10 threaded rod, 1m, A2 stainless steel</strong> is the specifically designated version with SKU SSST-M10-1m. This threaded rod is type SSST and made of A2 stainless steel. It has a M10 thread, a length of 1000mm and the standard designation 976-1. Tensile strength is documented as 700 N/mm². The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, SSST-M10-1m is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Gewindestange SSST M10, 1m, Edelstahl A2 ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Diese Gewindestange ist als Typ SSST aus Edelstahl A2 ausgeführt. Sie hat das Gewinde M10, eine Länge von 1000mm und die Normangabe 976-1. Die Zugfestigkeit ist mit 700 N/mm² dokumentiert. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>Draadstang SSST M10, 1m, roestvast staal A2 is een eenduidig aangeduide variant voor een gerichte technische keuze. Deze draadstang is uitgevoerd als type SSST van roestvast staal A2. Zij heeft draad M10, een lengte van 1000mm en normaanduiding 976-1. De treksterkte is gedocumenteerd als 700 N/mm². De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Tige filetée SSST M10, 1m, acier inoxydable A2 est une variante clairement désignée pour une sélection technique précise. Cette tige filetée de type SSST est en acier inoxydable A2. Elle possède un filetage M10, une longueur de 1000mm et la norme 976-1. Sa résistance à la traction est documentée à 700 N/mm². La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>SSST M10 threaded rod, 1m, A2 stainless steel is an unambiguously designated variant for specific technical selection. This threaded rod is type SSST and made of A2 stainless steel. It has a M10 thread, a length of 1000mm and the standard designation 976-1. Tensile strength is documented as 700 N/mm². The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Gewindestange SSST M10, 1m, Edelstahl A2",
+                "nl": "Draadstang SSST M10, 1m, roestvast staal A2",
+                "fr": "Tige filetée SSST M10, 1m, acier inoxydable A2",
+                "en": "SSST M10 threaded rod, 1m, A2 stainless steel"
+            },
+            "meta_description": {
+                "de": "Gewindestange SSST M10, 1m, Edelstahl A2 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "Draadstang SSST M10, 1m, roestvast staal A2 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Tige filetée SSST M10, 1m, acier inoxydable A2 | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "SSST M10 threaded rod, 1m, A2 stainless steel | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "SSST"
+                    },
+                    {
+                        "schluessel": "Gewindegröße",
+                        "wert": "M10"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Zugfestigkeit",
+                        "wert": "700 N/mm²"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl A2"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "SSST"
+                    },
+                    {
+                        "schluessel": "Draadmaat",
+                        "wert": "M10"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Treksterkte",
+                        "wert": "700 N/mm²"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Roestvast staal A2"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "SSST"
+                    },
+                    {
+                        "schluessel": "Dimension de filetage",
+                        "wert": "M10"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norme",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Résistance à la traction",
+                        "wert": "700 N/mm²"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier inoxydable A2"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "SSST"
+                    },
+                    {
+                        "schluessel": "Thread size",
+                        "wert": "M10"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Standard",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Tensile strength",
+                        "wert": "700 N/mm²"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "A2 stainless steel"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "SSST-M8-1m",
+            "artikelname": {
+                "de": "Gewindestange SSST M8, 1m, Edelstahl A2",
+                "nl": "Draadstang SSST M8, 1m, roestvast staal A2",
+                "fr": "Tige filetée SSST M8, 1m, acier inoxydable A2",
+                "en": "SSST M8 threaded rod, 1m, A2 stainless steel"
+            },
+            "werbetext": {
+                "de": "<p><strong>Gewindestange SSST M8, 1m, Edelstahl A2</strong> ist die konkret bezeichnete Ausführung mit der SKU SSST-M8-1m. Diese Gewindestange ist als Typ SSST aus Edelstahl A2 ausgeführt. Sie hat das Gewinde M8, eine Länge von 1000mm und die Normangabe 976-1. Die Zugfestigkeit ist mit 700 N/mm² dokumentiert. Damit stehen die entscheidenden Merkmale dieses einzelnen Artikels klar und ohne Übertragung von Werten anderer Varianten bereit.</p><p>Prüfen Sie vor der Bestellung die genannten Maße, Materialien, Anschlüsse und Ausstattungsmerkmale anhand Ihrer geplanten Zusammenstellung. Die exakte SKU erleichtert die eindeutige Zuordnung. Angaben aus größeren, kleineren oder anders ausgestatteten Ausführungen gehören nicht zu diesem Artikel und werden deshalb bewusst nicht übernommen. Das schafft eine belastbare Grundlage für den Vergleich innerhalb der Produktserie.</p><p>Die technischen Daten führen ausschließlich die bestätigten Eigenschaften dieser Variante auf. Nicht genannte Leistungswerte, Verwendungen, Funktionen oder Lieferbestandteile werden nicht ergänzt. Wenn die dokumentierten Merkmale mit den benötigten Vorgaben übereinstimmen, wählen Sie mit SSST-M8-1m genau die entsprechend beschriebene Ausführung. So bleibt die Produktauswahl nachvollziehbar, variantengenau und vollständig an den verfügbaren Quelldaten ausgerichtet.</p>",
+                "nl": "<p><strong>Draadstang SSST M8, 1m, roestvast staal A2</strong> is de concreet aangeduide uitvoering met SKU SSST-M8-1m. Deze draadstang is uitgevoerd als type SSST van roestvast staal A2. Zij heeft draad M8, een lengte van 1000mm en normaanduiding 976-1. De treksterkte is gedocumenteerd als 700 N/mm². Daarmee zijn de beslissende kenmerken van dit afzonderlijke artikel duidelijk beschikbaar, zonder waarden van andere varianten over te nemen.</p><p>Controleer vóór de bestelling de genoemde maten, materialen, aansluitingen en uitrustingskenmerken aan de hand van de geplande samenstelling. De exacte SKU vereenvoudigt een eenduidige toewijzing. Gegevens van grotere, kleinere of anders uitgeruste uitvoeringen behoren niet tot dit artikel en worden daarom bewust niet toegepast. Dit biedt een controleerbare basis voor de vergelijking binnen de productserie.</p><p>De technische gegevens bevatten uitsluitend de bevestigde eigenschappen van deze variant. Niet-vermelde prestaties, toepassingen, functies of leveringsonderdelen worden niet toegevoegd. Wanneer de gedocumenteerde kenmerken met de benodigde eisen overeenkomen, kiest u met SSST-M8-1m precies de aldus beschreven uitvoering. De productkeuze blijft zo inzichtelijk, variantspecifiek en volledig op de beschikbare brongegevens gericht.</p>",
+                "fr": "<p><strong>Tige filetée SSST M8, 1m, acier inoxydable A2</strong> est la version précisément désignée par la SKU SSST-M8-1m. Cette tige filetée de type SSST est en acier inoxydable A2. Elle possède un filetage M8, une longueur de 1000mm et la norme 976-1. Sa résistance à la traction est documentée à 700 N/mm². Les caractéristiques déterminantes de cet article sont ainsi clairement disponibles, sans reprendre les valeurs d’une autre variante.</p><p>Avant la commande, vérifiez les dimensions, matériaux, raccords et équipements indiqués par rapport à la configuration prévue. La SKU exacte facilite une attribution sans ambiguïté. Les données de versions plus grandes, plus petites ou équipées différemment ne concernent pas cet article et ne sont donc volontairement pas appliquées. Vous disposez ainsi d’une base vérifiable pour comparer les produits de la série.</p><p>Les données techniques mentionnent exclusivement les propriétés confirmées de cette variante. Aucune performance, utilisation, fonction ou pièce livrée non indiquée n’est ajoutée. Si les caractéristiques documentées correspondent aux exigences, la référence SSST-M8-1m représente exactement la version décrite. La sélection reste donc compréhensible, propre à la variante et entièrement alignée sur les données sources disponibles.</p>",
+                "en": "<p><strong>SSST M8 threaded rod, 1m, A2 stainless steel</strong> is the specifically designated version with SKU SSST-M8-1m. This threaded rod is type SSST and made of A2 stainless steel. It has a M8 thread, a length of 1000mm and the standard designation 976-1. Tensile strength is documented as 700 N/mm². The decisive characteristics of this individual item are therefore clearly available without carrying over values from other variants.</p><p>Before ordering, check the stated dimensions, materials, connections and equipment details against the planned assembly. The exact SKU supports unambiguous assignment. Data from larger, smaller or differently equipped versions do not belong to this item and are deliberately not applied. This provides a verifiable basis for comparison within the product series.</p><p>The technical data list only the confirmed properties of this variant. Unstated performance figures, uses, functions or supplied components are not added. If the documented characteristics match the required specifications, SSST-M8-1m is precisely the version described. Product selection consequently remains understandable, variant-specific and fully aligned with the available source information.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Gewindestange SSST M8, 1m, Edelstahl A2 ist eine eindeutig bezeichnete Variante für die gezielte technische Auswahl. Diese Gewindestange ist als Typ SSST aus Edelstahl A2 ausgeführt. Sie hat das Gewinde M8, eine Länge von 1000mm und die Normangabe 976-1. Die Zugfestigkeit ist mit 700 N/mm² dokumentiert. Die strukturierte Darstellung von Artikelbezeichnung, technischen Daten und exakter SKU ermöglicht einen direkten Abgleich mit den benötigten Vorgaben. Nicht dokumentierte Merkmale werden dabei bewusst nicht vorausgesetzt.</p>",
+                "nl": "<p>Draadstang SSST M8, 1m, roestvast staal A2 is een eenduidig aangeduide variant voor een gerichte technische keuze. Deze draadstang is uitgevoerd als type SSST van roestvast staal A2. Zij heeft draad M8, een lengte van 1000mm en normaanduiding 976-1. De treksterkte is gedocumenteerd als 700 N/mm². De gestructureerde weergave van artikelnaam, technische gegevens en exacte SKU maakt een directe vergelijking met de benodigde eisen mogelijk. Niet-gedocumenteerde kenmerken worden daarbij bewust niet verondersteld.</p>",
+                "fr": "<p>Tige filetée SSST M8, 1m, acier inoxydable A2 est une variante clairement désignée pour une sélection technique précise. Cette tige filetée de type SSST est en acier inoxydable A2. Elle possède un filetage M8, une longueur de 1000mm et la norme 976-1. Sa résistance à la traction est documentée à 700 N/mm². La présentation structurée du nom, des données techniques et de la SKU exacte permet une comparaison directe avec les exigences. Les caractéristiques non documentées ne sont volontairement pas supposées.</p>",
+                "en": "<p>SSST M8 threaded rod, 1m, A2 stainless steel is an unambiguously designated variant for specific technical selection. This threaded rod is type SSST and made of A2 stainless steel. It has a M8 thread, a length of 1000mm and the standard designation 976-1. Tensile strength is documented as 700 N/mm². The structured presentation of item name, technical data and exact SKU enables direct comparison with the required specifications. Undocumented characteristics are deliberately not assumed.</p>"
+            },
+            "meta_title": {
+                "de": "Gewindestange SSST M8, 1m, Edelstahl A2",
+                "nl": "Draadstang SSST M8, 1m, roestvast staal A2",
+                "fr": "Tige filetée SSST M8, 1m, acier inoxydable A2",
+                "en": "SSST M8 threaded rod, 1m, A2 stainless steel"
+            },
+            "meta_description": {
+                "de": "Gewindestange SSST M8, 1m, Edelstahl A2 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➔ Jetzt bei Welafix kaufen!",
+                "nl": "Draadstang SSST M8, 1m, roestvast staal A2 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➔ Nu bij Welafix kopen!",
+                "fr": "Tige filetée SSST M8, 1m, acier inoxydable A2 | haute qualité ✅ ; livraison rapide ✅ ; durable ✅ ; ➔ Acheter chez Welafix !",
+                "en": "SSST M8 threaded rod, 1m, A2 stainless steel | high quality ✅; fast delivery ✅; durable ✅; ➔ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Typ",
+                        "wert": "SSST"
+                    },
+                    {
+                        "schluessel": "Gewindegröße",
+                        "wert": "M8"
+                    },
+                    {
+                        "schluessel": "Länge",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Zugfestigkeit",
+                        "wert": "700 N/mm²"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Edelstahl A2"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "SSST"
+                    },
+                    {
+                        "schluessel": "Draadmaat",
+                        "wert": "M8"
+                    },
+                    {
+                        "schluessel": "Lengte",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norm",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Treksterkte",
+                        "wert": "700 N/mm²"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Roestvast staal A2"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "SSST"
+                    },
+                    {
+                        "schluessel": "Dimension de filetage",
+                        "wert": "M8"
+                    },
+                    {
+                        "schluessel": "Longueur",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Norme",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Résistance à la traction",
+                        "wert": "700 N/mm²"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier inoxydable A2"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Type",
+                        "wert": "SSST"
+                    },
+                    {
+                        "schluessel": "Thread size",
+                        "wert": "M8"
+                    },
+                    {
+                        "schluessel": "Length",
+                        "wert": "1000mm"
+                    },
+                    {
+                        "schluessel": "Standard",
+                        "wert": "976-1"
+                    },
+                    {
+                        "schluessel": "Tensile strength",
+                        "wert": "700 N/mm²"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "A2 stainless steel"
+                    }
+                ]
+            }
+        }
+    ]
+}

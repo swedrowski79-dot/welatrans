@@ -1,0 +1,1290 @@
+{
+    "artikelname": {
+        "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt",
+        "nl": "GAKF-blokvanger met interne afstrijker, verzinkt",
+        "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé",
+        "en": "GAKF block trap with internal scraper, galvanized"
+    },
+    "werbetext": {
+        "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt</strong> umfasst mehrere eigenständig dokumentierte Varianten. Die Auswahl erfolgt anhand der exakten SKU und der jeweiligen technischen Werte. Verfügbar sind: GAKF-200, GAKF-250, GAKF-300, GAKF-350, GAKF-400, GAKF-450, GAKF-500, S-GAKF-225, S-GAKF-280, S-GAKF-550. Jede bestellbare Ausführung bleibt damit klar identifizierbar.</p><p>Die Serie bietet folgende Auswahlmerkmale: Nennweite: 200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm; Einbaulänge: 500mm; Material: Stahl; Beschichtung: verzinkt. Unterschiedliche Werte werden auf Masterebene zusammengefasst. Ein Bereich beschreibt die Auswahl zwischen Varianten und gilt nicht automatisch vollständig für jeden Einzelartikel. Gemeinsame Angaben werden einmal genannt; nicht belegte Eigenschaften werden nicht ergänzt.</p><p>Für die Bestellung sollte zunächst die gewünschte Ausführung bestimmt und anschließend ihre SKU mit den eigenen Daten geprüft werden. So lassen sich Maße, Materialien, Leistungen, Anschlüsse oder Bauformen vergleichen, ohne Werte zwischen Modellen zu vermischen. Der Master bietet einen strukturierten Überblick. Jeder Slave bleibt ausschließlich mit seinen tatsächlich dokumentierten Fakten beschrieben und kann unabhängig vom Mastertext eindeutig ausgewählt werden.</p>",
+        "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt</strong> omvat meerdere zelfstandig gedocumenteerde varianten. De keuze gebeurt volgens de exacte SKU en de betreffende technische waarden. Beschikbaar zijn: GAKF-200, GAKF-250, GAKF-300, GAKF-350, GAKF-400, GAKF-450, GAKF-500, S-GAKF-225, S-GAKF-280, S-GAKF-550. Iedere bestelbare uitvoering blijft daarmee duidelijk herkenbaar.</p><p>De serie biedt deze selectiegegevens: Nominale diameter: 200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm; Inbouwlengte: 500mm; Materiaal: Staal; Coating: verzinkt. Verschillende waarden worden op masterniveau samengevat. Een bereik beschrijft de keuze tussen varianten en geldt niet automatisch volledig voor ieder artikel. Gemeenschappelijke informatie wordt eenmaal genoemd en onbevestigde eigenschappen worden niet toegevoegd.</p><p>Bepaal voor bestelling eerst de gewenste uitvoering en controleer daarna de SKU met haar eigen gegevens. Zo kunnen afmetingen, materialen, prestaties, aansluitingen of vormen worden vergeleken zonder waarden tussen modellen te vermengen. Het masterartikel biedt een gestructureerd overzicht. Iedere slave blijft uitsluitend met de werkelijk gedocumenteerde feiten beschreven en kan onafhankelijk van de mastertekst eenduidig worden gekozen.</p>",
+        "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé</strong> comprend plusieurs variantes documentées séparément. La sélection repose sur la SKU exacte et les valeurs correspondantes. Références disponibles: GAKF-200, GAKF-250, GAKF-300, GAKF-350, GAKF-400, GAKF-450, GAKF-500, S-GAKF-225, S-GAKF-280, S-GAKF-550. Chaque exécution reste clairement identifiable.</p><p>La série propose les critères suivants: Diamètre nominal: 200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm; Longueur de montage: 500mm; Matériau: Acier; Revêtement: galvanisé. Les valeurs différentes sont regroupées au niveau maître. Une plage décrit le choix entre variantes et ne s’applique pas entièrement à chaque article. Les données communes sont indiquées une fois et aucun élément non confirmé n’est ajouté.</p><p>Avant la commande, vérifiez la version souhaitée, sa SKU et ses propres données. Dimensions, matériaux, performances ou raccordements peuvent être comparés sans mélanger les modèles. Le maître fournit une vue structurée, tandis que chaque variante reste limitée aux faits documentés.</p>",
+        "en": "<p><strong>GAKF block trap with internal scraper, galvanized</strong> comprises several independently documented variants. Selection uses the exact SKU and relevant technical values. Available references are: GAKF-200, GAKF-250, GAKF-300, GAKF-350, GAKF-400, GAKF-450, GAKF-500, S-GAKF-225, S-GAKF-280, S-GAKF-550. Every orderable version consequently remains clearly identifiable.</p><p>The series provides these selection details: Nominal diameter: 200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm; Installation length: 500mm; Material: Steel; Coating: galvanized. Differing values are summarized at master level. A range describes choices between variants and does not automatically apply in full to every article. Shared data are stated once, while unsupported properties are not added.</p><p>Before ordering, first determine the required version and then check its SKU with its own data. Dimensions, materials, performance figures, connections or shapes can consequently be compared without mixing values between models. The master provides a structured overview. Each variant remains limited to its actually documented facts and can be selected unambiguously without depending on the master text.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt umfasst mehrere separat dokumentierte Varianten. Die technische Auswahl enthält: Nennweite: 200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm; Einbaulänge: 500mm. Diese Angaben fassen die Serie zusammen und stellen keine vollständige Eigenschaftsliste jedes Einzelartikels dar. Für eine genaue Bestellung ist stets die konkrete SKU mit ihren eigenen Werten zu prüfen. Nicht dokumentierte Merkmale werden nicht ergänzt.</p>",
+        "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt omvat meerdere afzonderlijk gedocumenteerde varianten. De technische keuze bevat: Nominale diameter: 200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm; Inbouwlengte: 500mm. Deze informatie vat de serie samen en vormt geen volledige eigenschappenlijst van ieder afzonderlijk artikel. Controleer voor een exacte bestelling steeds de concrete SKU met haar eigen waarden. Niet gedocumenteerde kenmerken worden niet toegevoegd.</p>",
+        "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé comprend plusieurs variantes documentées séparément. La sélection technique inclut: Diamètre nominal: 200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm; Longueur de montage: 500mm. Ces informations résument la série et ne constituent pas la liste complète de chaque article. Pour une commande précise, vérifiez toujours la SKU concrète avec ses propres valeurs. Aucune caractéristique absente n’est ajoutée.</p>",
+        "en": "<p>GAKF block trap with internal scraper, galvanized comprises several separately documented variants. The technical selection includes: Nominal diameter: 200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm; Installation length: 500mm. This information summarizes the series and is not a complete property list for every individual article. For accurate ordering, always check the specific SKU together with its own values. Undocumented characteristics are not added.</p>"
+    },
+    "meta_title": {
+        "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt",
+        "nl": "GAKF-blokvanger met interne afstrijker, verzinkt",
+        "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé",
+        "en": "GAKF block trap with internal scraper, galvanized"
+    },
+    "meta_description": {
+        "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+        "nl": "GAKF-blokvanger met interne afstrijker, verzinkt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+        "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+        "en": "GAKF block trap with internal scraper, galvanized | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite",
+                "wert": "200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm"
+            },
+            {
+                "schluessel": "Einbaulänge",
+                "wert": "500mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+            },
+            {
+                "schluessel": "Rohranschluß",
+                "wert": "Bord für Spannschelle"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale diameter",
+                "wert": "200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm"
+            },
+            {
+                "schluessel": "Inbouwlengte",
+                "wert": "500mm"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Staal"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "verzinkt"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+            },
+            {
+                "schluessel": "Buisaansluiting",
+                "wert": "rand voor spanklem"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal",
+                "wert": "200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm"
+            },
+            {
+                "schluessel": "Longueur de montage",
+                "wert": "500mm"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Acier"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "galvanisé"
+            },
+            {
+                "schluessel": "Exécution",
+                "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+            },
+            {
+                "schluessel": "Raccord de tube",
+                "wert": "bord pour collier de serrage"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal diameter",
+                "wert": "200mm, 250mm, 300mm, 350mm, 400mm, 450mm, 500mm"
+            },
+            {
+                "schluessel": "Installation length",
+                "wert": "500mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Steel"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanized"
+            },
+            {
+                "schluessel": "Design",
+                "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+            },
+            {
+                "schluessel": "Pipe connection",
+                "wert": "rim for clamping collar"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "GAKF-200",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-200",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-200",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-200",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-200"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-200</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für GAKF-200: Nennweite: 200mm; Einbaulänge: 500mm; Material: Stahl; Beschichtung: verzinkt; Ausführung: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Rohranschluß: Bord für Spannschelle. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich GAKF-200 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-200</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor GAKF-200: Nominale diameter: 200mm; Inbouwlengte: 500mm; Materiaal: Staal; Coating: verzinkt; Uitvoering: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Buisaansluiting: rand voor spanklem. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is GAKF-200 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-200</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour GAKF-200: Diamètre nominal: 200mm; Longueur de montage: 500mm; Matériau: Acier; Revêtement: galvanisé; Exécution: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Raccord de tube: bord pour collier de serrage. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi GAKF-200 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – GAKF-200</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For GAKF-200, the source states: Nominal diameter: 200mm; Installation length: 500mm; Material: Steel; Coating: galvanized; Design: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Pipe connection: rim for clamping collar. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes GAKF-200 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU GAKF-200 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 200mm; Einbaulänge: 500mm; Material: Stahl. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU GAKF-200 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Nominale diameter: 200mm; Inbouwlengte: 500mm; Materiaal: Staal. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU GAKF-200. La source définit cette variante ainsi: Diamètre nominal: 200mm; Longueur de montage: 500mm; Matériau: Acier. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU GAKF-200. The source defines this specific variant through: Nominal diameter: 200mm; Installation length: 500mm; Material: Steel. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-200",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-200",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-200",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-200"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-200 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-200 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-200 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-200 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "200mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Rohranschluß",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "200mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "rand voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "200mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "200mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "rim for clamping collar"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "GAKF-250",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-250",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-250",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-250",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-250"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-250</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für GAKF-250: Nennweite: 250mm; Einbaulänge: 500mm; Material: Stahl; Beschichtung: verzinkt; Ausführung: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Rohranschluß: Bord für Spannschelle. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich GAKF-250 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-250</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor GAKF-250: Nominale diameter: 250mm; Inbouwlengte: 500mm; Materiaal: Staal; Coating: verzinkt; Uitvoering: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Buisaansluiting: rand voor spanklem. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is GAKF-250 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-250</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour GAKF-250: Diamètre nominal: 250mm; Longueur de montage: 500mm; Matériau: Acier; Revêtement: galvanisé; Exécution: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Raccord de tube: bord pour collier de serrage. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi GAKF-250 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – GAKF-250</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For GAKF-250, the source states: Nominal diameter: 250mm; Installation length: 500mm; Material: Steel; Coating: galvanized; Design: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Pipe connection: rim for clamping collar. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes GAKF-250 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU GAKF-250 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 250mm; Einbaulänge: 500mm; Material: Stahl. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU GAKF-250 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Nominale diameter: 250mm; Inbouwlengte: 500mm; Materiaal: Staal. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU GAKF-250. La source définit cette variante ainsi: Diamètre nominal: 250mm; Longueur de montage: 500mm; Matériau: Acier. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU GAKF-250. The source defines this specific variant through: Nominal diameter: 250mm; Installation length: 500mm; Material: Steel. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-250",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-250",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-250",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-250"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-250 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-250 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-250 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-250 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Rohranschluß",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "rand voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "250mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "rim for clamping collar"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "GAKF-300",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-300",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-300",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-300",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-300"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-300</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für GAKF-300: Nennweite: 300mm; Einbaulänge: 500mm; Material: Stahl; Beschichtung: verzinkt; Ausführung: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Rohranschluß: Bord für Spannschelle. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich GAKF-300 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-300</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor GAKF-300: Nominale diameter: 300mm; Inbouwlengte: 500mm; Materiaal: Staal; Coating: verzinkt; Uitvoering: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Buisaansluiting: rand voor spanklem. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is GAKF-300 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-300</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour GAKF-300: Diamètre nominal: 300mm; Longueur de montage: 500mm; Matériau: Acier; Revêtement: galvanisé; Exécution: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Raccord de tube: bord pour collier de serrage. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi GAKF-300 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – GAKF-300</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For GAKF-300, the source states: Nominal diameter: 300mm; Installation length: 500mm; Material: Steel; Coating: galvanized; Design: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Pipe connection: rim for clamping collar. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes GAKF-300 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU GAKF-300 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 300mm; Einbaulänge: 500mm; Material: Stahl. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU GAKF-300 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Nominale diameter: 300mm; Inbouwlengte: 500mm; Materiaal: Staal. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU GAKF-300. La source définit cette variante ainsi: Diamètre nominal: 300mm; Longueur de montage: 500mm; Matériau: Acier. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU GAKF-300. The source defines this specific variant through: Nominal diameter: 300mm; Installation length: 500mm; Material: Steel. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-300",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-300",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-300",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-300"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-300 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-300 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-300 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-300 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "300mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Rohranschluß",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "300mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "rand voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "300mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "300mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "rim for clamping collar"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "GAKF-350",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-350",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-350",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-350",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-350"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-350</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für GAKF-350: Nennweite: 350mm; Einbaulänge: 500mm; Material: Stahl; Beschichtung: verzinkt; Ausführung: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Rohranschluß: Bord für Spannschelle. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich GAKF-350 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-350</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor GAKF-350: Nominale diameter: 350mm; Inbouwlengte: 500mm; Materiaal: Staal; Coating: verzinkt; Uitvoering: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Buisaansluiting: rand voor spanklem. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is GAKF-350 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-350</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour GAKF-350: Diamètre nominal: 350mm; Longueur de montage: 500mm; Matériau: Acier; Revêtement: galvanisé; Exécution: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Raccord de tube: bord pour collier de serrage. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi GAKF-350 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – GAKF-350</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For GAKF-350, the source states: Nominal diameter: 350mm; Installation length: 500mm; Material: Steel; Coating: galvanized; Design: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Pipe connection: rim for clamping collar. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes GAKF-350 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU GAKF-350 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 350mm; Einbaulänge: 500mm; Material: Stahl. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU GAKF-350 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Nominale diameter: 350mm; Inbouwlengte: 500mm; Materiaal: Staal. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU GAKF-350. La source définit cette variante ainsi: Diamètre nominal: 350mm; Longueur de montage: 500mm; Matériau: Acier. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU GAKF-350. The source defines this specific variant through: Nominal diameter: 350mm; Installation length: 500mm; Material: Steel. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-350",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-350",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-350",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-350"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-350 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-350 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-350 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-350 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "350mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Rohranschluß",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "350mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "rand voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "350mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "350mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "rim for clamping collar"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "GAKF-400",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-400",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-400",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-400",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-400"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-400</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für GAKF-400: Nennweite: 400mm; Einbaulänge: 500mm; Material: Stahl; Beschichtung: verzinkt; Ausführung: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Rohranschluß: Bord für Spannschelle. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich GAKF-400 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-400</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor GAKF-400: Nominale diameter: 400mm; Inbouwlengte: 500mm; Materiaal: Staal; Coating: verzinkt; Uitvoering: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Buisaansluiting: rand voor spanklem. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is GAKF-400 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-400</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour GAKF-400: Diamètre nominal: 400mm; Longueur de montage: 500mm; Matériau: Acier; Revêtement: galvanisé; Exécution: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Raccord de tube: bord pour collier de serrage. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi GAKF-400 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – GAKF-400</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For GAKF-400, the source states: Nominal diameter: 400mm; Installation length: 500mm; Material: Steel; Coating: galvanized; Design: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Pipe connection: rim for clamping collar. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes GAKF-400 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU GAKF-400 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 400mm; Einbaulänge: 500mm; Material: Stahl. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU GAKF-400 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Nominale diameter: 400mm; Inbouwlengte: 500mm; Materiaal: Staal. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU GAKF-400. La source définit cette variante ainsi: Diamètre nominal: 400mm; Longueur de montage: 500mm; Matériau: Acier. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU GAKF-400. The source defines this specific variant through: Nominal diameter: 400mm; Installation length: 500mm; Material: Steel. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-400",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-400",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-400",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-400"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-400 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-400 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-400 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-400 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Rohranschluß",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "rand voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "400mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "rim for clamping collar"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "GAKF-450",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-450",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-450",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-450",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-450"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-450</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für GAKF-450: Nennweite: 450mm; Einbaulänge: 500mm; Material: Stahl; Beschichtung: verzinkt; Ausführung: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Rohranschluß: Bord für Spannschelle. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich GAKF-450 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-450</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor GAKF-450: Nominale diameter: 450mm; Inbouwlengte: 500mm; Materiaal: Staal; Coating: verzinkt; Uitvoering: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Buisaansluiting: rand voor spanklem. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is GAKF-450 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-450</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour GAKF-450: Diamètre nominal: 450mm; Longueur de montage: 500mm; Matériau: Acier; Revêtement: galvanisé; Exécution: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Raccord de tube: bord pour collier de serrage. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi GAKF-450 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – GAKF-450</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For GAKF-450, the source states: Nominal diameter: 450mm; Installation length: 500mm; Material: Steel; Coating: galvanized; Design: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Pipe connection: rim for clamping collar. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes GAKF-450 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU GAKF-450 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 450mm; Einbaulänge: 500mm; Material: Stahl. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU GAKF-450 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Nominale diameter: 450mm; Inbouwlengte: 500mm; Materiaal: Staal. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU GAKF-450. La source définit cette variante ainsi: Diamètre nominal: 450mm; Longueur de montage: 500mm; Matériau: Acier. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU GAKF-450. The source defines this specific variant through: Nominal diameter: 450mm; Installation length: 500mm; Material: Steel. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-450",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-450",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-450",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-450"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-450 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-450 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-450 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-450 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Rohranschluß",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "rand voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "450mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "rim for clamping collar"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "GAKF-500",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-500",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-500",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-500",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-500"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-500</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für GAKF-500: Nennweite: 500mm; Einbaulänge: 500mm; Material: Stahl; Beschichtung: verzinkt; Ausführung: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Rohranschluß: Bord für Spannschelle. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich GAKF-500 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-500</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen.</p><p>De bron noemt voor GAKF-500: Nominale diameter: 500mm; Inbouwlengte: 500mm; Materiaal: Staal; Coating: verzinkt; Uitvoering: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Buisaansluiting: rand voor spanklem. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is GAKF-500 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-500</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour GAKF-500: Diamètre nominal: 500mm; Longueur de montage: 500mm; Matériau: Acier; Revêtement: galvanisé; Exécution: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Raccord de tube: bord pour collier de serrage. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi GAKF-500 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – GAKF-500</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article.</p><p>For GAKF-500, the source states: Nominal diameter: 500mm; Installation length: 500mm; Material: Steel; Coating: galvanized; Design: mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall; Pipe connection: rim for clamping collar. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes GAKF-500 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU GAKF-500 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Nennweite: 500mm; Einbaulänge: 500mm; Material: Stahl. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU GAKF-500 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Nominale diameter: 500mm; Inbouwlengte: 500mm; Materiaal: Staal. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU GAKF-500. La source définit cette variante ainsi: Diamètre nominal: 500mm; Longueur de montage: 500mm; Matériau: Acier. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU GAKF-500. The source defines this specific variant through: Nominal diameter: 500mm; Installation length: 500mm; Material: Steel. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-500",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-500",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-500",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-500"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – GAKF-500 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – GAKF-500 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – GAKF-500 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – GAKF-500 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Rohranschluß",
+                        "wert": "Bord für Spannschelle"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Buisaansluiting",
+                        "wert": "rand voor spanklem"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Exécution",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Raccord de tube",
+                        "wert": "bord pour collier de serrage"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanized"
+                    },
+                    {
+                        "schluessel": "Design",
+                        "wert": "mit innenliegedem Abstreifer, autom. Entleerung durch Druckabfall"
+                    },
+                    {
+                        "schluessel": "Pipe connection",
+                        "wert": "rim for clamping collar"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "S-GAKF-225",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-225",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-225",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-225",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-225"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-225</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für S-GAKF-225: Einbaulänge: 500mm. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich S-GAKF-225 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-225</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p><p>De bron noemt voor S-GAKF-225: Inbouwlengte: 500mm. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is S-GAKF-225 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-225</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour S-GAKF-225: Longueur de montage: 500mm. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi S-GAKF-225 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – S-GAKF-225</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article. This presentation supports transparent and focused product selection.</p><p>For S-GAKF-225, the source states: Installation length: 500mm. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles. This presentation supports transparent and focused product selection.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes S-GAKF-225 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version. This presentation supports transparent and focused product selection.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU S-GAKF-225 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Einbaulänge: 500mm. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU S-GAKF-225 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Inbouwlengte: 500mm. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU S-GAKF-225. La source définit cette variante ainsi: Longueur de montage: 500mm. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU S-GAKF-225. The source defines this specific variant through: Installation length: 500mm. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-225",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-225",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-225",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-225"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-225 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-225 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-225 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-225 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "S-GAKF-280",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-280",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-280",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-280",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-280"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-280</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für S-GAKF-280: Einbaulänge: 500mm. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich S-GAKF-280 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-280</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p><p>De bron noemt voor S-GAKF-280: Inbouwlengte: 500mm. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is S-GAKF-280 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-280</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour S-GAKF-280: Longueur de montage: 500mm. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi S-GAKF-280 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – S-GAKF-280</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article. This presentation supports transparent and focused product selection.</p><p>For S-GAKF-280, the source states: Installation length: 500mm. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles. This presentation supports transparent and focused product selection.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes S-GAKF-280 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version. This presentation supports transparent and focused product selection.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU S-GAKF-280 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Einbaulänge: 500mm. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU S-GAKF-280 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Inbouwlengte: 500mm. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU S-GAKF-280. La source définit cette variante ainsi: Longueur de montage: 500mm. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU S-GAKF-280. The source defines this specific variant through: Installation length: 500mm. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-280",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-280",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-280",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-280"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-280 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-280 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-280 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-280 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "S-GAKF-550",
+            "artikelname": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-550",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-550",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-550",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-550"
+            },
+            "werbetext": {
+                "de": "<p><strong>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-550</strong> ist die konkret dokumentierte Ausführung dieser Produktserie. Die unveränderte SKU und die individuellen technischen Angaben ermöglichen eine eindeutige Zuordnung. Werte anderer Größen oder Modelle werden nicht auf diesen Artikel übertragen.</p><p>Die Quelle nennt für S-GAKF-550: Einbaulänge: 500mm. Diese Kombination gilt ausschließlich für diese Variante. Maße, Werkstoffe, Leistungen, Anschlüsse und Ausführungsdetails werden nur übernommen, wenn sie tatsächlich dokumentiert sind. Fehlende Eigenschaften werden nicht ergänzt oder aus ähnlichen Artikeln abgeleitet.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. So lässt sich S-GAKF-550 sicher von den weiteren Varianten unterscheiden. Ein Masterbereich ist keine zusätzliche Eigenschaft dieses Einzelartikels. Ausschlaggebend bleibt allein die konkrete Kombination der genannten Fakten. Der Eintrag ist dadurch eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt. Dies schafft eine klare Grundlage für die Auswahl der exakt bezeichneten Ausführung.</p>",
+                "nl": "<p><strong>GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-550</strong> is de concreet gedocumenteerde uitvoering van deze productserie. De ongewijzigde SKU en individuele technische gegevens maken een eenduidige toewijzing mogelijk. Waarden van andere maten of modellen worden niet op dit artikel overgedragen. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p><p>De bron noemt voor S-GAKF-550: Inbouwlengte: 500mm. Deze combinatie geldt uitsluitend voor deze variant. Afmetingen, materialen, prestaties, aansluitingen en uitvoeringsdetails worden alleen overgenomen wanneer ze werkelijk zijn gedocumenteerd. Ontbrekende eigenschappen worden niet toegevoegd of uit vergelijkbare artikelen afgeleid. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Zo is S-GAKF-550 betrouwbaar van de overige varianten te onderscheiden. Een masterbereik vormt geen extra eigenschap van dit afzonderlijke artikel. Alleen de concrete combinatie van de genoemde feiten is bepalend. De vermelding blijft daardoor zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens. Dit biedt een duidelijke basis voor de keuze van de exact aangeduide uitvoering. Deze presentatie ondersteunt een transparante en gerichte productkeuze.</p>",
+                "fr": "<p><strong>Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-550</strong> est l’exécution précisément documentée de cette série. La SKU inchangée et les données individuelles assurent une affectation claire. Les valeurs des autres tailles ou modèles ne sont pas transférées à cet article.</p><p>La source indique pour S-GAKF-550: Longueur de montage: 500mm. Cette combinaison concerne uniquement cette variante. Dimensions, matériaux, performances, raccordements et détails ne sont repris que lorsqu’ils sont documentés. Aucune propriété manquante n’est ajoutée ou déduite d’articles semblables.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs. Vous distinguerez ainsi S-GAKF-550 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. Seule la combinaison concrète des faits cités est déterminante. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies. Elle offre ainsi une base claire pour sélectionner correctement l’exécution exactement désignée.</p>",
+                "en": "<p><strong>GAKF block trap with internal scraper, galvanized – S-GAKF-550</strong> is the specifically documented version in this product series. Its unchanged SKU and individual technical data provide unambiguous assignment. Values from other sizes or models are not transferred to this article. This presentation supports transparent and focused product selection.</p><p>For S-GAKF-550, the source states: Installation length: 500mm. This combination applies only to this variant. Dimensions, materials, performance figures, connections and design details are retained solely when documented. Missing properties are neither added nor inferred from similar articles. This presentation supports transparent and focused product selection.</p><p>Before ordering, check the designation, SKU and every listed value together. This reliably distinguishes S-GAKF-550 from the other variants. A master-level range is not an additional property of this individual article. Only the specific combination of stated facts is decisive. The entry consequently remains understandable on its own, technically traceable and fully limited to the supplied source data. It provides a clear basis for selecting the exactly identified version. This presentation supports transparent and focused product selection.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt wird exakt unter der SKU S-GAKF-550 geführt. Die konkrete Variante ist durch folgende Quelldaten bestimmt: Einbaulänge: 500mm. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Größen und Ausführungen. Nicht dokumentierte Eigenschaften bleiben ungenannt. Die Auswahl beruht damit ausschließlich auf den gelieferten technischen Angaben und der unveränderten Artikelnummer.</p>",
+                "nl": "<p>GAKF-blokvanger met interne afstrijker, verzinkt wordt exact onder SKU S-GAKF-550 gevoerd. De concrete variant wordt bepaald door deze brongegevens: Inbouwlengte: 500mm. De waarden maken een gerichte afbakening van andere maten en uitvoeringen mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld. De keuze berust daardoor uitsluitend op de verstrekte technische informatie en het ongewijzigde artikelnummer.</p>",
+                "fr": "<p>Séparateur de blocs GAKF avec racleur intérieur, galvanisé porte exactement la SKU S-GAKF-550. La source définit cette variante ainsi: Longueur de montage: 500mm. Ces valeurs permettent de la distinguer des autres tailles et exécutions. Les propriétés non documentées restent absentes. La sélection repose donc exclusivement sur les informations techniques fournies et sur la référence inchangée.</p>",
+                "en": "<p>GAKF block trap with internal scraper, galvanized is listed exactly under SKU S-GAKF-550. The source defines this specific variant through: Installation length: 500mm. These values distinguish it from other sizes and versions. Undocumented properties remain omitted. Selection consequently rests exclusively on the supplied technical information and the unchanged article number.</p>"
+            },
+            "meta_title": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-550",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-550",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-550",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-550"
+            },
+            "meta_description": {
+                "de": "Klotzfänger GAKF mit innenliegendem Abstreifer, verzinkt – S-GAKF-550 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "GAKF-blokvanger met interne afstrijker, verzinkt – S-GAKF-550 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Séparateur de blocs GAKF avec racleur intérieur, galvanisé – S-GAKF-550 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "GAKF block trap with internal scraper, galvanized – S-GAKF-550 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Einbaulänge",
+                        "wert": "500mm"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Inbouwlengte",
+                        "wert": "500mm"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Longueur de montage",
+                        "wert": "500mm"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Installation length",
+                        "wert": "500mm"
+                    }
+                ]
+            }
+        }
+    ]
+}

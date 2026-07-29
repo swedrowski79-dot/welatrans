@@ -1,0 +1,526 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GABEP-000",
+    "master": [
+        {
+            "artikelnummer": "GABEP-000",
+            "artikelname": "Bogen (Ø080-400) gepresst mit Bord, verzinkt",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt",
+            "afs_artikel_id": 51387,
+            "meta_title": "Bogen (Ø080-400) gepresst mit Bord, verzinkt",
+            "meta_description": "Bogen (Ø080-400) gepresst mit Bord, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-080-30-verz",
+            "artikelname": "Bogen-GABEP-NW080-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 80mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1133,
+            "meta_title": "Bogen-GABEP-NW080-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW080-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-080-45-verz",
+            "artikelname": "Bogen-GABEP-NW080-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 80mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1111,
+            "meta_title": "Bogen-GABEP-NW080-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW080-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-080-60-R1D-verz",
+            "artikelname": "Bogen-GABEP-NW080-60°-R=1D-verzinkt-gepresst",
+            "kurzbeschreibung": "Bogen GABEP NW080 60° gepresst t=1,5mm verzinkt mit E-Bord Radius=1,0xD",
+            "afs_artikel_id": 61479,
+            "meta_title": "Bogen-GABEP-NW080-60°-R=1D-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW080-60°-R=1D-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-080-60-verz",
+            "artikelname": "Bogen-GABEP-NW080-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 80mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1089,
+            "meta_title": "Bogen-GABEP-NW080-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW080-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-080-90-R1D-verz",
+            "artikelname": "Bogen-GABEP-NW080-90°-R=1D-verzinkt-gepresst",
+            "kurzbeschreibung": "Bogen GABEP NW080 90° gepresst verzinkt mit E-Bord Radius=1,0xD",
+            "afs_artikel_id": 61480,
+            "meta_title": "Bogen-GABEP-NW080-90°-R=1D-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW080-90°-R=1D-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-080-90-verz",
+            "artikelname": "Bogen-GABEP-NW080-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 80mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1067,
+            "meta_title": "Bogen-GABEP-NW080-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW080-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-100-30verz",
+            "artikelname": "Bogen-GABEP-NW100-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 100mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39974,
+            "meta_title": "Bogen-GABEP-NW100-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW100-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-100-45verz",
+            "artikelname": "Bogen-GABEP-NW100-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 100mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39993,
+            "meta_title": "Bogen-GABEP-NW100-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW100-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-100-60-R1D-verz",
+            "artikelname": "Bogen-GABEP-NW100-60°-R=1D-verzinkt-gepresst",
+            "kurzbeschreibung": "Bogen GABEP NW100 60° gepresst t=1,5mm verzinkt mit E-Bord Radius=1,0xD",
+            "afs_artikel_id": 63506,
+            "meta_title": "Bogen-GABEP-NW100-60°-R=1D-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW100-60°-R=1D-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-100-60verz",
+            "artikelname": "Bogen-GABEP-NW100-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 100mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40011,
+            "meta_title": "Bogen-GABEP-NW100-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW100-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-100-90-R1D-verz",
+            "artikelname": "Bogen-GABEP-NW100-90°-R=1D-verzinkt-gepresst",
+            "kurzbeschreibung": "Bogen GABEP NW100 90° gepresst t=1,5mm verzinkt mit E-Bord Radius=1,0xD",
+            "afs_artikel_id": 62007,
+            "meta_title": "Bogen-GABEP-NW100-90°-R=1D-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW100-90°-R=1D-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-100-90verz",
+            "artikelname": "Bogen-GABEP-NW100-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 100mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40025,
+            "meta_title": "Bogen-GABEP-NW100-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW100-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-120-30verz",
+            "artikelname": "Bogen-GABEP-NW120-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39975,
+            "meta_title": "Bogen-GABEP-NW120-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW120-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-120-45verz",
+            "artikelname": "Bogen-GABEP-NW120-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39994,
+            "meta_title": "Bogen-GABEP-NW120-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW120-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-120-60verz",
+            "artikelname": "Bogen-GABEP-NW120-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40012,
+            "meta_title": "Bogen-GABEP-NW120-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW120-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-120-90verz",
+            "artikelname": "Bogen-GABEP-NW120-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40026,
+            "meta_title": "Bogen-GABEP-NW120-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW120-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-125-30verz",
+            "artikelname": "Bogen-GABEP-NW125-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39976,
+            "meta_title": "Bogen-GABEP-NW125-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW125-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-125-45verz",
+            "artikelname": "Bogen-GABEP-NW125-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39995,
+            "meta_title": "Bogen-GABEP-NW125-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW125-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-125-60verz",
+            "artikelname": "Bogen-GABEP-NW125-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40013,
+            "meta_title": "Bogen-GABEP-NW125-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW125-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-125-90verz",
+            "artikelname": "Bogen-GABEP-NW125-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40027,
+            "meta_title": "Bogen-GABEP-NW125-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW125-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-140-30verz",
+            "artikelname": "Bogen-GABEP-NW140-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39977,
+            "meta_title": "Bogen-GABEP-NW140-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW140-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-140-45verz",
+            "artikelname": "Bogen-GABEP-NW140-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39996,
+            "meta_title": "Bogen-GABEP-NW140-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW140-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-140-60verz",
+            "artikelname": "Bogen-GABEP-NW140-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40014,
+            "meta_title": "Bogen-GABEP-NW140-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW140-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-140-90verz",
+            "artikelname": "Bogen-GABEP-NW140-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40028,
+            "meta_title": "Bogen-GABEP-NW140-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW140-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-150-30verz",
+            "artikelname": "Bogen-GABEP-NW150-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39978,
+            "meta_title": "Bogen-GABEP-NW150-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW150-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-150-45verz",
+            "artikelname": "Bogen-GABEP-NW150-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39997,
+            "meta_title": "Bogen-GABEP-NW150-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW150-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-150-60verz",
+            "artikelname": "Bogen-GABEP-NW150-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40015,
+            "meta_title": "Bogen-GABEP-NW150-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW150-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-150-90verz",
+            "artikelname": "Bogen-GABEP-NW150-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40029,
+            "meta_title": "Bogen-GABEP-NW150-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW150-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-160-30verz",
+            "artikelname": "Bogen-GABEP-NW160-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39979,
+            "meta_title": "Bogen-GABEP-NW160-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW160-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-160-45verz",
+            "artikelname": "Bogen-GABEP-NW160-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39998,
+            "meta_title": "Bogen-GABEP-NW160-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW160-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-160-60verz",
+            "artikelname": "Bogen-GABEP-NW160-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40016,
+            "meta_title": "Bogen-GABEP-NW160-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW160-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-160-90verz",
+            "artikelname": "Bogen-GABEP-NW160-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40030,
+            "meta_title": "Bogen-GABEP-NW160-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW160-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-180-30verz",
+            "artikelname": "Bogen-GABEP-NW180-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39980,
+            "meta_title": "Bogen-GABEP-NW180-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW180-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-180-45verz",
+            "artikelname": "Bogen-GABEP-NW180-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39999,
+            "meta_title": "Bogen-GABEP-NW180-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW180-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-180-60verz",
+            "artikelname": "Bogen-GABEP-NW180-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40017,
+            "meta_title": "Bogen-GABEP-NW180-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW180-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-180-90verz",
+            "artikelname": "Bogen-GABEP-NW180-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40031,
+            "meta_title": "Bogen-GABEP-NW180-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW180-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-200-30verz",
+            "artikelname": "Bogen-GABEP-NW200-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39981,
+            "meta_title": "Bogen-GABEP-NW200-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW200-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-200-45verz",
+            "artikelname": "Bogen-GABEP-NW200-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40003,
+            "meta_title": "Bogen-GABEP-NW200-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW200-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-200-60verz",
+            "artikelname": "Bogen-GABEP-NW200-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40018,
+            "meta_title": "Bogen-GABEP-NW200-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW200-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-200-90verz",
+            "artikelname": "Bogen-GABEP-NW200-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40032,
+            "meta_title": "Bogen-GABEP-NW200-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW200-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-225-30verz",
+            "artikelname": "Bogen-GABEP-NW225-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39982,
+            "meta_title": "Bogen-GABEP-NW225-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW225-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-225-45verz",
+            "artikelname": "Bogen-GABEP-NW225-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40004,
+            "meta_title": "Bogen-GABEP-NW225-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW225-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-225-60verz",
+            "artikelname": "Bogen-GABEP-NW225-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40019,
+            "meta_title": "Bogen-GABEP-NW225-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW225-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-225-90verz",
+            "artikelname": "Bogen-GABEP-NW225-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40033,
+            "meta_title": "Bogen-GABEP-NW225-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW225-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-250-30verz",
+            "artikelname": "Bogen-GABEP-NW250-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39983,
+            "meta_title": "Bogen-GABEP-NW250-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW250-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-250-45verz",
+            "artikelname": "Bogen-GABEP-NW250-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40005,
+            "meta_title": "Bogen-GABEP-NW250-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW250-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-250-60verz",
+            "artikelname": "Bogen-GABEP-NW250-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40020,
+            "meta_title": "Bogen-GABEP-NW250-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW250-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-250-90verz",
+            "artikelname": "Bogen-GABEP-NW250-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40034,
+            "meta_title": "Bogen-GABEP-NW250-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW250-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-300-30verz",
+            "artikelname": "Bogen-GABEP-NW300-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39984,
+            "meta_title": "Bogen-GABEP-NW300-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW300-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-300-45verz",
+            "artikelname": "Bogen-GABEP-NW300-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40006,
+            "meta_title": "Bogen-GABEP-NW300-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW300-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-300-60verz",
+            "artikelname": "Bogen-GABEP-NW300-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40021,
+            "meta_title": "Bogen-GABEP-NW300-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW300-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-300-90verz",
+            "artikelname": "Bogen-GABEP-NW300-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40035,
+            "meta_title": "Bogen-GABEP-NW300-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW300-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-315-30verz",
+            "artikelname": "Bogen-GABEP-NW315-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39985,
+            "meta_title": "Bogen-GABEP-NW315-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW315-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-315-45verz",
+            "artikelname": "Bogen-GABEP-NW315-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40007,
+            "meta_title": "Bogen-GABEP-NW315-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW315-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-315-60verz",
+            "artikelname": "Bogen-GABEP-NW315-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40022,
+            "meta_title": "Bogen-GABEP-NW315-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW315-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-315-90verz",
+            "artikelname": "Bogen-GABEP-NW315-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40036,
+            "meta_title": "Bogen-GABEP-NW315-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW315-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-350-30verz",
+            "artikelname": "Bogen-GABEP-NW350-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39986,
+            "meta_title": "Bogen-GABEP-NW350-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW350-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-350-45verz",
+            "artikelname": "Bogen-GABEP-NW350-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40008,
+            "meta_title": "Bogen-GABEP-NW350-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW350-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-350-60verz",
+            "artikelname": "Bogen-GABEP-NW350-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40023,
+            "meta_title": "Bogen-GABEP-NW350-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW350-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-350-90verz",
+            "artikelname": "Bogen-GABEP-NW350-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40037,
+            "meta_title": "Bogen-GABEP-NW350-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW350-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-400-30verz",
+            "artikelname": "Bogen-GABEP-NW400-30°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 30° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 39987,
+            "meta_title": "Bogen-GABEP-NW400-30°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW400-30°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-400-45verz",
+            "artikelname": "Bogen-GABEP-NW400-45°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 45° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40009,
+            "meta_title": "Bogen-GABEP-NW400-45°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW400-45°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-400-60verz",
+            "artikelname": "Bogen-GABEP-NW400-60°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 60° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40024,
+            "meta_title": "Bogen-GABEP-NW400-60°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW400-60°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABEP-400-90verz",
+            "artikelname": "Bogen-GABEP-NW400-90°-verzinkt-gepresst",
+            "kurzbeschreibung": "Pressbogen Typ GABEP, Radius 1,5D, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 90° Radius : 1,5D Ausführung : Bogen gepresst Material : Stahl, t=1mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 40038,
+            "meta_title": "Bogen-GABEP-NW400-90°-verzinkt-gepresst",
+            "meta_description": "Bogen-GABEP-NW400-90°-verzinkt-gepresst &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

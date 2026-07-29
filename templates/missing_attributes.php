@@ -1,7 +1,7 @@
 <div class="d-flex justify-content-between align-items-center mb-4">
     <div>
         <h1 class="h3 mb-1">Attributübersicht</h1>
-        <p class="text-muted mb-0">Eine Zeile pro Artikelattribut. Nur Deutsch wird aus AFS vorbefüllt, alle anderen Sprachen bleiben unvollständig bis zur manuellen Pflege.</p>
+        <p class="text-muted mb-0">Eine Zeile pro Eintrag aus `attribute_translations`. Der Status kommt direkt aus den Sprachspalten `de`, `en`, `fr`, `nl`.</p>
     </div>
     <div class="d-flex gap-2">
         <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#attributeNameExportModal">
@@ -21,30 +21,17 @@
         <form method="get" class="row g-3">
             <input type="hidden" name="page" value="missing-attributes">
             <input type="hidden" name="p" value="1">
-            <div class="col-md-2">
+            <div class="col-md-3">
                 <label for="overall_status" class="form-label">Status</label>
                 <select name="overall_status" id="overall_status" class="form-select">
                     <option value="">Alle</option>
                     <option value="completed" <?= $filters['overall_status'] === 'completed' ? 'selected' : '' ?>>Completed</option>
                     <option value="missing" <?= $filters['overall_status'] === 'missing' ? 'selected' : '' ?>>Missing</option>
-                    <option value="in_progress" <?= $filters['overall_status'] === 'in_progress' ? 'selected' : '' ?>>In Progress</option>
                 </select>
             </div>
-            <div class="col-md-2">
-                <label for="article_id" class="form-label">AFS-ID</label>
-                <input type="text" class="form-control" id="article_id" name="article_id" value="<?= e($filters['article_id']) ?>" placeholder="z. B. 53">
-            </div>
-            <div class="col-md-3">
-                <label for="article_number" class="form-label">Artikelnummer</label>
-                <input type="text" class="form-control" id="article_number" name="article_number" value="<?= e($filters['article_number']) ?>" placeholder="Artikelnummer">
-            </div>
-            <div class="col-md-2">
-                <label for="attribute_name" class="form-label">Attributname</label>
-                <input type="text" class="form-control" id="attribute_name" name="attribute_name" value="<?= e($filters['attribute_name']) ?>" placeholder="z. B. Durchmesser">
-            </div>
-            <div class="col-md-3">
-                <label for="attribute_value" class="form-label">Attributwert</label>
-                <input type="text" class="form-control" id="attribute_value" name="attribute_value" value="<?= e($filters['attribute_value']) ?>" placeholder="z. B. 450mm">
+            <div class="col-md-7">
+                <label for="source_text" class="form-label">Deutscher Attributname</label>
+                <input type="text" class="form-control" id="source_text" name="source_text" value="<?= e($filters['source_text']) ?>" placeholder="z. B. Durchmesser">
             </div>
             <div class="col-md-2">
                 <label for="page_size" class="form-label">Pro Seite</label>
@@ -56,7 +43,7 @@
                     <?php endforeach; ?>
                 </select>
             </div>
-            <div class="col-md-2 d-flex align-items-end gap-2">
+            <div class="col-md-2 d-flex align-items-end">
                 <button type="submit" class="btn btn-primary w-100">OK</button>
             </div>
         </form>
@@ -76,11 +63,6 @@
                     Es werden aktuell <strong><?= e((string) ($attributeNameExport['count'] ?? 0)) ?></strong> von insgesamt
                     <strong><?= e((string) ($attributeNameExport['total_count'] ?? 0)) ?></strong> offenen Attributen exportiert
                     (Batch-Größe: <?= e((string) ($attributeNameExport['batch_size'] ?? 200)) ?>).
-                    Kopiere diesen kompletten Block, füge ihn in ChatGPT ein und füge danach den JSON-Codeblock aus der Antwort unten wieder ein.
-                </p>
-                <p class="text-muted mb-3">
-                    Für alle offenen Attribute kannst du stattdessen oben <strong>Alle als Datei exportieren</strong> verwenden.
-                    Die Datei enthält bereits die komplette Anweisung für ChatGPT und alle offenen Einträge.
                 </p>
                 <div class="mb-0">
                     <div class="d-flex justify-content-between align-items-center mb-2">
@@ -105,11 +87,11 @@
                 <div class="modal-body">
                     <input type="hidden" name="action" value="import_attribute_name_translations">
                     <p class="text-muted">
-                        Füge hier den JSON-Codeblock von ChatGPT ein. Importiert werden Attributname und Attributwert.
+                        Füge hier den JSON-Codeblock von ChatGPT ein. Importiert werden Attributnamen direkt in `attribute_translations`.
                     </p>
                     <label class="form-label" for="attribute-name-import-json">JSON-Antwort</label>
                     <textarea class="form-control font-monospace" id="attribute-name-import-json" name="import_json" rows="20" placeholder='```json
-{"translations":[{"article_id":"53","sort_order":"1","translations":{"en":{"attribute_name":"Diameter","attribute_value":"450 mm"},"fr":{"attribute_name":"Diamètre","attribute_value":"450 mm"},"nl":{"attribute_name":"Diameter","attribute_value":"450 mm"}}}]}
+{"translations":[{"id":"53","translations":{"en":{"attribute_name":"Diameter"},"fr":{"attribute_name":"Diamètre"},"nl":{"attribute_name":"Diameter"}}}]}
 ```'></textarea>
                     <div class="form-text mb-3">Optional kannst du statt Einfügen auch direkt eine Antwortdatei von ChatGPT hochladen.</div>
                     <label class="form-label" for="attribute-name-import-file">Antwortdatei</label>
@@ -172,31 +154,24 @@ document.addEventListener('click', function (event) {
         <table class="table table-hover align-middle mb-0">
             <thead class="table-light">
             <tr>
-                <th>AFS-ID</th>
-                <th>Artikelnummer</th>
-                <th>Sortierung</th>
+                <th>ID</th>
                 <th>Attributname (DE)</th>
-                <th>Attributwert (DE)</th>
                 <th>Status</th>
                 <th>Sprachen</th>
-                <th>Detected</th>
-                <th>Last Checked</th>
+                <th>Quelle</th>
                 <th class="text-end">Aktion</th>
             </tr>
             </thead>
             <tbody>
             <?php if ($items === []): ?>
                 <tr>
-                    <td colspan="10" class="text-center text-muted py-4">Keine Einträge gefunden.</td>
+                    <td colspan="6" class="text-center text-muted py-4">Keine Einträge gefunden.</td>
                 </tr>
             <?php endif; ?>
             <?php foreach ($items as $item): ?>
                 <tr>
-                    <td><?= e($item['article_id']) ?></td>
-                    <td><?= e($item['article_number']) ?></td>
-                    <td><?= e($item['sort_order']) ?></td>
-                    <td><?= e($item['attribute_name']) ?></td>
-                    <td><?= e($item['attribute_value']) ?></td>
+                    <td><?= e($item['id']) ?></td>
+                    <td><?= e($item['source_text']) ?></td>
                     <td><span class="badge text-bg-<?= e(status_badge_class($item['overall_status'])) ?>"><?= e($item['overall_status']) ?></span></td>
                     <td>
                         <div class="d-flex flex-wrap gap-1">
@@ -205,12 +180,10 @@ document.addEventListener('click', function (event) {
                             <?php endforeach; ?>
                         </div>
                     </td>
-                    <td><?= e($item['detected_at']) ?></td>
-                    <td><?= e($item['last_checked_at']) ?></td>
+                    <td><?= e($item['source_directory']) ?></td>
                     <td class="text-end">
                         <a class="btn btn-sm btn-outline-primary" href="<?= e(url('attribute-edit', [
-                            'article_id' => $item['article_id'],
-                            'sort_order' => $item['sort_order'],
+                            'id' => $item['id'],
                             'language' => $item['edit_language'],
                         ])) ?>">Bearbeiten</a>
                     </td>

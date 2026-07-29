@@ -1,0 +1,595 @@
+{
+    "artikelname": {
+        "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert",
+        "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt",
+        "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé",
+        "en": "Steel wall bracket for extraction arm, painted dark grey"
+    },
+    "werbetext": {
+        "de": "<p><strong>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert</strong> umfasst mehrere klar getrennte Varianten. Die Auswahl erfolgt anhand der exakten Artikelnummer und der jeweils dokumentierten technischen Werte. Verfügbar sind: P07-01-0001, P07-01-0002, P07-01-0003, P07-01-0004, P07-01-0005. Damit bleibt jede bestellbare Ausführung eindeutig identifizierbar.</p><p>Die Serie bietet folgende Auswahlmerkmale: Nennweite: 75 mm, 125 mm, 160 mm, 200 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau; Nennweite laut Artikelname: 100 mm; Nennweite laut Kurzbeschreibung: 1000 mm. Unterschiedliche Angaben werden auf Masterebene zusammengefasst. Ein genannter Bereich beschreibt deshalb die verfügbaren Varianten und nicht automatisch jeden einzelnen Artikel. Gemeinsame Eigenschaften werden nur einmal ausgewiesen, nicht belegte Merkmale werden nicht ergänzt.</p><p>Für eine genaue Bestellung sollte zunächst die gewünschte Ausführung bestimmt und danach ihre konkrete SKU mit den eigenen Variantendaten abgeglichen werden. So lassen sich Maße, Formen, Materialien, Beschichtungen, Anschlüsse oder Ausführungen vergleichen, ohne Werte zwischen Modellen zu vermischen. Bei abweichenden Quellangaben bleiben beide Werte transparent sichtbar. Der Master bietet einen strukturierten Serienüberblick, während jeder Slave ausschließlich mit seinen tatsächlich gelieferten Fakten beschrieben wird.</p>",
+        "nl": "<p><strong>Wandhouder voor afzuigarm van staal, donkergrijs gelakt</strong> omvat meerdere duidelijk gescheiden varianten. De keuze gebeurt volgens het exacte artikelnummer en de individueel gedocumenteerde technische waarden. Beschikbaar zijn: P07-01-0001, P07-01-0002, P07-01-0003, P07-01-0004, P07-01-0005. Iedere bestelbare uitvoering blijft daardoor eenduidig herkenbaar.</p><p>De serie biedt deze selectiegegevens: Nominale diameter: 75 mm, 125 mm, 160 mm, 200 mm; Materiaal: Staal; Coating: gelakt, donkergrijs; Nominale diameter volgens artikelnaam: 100 mm; Nominale diameter volgens korte beschrijving: 1000 mm. Verschillende vermeldingen worden op masterniveau samengevat. Een bereik beschrijft daarom de beschikbare varianten en geldt niet automatisch voor ieder afzonderlijk artikel. Gemeenschappelijke kenmerken worden eenmaal weergegeven en onbevestigde eigenschappen worden niet toegevoegd.</p><p>Bepaal voor een exacte bestelling eerst de gewenste uitvoering en vergelijk daarna de concrete SKU met haar eigen variantgegevens. Zo zijn afmetingen, vormen, materialen, coatings, aansluitingen of uitvoeringen te vergelijken zonder waarden tussen modellen te vermengen. Bij afwijkende brongegevens blijven beide waarden transparant zichtbaar. Het masterartikel biedt een gestructureerd serieoverzicht, terwijl iedere slave uitsluitend met de werkelijk verstrekte feiten wordt beschreven.</p>",
+        "fr": "<p><strong>Support mural pour bras d’aspiration en acier, peint gris foncé</strong> comprend plusieurs variantes clairement séparées. La sélection repose sur la référence exacte et les valeurs techniques individuelles. Références disponibles: P07-01-0001, P07-01-0002, P07-01-0003, P07-01-0004, P07-01-0005. Chaque exécution reste ainsi identifiable sans ambiguïté.</p><p>La série propose les critères suivants: Diamètre nominal: 75 mm, 125 mm, 160 mm, 200 mm; Matériau: Acier; Revêtement: peint, gris foncé; Diamètre nominal selon le nom d’article: 100 mm; Diamètre nominal selon la description courte: 1000 mm. Les indications différentes sont regroupées au niveau maître. Une plage décrit donc les variantes disponibles et ne s’applique pas automatiquement à chaque article. Les propriétés communes sont indiquées une fois et aucun élément non confirmé n’est ajouté.</p><p>Pour commander précisément, déterminez la version souhaitée puis comparez sa SKU avec ses propres données. Dimensions, formes, matériaux, revêtements, raccords ou exécutions peuvent ainsi être comparés sans mélanger les modèles. Lorsque les champs sources divergent, les deux valeurs restent visibles. Le maître offre une vue structurée, tandis que chaque variante contient uniquement les faits réellement fournis.</p>",
+        "en": "<p><strong>Steel wall bracket for extraction arm, painted dark grey</strong> comprises several clearly separated variants. Selection uses the exact article number and individually documented technical values. Available references are: P07-01-0001, P07-01-0002, P07-01-0003, P07-01-0004, P07-01-0005. Every orderable version consequently remains unambiguous.</p><p>The series provides these selection details: Nominal diameter: 75 mm, 125 mm, 160 mm, 200 mm; Material: Steel; Coating: painted, dark grey; Nominal diameter according to article name: 100 mm; Nominal diameter according to short description: 1000 mm. Differing specifications are summarized at master level. A range therefore describes available variants and does not automatically apply to every individual article. Shared properties are listed once, while unsupported characteristics are not added.</p><p>For accurate ordering, first determine the required version and then compare its specific SKU with its own variant data. Dimensions, shapes, materials, coatings, connections or designs can consequently be compared without mixing values between models. Where source fields differ, both values remain transparently visible. The master provides a structured series overview, while each variant contains only the facts actually supplied.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert umfasst fünf eigenständig dokumentierte Varianten. Die technische Auswahl enthält: Nennweite: 75 mm, 125 mm, 160 mm, 200 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Angaben fassen die Serie zusammen und stellen keine vollständige Eigenschaftsliste jedes Einzelartikels dar. Für eine genaue Bestellung ist deshalb immer die konkrete SKU mit ihren eigenen Daten zu prüfen. Nicht belegte Werte werden nicht ergänzt.</p>",
+        "nl": "<p>Wandhouder voor afzuigarm van staal, donkergrijs gelakt omvat vijf zelfstandig gedocumenteerde varianten. De technische keuze bevat: Nominale diameter: 75 mm, 125 mm, 160 mm, 200 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. Deze informatie vat de serie samen en vormt geen volledige eigenschappenlijst van ieder afzonderlijk artikel. Controleer daarom voor een exacte bestelling steeds de concrete SKU met haar eigen gegevens. Niet bevestigde waarden worden niet toegevoegd.</p>",
+        "fr": "<p>Support mural pour bras d’aspiration en acier, peint gris foncé comprend cinq variantes documentées séparément. La sélection technique inclut: Diamètre nominal: 75 mm, 125 mm, 160 mm, 200 mm; Matériau: Acier; Revêtement: peint, gris foncé. Ces informations résument la série et ne constituent pas la liste complète de chaque article. Pour une commande précise, vérifiez toujours la SKU concrète avec ses propres données. Aucune valeur non confirmée n’est ajoutée.</p>",
+        "en": "<p>Steel wall bracket for extraction arm, painted dark grey comprises five independently documented variants. The technical selection includes: Nominal diameter: 75 mm, 125 mm, 160 mm, 200 mm; Material: Steel; Coating: painted, dark grey. This information summarizes the series and is not a complete property list for every individual article. For accurate ordering, always check the specific SKU together with its own data. Unsupported values are not added.</p>"
+    },
+    "meta_title": {
+        "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert",
+        "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt",
+        "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé",
+        "en": "Steel wall bracket for extraction arm, painted dark grey"
+    },
+    "meta_description": {
+        "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+        "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+        "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+        "en": "Steel wall bracket for extraction arm, painted dark grey | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite",
+                "wert": "75 mm, 125 mm, 160 mm, 200 mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "lackiert, Dunkelgrau"
+            },
+            {
+                "schluessel": "Nennweite laut Artikelname",
+                "wert": "100 mm"
+            },
+            {
+                "schluessel": "Nennweite laut Kurzbeschreibung",
+                "wert": "1000 mm"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale diameter",
+                "wert": "75 mm, 125 mm, 160 mm, 200 mm"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "Staal"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "gelakt, donkergrijs"
+            },
+            {
+                "schluessel": "Nominale diameter volgens artikelnaam",
+                "wert": "100 mm"
+            },
+            {
+                "schluessel": "Nominale diameter volgens korte beschrijving",
+                "wert": "1000 mm"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal",
+                "wert": "75 mm, 125 mm, 160 mm, 200 mm"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "Acier"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "peint, gris foncé"
+            },
+            {
+                "schluessel": "Diamètre nominal selon le nom d’article",
+                "wert": "100 mm"
+            },
+            {
+                "schluessel": "Diamètre nominal selon la description courte",
+                "wert": "1000 mm"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal diameter",
+                "wert": "75 mm, 125 mm, 160 mm, 200 mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Steel"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "painted, dark grey"
+            },
+            {
+                "schluessel": "Nominal diameter according to article name",
+                "wert": "100 mm"
+            },
+            {
+                "schluessel": "Nominal diameter according to short description",
+                "wert": "1000 mm"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "P07-01-0001",
+            "artikelname": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0001",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0001",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0001",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0001"
+            },
+            "werbetext": {
+                "de": "<p><strong>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0001</strong> ist die konkret dokumentierte Variante dieser Produktserie. Ihre exakte SKU bleibt unverändert und sorgt zusammen mit den individuellen technischen Angaben für eine eindeutige Zuordnung. So werden keine Werte anderer Größen oder Ausführungen auf diesen Artikel übertragen.</p><p>Die Quelle nennt für P07-01-0001 folgende Merkmale: Nennweite: 75 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Kombination beschreibt ausschließlich diese Variante. Technische Angaben werden weder ergänzt noch aus ähnlichen Produkten abgeleitet. Auch auffällige Abweichungen zwischen Artikelname und Kurzbeschreibung bleiben ausdrücklich getrennt sichtbar, wenn sie in der Quelle vorkommen.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. Dadurch lässt sich P07-01-0001 zuverlässig von den weiteren Varianten der Serie unterscheiden. Ein Bereich des Masterartikels stellt keine zusätzliche Eigenschaft dieses Einzelartikels dar. Die konkrete Kombination aus Bauform, Maßen, Material, Beschichtung, Anschluss oder Ausführung ist nur insoweit genannt, wie sie tatsächlich dokumentiert wurde. Der Eintrag bleibt damit eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt.</p>",
+                "nl": "<p><strong>Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0001</strong> is de concreet gedocumenteerde variant van deze productserie. De exacte SKU blijft ongewijzigd en zorgt samen met de individuele technische gegevens voor een eenduidige toewijzing. Zo worden geen waarden van andere maten of uitvoeringen op dit artikel overgedragen.</p><p>De bron noemt voor P07-01-0001 de volgende kenmerken: Nominale diameter: 75 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. Deze combinatie beschrijft uitsluitend deze variant. Technische informatie wordt niet aangevuld en niet uit vergelijkbare producten afgeleid. Opvallende verschillen tussen artikelnaam en korte beschrijving blijven uitdrukkelijk afzonderlijk zichtbaar wanneer ze in de bron voorkomen.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Daardoor is P07-01-0001 betrouwbaar van de overige varianten te onderscheiden. Een bereik van het masterartikel vormt geen extra eigenschap van dit afzonderlijke artikel. De concrete combinatie van vorm, afmetingen, materiaal, coating, aansluiting of uitvoering wordt alleen genoemd wanneer zij werkelijk is gedocumenteerd. De vermelding blijft daarmee zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens.</p>",
+                "fr": "<p><strong>Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0001</strong> est la variante précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Aucune valeur d’une autre taille ou version n’est transférée à cet article.</p><p>La source indique pour P07-01-0001: Diamètre nominal: 75 mm; Matériau: Acier; Revêtement: peint, gris foncé. Cette combinaison concerne uniquement cette variante. Les informations techniques ne sont pas complétées ni déduites de produits semblables. Les différences éventuelles entre le nom et la description courte restent explicitement séparées lorsqu’elles existent dans la source.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs indiquées. Vous distinguerez ainsi P07-01-0001 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. La combinaison de forme, dimensions, matériau, revêtement, raccord ou exécution est mentionnée uniquement si elle est documentée. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies.</p>",
+                "en": "<p><strong>Steel wall bracket for extraction arm, painted dark grey – P07-01-0001</strong> is the specifically documented variant in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or versions are therefore not transferred to this article.</p><p>For P07-01-0001, the source states: Nominal diameter: 75 mm; Material: Steel; Coating: painted, dark grey. This combination describes this variant only. Technical information is neither supplemented nor inferred from similar products. Any notable differences between the article name and short description remain explicitly separate whenever they occur in the source.</p><p>Before ordering, check the product designation, SKU and every stated value together. This reliably distinguishes P07-01-0001 from the remaining variants. A range shown for the master product is not an additional property of this individual article. The specific combination of shape, dimensions, material, coating, connection or design is mentioned only when it is actually documented. The entry consequently remains understandable on its own, technically traceable and completely limited to the supplied source data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert wird exakt unter der SKU P07-01-0001 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 75 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Varianten. Nicht dokumentierte Eigenschaften bleiben ungenannt; vorhandene Abweichungen zwischen Quellfeldern werden transparent getrennt dargestellt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben.</p>",
+                "nl": "<p>Wandhouder voor afzuigarm van staal, donkergrijs gelakt wordt exact onder SKU P07-01-0001 gevoerd. De concrete uitvoering is bepaald door deze brongegevens: Nominale diameter: 75 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. De waarden maken een gerichte afbakening van andere varianten mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld en verschillen tussen bronvelden worden transparant gescheiden. De keuze berust daardoor uitsluitend op de verstrekte technische informatie.</p>",
+                "fr": "<p>Support mural pour bras d’aspiration en acier, peint gris foncé porte exactement la SKU P07-01-0001. La source définit cette version ainsi: Diamètre nominal: 75 mm; Matériau: Acier; Revêtement: peint, gris foncé. Ces valeurs permettent de la distinguer des autres variantes. Les propriétés absentes ne sont pas ajoutées et les divergences entre champs sources restent présentées séparément. La sélection repose ainsi exclusivement sur les informations techniques fournies.</p>",
+                "en": "<p>Steel wall bracket for extraction arm, painted dark grey is listed exactly under SKU P07-01-0001. The source defines this version through: Nominal diameter: 75 mm; Material: Steel; Coating: painted, dark grey. These values distinguish it directly from other variants. Undocumented properties remain omitted, while differences between source fields are shown separately and transparently. Selection consequently rests exclusively on the supplied technical information and exact article reference.</p>"
+            },
+            "meta_title": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0001",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0001",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0001",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0001"
+            },
+            "meta_description": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0001 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0001 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0001 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0001 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "75 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert, Dunkelgrau"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "75 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt, donkergrijs"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "75 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint, gris foncé"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "75 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted, dark grey"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "P07-01-0002",
+            "artikelname": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0002",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0002",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0002",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0002"
+            },
+            "werbetext": {
+                "de": "<p><strong>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0002</strong> ist die konkret dokumentierte Variante dieser Produktserie. Ihre exakte SKU bleibt unverändert und sorgt zusammen mit den individuellen technischen Angaben für eine eindeutige Zuordnung. So werden keine Werte anderer Größen oder Ausführungen auf diesen Artikel übertragen.</p><p>Die Quelle nennt für P07-01-0002 folgende Merkmale: Nennweite laut Artikelname: 100 mm; Nennweite laut Kurzbeschreibung: 1000 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Kombination beschreibt ausschließlich diese Variante. Technische Angaben werden weder ergänzt noch aus ähnlichen Produkten abgeleitet. Auch auffällige Abweichungen zwischen Artikelname und Kurzbeschreibung bleiben ausdrücklich getrennt sichtbar, wenn sie in der Quelle vorkommen.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. Dadurch lässt sich P07-01-0002 zuverlässig von den weiteren Varianten der Serie unterscheiden. Ein Bereich des Masterartikels stellt keine zusätzliche Eigenschaft dieses Einzelartikels dar. Die konkrete Kombination aus Bauform, Maßen, Material, Beschichtung, Anschluss oder Ausführung ist nur insoweit genannt, wie sie tatsächlich dokumentiert wurde. Der Eintrag bleibt damit eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt.</p>",
+                "nl": "<p><strong>Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0002</strong> is de concreet gedocumenteerde variant van deze productserie. De exacte SKU blijft ongewijzigd en zorgt samen met de individuele technische gegevens voor een eenduidige toewijzing. Zo worden geen waarden van andere maten of uitvoeringen op dit artikel overgedragen.</p><p>De bron noemt voor P07-01-0002 de volgende kenmerken: Nominale diameter volgens artikelnaam: 100 mm; Nominale diameter volgens korte beschrijving: 1000 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. Deze combinatie beschrijft uitsluitend deze variant. Technische informatie wordt niet aangevuld en niet uit vergelijkbare producten afgeleid. Opvallende verschillen tussen artikelnaam en korte beschrijving blijven uitdrukkelijk afzonderlijk zichtbaar wanneer ze in de bron voorkomen.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Daardoor is P07-01-0002 betrouwbaar van de overige varianten te onderscheiden. Een bereik van het masterartikel vormt geen extra eigenschap van dit afzonderlijke artikel. De concrete combinatie van vorm, afmetingen, materiaal, coating, aansluiting of uitvoering wordt alleen genoemd wanneer zij werkelijk is gedocumenteerd. De vermelding blijft daarmee zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens.</p>",
+                "fr": "<p><strong>Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0002</strong> est la variante précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Aucune valeur d’une autre taille ou version n’est transférée à cet article.</p><p>La source indique pour P07-01-0002: Diamètre nominal selon le nom d’article: 100 mm; Diamètre nominal selon la description courte: 1000 mm; Matériau: Acier; Revêtement: peint, gris foncé. Cette combinaison concerne uniquement cette variante. Les informations techniques ne sont pas complétées ni déduites de produits semblables. Les différences éventuelles entre le nom et la description courte restent explicitement séparées lorsqu’elles existent dans la source.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs indiquées. Vous distinguerez ainsi P07-01-0002 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. La combinaison de forme, dimensions, matériau, revêtement, raccord ou exécution est mentionnée uniquement si elle est documentée. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies.</p>",
+                "en": "<p><strong>Steel wall bracket for extraction arm, painted dark grey – P07-01-0002</strong> is the specifically documented variant in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or versions are therefore not transferred to this article.</p><p>For P07-01-0002, the source states: Nominal diameter according to article name: 100 mm; Nominal diameter according to short description: 1000 mm; Material: Steel; Coating: painted, dark grey. This combination describes this variant only. Technical information is neither supplemented nor inferred from similar products. Any notable differences between the article name and short description remain explicitly separate whenever they occur in the source.</p><p>Before ordering, check the product designation, SKU and every stated value together. This reliably distinguishes P07-01-0002 from the remaining variants. A range shown for the master product is not an additional property of this individual article. The specific combination of shape, dimensions, material, coating, connection or design is mentioned only when it is actually documented. The entry consequently remains understandable on its own, technically traceable and completely limited to the supplied source data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert wird exakt unter der SKU P07-01-0002 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite laut Artikelname: 100 mm; Nennweite laut Kurzbeschreibung: 1000 mm; Material: Stahl. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Varianten. Nicht dokumentierte Eigenschaften bleiben ungenannt; vorhandene Abweichungen zwischen Quellfeldern werden transparent getrennt dargestellt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben.</p>",
+                "nl": "<p>Wandhouder voor afzuigarm van staal, donkergrijs gelakt wordt exact onder SKU P07-01-0002 gevoerd. De concrete uitvoering is bepaald door deze brongegevens: Nominale diameter volgens artikelnaam: 100 mm; Nominale diameter volgens korte beschrijving: 1000 mm; Materiaal: Staal. De waarden maken een gerichte afbakening van andere varianten mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld en verschillen tussen bronvelden worden transparant gescheiden. De keuze berust daardoor uitsluitend op de verstrekte technische informatie.</p>",
+                "fr": "<p>Support mural pour bras d’aspiration en acier, peint gris foncé porte exactement la SKU P07-01-0002. La source définit cette version ainsi: Diamètre nominal selon le nom d’article: 100 mm; Diamètre nominal selon la description courte: 1000 mm; Matériau: Acier. Ces valeurs permettent de la distinguer des autres variantes. Les propriétés absentes ne sont pas ajoutées et les divergences entre champs sources restent présentées séparément. La sélection repose ainsi exclusivement sur les informations techniques fournies.</p>",
+                "en": "<p>Steel wall bracket for extraction arm, painted dark grey is listed exactly under SKU P07-01-0002. The source defines this version through: Nominal diameter according to article name: 100 mm; Nominal diameter according to short description: 1000 mm; Material: Steel. These values distinguish it directly from other variants. Undocumented properties remain omitted, while differences between source fields are shown separately and transparently. Selection consequently rests exclusively on the supplied technical information and exact article reference.</p>"
+            },
+            "meta_title": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0002",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0002",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0002",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0002"
+            },
+            "meta_description": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0002 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0002 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0002 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0002 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite laut Artikelname",
+                        "wert": "100 mm"
+                    },
+                    {
+                        "schluessel": "Nennweite laut Kurzbeschreibung",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert, Dunkelgrau"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter volgens artikelnaam",
+                        "wert": "100 mm"
+                    },
+                    {
+                        "schluessel": "Nominale diameter volgens korte beschrijving",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt, donkergrijs"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal selon le nom d’article",
+                        "wert": "100 mm"
+                    },
+                    {
+                        "schluessel": "Diamètre nominal selon la description courte",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint, gris foncé"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter according to article name",
+                        "wert": "100 mm"
+                    },
+                    {
+                        "schluessel": "Nominal diameter according to short description",
+                        "wert": "1000 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted, dark grey"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "P07-01-0003",
+            "artikelname": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0003",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0003",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0003",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0003"
+            },
+            "werbetext": {
+                "de": "<p><strong>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0003</strong> ist die konkret dokumentierte Variante dieser Produktserie. Ihre exakte SKU bleibt unverändert und sorgt zusammen mit den individuellen technischen Angaben für eine eindeutige Zuordnung. So werden keine Werte anderer Größen oder Ausführungen auf diesen Artikel übertragen.</p><p>Die Quelle nennt für P07-01-0003 folgende Merkmale: Nennweite: 125 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Kombination beschreibt ausschließlich diese Variante. Technische Angaben werden weder ergänzt noch aus ähnlichen Produkten abgeleitet. Auch auffällige Abweichungen zwischen Artikelname und Kurzbeschreibung bleiben ausdrücklich getrennt sichtbar, wenn sie in der Quelle vorkommen.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. Dadurch lässt sich P07-01-0003 zuverlässig von den weiteren Varianten der Serie unterscheiden. Ein Bereich des Masterartikels stellt keine zusätzliche Eigenschaft dieses Einzelartikels dar. Die konkrete Kombination aus Bauform, Maßen, Material, Beschichtung, Anschluss oder Ausführung ist nur insoweit genannt, wie sie tatsächlich dokumentiert wurde. Der Eintrag bleibt damit eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt.</p>",
+                "nl": "<p><strong>Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0003</strong> is de concreet gedocumenteerde variant van deze productserie. De exacte SKU blijft ongewijzigd en zorgt samen met de individuele technische gegevens voor een eenduidige toewijzing. Zo worden geen waarden van andere maten of uitvoeringen op dit artikel overgedragen.</p><p>De bron noemt voor P07-01-0003 de volgende kenmerken: Nominale diameter: 125 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. Deze combinatie beschrijft uitsluitend deze variant. Technische informatie wordt niet aangevuld en niet uit vergelijkbare producten afgeleid. Opvallende verschillen tussen artikelnaam en korte beschrijving blijven uitdrukkelijk afzonderlijk zichtbaar wanneer ze in de bron voorkomen.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Daardoor is P07-01-0003 betrouwbaar van de overige varianten te onderscheiden. Een bereik van het masterartikel vormt geen extra eigenschap van dit afzonderlijke artikel. De concrete combinatie van vorm, afmetingen, materiaal, coating, aansluiting of uitvoering wordt alleen genoemd wanneer zij werkelijk is gedocumenteerd. De vermelding blijft daarmee zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens.</p>",
+                "fr": "<p><strong>Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0003</strong> est la variante précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Aucune valeur d’une autre taille ou version n’est transférée à cet article.</p><p>La source indique pour P07-01-0003: Diamètre nominal: 125 mm; Matériau: Acier; Revêtement: peint, gris foncé. Cette combinaison concerne uniquement cette variante. Les informations techniques ne sont pas complétées ni déduites de produits semblables. Les différences éventuelles entre le nom et la description courte restent explicitement séparées lorsqu’elles existent dans la source.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs indiquées. Vous distinguerez ainsi P07-01-0003 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. La combinaison de forme, dimensions, matériau, revêtement, raccord ou exécution est mentionnée uniquement si elle est documentée. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies.</p>",
+                "en": "<p><strong>Steel wall bracket for extraction arm, painted dark grey – P07-01-0003</strong> is the specifically documented variant in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or versions are therefore not transferred to this article.</p><p>For P07-01-0003, the source states: Nominal diameter: 125 mm; Material: Steel; Coating: painted, dark grey. This combination describes this variant only. Technical information is neither supplemented nor inferred from similar products. Any notable differences between the article name and short description remain explicitly separate whenever they occur in the source.</p><p>Before ordering, check the product designation, SKU and every stated value together. This reliably distinguishes P07-01-0003 from the remaining variants. A range shown for the master product is not an additional property of this individual article. The specific combination of shape, dimensions, material, coating, connection or design is mentioned only when it is actually documented. The entry consequently remains understandable on its own, technically traceable and completely limited to the supplied source data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert wird exakt unter der SKU P07-01-0003 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 125 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Varianten. Nicht dokumentierte Eigenschaften bleiben ungenannt; vorhandene Abweichungen zwischen Quellfeldern werden transparent getrennt dargestellt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben.</p>",
+                "nl": "<p>Wandhouder voor afzuigarm van staal, donkergrijs gelakt wordt exact onder SKU P07-01-0003 gevoerd. De concrete uitvoering is bepaald door deze brongegevens: Nominale diameter: 125 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. De waarden maken een gerichte afbakening van andere varianten mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld en verschillen tussen bronvelden worden transparant gescheiden. De keuze berust daardoor uitsluitend op de verstrekte technische informatie.</p>",
+                "fr": "<p>Support mural pour bras d’aspiration en acier, peint gris foncé porte exactement la SKU P07-01-0003. La source définit cette version ainsi: Diamètre nominal: 125 mm; Matériau: Acier; Revêtement: peint, gris foncé. Ces valeurs permettent de la distinguer des autres variantes. Les propriétés absentes ne sont pas ajoutées et les divergences entre champs sources restent présentées séparément. La sélection repose ainsi exclusivement sur les informations techniques fournies.</p>",
+                "en": "<p>Steel wall bracket for extraction arm, painted dark grey is listed exactly under SKU P07-01-0003. The source defines this version through: Nominal diameter: 125 mm; Material: Steel; Coating: painted, dark grey. These values distinguish it directly from other variants. Undocumented properties remain omitted, while differences between source fields are shown separately and transparently. Selection consequently rests exclusively on the supplied technical information and exact article reference.</p>"
+            },
+            "meta_title": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0003",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0003",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0003",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0003"
+            },
+            "meta_description": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0003 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0003 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0003 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0003 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "125 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert, Dunkelgrau"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "125 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt, donkergrijs"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "125 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint, gris foncé"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "125 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted, dark grey"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "P07-01-0004",
+            "artikelname": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0004",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0004",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0004",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0004"
+            },
+            "werbetext": {
+                "de": "<p><strong>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0004</strong> ist die konkret dokumentierte Variante dieser Produktserie. Ihre exakte SKU bleibt unverändert und sorgt zusammen mit den individuellen technischen Angaben für eine eindeutige Zuordnung. So werden keine Werte anderer Größen oder Ausführungen auf diesen Artikel übertragen.</p><p>Die Quelle nennt für P07-01-0004 folgende Merkmale: Nennweite: 160 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Kombination beschreibt ausschließlich diese Variante. Technische Angaben werden weder ergänzt noch aus ähnlichen Produkten abgeleitet. Auch auffällige Abweichungen zwischen Artikelname und Kurzbeschreibung bleiben ausdrücklich getrennt sichtbar, wenn sie in der Quelle vorkommen.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. Dadurch lässt sich P07-01-0004 zuverlässig von den weiteren Varianten der Serie unterscheiden. Ein Bereich des Masterartikels stellt keine zusätzliche Eigenschaft dieses Einzelartikels dar. Die konkrete Kombination aus Bauform, Maßen, Material, Beschichtung, Anschluss oder Ausführung ist nur insoweit genannt, wie sie tatsächlich dokumentiert wurde. Der Eintrag bleibt damit eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt.</p>",
+                "nl": "<p><strong>Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0004</strong> is de concreet gedocumenteerde variant van deze productserie. De exacte SKU blijft ongewijzigd en zorgt samen met de individuele technische gegevens voor een eenduidige toewijzing. Zo worden geen waarden van andere maten of uitvoeringen op dit artikel overgedragen.</p><p>De bron noemt voor P07-01-0004 de volgende kenmerken: Nominale diameter: 160 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. Deze combinatie beschrijft uitsluitend deze variant. Technische informatie wordt niet aangevuld en niet uit vergelijkbare producten afgeleid. Opvallende verschillen tussen artikelnaam en korte beschrijving blijven uitdrukkelijk afzonderlijk zichtbaar wanneer ze in de bron voorkomen.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Daardoor is P07-01-0004 betrouwbaar van de overige varianten te onderscheiden. Een bereik van het masterartikel vormt geen extra eigenschap van dit afzonderlijke artikel. De concrete combinatie van vorm, afmetingen, materiaal, coating, aansluiting of uitvoering wordt alleen genoemd wanneer zij werkelijk is gedocumenteerd. De vermelding blijft daarmee zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens.</p>",
+                "fr": "<p><strong>Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0004</strong> est la variante précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Aucune valeur d’une autre taille ou version n’est transférée à cet article.</p><p>La source indique pour P07-01-0004: Diamètre nominal: 160 mm; Matériau: Acier; Revêtement: peint, gris foncé. Cette combinaison concerne uniquement cette variante. Les informations techniques ne sont pas complétées ni déduites de produits semblables. Les différences éventuelles entre le nom et la description courte restent explicitement séparées lorsqu’elles existent dans la source.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs indiquées. Vous distinguerez ainsi P07-01-0004 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. La combinaison de forme, dimensions, matériau, revêtement, raccord ou exécution est mentionnée uniquement si elle est documentée. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies.</p>",
+                "en": "<p><strong>Steel wall bracket for extraction arm, painted dark grey – P07-01-0004</strong> is the specifically documented variant in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or versions are therefore not transferred to this article.</p><p>For P07-01-0004, the source states: Nominal diameter: 160 mm; Material: Steel; Coating: painted, dark grey. This combination describes this variant only. Technical information is neither supplemented nor inferred from similar products. Any notable differences between the article name and short description remain explicitly separate whenever they occur in the source.</p><p>Before ordering, check the product designation, SKU and every stated value together. This reliably distinguishes P07-01-0004 from the remaining variants. A range shown for the master product is not an additional property of this individual article. The specific combination of shape, dimensions, material, coating, connection or design is mentioned only when it is actually documented. The entry consequently remains understandable on its own, technically traceable and completely limited to the supplied source data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert wird exakt unter der SKU P07-01-0004 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 160 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Varianten. Nicht dokumentierte Eigenschaften bleiben ungenannt; vorhandene Abweichungen zwischen Quellfeldern werden transparent getrennt dargestellt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben.</p>",
+                "nl": "<p>Wandhouder voor afzuigarm van staal, donkergrijs gelakt wordt exact onder SKU P07-01-0004 gevoerd. De concrete uitvoering is bepaald door deze brongegevens: Nominale diameter: 160 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. De waarden maken een gerichte afbakening van andere varianten mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld en verschillen tussen bronvelden worden transparant gescheiden. De keuze berust daardoor uitsluitend op de verstrekte technische informatie.</p>",
+                "fr": "<p>Support mural pour bras d’aspiration en acier, peint gris foncé porte exactement la SKU P07-01-0004. La source définit cette version ainsi: Diamètre nominal: 160 mm; Matériau: Acier; Revêtement: peint, gris foncé. Ces valeurs permettent de la distinguer des autres variantes. Les propriétés absentes ne sont pas ajoutées et les divergences entre champs sources restent présentées séparément. La sélection repose ainsi exclusivement sur les informations techniques fournies.</p>",
+                "en": "<p>Steel wall bracket for extraction arm, painted dark grey is listed exactly under SKU P07-01-0004. The source defines this version through: Nominal diameter: 160 mm; Material: Steel; Coating: painted, dark grey. These values distinguish it directly from other variants. Undocumented properties remain omitted, while differences between source fields are shown separately and transparently. Selection consequently rests exclusively on the supplied technical information and exact article reference.</p>"
+            },
+            "meta_title": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0004",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0004",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0004",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0004"
+            },
+            "meta_description": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0004 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0004 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0004 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0004 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "160 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert, Dunkelgrau"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "160 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt, donkergrijs"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "160 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint, gris foncé"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "160 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted, dark grey"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "P07-01-0005",
+            "artikelname": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0005",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0005",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0005",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0005"
+            },
+            "werbetext": {
+                "de": "<p><strong>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0005</strong> ist die konkret dokumentierte Variante dieser Produktserie. Ihre exakte SKU bleibt unverändert und sorgt zusammen mit den individuellen technischen Angaben für eine eindeutige Zuordnung. So werden keine Werte anderer Größen oder Ausführungen auf diesen Artikel übertragen.</p><p>Die Quelle nennt für P07-01-0005 folgende Merkmale: Nennweite: 200 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Kombination beschreibt ausschließlich diese Variante. Technische Angaben werden weder ergänzt noch aus ähnlichen Produkten abgeleitet. Auch auffällige Abweichungen zwischen Artikelname und Kurzbeschreibung bleiben ausdrücklich getrennt sichtbar, wenn sie in der Quelle vorkommen.</p><p>Vor der Bestellung sollten Produktbezeichnung, SKU und alle aufgeführten Werte gemeinsam geprüft werden. Dadurch lässt sich P07-01-0005 zuverlässig von den weiteren Varianten der Serie unterscheiden. Ein Bereich des Masterartikels stellt keine zusätzliche Eigenschaft dieses Einzelartikels dar. Die konkrete Kombination aus Bauform, Maßen, Material, Beschichtung, Anschluss oder Ausführung ist nur insoweit genannt, wie sie tatsächlich dokumentiert wurde. Der Eintrag bleibt damit eigenständig verständlich, technisch nachvollziehbar und vollständig auf die bereitgestellten Quelldaten begrenzt.</p>",
+                "nl": "<p><strong>Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0005</strong> is de concreet gedocumenteerde variant van deze productserie. De exacte SKU blijft ongewijzigd en zorgt samen met de individuele technische gegevens voor een eenduidige toewijzing. Zo worden geen waarden van andere maten of uitvoeringen op dit artikel overgedragen.</p><p>De bron noemt voor P07-01-0005 de volgende kenmerken: Nominale diameter: 200 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. Deze combinatie beschrijft uitsluitend deze variant. Technische informatie wordt niet aangevuld en niet uit vergelijkbare producten afgeleid. Opvallende verschillen tussen artikelnaam en korte beschrijving blijven uitdrukkelijk afzonderlijk zichtbaar wanneer ze in de bron voorkomen.</p><p>Controleer vóór bestelling samen de productbenaming, SKU en alle vermelde waarden. Daardoor is P07-01-0005 betrouwbaar van de overige varianten te onderscheiden. Een bereik van het masterartikel vormt geen extra eigenschap van dit afzonderlijke artikel. De concrete combinatie van vorm, afmetingen, materiaal, coating, aansluiting of uitvoering wordt alleen genoemd wanneer zij werkelijk is gedocumenteerd. De vermelding blijft daarmee zelfstandig begrijpelijk, technisch traceerbaar en volledig beperkt tot de verstrekte brongegevens.</p>",
+                "fr": "<p><strong>Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0005</strong> est la variante précisément documentée de cette série. La SKU exacte reste inchangée et assure une affectation claire avec les données individuelles. Aucune valeur d’une autre taille ou version n’est transférée à cet article.</p><p>La source indique pour P07-01-0005: Diamètre nominal: 200 mm; Matériau: Acier; Revêtement: peint, gris foncé. Cette combinaison concerne uniquement cette variante. Les informations techniques ne sont pas complétées ni déduites de produits semblables. Les différences éventuelles entre le nom et la description courte restent explicitement séparées lorsqu’elles existent dans la source.</p><p>Avant la commande, vérifiez la désignation, la SKU et toutes les valeurs indiquées. Vous distinguerez ainsi P07-01-0005 des autres variantes. Une plage du produit maître ne constitue aucune propriété supplémentaire de cet article. La combinaison de forme, dimensions, matériau, revêtement, raccord ou exécution est mentionnée uniquement si elle est documentée. La fiche reste autonome, techniquement traçable et strictement limitée aux données fournies.</p>",
+                "en": "<p><strong>Steel wall bracket for extraction arm, painted dark grey – P07-01-0005</strong> is the specifically documented variant in this product series. Its exact SKU remains unchanged and, together with the individual technical data, provides unambiguous assignment. Values from other sizes or versions are therefore not transferred to this article.</p><p>For P07-01-0005, the source states: Nominal diameter: 200 mm; Material: Steel; Coating: painted, dark grey. This combination describes this variant only. Technical information is neither supplemented nor inferred from similar products. Any notable differences between the article name and short description remain explicitly separate whenever they occur in the source.</p><p>Before ordering, check the product designation, SKU and every stated value together. This reliably distinguishes P07-01-0005 from the remaining variants. A range shown for the master product is not an additional property of this individual article. The specific combination of shape, dimensions, material, coating, connection or design is mentioned only when it is actually documented. The entry consequently remains understandable on its own, technically traceable and completely limited to the supplied source data.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p>Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert wird exakt unter der SKU P07-01-0005 geführt. Die konkrete Ausführung ist durch folgende Quelldaten bestimmt: Nennweite: 200 mm; Material: Stahl; Beschichtung: lackiert, Dunkelgrau. Diese Werte ermöglichen die gezielte Abgrenzung von anderen Varianten. Nicht dokumentierte Eigenschaften bleiben ungenannt; vorhandene Abweichungen zwischen Quellfeldern werden transparent getrennt dargestellt. Damit beruht die Auswahl ausschließlich auf den gelieferten technischen Angaben.</p>",
+                "nl": "<p>Wandhouder voor afzuigarm van staal, donkergrijs gelakt wordt exact onder SKU P07-01-0005 gevoerd. De concrete uitvoering is bepaald door deze brongegevens: Nominale diameter: 200 mm; Materiaal: Staal; Coating: gelakt, donkergrijs. De waarden maken een gerichte afbakening van andere varianten mogelijk. Niet gedocumenteerde eigenschappen blijven onvermeld en verschillen tussen bronvelden worden transparant gescheiden. De keuze berust daardoor uitsluitend op de verstrekte technische informatie.</p>",
+                "fr": "<p>Support mural pour bras d’aspiration en acier, peint gris foncé porte exactement la SKU P07-01-0005. La source définit cette version ainsi: Diamètre nominal: 200 mm; Matériau: Acier; Revêtement: peint, gris foncé. Ces valeurs permettent de la distinguer des autres variantes. Les propriétés absentes ne sont pas ajoutées et les divergences entre champs sources restent présentées séparément. La sélection repose ainsi exclusivement sur les informations techniques fournies.</p>",
+                "en": "<p>Steel wall bracket for extraction arm, painted dark grey is listed exactly under SKU P07-01-0005. The source defines this version through: Nominal diameter: 200 mm; Material: Steel; Coating: painted, dark grey. These values distinguish it directly from other variants. Undocumented properties remain omitted, while differences between source fields are shown separately and transparently. Selection consequently rests exclusively on the supplied technical information and exact article reference.</p>"
+            },
+            "meta_title": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0005",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0005",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0005",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0005"
+            },
+            "meta_description": {
+                "de": "Wandhalter für Absaugarm aus Stahl, dunkelgrau lackiert – P07-01-0005 | hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; ➤ Jetzt bei Welafix kaufen!",
+                "nl": "Wandhouder voor afzuigarm van staal, donkergrijs gelakt – P07-01-0005 | hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; ➤ Nu bij Welafix kopen!",
+                "fr": "Support mural pour bras d’aspiration en acier, peint gris foncé – P07-01-0005 | haute qualité ✅; livraison rapide ✅; durable ✅; ➤ Acheter chez Welafix!",
+                "en": "Steel wall bracket for extraction arm, painted dark grey – P07-01-0005 | high quality ✅; fast delivery ✅; durable ✅; ➤ Buy now at Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "200 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "lackiert, Dunkelgrau"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale diameter",
+                        "wert": "200 mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "Staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "gelakt, donkergrijs"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "200 mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "Acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "peint, gris foncé"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal diameter",
+                        "wert": "200 mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "painted, dark grey"
+                    }
+                ]
+            }
+        }
+    ]
+}

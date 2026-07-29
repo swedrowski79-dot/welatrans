@@ -1,1 +1,0 @@
-HTTP 429: {"error":{"code":"RateLimitReached","message":"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79054 seconds before retrying.","details":"Rate limit of 150 per 86400s exceeded for UserByModelByDay. Please wait 79054 seconds before retrying."}}

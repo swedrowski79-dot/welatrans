@@ -1,0 +1,1774 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GABE-000",
+    "master": [
+        {
+            "artikelnummer": "GABE-000",
+            "artikelname": "Segmentbogen (Ø080-900) mit Bord, verzinkt",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt",
+            "afs_artikel_id": 51391,
+            "meta_title": "Segmentbogen (Ø080-900) mit Bord, verzinkt",
+            "meta_description": "Segmentbogen (Ø080-900) mit Bord, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-080-15-verz",
+            "artikelname": "Bogen-GABE-NW080-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 80mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1155,
+            "meta_title": "Bogen-GABE-NW080-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW080-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-100-15-verz",
+            "artikelname": "Bogen-GABE-NW100-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 100mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1156,
+            "meta_title": "Bogen-GABE-NW100-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW100-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-120-15-verz",
+            "artikelname": "Bogen-GABE-NW120-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1157,
+            "meta_title": "Bogen-GABE-NW120-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW120-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-120-30-verz",
+            "artikelname": "Bogen-GABE-NW120-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1135,
+            "meta_title": "Bogen-GABE-NW120-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW120-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-120-45-verz",
+            "artikelname": "Bogen-GABE-NW120-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1113,
+            "meta_title": "Bogen-GABE-NW120-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW120-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-120-60-verz",
+            "artikelname": "Bogen-GABE-NW120-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1091,
+            "meta_title": "Bogen-GABE-NW120-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW120-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-120-90-verz",
+            "artikelname": "Bogen-GABE-NW120-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1070,
+            "meta_title": "Bogen-GABE-NW120-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW120-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-125-15-verz",
+            "artikelname": "Bogen-GABE-NW125-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1158,
+            "meta_title": "Bogen-GABE-NW125-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW125-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-125-30-verz",
+            "artikelname": "Bogen-GABE-NW125-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1136,
+            "meta_title": "Bogen-GABE-NW125-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW125-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-125-45-verz",
+            "artikelname": "Bogen-GABE-NW125-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1114,
+            "meta_title": "Bogen-GABE-NW125-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW125-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-125-60-verz",
+            "artikelname": "Bogen-GABE-NW125-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1092,
+            "meta_title": "Bogen-GABE-NW125-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW125-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-125-90-verz",
+            "artikelname": "Bogen-GABE-NW125-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1068,
+            "meta_title": "Bogen-GABE-NW125-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW125-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-140-15-verz",
+            "artikelname": "Bogen-GABE-NW140-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1159,
+            "meta_title": "Bogen-GABE-NW140-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW140-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-140-30-verz",
+            "artikelname": "Bogen-GABE-NW140-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1137,
+            "meta_title": "Bogen-GABE-NW140-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW140-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-140-45-verz",
+            "artikelname": "Bogen-GABE-NW140-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1115,
+            "meta_title": "Bogen-GABE-NW140-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW140-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-140-60-verz",
+            "artikelname": "Bogen-GABE-NW140-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1093,
+            "meta_title": "Bogen-GABE-NW140-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW140-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-140-90-verz",
+            "artikelname": "Bogen-GABE-NW140-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1071,
+            "meta_title": "Bogen-GABE-NW140-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW140-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-150-15-verz",
+            "artikelname": "Bogen-GABE-NW150-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1160,
+            "meta_title": "Bogen-GABE-NW150-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW150-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-150-30-verz",
+            "artikelname": "Bogen-GABE-NW150-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1138,
+            "meta_title": "Bogen-GABE-NW150-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW150-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-150-45-verz",
+            "artikelname": "Bogen-GABE-NW150-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1116,
+            "meta_title": "Bogen-GABE-NW150-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW150-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-150-60-verz",
+            "artikelname": "Bogen-GABE-NW150-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1094,
+            "meta_title": "Bogen-GABE-NW150-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW150-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-150-90-verz",
+            "artikelname": "Bogen-GABE-NW150-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1072,
+            "meta_title": "Bogen-GABE-NW150-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW150-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-160-15-verz",
+            "artikelname": "Bogen-GABE-NW160-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1161,
+            "meta_title": "Bogen-GABE-NW160-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW160-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-160-30-verz",
+            "artikelname": "Bogen-GABE-NW160-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1139,
+            "meta_title": "Bogen-GABE-NW160-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW160-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-160-45-verz",
+            "artikelname": "Bogen-GABE-NW160-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1117,
+            "meta_title": "Bogen-GABE-NW160-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW160-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-160-60-verz",
+            "artikelname": "Bogen-GABE-NW160-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1095,
+            "meta_title": "Bogen-GABE-NW160-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW160-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-160-90-verz",
+            "artikelname": "Bogen-GABE-NW160-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1073,
+            "meta_title": "Bogen-GABE-NW160-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW160-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-180-15-verz",
+            "artikelname": "Bogen-GABE-NW180-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1162,
+            "meta_title": "Bogen-GABE-NW180-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW180-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-180-30-verz",
+            "artikelname": "Bogen-GABE-NW180-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1140,
+            "meta_title": "Bogen-GABE-NW180-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW180-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-180-45-verz",
+            "artikelname": "Bogen-GABE-NW180-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1118,
+            "meta_title": "Bogen-GABE-NW180-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW180-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-180-60-verz",
+            "artikelname": "Bogen-GABE-NW180-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1096,
+            "meta_title": "Bogen-GABE-NW180-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW180-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-180-90-verz",
+            "artikelname": "Bogen-GABE-NW180-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1074,
+            "meta_title": "Bogen-GABE-NW180-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW180-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-200-15-verz",
+            "artikelname": "Bogen-GABE-NW200-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1163,
+            "meta_title": "Bogen-GABE-NW200-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW200-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-200-30-verz",
+            "artikelname": "Bogen-GABE-NW200-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1141,
+            "meta_title": "Bogen-GABE-NW200-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW200-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-200-45-verz",
+            "artikelname": "Bogen-GABE-NW200-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1119,
+            "meta_title": "Bogen-GABE-NW200-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW200-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-200-60-verz",
+            "artikelname": "Bogen-GABE-NW200-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1097,
+            "meta_title": "Bogen-GABE-NW200-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW200-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-200-90-verz",
+            "artikelname": "Bogen-GABE-NW200-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1075,
+            "meta_title": "Bogen-GABE-NW200-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW200-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-220-15-verz",
+            "artikelname": "Bogen-GABE-NW220-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1164,
+            "meta_title": "Bogen-GABE-NW220-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW220-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-220-30-verz",
+            "artikelname": "Bogen-GABE-NW220-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1142,
+            "meta_title": "Bogen-GABE-NW220-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW220-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-220-45-verz",
+            "artikelname": "Bogen-GABE-NW220-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1120,
+            "meta_title": "Bogen-GABE-NW220-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW220-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-220-60-verz",
+            "artikelname": "Bogen-GABE-NW220-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1098,
+            "meta_title": "Bogen-GABE-NW220-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW220-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-220-90-verz",
+            "artikelname": "Bogen-GABE-NW220-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1076,
+            "meta_title": "Bogen-GABE-NW220-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW220-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-225-15-verz",
+            "artikelname": "Bogen-GABE-NW225-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1165,
+            "meta_title": "Bogen-GABE-NW225-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW225-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-225-30-verz",
+            "artikelname": "Bogen-GABE-NW225-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1143,
+            "meta_title": "Bogen-GABE-NW225-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW225-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-225-45-verz",
+            "artikelname": "Bogen-GABE-NW225-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1121,
+            "meta_title": "Bogen-GABE-NW225-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW225-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-225-60-verz",
+            "artikelname": "Bogen-GABE-NW225-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1099,
+            "meta_title": "Bogen-GABE-NW225-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW225-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-225-90-verz",
+            "artikelname": "Bogen-GABE-NW225-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1077,
+            "meta_title": "Bogen-GABE-NW225-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW225-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-250-15-verz",
+            "artikelname": "Bogen-GABE-NW250-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1166,
+            "meta_title": "Bogen-GABE-NW250-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW250-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-250-30-verz",
+            "artikelname": "Bogen-GABE-NW250-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1144,
+            "meta_title": "Bogen-GABE-NW250-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW250-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-250-45-verz",
+            "artikelname": "Bogen-GABE-NW250-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1122,
+            "meta_title": "Bogen-GABE-NW250-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW250-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-250-60-verz",
+            "artikelname": "Bogen-GABE-NW250-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1100,
+            "meta_title": "Bogen-GABE-NW250-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW250-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-250-90-verz",
+            "artikelname": "Bogen-GABE-NW250-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1078,
+            "meta_title": "Bogen-GABE-NW250-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW250-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-280-15-verz",
+            "artikelname": "Bogen-GABE-NW280-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1167,
+            "meta_title": "Bogen-GABE-NW280-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW280-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-280-30-verz",
+            "artikelname": "Bogen-GABE-NW280-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1145,
+            "meta_title": "Bogen-GABE-NW280-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW280-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-280-45-verz",
+            "artikelname": "Bogen-GABE-NW280-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1123,
+            "meta_title": "Bogen-GABE-NW280-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW280-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-280-60-verz",
+            "artikelname": "Bogen-GABE-NW280-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1101,
+            "meta_title": "Bogen-GABE-NW280-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW280-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-280-90-verz",
+            "artikelname": "Bogen-GABE-NW280-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1079,
+            "meta_title": "Bogen-GABE-NW280-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW280-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-300-15-verz",
+            "artikelname": "Bogen-GABE-NW300-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1168,
+            "meta_title": "Bogen-GABE-NW300-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW300-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-300-30-verz",
+            "artikelname": "Bogen-GABE-NW300-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1146,
+            "meta_title": "Bogen-GABE-NW300-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW300-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-300-45-verz",
+            "artikelname": "Bogen-GABE-NW300-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1124,
+            "meta_title": "Bogen-GABE-NW300-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW300-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-300-60-verz",
+            "artikelname": "Bogen-GABE-NW300-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1102,
+            "meta_title": "Bogen-GABE-NW300-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW300-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-300-90-verz",
+            "artikelname": "Bogen-GABE-NW300-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1080,
+            "meta_title": "Bogen-GABE-NW300-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW300-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-315-15-verz",
+            "artikelname": "Bogen-GABE-NW315-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1169,
+            "meta_title": "Bogen-GABE-NW315-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW315-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-315-30-verz",
+            "artikelname": "Bogen-GABE-NW315-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1147,
+            "meta_title": "Bogen-GABE-NW315-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW315-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-315-45-verz",
+            "artikelname": "Bogen-GABE-NW315-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1125,
+            "meta_title": "Bogen-GABE-NW315-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW315-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-315-60-verz",
+            "artikelname": "Bogen-GABE-NW315-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1103,
+            "meta_title": "Bogen-GABE-NW315-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW315-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-315-90-verz",
+            "artikelname": "Bogen-GABE-NW315-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1081,
+            "meta_title": "Bogen-GABE-NW315-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW315-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-350-15-verz",
+            "artikelname": "Bogen-GABE-NW350-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1170,
+            "meta_title": "Bogen-GABE-NW350-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW350-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-350-30-verz",
+            "artikelname": "Bogen-GABE-NW350-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1148,
+            "meta_title": "Bogen-GABE-NW350-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW350-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-350-45-verz",
+            "artikelname": "Bogen-GABE-NW350-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1126,
+            "meta_title": "Bogen-GABE-NW350-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW350-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-350-60-verz",
+            "artikelname": "Bogen-GABE-NW350-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1104,
+            "meta_title": "Bogen-GABE-NW350-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW350-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-350-90-verz",
+            "artikelname": "Bogen-GABE-NW350-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1082,
+            "meta_title": "Bogen-GABE-NW350-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW350-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-355-15-verz",
+            "artikelname": "Bogen-GABE-NW355-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1171,
+            "meta_title": "Bogen-GABE-NW355-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW355-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-355-30-verz",
+            "artikelname": "Bogen-GABE-NW355-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1149,
+            "meta_title": "Bogen-GABE-NW355-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW355-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-355-45-verz",
+            "artikelname": "Bogen-GABE-NW355-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1127,
+            "meta_title": "Bogen-GABE-NW355-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW355-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-355-60-verz",
+            "artikelname": "Bogen-GABE-NW355-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1105,
+            "meta_title": "Bogen-GABE-NW355-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW355-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-355-90-verz",
+            "artikelname": "Bogen-GABE-NW355-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1083,
+            "meta_title": "Bogen-GABE-NW355-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW355-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-400-15-verz",
+            "artikelname": "Bogen-GABE-NW400-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1172,
+            "meta_title": "Bogen-GABE-NW400-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW400-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-400-30-verz",
+            "artikelname": "Bogen-GABE-NW400-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1150,
+            "meta_title": "Bogen-GABE-NW400-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW400-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-400-45-verz",
+            "artikelname": "Bogen-GABE-NW400-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1128,
+            "meta_title": "Bogen-GABE-NW400-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW400-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-400-60-verz",
+            "artikelname": "Bogen-GABE-NW400-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1106,
+            "meta_title": "Bogen-GABE-NW400-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW400-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-400-90-verz",
+            "artikelname": "Bogen-GABE-NW400-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1084,
+            "meta_title": "Bogen-GABE-NW400-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW400-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-450-15-verz",
+            "artikelname": "Bogen-GABE-NW450-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1173,
+            "meta_title": "Bogen-GABE-NW450-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW450-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-450-30-verz",
+            "artikelname": "Bogen-GABE-NW450-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1151,
+            "meta_title": "Bogen-GABE-NW450-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW450-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-450-45-verz",
+            "artikelname": "Bogen-GABE-NW450-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1129,
+            "meta_title": "Bogen-GABE-NW450-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW450-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-450-60-verz",
+            "artikelname": "Bogen-GABE-NW450-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1107,
+            "meta_title": "Bogen-GABE-NW450-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW450-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-450-90-verz",
+            "artikelname": "Bogen-GABE-NW450-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1085,
+            "meta_title": "Bogen-GABE-NW450-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW450-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-500-15-verz",
+            "artikelname": "Bogen-GABE-NW500-15°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1174,
+            "meta_title": "Bogen-GABE-NW500-15°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW500-15°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-500-30-verz",
+            "artikelname": "Bogen-GABE-NW500-30°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1152,
+            "meta_title": "Bogen-GABE-NW500-30°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW500-30°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-500-45-verz",
+            "artikelname": "Bogen-GABE-NW500-45°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1130,
+            "meta_title": "Bogen-GABE-NW500-45°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW500-45°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-500-60-verz",
+            "artikelname": "Bogen-GABE-NW500-60°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1108,
+            "meta_title": "Bogen-GABE-NW500-60°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW500-60°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-500-90-verz",
+            "artikelname": "Bogen-GABE-NW500-90°-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1086,
+            "meta_title": "Bogen-GABE-NW500-90°-verzinkt-Segment",
+            "meta_description": "Bogen-GABE-NW500-90°-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-560-15-verz",
+            "artikelname": "Bogen-GABE-NW560-15°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1175,
+            "meta_title": "Bogen-GABE-NW560-15°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW560-15°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-560-30-verz",
+            "artikelname": "Bogen-GABE-NW560-30°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1153,
+            "meta_title": "Bogen-GABE-NW560-30°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW560-30°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-560-45-verz",
+            "artikelname": "Bogen-GABE-NW560-45°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1131,
+            "meta_title": "Bogen-GABE-NW560-45°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW560-45°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-560-60-verz",
+            "artikelname": "Bogen-GABE-NW560-60°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1109,
+            "meta_title": "Bogen-GABE-NW560-60°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW560-60°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-560-90-verz",
+            "artikelname": "Bogen-GABE-NW560-90°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1087,
+            "meta_title": "Bogen-GABE-NW560-90°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW560-90°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-600-45-verz",
+            "artikelname": "Bogen-GABE-NW600-45°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 600mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 64285,
+            "meta_title": "Bogen-GABE-NW600-45°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW600-45°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-600-90-verz",
+            "artikelname": "Bogen-GABE-NW600-90°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 600mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 64284,
+            "meta_title": "Bogen-GABE-NW600-90°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW600-90°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-630-15-verz",
+            "artikelname": "Bogen-GABE-NW630-15°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1176,
+            "meta_title": "Bogen-GABE-NW630-15°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW630-15°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-630-30-verz",
+            "artikelname": "Bogen-GABE-NW630-30°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1154,
+            "meta_title": "Bogen-GABE-NW630-30°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW630-30°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-630-45-verz",
+            "artikelname": "Bogen-GABE-NW630-45°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1132,
+            "meta_title": "Bogen-GABE-NW630-45°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW630-45°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-630-60-verz",
+            "artikelname": "Bogen-GABE-NW630-60°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1110,
+            "meta_title": "Bogen-GABE-NW630-60°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW630-60°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-630-90-verz",
+            "artikelname": "Bogen-GABE-NW630-90°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 1088,
+            "meta_title": "Bogen-GABE-NW630-90°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW630-90°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-710-45-verz",
+            "artikelname": "Bogen-GABE-NW710-45°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 710mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62030,
+            "meta_title": "Bogen-GABE-NW710-45°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW710-45°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-710-90-verz",
+            "artikelname": "Bogen-GABE-NW710-90°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 710mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62031,
+            "meta_title": "Bogen-GABE-NW710-90°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW710-90°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-800-45-verz",
+            "artikelname": "Bogen-GABE-NW800-45°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 800mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 63143,
+            "meta_title": "Bogen-GABE-NW800-45°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW800-45°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-800-90-verz",
+            "artikelname": "Bogen-GABE-NW800-90°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 800mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 63144,
+            "meta_title": "Bogen-GABE-NW800-90°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW800-90°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-900-45-verz",
+            "artikelname": "Bogen-GABE-NW900-45°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 900mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 60726,
+            "meta_title": "Bogen-GABE-NW900-45°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW900-45°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABE-900-90-verz",
+            "artikelname": "Bogen-GABE-NW900-90°-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABE sowie GABS, mit Bord für Spannschelle, verzinkt Nennweite : 900mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 60725,
+            "meta_title": "Bogen-GABE-NW900-90°-verz.-Segment",
+            "meta_description": "Bogen-GABE-NW900-90°-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-080-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW080-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 80mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62242,
+            "meta_title": "Bogen-GABS-NW080-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW080-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-080-30-R100mm-verz",
+            "artikelname": "Bogen-GABS-NW080-30°-R=100mm-verzinkt",
+            "kurzbeschreibung": "Bogen GABS NW080 30° t=1,5mm verzinkt mit E-Bord Radius=100mm (1x Segment)",
+            "afs_artikel_id": 61478,
+            "meta_title": "Bogen-GABS-NW080-30°-R=100mm-verzinkt",
+            "meta_description": "Bogen-GABS-NW080-30°-R=100mm-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-080-45-R1D-verz",
+            "artikelname": "Bogen-GABS-NW080-45°-R=1D-verzinkt",
+            "kurzbeschreibung": "Bogen GABS NW080 45° t=1,5mm verzinkt mit E-Bord Radius=1,0xD (1x Segment)",
+            "afs_artikel_id": 61481,
+            "meta_title": "Bogen-GABS-NW080-45°-R=1D-verzinkt",
+            "meta_description": "Bogen-GABS-NW080-45°-R=1D-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-100-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW100-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 100mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62243,
+            "meta_title": "Bogen-GABS-NW100-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW100-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-100-30-R95mm-verz",
+            "artikelname": "Bogen-GABS-NW100-30°-R=95mm-verzinkt",
+            "kurzbeschreibung": "Bogen GABS NW100 30° t=1,5mm verzinkt mit E-Bord Radius=95mm (1x Segment)",
+            "afs_artikel_id": 63504,
+            "meta_title": "Bogen-GABS-NW100-30°-R=95mm-verzinkt",
+            "meta_description": "Bogen-GABS-NW100-30°-R=95mm-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-100-45-R83mm-verz",
+            "artikelname": "Bogen-GABS-NW100-45°-R=83mm verzinkt",
+            "kurzbeschreibung": "Bogen GABS NW100 45° t=1,5mm verzinkt mit E-Bord Radius=83mm (1x Segment)",
+            "afs_artikel_id": 63505,
+            "meta_title": "Bogen-GABS-NW100-45°-R=83mm verzinkt",
+            "meta_description": "Bogen-GABS-NW100-45°-R=83mm verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-120-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW120-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62248,
+            "meta_title": "Bogen-GABS-NW120-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW120-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-120-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW120-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62250,
+            "meta_title": "Bogen-GABS-NW120-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW120-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-120-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW120-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62249,
+            "meta_title": "Bogen-GABS-NW120-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW120-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-120-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW120-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62251,
+            "meta_title": "Bogen-GABS-NW120-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW120-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-120-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW120-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 120mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62239,
+            "meta_title": "Bogen-GABS-NW120-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW120-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-125-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW125-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62252,
+            "meta_title": "Bogen-GABS-NW125-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW125-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-125-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW125-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62253,
+            "meta_title": "Bogen-GABS-NW125-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW125-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-125-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW125-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62254,
+            "meta_title": "Bogen-GABS-NW125-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW125-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-125-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW125-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62255,
+            "meta_title": "Bogen-GABS-NW125-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW125-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-125-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW125-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 125mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62256,
+            "meta_title": "Bogen-GABS-NW125-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW125-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-140-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW140-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62257,
+            "meta_title": "Bogen-GABS-NW140-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW140-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-140-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW140-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62258,
+            "meta_title": "Bogen-GABS-NW140-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW140-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-140-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW140-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62259,
+            "meta_title": "Bogen-GABS-NW140-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW140-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-140-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW140-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62260,
+            "meta_title": "Bogen-GABS-NW140-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW140-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-140-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW140-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 140mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62261,
+            "meta_title": "Bogen-GABS-NW140-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW140-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-150-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW150-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62262,
+            "meta_title": "Bogen-GABS-NW150-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW150-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-150-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW150-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62263,
+            "meta_title": "Bogen-GABS-NW150-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW150-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-150-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW150-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62264,
+            "meta_title": "Bogen-GABS-NW150-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW150-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-150-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW150-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62265,
+            "meta_title": "Bogen-GABS-NW150-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW150-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-150-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW150-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 150mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62266,
+            "meta_title": "Bogen-GABS-NW150-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW150-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-160-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW160-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62267,
+            "meta_title": "Bogen-GABS-NW160-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW160-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-160-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW160-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62268,
+            "meta_title": "Bogen-GABS-NW160-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW160-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-160-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW160-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62269,
+            "meta_title": "Bogen-GABS-NW160-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW160-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-160-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW160-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62270,
+            "meta_title": "Bogen-GABS-NW160-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW160-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-160-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW160-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 160mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62271,
+            "meta_title": "Bogen-GABS-NW160-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW160-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-180-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW180-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62272,
+            "meta_title": "Bogen-GABS-NW180-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW180-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-180-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW180-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62273,
+            "meta_title": "Bogen-GABS-NW180-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW180-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-180-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW180-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62274,
+            "meta_title": "Bogen-GABS-NW180-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW180-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-180-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW180-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62275,
+            "meta_title": "Bogen-GABS-NW180-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW180-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-180-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW180-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 180mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62276,
+            "meta_title": "Bogen-GABS-NW180-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW180-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-200-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW200-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62277,
+            "meta_title": "Bogen-GABS-NW200-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW200-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-200-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW200-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62278,
+            "meta_title": "Bogen-GABS-NW200-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW200-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-200-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW200-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62279,
+            "meta_title": "Bogen-GABS-NW200-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW200-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-200-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW200-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62280,
+            "meta_title": "Bogen-GABS-NW200-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW200-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-200-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW200-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 200mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62281,
+            "meta_title": "Bogen-GABS-NW200-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW200-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-220-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW220-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62282,
+            "meta_title": "Bogen-GABS-NW220-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW220-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-220-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW220-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62283,
+            "meta_title": "Bogen-GABS-NW220-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW220-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-220-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW220-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62285,
+            "meta_title": "Bogen-GABS-NW220-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW220-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-220-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW220-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62286,
+            "meta_title": "Bogen-GABS-NW220-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW220-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-220-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW220-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 220mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62287,
+            "meta_title": "Bogen-GABS-NW220-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW220-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-225-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW225-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62288,
+            "meta_title": "Bogen-GABS-NW225-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW225-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-225-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW225-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62289,
+            "meta_title": "Bogen-GABS-NW225-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW225-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-225-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW225-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62290,
+            "meta_title": "Bogen-GABS-NW225-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW225-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-225-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW225-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62291,
+            "meta_title": "Bogen-GABS-NW225-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW225-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-225-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW225-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 225mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62292,
+            "meta_title": "Bogen-GABS-NW225-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW225-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-250-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW250-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62293,
+            "meta_title": "Bogen-GABS-NW250-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW250-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-250-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW250-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62294,
+            "meta_title": "Bogen-GABS-NW250-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW250-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-250-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW250-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62295,
+            "meta_title": "Bogen-GABS-NW250-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW250-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-250-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW250-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62296,
+            "meta_title": "Bogen-GABS-NW250-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW250-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-250-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW250-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 250mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62297,
+            "meta_title": "Bogen-GABS-NW250-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW250-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-280-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW280-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62298,
+            "meta_title": "Bogen-GABS-NW280-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW280-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-280-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW280-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62299,
+            "meta_title": "Bogen-GABS-NW280-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW280-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-280-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW280-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62300,
+            "meta_title": "Bogen-GABS-NW280-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW280-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-280-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW280-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62301,
+            "meta_title": "Bogen-GABS-NW280-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW280-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-280-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW280-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 280mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62302,
+            "meta_title": "Bogen-GABS-NW280-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW280-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-300-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW300-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62303,
+            "meta_title": "Bogen-GABS-NW300-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW300-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-300-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW300-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62304,
+            "meta_title": "Bogen-GABS-NW300-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW300-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-300-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW300-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62305,
+            "meta_title": "Bogen-GABS-NW300-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW300-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-300-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW300-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62306,
+            "meta_title": "Bogen-GABS-NW300-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW300-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-300-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW300-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 300mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62307,
+            "meta_title": "Bogen-GABS-NW300-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW300-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-315-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW315-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62308,
+            "meta_title": "Bogen-GABS-NW315-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW315-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-315-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW315-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62309,
+            "meta_title": "Bogen-GABS-NW315-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW315-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-315-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW315-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62310,
+            "meta_title": "Bogen-GABS-NW315-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW315-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-315-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW315-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62311,
+            "meta_title": "Bogen-GABS-NW315-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW315-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-315-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW315-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 315mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,7mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62312,
+            "meta_title": "Bogen-GABS-NW315-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW315-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-350-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW350-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62313,
+            "meta_title": "Bogen-GABS-NW350-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW350-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-350-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW350-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62314,
+            "meta_title": "Bogen-GABS-NW350-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW350-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-350-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW350-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62315,
+            "meta_title": "Bogen-GABS-NW350-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW350-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-350-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW350-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62316,
+            "meta_title": "Bogen-GABS-NW350-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW350-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-350-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW350-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 350mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62317,
+            "meta_title": "Bogen-GABS-NW350-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW350-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-355-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW355-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62318,
+            "meta_title": "Bogen-GABS-NW355-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW355-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-355-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW355-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62319,
+            "meta_title": "Bogen-GABS-NW355-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW355-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-355-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW355-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62320,
+            "meta_title": "Bogen-GABS-NW355-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW355-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-355-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW355-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62321,
+            "meta_title": "Bogen-GABS-NW355-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW355-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-355-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW355-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 355mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62322,
+            "meta_title": "Bogen-GABS-NW355-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW355-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-400-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW400-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62323,
+            "meta_title": "Bogen-GABS-NW400-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW400-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-400-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW400-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62324,
+            "meta_title": "Bogen-GABS-NW400-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW400-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-400-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW400-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62325,
+            "meta_title": "Bogen-GABS-NW400-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW400-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-400-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW400-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62326,
+            "meta_title": "Bogen-GABS-NW400-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW400-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-400-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW400-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 400mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62327,
+            "meta_title": "Bogen-GABS-NW400-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW400-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-450-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW450-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62328,
+            "meta_title": "Bogen-GABS-NW450-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW450-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-450-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW450-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62329,
+            "meta_title": "Bogen-GABS-NW450-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW450-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-450-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW450-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62330,
+            "meta_title": "Bogen-GABS-NW450-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW450-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-450-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW450-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62331,
+            "meta_title": "Bogen-GABS-NW450-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW450-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-450-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW450-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 450mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62332,
+            "meta_title": "Bogen-GABS-NW450-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW450-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-500-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW500-15°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62333,
+            "meta_title": "Bogen-GABS-NW500-15°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW500-15°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-500-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW500-30°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62334,
+            "meta_title": "Bogen-GABS-NW500-30°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW500-30°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-500-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW500-45°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62335,
+            "meta_title": "Bogen-GABS-NW500-45°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW500-45°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-500-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW500-60°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62336,
+            "meta_title": "Bogen-GABS-NW500-60°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW500-60°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-500-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW500-90°-1D-verzinkt-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 500mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62337,
+            "meta_title": "Bogen-GABS-NW500-90°-1D-verzinkt-Segment",
+            "meta_description": "Bogen-GABS-NW500-90°-1D-verzinkt-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-560-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW560-15°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62338,
+            "meta_title": "Bogen-GABS-NW560-15°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW560-15°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-560-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW560-30°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62339,
+            "meta_title": "Bogen-GABS-NW560-30°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW560-30°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-560-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW560-45°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62340,
+            "meta_title": "Bogen-GABS-NW560-45°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW560-45°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-560-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW560-60°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62341,
+            "meta_title": "Bogen-GABS-NW560-60°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW560-60°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-560-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW560-90°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 560mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62342,
+            "meta_title": "Bogen-GABS-NW560-90°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW560-90°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-630-15-1D-verz",
+            "artikelname": "Bogen-GABS-NW630-15°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 15° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62343,
+            "meta_title": "Bogen-GABS-NW630-15°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW630-15°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-630-30-1D-verz",
+            "artikelname": "Bogen-GABS-NW630-30°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 30° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62344,
+            "meta_title": "Bogen-GABS-NW630-30°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW630-30°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-630-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW630-45°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62345,
+            "meta_title": "Bogen-GABS-NW630-45°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW630-45°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-630-60-1D-verz",
+            "artikelname": "Bogen-GABS-NW630-60°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 60° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62346,
+            "meta_title": "Bogen-GABS-NW630-60°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW630-60°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-630-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW630-90°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 630mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62347,
+            "meta_title": "Bogen-GABS-NW630-90°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW630-90°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-710-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW710-45°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 710mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62348,
+            "meta_title": "Bogen-GABS-NW710-45°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW710-45°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-710-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW710-90°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 710mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62349,
+            "meta_title": "Bogen-GABS-NW710-90°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW710-90°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-900-45-1D-verz",
+            "artikelname": "Bogen-GABS-NW900-45°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 900mm Winkel : 45° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62350,
+            "meta_title": "Bogen-GABS-NW900-45°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW900-45°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GABS-900-90-1D-verz",
+            "artikelname": "Bogen-GABS-NW900-90°-1D-verz.-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ GABS, mit Bord für Spannschelle, verzinkt Nennweite : 900mm Winkel : 90° Radius : 1D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62351,
+            "meta_title": "Bogen-GABS-NW900-90°-1D-verz.-Segment",
+            "meta_description": "Bogen-GABS-NW900-90°-1D-verz.-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

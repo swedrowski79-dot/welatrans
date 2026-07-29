@@ -1,0 +1,1886 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "SSBP-000",
+    "master": [
+        {
+            "artikelnummer": "SSBP-000",
+            "artikelname": "Abzweig SSBP 45° mit Bord Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl",
+            "afs_artikel_id": 52297,
+            "meta_title": "Abzweig SSBP 45° mit Bord Edelstahl",
+            "meta_description": "Abzweig SSBP 45° mit Bord Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-080-080-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-080-080-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 80mm Nennweite B (45° Abgang) : 80mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52064,
+            "meta_title": "Abzweig SSBP-45-080-080-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-080-080-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-100-080-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-100-080-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 100mm Nennweite B (45° Abgang) : 80mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52065,
+            "meta_title": "Abzweig SSBP-45-100-080-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-100-080-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-100-080-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-100-080-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 100mm Nennweite B (45° Abgang) : 80mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52066,
+            "meta_title": "Abzweig SSBP-45-100-080-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-100-080-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-100-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-100-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 100mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52067,
+            "meta_title": "Abzweig SSBP-45-100-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-100-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-120-080-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-120-080-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 120mm Nennweite B (45° Abgang) : 80mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52068,
+            "meta_title": "Abzweig SSBP-45-120-080-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-120-080-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-120-080-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-120-080-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 120mm Nennweite B (45° Abgang) : 80mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52069,
+            "meta_title": "Abzweig SSBP-45-120-080-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-120-080-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-120-080-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-120-080-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 120mm Nennweite B (45° Abgang) : 80mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52070,
+            "meta_title": "Abzweig SSBP-45-120-080-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-120-080-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-120-100-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-120-100-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 120mm Nennweite B (45° Abgang) : 100mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52071,
+            "meta_title": "Abzweig SSBP-45-120-100-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-120-100-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-120-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-120-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 120mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52072,
+            "meta_title": "Abzweig SSBP-45-120-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-120-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-120-100-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-120-100-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 120mm Nennweite B (45° Abgang) : 100mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52073,
+            "meta_title": "Abzweig SSBP-45-120-100-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-120-100-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-120-120-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-120-120-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 120mm Nennweite B (45° Abgang) : 120mm Nennweite C : 100mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52074,
+            "meta_title": "Abzweig SSBP-45-120-120-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-120-120-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-120-120-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-120-120-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 120mm Nennweite B (45° Abgang) : 120mm Nennweite C : 120mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52075,
+            "meta_title": "Abzweig SSBP-45-120-120-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-120-120-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-125-080-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-125-080-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 125mm Nennweite B (45° Abgang) : 80mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52076,
+            "meta_title": "Abzweig SSBP-45-125-080-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-125-080-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-125-080-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-125-080-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 125mm Nennweite B (45° Abgang) : 80mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52077,
+            "meta_title": "Abzweig SSBP-45-125-080-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-125-080-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-125-080-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-125-080-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 125mm Nennweite B (45° Abgang) : 80mm Nennweite C : 125mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52078,
+            "meta_title": "Abzweig SSBP-45-125-080-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-125-080-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-125-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-125-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 125mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62713,
+            "meta_title": "Abzweig SSBP-45-125-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-125-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-125-100-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-125-100-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 125mm Nennweite B (45° Abgang) : 100mm Nennweite C : 125mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52079,
+            "meta_title": "Abzweig SSBP-45-125-100-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-125-100-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-125-125-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-125-125-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 125mm Nennweite B (45° Abgang) : 125mm Nennweite C : 125mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52080,
+            "meta_title": "Abzweig SSBP-45-125-125-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-125-125-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-080-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-080-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 80mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52081,
+            "meta_title": "Abzweig SSBP-45-140-080-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-080-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-080-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-080-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 80mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52082,
+            "meta_title": "Abzweig SSBP-45-140-080-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-080-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-080-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-080-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 80mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52083,
+            "meta_title": "Abzweig SSBP-45-140-080-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-080-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-080-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-080-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 80mm Nennweite C : 140mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52084,
+            "meta_title": "Abzweig SSBP-45-140-080-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-080-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52085,
+            "meta_title": "Abzweig SSBP-45-140-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-100-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-100-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 100mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52086,
+            "meta_title": "Abzweig SSBP-45-140-100-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-100-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-100-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-100-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 100mm Nennweite C : 140mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52087,
+            "meta_title": "Abzweig SSBP-45-140-100-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-100-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-120-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-120-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 120mm Nennweite C : 80mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52088,
+            "meta_title": "Abzweig SSBP-45-140-120-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-120-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-120-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-120-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 120mm Nennweite C : 120mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52089,
+            "meta_title": "Abzweig SSBP-45-140-120-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-120-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-120-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-120-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 120mm Nennweite C : 140mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52090,
+            "meta_title": "Abzweig SSBP-45-140-120-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-120-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-125-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-125-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 125mm Nennweite C : 125mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52091,
+            "meta_title": "Abzweig SSBP-45-140-125-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-125-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-125-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-125-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 125mm Nennweite C : 140mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52092,
+            "meta_title": "Abzweig SSBP-45-140-125-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-125-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-140-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-140-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 140mm Nennweite C : 120mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52093,
+            "meta_title": "Abzweig SSBP-45-140-140-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-140-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-140-140-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-140-140-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 140mm Nennweite B (45° Abgang) : 140mm Nennweite C : 140mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52094,
+            "meta_title": "Abzweig SSBP-45-140-140-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-140-140-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-080-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-080-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 80mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52095,
+            "meta_title": "Abzweig SSBP-45-150-080-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-080-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-080-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-080-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 80mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52096,
+            "meta_title": "Abzweig SSBP-45-150-080-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-080-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-080-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-080-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 80mm Nennweite C : 150mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52097,
+            "meta_title": "Abzweig SSBP-45-150-080-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-080-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52098,
+            "meta_title": "Abzweig SSBP-45-150-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-100-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-100-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 100mm Nennweite C : 125mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62699,
+            "meta_title": "Abzweig SSBP-45-150-100-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-100-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-100-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-100-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 100mm Nennweite C : 150mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52099,
+            "meta_title": "Abzweig SSBP-45-150-100-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-100-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-120-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-120-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 120mm Nennweite C : 120mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52100,
+            "meta_title": "Abzweig SSBP-45-150-120-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-120-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-120-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-120-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 120mm Nennweite C : 125mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52101,
+            "meta_title": "Abzweig SSBP-45-150-120-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-120-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-125-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-125-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 125mm Nennweite C : 150mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52102,
+            "meta_title": "Abzweig SSBP-45-150-125-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-125-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-150-150-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-150-150-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 150mm Nennweite B (45° Abgang) : 150mm Nennweite C : 150mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52103,
+            "meta_title": "Abzweig SSBP-45-150-150-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-150-150-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-080-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-080-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 80mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52104,
+            "meta_title": "Abzweig SSBP-45-160-080-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-080-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-080-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-080-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 80mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52105,
+            "meta_title": "Abzweig SSBP-45-160-080-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-080-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-080-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-080-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 80mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52106,
+            "meta_title": "Abzweig SSBP-45-160-080-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-080-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-080-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-080-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 80mm Nennweite C : 125mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52107,
+            "meta_title": "Abzweig SSBP-45-160-080-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-080-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-080-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-080-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 80mm Nennweite C : 140mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52108,
+            "meta_title": "Abzweig SSBP-45-160-080-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-080-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-080-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-080-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 80mm Nennweite C : 150mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 63856,
+            "meta_title": "Abzweig SSBP-45-160-080-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-080-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-080-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-080-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 80mm Nennweite C : 160mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52109,
+            "meta_title": "Abzweig SSBP-45-160-080-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-080-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52110,
+            "meta_title": "Abzweig SSBP-45-160-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-100-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-100-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 100mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52111,
+            "meta_title": "Abzweig SSBP-45-160-100-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-100-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-100-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-100-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 100mm Nennweite C : 125mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52112,
+            "meta_title": "Abzweig SSBP-45-160-100-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-100-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-100-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-100-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 100mm Nennweite C : 140mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52113,
+            "meta_title": "Abzweig SSBP-45-160-100-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-100-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-100-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-100-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 100mm Nennweite C : 160mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52114,
+            "meta_title": "Abzweig SSBP-45-160-100-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-100-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-120-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-120-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 120mm Nennweite C : 80mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52115,
+            "meta_title": "Abzweig SSBP-45-160-120-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-120-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-120-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-120-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 120mm Nennweite C : 100mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52116,
+            "meta_title": "Abzweig SSBP-45-160-120-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-120-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-120-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-120-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 120mm Nennweite C : 120mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52117,
+            "meta_title": "Abzweig SSBP-45-160-120-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-120-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-120-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-120-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 120mm Nennweite C : 140mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52118,
+            "meta_title": "Abzweig SSBP-45-160-120-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-120-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-120-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-120-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 120mm Nennweite C : 160mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52119,
+            "meta_title": "Abzweig SSBP-45-160-120-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-120-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-125-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-125-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 125mm Nennweite C : 125mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52120,
+            "meta_title": "Abzweig SSBP-45-160-125-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-125-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-125-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-125-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 125mm Nennweite C : 160mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52121,
+            "meta_title": "Abzweig SSBP-45-160-125-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-125-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-140-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-140-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 140mm Nennweite C : 140mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52122,
+            "meta_title": "Abzweig SSBP-45-160-140-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-140-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-140-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-140-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 140mm Nennweite C : 160mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52123,
+            "meta_title": "Abzweig SSBP-45-160-140-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-140-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-150-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-150-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 150mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52124,
+            "meta_title": "Abzweig SSBP-45-160-150-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-150-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-160-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-160-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 160mm Nennweite C : 100mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52125,
+            "meta_title": "Abzweig SSBP-45-160-160-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-160-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-160-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-160-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 160mm Nennweite C : 120mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52126,
+            "meta_title": "Abzweig SSBP-45-160-160-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-160-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-160-160-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-160-160-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 160mm Nennweite B (45° Abgang) : 160mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52127,
+            "meta_title": "Abzweig SSBP-45-160-160-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-160-160-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-080-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-080-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 80mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52128,
+            "meta_title": "Abzweig SSBP-45-180-080-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-080-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-080-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-080-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 80mm Nennweite C : 140mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52129,
+            "meta_title": "Abzweig SSBP-45-180-080-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-080-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-080-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-080-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 80mm Nennweite C : 160mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52130,
+            "meta_title": "Abzweig SSBP-45-180-080-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-080-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-080-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-080-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 80mm Nennweite C : 180mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52131,
+            "meta_title": "Abzweig SSBP-45-180-080-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-080-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52132,
+            "meta_title": "Abzweig SSBP-45-180-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-100-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-100-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 100mm Nennweite C : 140mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52133,
+            "meta_title": "Abzweig SSBP-45-180-100-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-100-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-100-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-100-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 100mm Nennweite C : 150mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52134,
+            "meta_title": "Abzweig SSBP-45-180-100-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-100-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-100-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-100-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 100mm Nennweite C : 160mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52135,
+            "meta_title": "Abzweig SSBP-45-180-100-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-100-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-100-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-100-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 100mm Nennweite C : 180mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52136,
+            "meta_title": "Abzweig SSBP-45-180-100-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-100-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-120-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-120-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 120mm Nennweite C : 120mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52137,
+            "meta_title": "Abzweig SSBP-45-180-120-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-120-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-120-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-120-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 120mm Nennweite C : 160mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52138,
+            "meta_title": "Abzweig SSBP-45-180-120-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-120-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-120-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-120-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 120mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52139,
+            "meta_title": "Abzweig SSBP-45-180-120-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-120-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-125-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-125-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 125mm Nennweite C : 125mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62700,
+            "meta_title": "Abzweig SSBP-45-180-125-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-125-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-125-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-125-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 125mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52140,
+            "meta_title": "Abzweig SSBP-45-180-125-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-125-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-140-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-140-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 140mm Nennweite C : 125mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52141,
+            "meta_title": "Abzweig SSBP-45-180-140-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-140-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-140-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-140-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 140mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52142,
+            "meta_title": "Abzweig SSBP-45-180-140-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-140-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-150-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-150-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 150mm Nennweite C : 150mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52143,
+            "meta_title": "Abzweig SSBP-45-180-150-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-150-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-160-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-160-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 160mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52144,
+            "meta_title": "Abzweig SSBP-45-180-160-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-160-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-160-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-160-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 160mm Nennweite C : 180mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52145,
+            "meta_title": "Abzweig SSBP-45-180-160-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-160-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-180-180-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-180-180-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 180mm Nennweite B (45° Abgang) : 180mm Nennweite C : 180mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52146,
+            "meta_title": "Abzweig SSBP-45-180-180-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-180-180-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-080-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-080-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 80mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52148,
+            "meta_title": "Abzweig SSBP-45-200-080-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-080-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-080-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-080-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 80mm Nennweite C : 200mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52149,
+            "meta_title": "Abzweig SSBP-45-200-080-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-080-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-100-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-100-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 100mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52150,
+            "meta_title": "Abzweig SSBP-45-200-100-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-100-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52151,
+            "meta_title": "Abzweig SSBP-45-200-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-100-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-100-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 100mm Nennweite C : 120mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52152,
+            "meta_title": "Abzweig SSBP-45-200-100-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-100-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-100-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-100-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 100mm Nennweite C : 160mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52153,
+            "meta_title": "Abzweig SSBP-45-200-100-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-100-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-100-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-100-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 100mm Nennweite C : 180mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52154,
+            "meta_title": "Abzweig SSBP-45-200-100-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-100-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-100-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-100-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 100mm Nennweite C : 200mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52155,
+            "meta_title": "Abzweig SSBP-45-200-100-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-100-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-120-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-120-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 120mm Nennweite C : 120mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52156,
+            "meta_title": "Abzweig SSBP-45-200-120-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-120-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-120-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-120-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 120mm Nennweite C : 160mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52157,
+            "meta_title": "Abzweig SSBP-45-200-120-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-120-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-120-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-120-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 120mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52158,
+            "meta_title": "Abzweig SSBP-45-200-120-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-120-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-120-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-120-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 120mm Nennweite C : 200mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52159,
+            "meta_title": "Abzweig SSBP-45-200-120-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-120-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-125-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-125-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 125mm Nennweite C : 160mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52160,
+            "meta_title": "Abzweig SSBP-45-200-125-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-125-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-125-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-125-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 125mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52161,
+            "meta_title": "Abzweig SSBP-45-200-125-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-125-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-125-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-125-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 125mm Nennweite C : 200mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52162,
+            "meta_title": "Abzweig SSBP-45-200-125-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-125-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-140-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-140-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 140mm Nennweite C : 100mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52163,
+            "meta_title": "Abzweig SSBP-45-200-140-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-140-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-140-120-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-140-120-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 140mm Nennweite C : 120mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52164,
+            "meta_title": "Abzweig SSBP-45-200-140-120-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-140-120-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-140-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-140-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 140mm Nennweite C : 140mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52165,
+            "meta_title": "Abzweig SSBP-45-200-140-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-140-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-140-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-140-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 140mm Nennweite C : 160mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52166,
+            "meta_title": "Abzweig SSBP-45-200-140-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-140-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-140-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-140-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 140mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52167,
+            "meta_title": "Abzweig SSBP-45-200-140-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-140-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-140-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-140-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 140mm Nennweite C : 200mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52168,
+            "meta_title": "Abzweig SSBP-45-200-140-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-140-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-150-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-150-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 150mm Nennweite C : 100mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52169,
+            "meta_title": "Abzweig SSBP-45-200-150-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-150-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-150-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-150-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 150mm Nennweite C : 150mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52170,
+            "meta_title": "Abzweig SSBP-45-200-150-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-150-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-160-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-160-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 160mm Nennweite C : 140mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52171,
+            "meta_title": "Abzweig SSBP-45-200-160-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-160-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-160-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-160-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 160mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52172,
+            "meta_title": "Abzweig SSBP-45-200-160-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-160-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-160-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-160-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 160mm Nennweite C : 200mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52173,
+            "meta_title": "Abzweig SSBP-45-200-160-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-160-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-180-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-180-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 180mm Nennweite C : 180mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52174,
+            "meta_title": "Abzweig SSBP-45-200-180-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-180-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-180-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-180-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 180mm Nennweite C : 200mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52175,
+            "meta_title": "Abzweig SSBP-45-200-180-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-180-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-200-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-200-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 200mm Nennweite C : 80mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52176,
+            "meta_title": "Abzweig SSBP-45-200-200-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-200-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-200-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-200-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 200mm Nennweite C : 160mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52177,
+            "meta_title": "Abzweig SSBP-45-200-200-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-200-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-200-200-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-200-200-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 200mm Nennweite B (45° Abgang) : 200mm Nennweite C : 200mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52178,
+            "meta_title": "Abzweig SSBP-45-200-200-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-200-200-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-220-100-100-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-220-100-100-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 220mm Nennweite B (45° Abgang) : 100mm Nennweite C : 100mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52179,
+            "meta_title": "Abzweig SSBP-45-220-100-100-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-220-100-100-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-220-100-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-220-100-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 220mm Nennweite B (45° Abgang) : 100mm Nennweite C : 160mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52180,
+            "meta_title": "Abzweig SSBP-45-220-100-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-220-100-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-220-100-220-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-220-100-220-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 220mm Nennweite B (45° Abgang) : 100mm Nennweite C : 220mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52181,
+            "meta_title": "Abzweig SSBP-45-220-100-220-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-220-100-220-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-220-160-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-220-160-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 220mm Nennweite B (45° Abgang) : 160mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52182,
+            "meta_title": "Abzweig SSBP-45-220-160-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-220-160-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-220-160-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-220-160-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 220mm Nennweite B (45° Abgang) : 160mm Nennweite C : 180mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52183,
+            "meta_title": "Abzweig SSBP-45-220-160-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-220-160-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-220-180-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-220-180-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 220mm Nennweite B (45° Abgang) : 180mm Nennweite C : 180mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52184,
+            "meta_title": "Abzweig SSBP-45-220-180-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-220-180-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-080-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-080-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 80mm Nennweite C : 140mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52185,
+            "meta_title": "Abzweig SSBP-45-225-080-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-080-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-080-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-080-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 80mm Nennweite C : 200mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52186,
+            "meta_title": "Abzweig SSBP-45-225-080-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-080-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-080-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-080-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 80mm Nennweite C : 225mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52187,
+            "meta_title": "Abzweig SSBP-45-225-080-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-080-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-100-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-100-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 100mm Nennweite C : 180mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52188,
+            "meta_title": "Abzweig SSBP-45-225-100-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-100-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-100-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-100-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 100mm Nennweite C : 200mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62701,
+            "meta_title": "Abzweig SSBP-45-225-100-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-100-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-100-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-100-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 100mm Nennweite C : 225mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52189,
+            "meta_title": "Abzweig SSBP-45-225-100-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-100-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-120-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-120-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 120mm Nennweite C : 225mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52190,
+            "meta_title": "Abzweig SSBP-45-225-120-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-120-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-125-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-125-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 125mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52191,
+            "meta_title": "Abzweig SSBP-45-225-125-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-125-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-140-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-140-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 140mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52192,
+            "meta_title": "Abzweig SSBP-45-225-140-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-140-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-140-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-140-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 140mm Nennweite C : 200mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 60647,
+            "meta_title": "Abzweig SSBP-45-225-140-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-140-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-140-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-140-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 140mm Nennweite C : 225mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 60646,
+            "meta_title": "Abzweig SSBP-45-225-140-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-140-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-150-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-150-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 150mm Nennweite C : 150mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52193,
+            "meta_title": "Abzweig SSBP-45-225-150-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-150-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-150-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-150-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig SSBP NW 225/150/180 45° mit Bord Edelstahl",
+            "afs_artikel_id": 64555,
+            "meta_title": "Abzweig SSBP-45-225-150-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-150-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-160-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-160-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 160mm Nennweite C : 140mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52194,
+            "meta_title": "Abzweig SSBP-45-225-160-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-160-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-160-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-160-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 160mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52195,
+            "meta_title": "Abzweig SSBP-45-225-160-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-160-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-160-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-160-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 160mm Nennweite C : 200mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52196,
+            "meta_title": "Abzweig SSBP-45-225-160-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-160-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-160-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-160-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 160mm Nennweite C : 225mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52197,
+            "meta_title": "Abzweig SSBP-45-225-160-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-160-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-180-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-180-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 180mm Nennweite C : 180mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52198,
+            "meta_title": "Abzweig SSBP-45-225-180-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-180-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-225-225-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-225-225-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 225mm Nennweite B (45° Abgang) : 225mm Nennweite C : 225mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52199,
+            "meta_title": "Abzweig SSBP-45-225-225-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-225-225-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-100-080-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-100-080-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 100mm Nennweite C : 80mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52201,
+            "meta_title": "Abzweig SSBP-45-250-100-080-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-100-080-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-100-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-100-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 100mm Nennweite C : 225mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62702,
+            "meta_title": "Abzweig SSBP-45-250-100-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-100-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-100-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-100-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 100mm Nennweite C : 250mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52202,
+            "meta_title": "Abzweig SSBP-45-250-100-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-100-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-120-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-120-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 120mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52203,
+            "meta_title": "Abzweig SSBP-45-250-120-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-120-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-120-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-120-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 120mm Nennweite C : 200mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52204,
+            "meta_title": "Abzweig SSBP-45-250-120-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-120-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-120-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-120-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 120mm Nennweite C : 250mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52205,
+            "meta_title": "Abzweig SSBP-45-250-120-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-120-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-125-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-125-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 125mm Nennweite C : 225mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52206,
+            "meta_title": "Abzweig SSBP-45-250-125-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-125-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-125-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-125-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 125mm Nennweite C : 250mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52207,
+            "meta_title": "Abzweig SSBP-45-250-125-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-125-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-140-125-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-140-125-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 140mm Nennweite C : 125mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52208,
+            "meta_title": "Abzweig SSBP-45-250-140-125-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-140-125-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-140-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-140-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 140mm Nennweite C : 140mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52209,
+            "meta_title": "Abzweig SSBP-45-250-140-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-140-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-140-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-140-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 140mm Nennweite C : 180mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52210,
+            "meta_title": "Abzweig SSBP-45-250-140-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-140-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-140-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-140-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 140mm Nennweite C : 200mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52211,
+            "meta_title": "Abzweig SSBP-45-250-140-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-140-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-140-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-140-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 140mm Nennweite C : 250mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52212,
+            "meta_title": "Abzweig SSBP-45-250-140-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-140-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-150-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-150-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 150mm Nennweite C : 150mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52213,
+            "meta_title": "Abzweig SSBP-45-250-150-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-150-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-150-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-150-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 150mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52214,
+            "meta_title": "Abzweig SSBP-45-250-150-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-150-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-150-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-150-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 150mm Nennweite C : 200mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52215,
+            "meta_title": "Abzweig SSBP-45-250-150-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-150-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-150-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-150-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 150mm Nennweite C : 250mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52216,
+            "meta_title": "Abzweig SSBP-45-250-150-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-150-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-160-140-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-160-140-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 160mm Nennweite C : 140mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52217,
+            "meta_title": "Abzweig SSBP-45-250-160-140-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-160-140-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-160-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-160-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 160mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52218,
+            "meta_title": "Abzweig SSBP-45-250-160-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-160-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-160-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-160-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 160mm Nennweite C : 200mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52219,
+            "meta_title": "Abzweig SSBP-45-250-160-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-160-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-160-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-160-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 160mm Nennweite C : 250mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52220,
+            "meta_title": "Abzweig SSBP-45-250-160-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-160-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-180-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-180-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 180mm Nennweite C : 160mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52221,
+            "meta_title": "Abzweig SSBP-45-250-180-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-180-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-180-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-180-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 180mm Nennweite C : 180mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52222,
+            "meta_title": "Abzweig SSBP-45-250-180-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-180-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-180-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-180-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 180mm Nennweite C : 200mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52223,
+            "meta_title": "Abzweig SSBP-45-250-180-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-180-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-180-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-180-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 180mm Nennweite C : 250mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52224,
+            "meta_title": "Abzweig SSBP-45-250-180-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-180-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-200-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-200-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 200mm Nennweite C : 160mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52225,
+            "meta_title": "Abzweig SSBP-45-250-200-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-200-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-200-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-200-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 200mm Nennweite C : 200mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52226,
+            "meta_title": "Abzweig SSBP-45-250-200-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-200-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-200-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-200-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 200mm Nennweite C : 250mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52227,
+            "meta_title": "Abzweig SSBP-45-250-200-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-200-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-220-150-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-220-150-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 220mm Nennweite C : 150mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52228,
+            "meta_title": "Abzweig SSBP-45-250-220-150-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-220-150-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-220-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-220-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 220mm Nennweite C : 250mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52229,
+            "meta_title": "Abzweig SSBP-45-250-220-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-220-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-225-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-225-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 225mm Nennweite C : 225mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52230,
+            "meta_title": "Abzweig SSBP-45-250-225-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-225-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-250-250-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-250-250-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 250mm Nennweite B (45° Abgang) : 250mm Nennweite C : 250mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52231,
+            "meta_title": "Abzweig SSBP-45-250-250-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-250-250-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-280-100-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-280-100-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 280mm Nennweite B (45° Abgang) : 100mm Nennweite C : 250mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62703,
+            "meta_title": "Abzweig SSBP-45-280-100-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-280-100-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-280-150-280-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-280-150-280-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 280mm Nennweite B (45° Abgang) : 150mm Nennweite C : 280mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52232,
+            "meta_title": "Abzweig SSBP-45-280-150-280-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-280-150-280-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-280-180-180-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-280-180-180-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 280mm Nennweite B (45° Abgang) : 180mm Nennweite C : 180mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52233,
+            "meta_title": "Abzweig SSBP-45-280-180-180-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-280-180-180-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-280-200-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-280-200-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 280mm Nennweite B (45° Abgang) : 200mm Nennweite C : 200mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52234,
+            "meta_title": "Abzweig SSBP-45-280-200-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-280-200-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-280-200-280-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-280-200-280-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 280mm Nennweite B (45° Abgang) : 200mm Nennweite C : 280mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52235,
+            "meta_title": "Abzweig SSBP-45-280-200-280-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-280-200-280-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-280-250-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-280-250-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 280mm Nennweite B (45° Abgang) : 250mm Nennweite C : 200mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52236,
+            "meta_title": "Abzweig SSBP-45-280-250-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-280-250-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-280-280-280-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-280-280-280-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 280mm Nennweite B (45° Abgang) : 280mm Nennweite C : 280mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52237,
+            "meta_title": "Abzweig SSBP-45-280-280-280-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-280-280-280-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-100-280-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-100-280-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 100mm Nennweite C : 280mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62704,
+            "meta_title": "Abzweig SSBP-45-300-100-280-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-100-280-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-100-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-100-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 100mm Nennweite C : 300mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52238,
+            "meta_title": "Abzweig SSBP-45-300-100-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-100-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-120-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-120-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 120mm Nennweite C : 300mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52239,
+            "meta_title": "Abzweig SSBP-45-300-120-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-120-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-140-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-140-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 140mm Nennweite C : 300mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52240,
+            "meta_title": "Abzweig SSBP-45-300-140-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-140-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-160-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-160-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 160mm Nennweite C : 250mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52241,
+            "meta_title": "Abzweig SSBP-45-300-160-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-160-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-160-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-160-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 160mm Nennweite C : 300mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52242,
+            "meta_title": "Abzweig SSBP-45-300-160-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-160-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-180-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-180-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 180mm Nennweite C : 300mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52243,
+            "meta_title": "Abzweig SSBP-45-300-180-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-180-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-200-160-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-200-160-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 200mm Nennweite C : 160mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52244,
+            "meta_title": "Abzweig SSBP-45-300-200-160-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-200-160-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-200-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-200-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 200mm Nennweite C : 200mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52245,
+            "meta_title": "Abzweig SSBP-45-300-200-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-200-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-200-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-200-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 200mm Nennweite C : 250mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52246,
+            "meta_title": "Abzweig SSBP-45-300-200-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-200-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-200-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-200-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 200mm Nennweite C : 300mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52247,
+            "meta_title": "Abzweig SSBP-45-300-200-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-200-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-225-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-225-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 225mm Nennweite C : 200mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52248,
+            "meta_title": "Abzweig SSBP-45-300-225-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-225-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-225-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-225-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 225mm Nennweite C : 225mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52249,
+            "meta_title": "Abzweig SSBP-45-300-225-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-225-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-250-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-250-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 250mm Nennweite C : 250mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52250,
+            "meta_title": "Abzweig SSBP-45-300-250-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-250-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-250-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-250-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 250mm Nennweite C : 300mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52251,
+            "meta_title": "Abzweig SSBP-45-300-250-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-250-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-280-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-280-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 280mm Nennweite C : 300mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52252,
+            "meta_title": "Abzweig SSBP-45-300-280-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-280-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-300-300-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-300-300-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 300mm Nennweite B (45° Abgang) : 300mm Nennweite C : 300mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52253,
+            "meta_title": "Abzweig SSBP-45-300-300-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-300-300-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-100-315-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-100-315-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 100mm Nennweite C : 315mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52254,
+            "meta_title": "Abzweig SSBP-45-315-100-315-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-100-315-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-120-315-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-120-315-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 120mm Nennweite C : 315mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52255,
+            "meta_title": "Abzweig SSBP-45-315-120-315-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-120-315-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-150-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-150-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig SSBP NW 315/150/300 45° mit Bord Edelstahl",
+            "afs_artikel_id": 64556,
+            "meta_title": "Abzweig SSBP-45-315-150-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-150-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-160-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-160-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 160mm Nennweite C : 200mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52256,
+            "meta_title": "Abzweig SSBP-45-315-160-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-160-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-160-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-160-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 160mm Nennweite C : 225mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62714,
+            "meta_title": "Abzweig SSBP-45-315-160-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-160-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-160-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-160-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 160mm Nennweite C : 250mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52257,
+            "meta_title": "Abzweig SSBP-45-315-160-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-160-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-160-315-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-160-315-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 160mm Nennweite C : 315mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52258,
+            "meta_title": "Abzweig SSBP-45-315-160-315-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-160-315-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-180-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-180-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 180mm Nennweite C : 250mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52259,
+            "meta_title": "Abzweig SSBP-45-315-180-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-180-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-200-315-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-200-315-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 200mm Nennweite C : 315mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52260,
+            "meta_title": "Abzweig SSBP-45-315-200-315-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-200-315-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-280-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-280-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 280mm Nennweite C : 200mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52261,
+            "meta_title": "Abzweig SSBP-45-315-280-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-280-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-300-225-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-300-225-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 300mm Nennweite C : 225mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 62705,
+            "meta_title": "Abzweig SSBP-45-315-300-225-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-300-225-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-315-315-315-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-315-315-315-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 315mm Nennweite B (45° Abgang) : 315mm Nennweite C : 315mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52262,
+            "meta_title": "Abzweig SSBP-45-315-315-315-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-315-315-315-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-100-350-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-100-350-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 100mm Nennweite C : 350mm Einbaulänge L1 : 300mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52263,
+            "meta_title": "Abzweig SSBP-45-350-100-350-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-100-350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-120-350-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-120-350-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 120mm Nennweite C : 350mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52264,
+            "meta_title": "Abzweig SSBP-45-350-120-350-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-120-350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-125-350-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-125-350-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 125mm Nennweite C : 350mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52265,
+            "meta_title": "Abzweig SSBP-45-350-125-350-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-125-350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-140-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-140-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 140mm Nennweite C : 300mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52266,
+            "meta_title": "Abzweig SSBP-45-350-140-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-140-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-150-315-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-150-315-Edelstahl",
+            "kurzbeschreibung": "Abzweig SSBP NW 350/150/315 45° mit Bord Edelstahl",
+            "afs_artikel_id": 64557,
+            "meta_title": "Abzweig SSBP-45-350-150-315-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-150-315-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-160-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-160-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 160mm Nennweite C : 200mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52267,
+            "meta_title": "Abzweig SSBP-45-350-160-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-160-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-160-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-160-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 160mm Nennweite C : 300mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52268,
+            "meta_title": "Abzweig SSBP-45-350-160-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-160-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-160-350-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-160-350-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 160mm Nennweite C : 350mm Einbaulänge L1 : 400mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52269,
+            "meta_title": "Abzweig SSBP-45-350-160-350-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-160-350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-200-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-200-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 200mm Nennweite C : 200mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52270,
+            "meta_title": "Abzweig SSBP-45-350-200-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-200-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-200-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-200-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 200mm Nennweite C : 300mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52271,
+            "meta_title": "Abzweig SSBP-45-350-200-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-200-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-200-350-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-200-350-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 200mm Nennweite C : 350mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52272,
+            "meta_title": "Abzweig SSBP-45-350-200-350-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-200-350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-250-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-250-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 250mm Nennweite C : 200mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52273,
+            "meta_title": "Abzweig SSBP-45-350-250-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-250-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-250-250-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-250-250-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 250mm Nennweite C : 250mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52274,
+            "meta_title": "Abzweig SSBP-45-350-250-250-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-250-250-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-250-350-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-250-350-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 250mm Nennweite C : 350mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52275,
+            "meta_title": "Abzweig SSBP-45-350-250-350-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-250-350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-300-300-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-300-300-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 300mm Nennweite C : 300mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52276,
+            "meta_title": "Abzweig SSBP-45-350-300-300-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-300-300-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-300-350-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-300-350-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 300mm Nennweite C : 350mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52277,
+            "meta_title": "Abzweig SSBP-45-350-300-350-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-300-350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-350-350-350-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-350-350-350-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 350mm Nennweite B (45° Abgang) : 350mm Nennweite C : 350mm Einbaulänge L1 : 700mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52278,
+            "meta_title": "Abzweig SSBP-45-350-350-350-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-350-350-350-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-355-140-355-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-355-140-355-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 355mm Nennweite B (45° Abgang) : 140mm Nennweite C : 355mm Einbaulänge L1 : 350mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52279,
+            "meta_title": "Abzweig SSBP-45-355-140-355-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-355-140-355-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-355-200-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-355-200-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 355mm Nennweite B (45° Abgang) : 200mm Nennweite C : 200mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52280,
+            "meta_title": "Abzweig SSBP-45-355-200-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-355-200-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-355-200-355-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-355-200-355-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 355mm Nennweite B (45° Abgang) : 200mm Nennweite C : 355mm Einbaulänge L1 : 450mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52281,
+            "meta_title": "Abzweig SSBP-45-355-200-355-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-355-200-355-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-355-250-355-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-355-250-355-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 355mm Nennweite B (45° Abgang) : 250mm Nennweite C : 355mm Einbaulänge L1 : 500mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52282,
+            "meta_title": "Abzweig SSBP-45-355-250-355-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-355-250-355-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-355-315-200-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-355-315-200-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 355mm Nennweite B (45° Abgang) : 315mm Nennweite C : 200mm Einbaulänge L1 : 600mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52283,
+            "meta_title": "Abzweig SSBP-45-355-315-200-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-355-315-200-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBP-45-355-355-355-Edelstahl",
+            "artikelname": "Abzweig SSBP-45-355-355-355-Edelstahl",
+            "kurzbeschreibung": "Abzweig 45° Typ SSBP mit Bord für Spannschelle, Edelstahl Nennweite A : 355mm Nennweite B (45° Abgang) : 355mm Nennweite C : 355mm Einbaulänge L1 : 700mm Material : Edelstahl, t=0,8mm Ausführung : Rollnaht geschweißt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 52284,
+            "meta_title": "Abzweig SSBP-45-355-355-355-Edelstahl",
+            "meta_description": "Abzweig SSBP-45-355-355-355-Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

@@ -1,216 +1,150 @@
 {
-  "artikelname": {
-    "de": "Wandverkleidung GACP verzinkt",
-    "nl": "Wandbekleding GACP verzinkt",
-    "fr": "Revêtement mural GACP galvanisé",
-    "en": "Wall Cladding GACP galvanized"
-  },
-  "werbetext": {
-    "de": "<p><strong>Robuste Wandverkleidung GACP verzinkt – der perfekte Schutz für Ihre Absauganlage!</strong></p><p>Mit der verzinkten Wandverkleidung GACP sichern Sie sich langlebigen Schutz und eine saubere Optik für Ihre industrielle Absaugtechnik. Das hochwertige Material trotzt Korrosion und sorgt für eine einfache Montage direkt an der Wand – so bleibt Ihre Anlage optimal geschützt und funktional.</p><p>Ideal für den Einsatz in Werkstätten, Produktionshallen und überall dort, wo Absaugsysteme zuverlässig und sicher installiert werden müssen. Profitieren Sie von einer passgenauen Lösung, die sich flexibel an Ihre Anlagen anpasst.</p><ul><li>Korrosionsbeständig dank Verzinkung</li><li>Robuste und langlebige Bauweise</li><li>Einfache Montage und Erweiterung</li><li>Optimale Integration in Absaugsysteme</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die verzinkte Wandverkleidung GACP schützt Ihre Absauganlage zuverlässig vor Umwelteinflüssen und mechanischen Belastungen. Sie besteht aus robustem Stahlblech mit einer hochwertigen Verzinkung, die Korrosion effektiv verhindert. Die zweiteilige Bauweise ermöglicht eine unkomplizierte Montage und flexible Anpassung an verschiedene Wandflächen.</p><p>Ideal für industrielle Anwendungen, bei denen eine sichere und saubere Installation der Absaugsysteme gefragt ist. Die Wandverkleidung unterstützt Sie dabei, Ihre Absauganlage langlebig und wartungsarm zu gestalten.</p>",
-    "nl": "<p>De verzinkte wandbekleding GACP beschermt uw afzuigsysteem betrouwbaar tegen omgevingsinvloeden en mechanische belasting. Het bestaat uit robuust staalplaat met een hoogwaardige verzinking die corrosie effectief voorkomt. De tweedelige constructie maakt eenvoudige montage en flexibele aanpassing aan verschillende wandoppervlakken mogelijk.</p><p>Ideaal voor industriële toepassingen waar een veilige en nette installatie van afzuigsystemen vereist is. De wandbekleding helpt u uw afzuigsysteem duurzaam en onderhoudsarm te maken.</p>",
-    "fr": "<p>Le revêtement mural galvanisé GACP protège efficacement votre système d'aspiration contre les influences environnementales et les contraintes mécaniques. Il est fabriqué en tôle d'acier robuste avec une galvanisation de haute qualité qui prévient efficacement la corrosion. Sa conception en deux parties permet un montage simple et une adaptation flexible à différentes surfaces murales.</p><p>Idéal pour les applications industrielles nécessitant une installation sûre et propre des systèmes d'aspiration. Ce revêtement vous aide à rendre votre installation durable et facile à entretenir.</p>",
-    "en": "<p>The galvanized wall cladding GACP reliably protects your extraction system from environmental influences and mechanical stress. It is made of robust steel sheet with high-quality galvanization that effectively prevents corrosion. The two-part design allows easy installation and flexible adaptation to various wall surfaces.</p><p>Ideal for industrial applications where a safe and clean installation of extraction systems is required. The cladding helps you keep your system durable and low-maintenance.</p>"
-  },
-  "meta_title": {
-    "de": "Wandverkleidung GACP verzinkt – langlebiger Schutz | Welafix",
-    "nl": "Wandbekleding GACP verzinkt – duurzame bescherming | Welafix",
-    "fr": "Revêtement mural GACP galvanisé – protection durable | Welafix",
-    "en": "Wall Cladding GACP galvanized – durable protection | Welafix"
-  },
-  "meta_description": {
-    "de": "Wandverkleidung GACP verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "Wandbekleding GACP verzinkt &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "Revêtement mural GACP galvanisé &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
-    "en": "Wall Cladding GACP galvanized &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "GACP-100",
-      "artikelname": {
-        "de": "Wandverkleidung GACP-100",
-        "nl": "Wandbekleding GACP-100",
-        "fr": "Revêtement mural GACP-100",
-        "en": "Wall Cladding GACP-100"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Wandverkleidung GACP-100 überzeugt mit verzinktem Stahlblech in zweiliger Ausführung. Sie bietet zuverlässigen Schutz und einfache Montage für Ihre Absauganlage. Ideal für Wandstärken bis 100 mm und industrielle Anwendungen mit hohen Anforderungen an Korrosionsschutz.</p>",
-        "nl": "<p>De wandbekleding GACP-100 bestaat uit verzinkt staalplaat in twee delen. Het biedt betrouwbare bescherming en eenvoudige montage voor uw afzuigsysteem. Ideaal voor wanddiktes tot 100 mm en industriële toepassingen met hoge eisen aan corrosiebescherming.</p>",
-        "fr": "<p>Le revêtement mural GACP-100 est en tôle d'acier galvanisée en deux parties. Il offre une protection fiable et une installation facile pour votre système d'aspiration. Idéal pour des épaisseurs de mur jusqu'à 100 mm et des applications industrielles exigeant une haute protection contre la corrosion.</p>",
-        "en": "<p>The wall cladding GACP-100 features two-part galvanized steel sheet construction. It provides reliable protection and easy installation for your extraction system. Ideal for wall thicknesses up to 100 mm and industrial applications with high corrosion protection requirements.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahlblech verzinkt" },
-          { "schluessel": "Ausführung", "wert": "zweiteilig" },
-          { "schluessel": "Wandstärke", "wert": "bis 100 mm" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Uitvoering", "wert": "tweedelig" },
-          { "schluessel": "Wanddikte", "wert": "tot 100 mm" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Conception", "wert": "en deux parties" },
-          { "schluessel": "Épaisseur murale", "wert": "jusqu'à 100 mm" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Design", "wert": "two-part" },
-          { "schluessel": "Wall thickness", "wert": "up to 100 mm" }
-        ]
-      }
-    },
-    {
-      "sku": "GACP-120",
-      "artikelname": {
-        "de": "Wandverkleidung GACP-120",
-        "nl": "Wandbekleding GACP-120",
-        "fr": "Revêtement mural GACP-120",
-        "en": "Wall Cladding GACP-120"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit der Wandverkleidung GACP-120 erhalten Sie eine robuste, verzinkte zweiteilige Lösung für Ihre Absaugtechnik. Sie eignet sich besonders für Wandstärken bis 120 mm und bietet optimalen Schutz vor Korrosion und mechanischen Einflüssen.</p>",
-        "nl": "<p>De wandbekleding GACP-120 is een robuuste, verzinkte tweedelige oplossing voor uw afzuigtechniek. Geschikt voor wanddiktes tot 120 mm en biedt optimale bescherming tegen corrosie en mechanische invloeden.</p>",
-        "fr": "<p>Le revêtement mural GACP-120 est une solution robuste galvanisée en deux parties pour votre technique d'aspiration. Convient aux épaisseurs murales jusqu'à 120 mm et offre une protection optimale contre la corrosion et les influences mécaniques.</p>",
-        "en": "<p>The wall cladding GACP-120 is a robust, galvanized two-part solution for your extraction technology. Suitable for wall thicknesses up to 120 mm and provides optimal protection against corrosion and mechanical impacts.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahlblech verzinkt" },
-          { "schluessel": "Ausführung", "wert": "zweiteilig" },
-          { "schluessel": "Wandstärke", "wert": "bis 120 mm" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Uitvoering", "wert": "tweedelig" },
-          { "schluessel": "Wanddikte", "wert": "tot 120 mm" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Conception", "wert": "en deux parties" },
-          { "schluessel": "Épaisseur murale", "wert": "jusqu'à 120 mm" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Design", "wert": "two-part" },
-          { "schluessel": "Wall thickness", "wert": "up to 120 mm" }
-        ]
-      }
-    },
-    {
-      "sku": "GACP-125",
-      "artikelname": {
-        "de": "Wandverkleidung GACP-125",
-        "nl": "Wandbekleding GACP-125",
-        "fr": "Revêtement mural GACP-125",
-        "en": "Wall Cladding GACP-125"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Wandverkleidung GACP-125 ist eine verzinkte, zweiteilige Konstruktion, die optimalen Schutz für Wandstärken bis 125 mm bietet. Robust und langlebig, ideal für den industriellen Einsatz in Absaugsystemen.</p>",
-        "nl": "<p>De wandbekleding GACP-125 is een verzinkte tweedelige constructie die optimale bescherming biedt voor wanddiktes tot 125 mm. Robuust en duurzaam, ideaal voor industrieel gebruik in afzuigsystemen.</p>",
-        "fr": "<p>Le revêtement mural GACP-125 est une construction galvanisée en deux parties offrant une protection optimale pour des épaisseurs murales jusqu'à 125 mm. Robuste et durable, idéal pour une utilisation industrielle dans les systèmes d'aspiration.</p>",
-        "en": "<p>The wall cladding GACP-125 is a galvanized two-part construction providing optimal protection for wall thicknesses up to 125 mm. Robust and durable, ideal for industrial use in extraction systems.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahlblech verzinkt" },
-          { "schluessel": "Ausführung", "wert": "zweiteilig" },
-          { "schluessel": "Wandstärke", "wert": "bis 125 mm" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Uitvoering", "wert": "tweedelig" },
-          { "schluessel": "Wanddikte", "wert": "tot 125 mm" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Conception", "wert": "en deux parties" },
-          { "schluessel": "Épaisseur murale", "wert": "jusqu'à 125 mm" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Design", "wert": "two-part" },
-          { "schluessel": "Wall thickness", "wert": "up to 125 mm" }
-        ]
-      }
-    },
-    {
-      "sku": "GACP-140",
-      "artikelname": {
-        "de": "Wandverkleidung GACP-140",
-        "nl": "Wandbekleding GACP-140",
-        "fr": "Revêtement mural GACP-140",
-        "en": "Wall Cladding GACP-140"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GACP-140 Wandverkleidung aus verzinktem Stahlblech schützt Ihre Absauganlage zuverlässig und ist zweiteilig konstruiert. Sie eignet sich für Wandstärken bis 140 mm und bietet eine robuste, langlebige Lösung für industrielle Anwendungen.</p>",
-        "nl": "<p>De GACP-140 wandbekleding van verzinkt staalplaat beschermt uw afzuigsysteem betrouwbaar en is in twee delen uitgevoerd. Geschikt voor wanddiktes tot 140 mm en biedt een robuuste, duurzame oplossing voor industriële toepassingen.</p>",
-        "fr": "<p>Le revêtement mural GACP-140 en tôle d'acier galvanisée protège efficacement votre système d'aspiration et est conçu en deux parties. Convient aux épaisseurs murales jusqu'à 140 mm et offre une solution robuste et durable pour les applications industrielles.</p>",
-        "en": "<p>The GACP-140 wall cladding made of galvanized steel sheet reliably protects your extraction system and is designed in two parts. Suitable for wall thicknesses up to 140 mm and provides a robust, durable solution for industrial applications.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahlblech verzinkt" },
-          { "schluessel": "Ausführung", "wert": "zweiteilig" },
-          { "schluessel": "Wandstärke", "wert": "bis 140 mm" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Uitvoering", "wert": "tweedelig" },
-          { "schluessel": "Wanddikte", "wert": "tot 140 mm" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Conception", "wert": "en deux parties" },
-          { "schluessel": "Épaisseur murale", "wert": "jusqu'à 140 mm" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Design", "wert": "two-part" },
-          { "schluessel": "Wall thickness", "wert": "up to 140 mm" }
-        ]
-      }
-    },
-    {
-      "sku": "GACP-150",
-      "artikelname": {
-        "de": "Wandverkleidung GACP-150",
-        "nl": "Wandbekleding GACP-150",
-        "fr": "Revêtement mural GACP-150",
-        "en": "Wall Cladding GACP-150"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Wandverkleidung GACP-150 bietet mit ihrer verzinkten, zweiteiligen Bauweise optimalen Schutz für Wandstärken bis 150 mm. Sie ist robust, langlebig und perfekt geeignet für den Einsatz in anspruchsvollen industriellen Umgebungen.</p>",
-        "nl": "<p>De wandbekleding GACP-150 biedt met zijn verzinkte, tweedelige constructie optimale bescherming voor wanddiktes tot 150 mm. Robuust, duurzaam en perfect geschikt voor gebruik in veeleisende industriële omgevingen.</p>",
-        "fr": "<p>Le revêtement mural GACP-150 offre, grâce à sa conception galvanisée en deux parties, une protection optimale pour des épaisseurs murales jusqu'à 150 mm. Robuste, durable et parfaitement adapté aux environnements industriels exigeants.</p>",
-        "en": "<p>The wall cladding GACP-150 provides optimal protection for wall thicknesses up to 150 mm with its galvanized two-part design. Robust, durable, and perfectly suited for demanding industrial environments.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Stahlblech verzinkt" },
-          { "schluessel": "Ausführung", "wert": "zweiteilig" },
-          { "schluessel": "Wandstärke", "wert": "bis 150 mm" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Uitvoering", "wert": "tweedelig" },
-          { "schluessel": "Wanddikte", "wert": "tot 150 mm" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Conception", "wert": "en deux parties" },
-          { "schluessel": "Épaisseur murale", "wert": "jusqu'à 150 mm" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Design", "wert": "two-part" },
-          { "schluessel": "Wall thickness", "wert": "up to 150 mm" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GACP-000",
+    "master": [
+        {
+            "artikelnummer": "GACP-000",
+            "artikelname": "Wandverkleidung GACP verzinkt",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt",
+            "afs_artikel_id": 51366,
+            "meta_title": "Wandverkleidung GACP verzinkt",
+            "meta_description": "Wandverkleidung GACP verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-100",
+            "artikelname": "Wandverkleidung GACP-100",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 100mm Außenmaß : 300x300mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50970,
+            "meta_title": "Wandverkleidung GACP-100",
+            "meta_description": "Wandverkleidung GACP-100 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-120",
+            "artikelname": "Wandverkleidung GACP-120",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 120mm Außenmaß : 320x320mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50971,
+            "meta_title": "Wandverkleidung GACP-120",
+            "meta_description": "Wandverkleidung GACP-120 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-125",
+            "artikelname": "Wandverkleidung GACP-125",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 125mm Außenmaß : 320x320mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50972,
+            "meta_title": "Wandverkleidung GACP-125",
+            "meta_description": "Wandverkleidung GACP-125 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-140",
+            "artikelname": "Wandverkleidung GACP-140",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 140mm Außenmaß : 340x340mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50973,
+            "meta_title": "Wandverkleidung GACP-140",
+            "meta_description": "Wandverkleidung GACP-140 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-150",
+            "artikelname": "Wandverkleidung GACP-150",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 150mm Außenmaß : 350x350mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50974,
+            "meta_title": "Wandverkleidung GACP-150",
+            "meta_description": "Wandverkleidung GACP-150 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-160",
+            "artikelname": "Wandverkleidung GACP-160",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 160mm Außenmaß : 360x360mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50975,
+            "meta_title": "Wandverkleidung GACP-160",
+            "meta_description": "Wandverkleidung GACP-160 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-180",
+            "artikelname": "Wandverkleidung GACP-180",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 180mm Außenmaß : 380x380mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 61911,
+            "meta_title": "Wandverkleidung GACP-180",
+            "meta_description": "Wandverkleidung GACP-180 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-200",
+            "artikelname": "Wandverkleidung GACP-200",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 200mm Außenmaß : 400x400mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50976,
+            "meta_title": "Wandverkleidung GACP-200",
+            "meta_description": "Wandverkleidung GACP-200 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-225",
+            "artikelname": "Wandverkleidung GACP-225",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 225mm Außenmaß : 425x425mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 63368,
+            "meta_title": "Wandverkleidung GACP-225",
+            "meta_description": "Wandverkleidung GACP-225 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-250",
+            "artikelname": "Wandverkleidung GACP-250",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 250mm Außenmaß : 450x450mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50977,
+            "meta_title": "Wandverkleidung GACP-250",
+            "meta_description": "Wandverkleidung GACP-250 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-300",
+            "artikelname": "Wandverkleidung GACP-300",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 300mm Außenmaß : 500x500mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50978,
+            "meta_title": "Wandverkleidung GACP-300",
+            "meta_description": "Wandverkleidung GACP-300 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-315",
+            "artikelname": "Wandverkleidung GACP-315",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 315mm Außenmaß : 515x515mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50979,
+            "meta_title": "Wandverkleidung GACP-315",
+            "meta_description": "Wandverkleidung GACP-315 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-350",
+            "artikelname": "Wandverkleidung GACP-350",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 350mm Außenmaß : 550x550mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50980,
+            "meta_title": "Wandverkleidung GACP-350",
+            "meta_description": "Wandverkleidung GACP-350 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-400",
+            "artikelname": "Wandverkleidung GACP-400",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 400mm Außenmaß : 600x600mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50981,
+            "meta_title": "Wandverkleidung GACP-400",
+            "meta_description": "Wandverkleidung GACP-400 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-450",
+            "artikelname": "Wandverkleidung GACP-450",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 450mm Außenmaß : 650x650mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 50982,
+            "meta_title": "Wandverkleidung GACP-450",
+            "meta_description": "Wandverkleidung GACP-450 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GACP-500",
+            "artikelname": "Wandverkleidung GACP-500",
+            "kurzbeschreibung": "Wandverkleidung Typ GACP, zweiteilig, verzinkt Nennweite : 500mm Außenmaß : 500x500mm Material : Stahl, 0,9mm Beschichtung : verzinkt Ausführung : mit Schraubenlöcher Ø6mm",
+            "afs_artikel_id": 60289,
+            "meta_title": "Wandverkleidung GACP-500",
+            "meta_description": "Wandverkleidung GACP-500 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "S-GACP-560-verz",
+            "artikelname": "Wandverkleidung GACP-560",
+            "kurzbeschreibung": "Wandverkleidung GACP-560, verzinkt zweiteilig",
+            "afs_artikel_id": 63726,
+            "meta_title": "Wandverkleidung GACP-560",
+            "meta_description": "Wandverkleidung GACP-560 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

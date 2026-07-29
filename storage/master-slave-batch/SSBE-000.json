@@ -1,0 +1,750 @@
+{
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "SSBE-000",
+    "master": [
+        {
+            "artikelnummer": "SSBE-000",
+            "artikelname": "Segmentbogen SSBE mit Bord Edelstahl",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl",
+            "afs_artikel_id": 52039,
+            "meta_title": "Segmentbogen SSBE mit Bord Edelstahl",
+            "meta_description": "Segmentbogen SSBE mit Bord Edelstahl &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-080-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW080-15°-Edelstahl Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 80mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 60752,
+            "meta_title": "Bogen-SSBE-NW080-15°-Edelstahl Segment",
+            "meta_description": "Bogen-SSBE-NW080-15°-Edelstahl Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-100-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW100-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 100mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 60750,
+            "meta_title": "Bogen-SSBE-NW100-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW100-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-120-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW120-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 120mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52017,
+            "meta_title": "Bogen-SSBE-NW120-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW120-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-120-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW120-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 120mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52018,
+            "meta_title": "Bogen-SSBE-NW120-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW120-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-120-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW120-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 120mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52019,
+            "meta_title": "Bogen-SSBE-NW120-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW120-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-120-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW120-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 120mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52020,
+            "meta_title": "Bogen-SSBE-NW120-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW120-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-120-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW120-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 120mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52021,
+            "meta_title": "Bogen-SSBE-NW120-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW120-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-125-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW125-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 125mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52022,
+            "meta_title": "Bogen-SSBE-NW125-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW125-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-125-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW125-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 125mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52023,
+            "meta_title": "Bogen-SSBE-NW125-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW125-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-125-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW125-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 125mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52024,
+            "meta_title": "Bogen-SSBE-NW125-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW125-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-125-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW125-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 125mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52025,
+            "meta_title": "Bogen-SSBE-NW125-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW125-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-125-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW125-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 125mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52026,
+            "meta_title": "Bogen-SSBE-NW125-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW125-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-140-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW140-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 140mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52027,
+            "meta_title": "Bogen-SSBE-NW140-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW140-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-140-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW140-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 140mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52028,
+            "meta_title": "Bogen-SSBE-NW140-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW140-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-140-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW140-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 140mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52029,
+            "meta_title": "Bogen-SSBE-NW140-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW140-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-140-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW140-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 140mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52030,
+            "meta_title": "Bogen-SSBE-NW140-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW140-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-140-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW140-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 140mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52031,
+            "meta_title": "Bogen-SSBE-NW140-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW140-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-150-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW150-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 150mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52032,
+            "meta_title": "Bogen-SSBE-NW150-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW150-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-150-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW150-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 150mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52033,
+            "meta_title": "Bogen-SSBE-NW150-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW150-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-150-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW150-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 150mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52034,
+            "meta_title": "Bogen-SSBE-NW150-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW150-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-150-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW150-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 150mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52035,
+            "meta_title": "Bogen-SSBE-NW150-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW150-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-150-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW150-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 150mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 52036,
+            "meta_title": "Bogen-SSBE-NW150-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW150-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-160-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW160-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 160mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38761,
+            "meta_title": "Bogen-SSBE-NW160-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW160-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-160-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW160-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 160mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38762,
+            "meta_title": "Bogen-SSBE-NW160-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW160-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-160-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW160-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 160mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38763,
+            "meta_title": "Bogen-SSBE-NW160-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW160-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-160-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW160-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 160mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38764,
+            "meta_title": "Bogen-SSBE-NW160-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW160-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-160-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW160-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 160mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38765,
+            "meta_title": "Bogen-SSBE-NW160-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW160-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-180-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW180-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 180mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38766,
+            "meta_title": "Bogen-SSBE-NW180-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW180-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-180-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW180-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 180mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38767,
+            "meta_title": "Bogen-SSBE-NW180-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW180-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-180-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW180-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 180mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38768,
+            "meta_title": "Bogen-SSBE-NW180-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW180-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-180-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW180-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 180mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38769,
+            "meta_title": "Bogen-SSBE-NW180-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW180-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-180-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW180-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 180mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38770,
+            "meta_title": "Bogen-SSBE-NW180-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW180-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-200-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW200-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 200mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38771,
+            "meta_title": "Bogen-SSBE-NW200-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW200-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-200-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW200-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 200mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38772,
+            "meta_title": "Bogen-SSBE-NW200-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW200-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-200-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW200-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 200mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38773,
+            "meta_title": "Bogen-SSBE-NW200-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW200-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-200-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW200-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 200mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38774,
+            "meta_title": "Bogen-SSBE-NW200-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW200-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-200-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW200-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 200mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38775,
+            "meta_title": "Bogen-SSBE-NW200-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW200-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-220-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW220-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 220mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38776,
+            "meta_title": "Bogen-SSBE-NW220-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW220-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-220-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW220-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 220mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38777,
+            "meta_title": "Bogen-SSBE-NW220-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW220-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-220-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW220-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 220mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38778,
+            "meta_title": "Bogen-SSBE-NW220-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW220-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-220-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW220-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 220mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38779,
+            "meta_title": "Bogen-SSBE-NW220-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW220-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-220-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW220-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 220mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38780,
+            "meta_title": "Bogen-SSBE-NW220-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW220-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-225-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW225-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 225mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38781,
+            "meta_title": "Bogen-SSBE-NW225-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW225-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-225-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW225-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 225mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38782,
+            "meta_title": "Bogen-SSBE-NW225-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW225-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-225-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW225-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 225mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38783,
+            "meta_title": "Bogen-SSBE-NW225-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW225-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-225-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW225-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 225mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38784,
+            "meta_title": "Bogen-SSBE-NW225-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW225-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-225-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW225-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 225mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38785,
+            "meta_title": "Bogen-SSBE-NW225-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW225-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-250-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW250-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 250mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38786,
+            "meta_title": "Bogen-SSBE-NW250-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW250-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-250-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW250-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 250mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38787,
+            "meta_title": "Bogen-SSBE-NW250-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW250-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-250-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW250-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 250mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38788,
+            "meta_title": "Bogen-SSBE-NW250-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW250-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-250-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW250-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 250mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38789,
+            "meta_title": "Bogen-SSBE-NW250-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW250-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-250-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW250-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 250mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38790,
+            "meta_title": "Bogen-SSBE-NW250-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW250-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-280-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW280-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 280mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38791,
+            "meta_title": "Bogen-SSBE-NW280-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW280-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-280-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW280-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 280mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38792,
+            "meta_title": "Bogen-SSBE-NW280-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW280-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-280-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW280-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 280mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38793,
+            "meta_title": "Bogen-SSBE-NW280-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW280-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-280-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW280-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 280mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38794,
+            "meta_title": "Bogen-SSBE-NW280-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW280-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-280-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW280-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 280mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38795,
+            "meta_title": "Bogen-SSBE-NW280-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW280-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-300-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW300-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 300mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38797,
+            "meta_title": "Bogen-SSBE-NW300-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW300-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-300-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW300-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 300mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38798,
+            "meta_title": "Bogen-SSBE-NW300-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW300-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-300-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW300-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 300mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38799,
+            "meta_title": "Bogen-SSBE-NW300-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW300-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-300-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW300-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 300mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38800,
+            "meta_title": "Bogen-SSBE-NW300-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW300-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-300-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW300-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 300mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38801,
+            "meta_title": "Bogen-SSBE-NW300-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW300-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-315-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW315-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 315mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38802,
+            "meta_title": "Bogen-SSBE-NW315-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW315-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-315-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW315-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 315mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38803,
+            "meta_title": "Bogen-SSBE-NW315-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW315-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-315-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW315-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 315mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38804,
+            "meta_title": "Bogen-SSBE-NW315-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW315-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-315-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW315-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 315mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38805,
+            "meta_title": "Bogen-SSBE-NW315-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW315-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-315-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW315-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 315mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,6mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38806,
+            "meta_title": "Bogen-SSBE-NW315-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW315-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-350-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW350-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 350mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38807,
+            "meta_title": "Bogen-SSBE-NW350-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW350-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-350-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW350-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 350mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38808,
+            "meta_title": "Bogen-SSBE-NW350-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW350-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-350-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW350-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 350mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38809,
+            "meta_title": "Bogen-SSBE-NW350-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW350-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-350-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW350-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 350mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38810,
+            "meta_title": "Bogen-SSBE-NW350-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW350-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-350-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW350-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 350mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38811,
+            "meta_title": "Bogen-SSBE-NW350-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW350-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-355-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW355-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 355mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38812,
+            "meta_title": "Bogen-SSBE-NW355-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW355-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-355-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW355-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 355mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38813,
+            "meta_title": "Bogen-SSBE-NW355-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW355-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-355-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW355-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 355mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38814,
+            "meta_title": "Bogen-SSBE-NW355-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW355-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-355-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW355-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 355mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38815,
+            "meta_title": "Bogen-SSBE-NW355-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW355-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-355-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW355-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 355mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38816,
+            "meta_title": "Bogen-SSBE-NW355-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW355-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-400-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW400-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 400mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38817,
+            "meta_title": "Bogen-SSBE-NW400-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW400-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-400-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW400-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 400mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38818,
+            "meta_title": "Bogen-SSBE-NW400-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW400-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-400-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW400-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 400mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38819,
+            "meta_title": "Bogen-SSBE-NW400-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW400-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-400-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW400-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 400mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38820,
+            "meta_title": "Bogen-SSBE-NW400-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW400-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-400-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW400-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 400mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38821,
+            "meta_title": "Bogen-SSBE-NW400-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW400-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-450-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW450-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 450mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38831,
+            "meta_title": "Bogen-SSBE-NW450-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW450-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-450-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW450-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 450mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38832,
+            "meta_title": "Bogen-SSBE-NW450-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW450-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-450-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW450-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 450mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38833,
+            "meta_title": "Bogen-SSBE-NW450-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW450-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-450-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW450-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 450mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38834,
+            "meta_title": "Bogen-SSBE-NW450-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW450-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-450-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW450-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 450mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38835,
+            "meta_title": "Bogen-SSBE-NW450-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW450-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-500-15-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW500-15°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 500mm Winkel : 15° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38836,
+            "meta_title": "Bogen-SSBE-NW500-15°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW500-15°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-500-30-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW500-30°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 500mm Winkel : 30° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38837,
+            "meta_title": "Bogen-SSBE-NW500-30°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW500-30°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-500-45-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW500-45°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 500mm Winkel : 45° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38838,
+            "meta_title": "Bogen-SSBE-NW500-45°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW500-45°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-500-60-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW500-60°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 500mm Winkel : 60° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38839,
+            "meta_title": "Bogen-SSBE-NW500-60°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW500-60°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "SSBE-500-90-Edelstahl",
+            "artikelname": "Bogen-SSBE-NW500-90°-Edelstahl-Segment",
+            "kurzbeschreibung": "Segmentbogen Typ SSBE, mit Bord für Spannschelle, Edelstahl Nennweite : 500mm Winkel : 90° Radius : 1,5D Ausführung : Segmentbogen, Rollennaht geschweißt Material : Edelstahl, t=0,8mm Rohranschluß : Bord für Spannschelle",
+            "afs_artikel_id": 38840,
+            "meta_title": "Bogen-SSBE-NW500-90°-Edelstahl-Segment",
+            "meta_description": "Bogen-SSBE-NW500-90°-Edelstahl-Segment &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
+}

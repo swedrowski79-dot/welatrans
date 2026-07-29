@@ -1,0 +1,857 @@
+{
+    "artikelname": {
+        "de": "Schlauchkupplung HOCO, galvanisch verzinkt",
+        "nl": "HOCO-slangkoppeling, galvanisch verzinkt",
+        "fr": "Raccord de flexible HOCO, galvanisé",
+        "en": "HOCO hose coupling, electro-galvanized"
+    },
+    "werbetext": {
+        "de": "<p><strong>Schlauchkupplung HOCO, galvanisch verzinkt</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die Serie fasst die tatsächlich verfügbaren Ausführungen zusammen; technische Unterschiede gelten jeweils nur für die ausgewählte Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite:</strong> 50mm auf Schlauch 38mm, 50mm auf Schlauch 50mm, 63mm auf Schlauch 50mm, 63mm auf Schlauch 63mm, 76mm auf Schlauch 508mm, 76mm auf Schlauch 63mm, 76mm auf Schlauch 76mm</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li><li><strong>Ausführung:</strong> ausgestattet mit Arretierknopf. Schlauchseite geriffelt</li></ul><p>Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen.</p>",
+        "nl": "<p><strong>HOCO-slangkoppeling, galvanisch verzinkt</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. De serie bundelt de werkelijk beschikbare uitvoeringen; technische verschillen gelden telkens alleen voor de gekozen variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale maat:</strong> 50mm naar slang 38mm, 50mm naar slang 50mm, 63mm naar slang 50mm, 63mm naar slang 63mm, 76mm naar slang 508mm, 76mm naar slang 63mm, 76mm naar slang 76mm</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li><li><strong>Uitvoering:</strong> voorzien van vergrendelknop, slangzijde geribbeld</li></ul><p>Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld.</p>",
+        "fr": "<p><strong>Raccord de flexible HOCO, galvanisé</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. La gamme regroupe les versions réellement disponibles; les différences techniques s’appliquent uniquement à la variante sélectionnée.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal:</strong> 50mm vers flexible 38mm, 50mm vers flexible 50mm, 63mm vers flexible 50mm, 63mm vers flexible 63mm, 76mm vers flexible 508mm, 76mm vers flexible 63mm, 76mm vers flexible 76mm</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Version:</strong> avec bouton de verrouillage, côté flexible nervuré</li></ul><p>Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation. La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme. La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté.</p>",
+        "en": "<p><strong>HOCO hose coupling, electro-galvanized</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. The series groups the versions that are actually available; technical differences apply only to the selected variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal size:</strong> 50mm to hose 38mm, 50mm to hose 50mm, 63mm to hose 50mm, 63mm to hose 63mm, 76mm to hose 508mm, 76mm to hose 63mm, 76mm to hose 76mm</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li><li><strong>Version:</strong> fitted with locking button, hose side ribbed</li></ul><p>Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview.</p>"
+    },
+    "einleitungstext": {
+        "de": "<p><strong>Schlauchkupplung HOCO, galvanisch verzinkt</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die verfügbaren Varianten werden mit ihren jeweiligen technischen Unterschieden getrennt ausgewiesen. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich.</p>",
+        "nl": "<p><strong>HOCO-slangkoppeling, galvanisch verzinkt</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. De beschikbare varianten worden afzonderlijk met hun respectieve technische verschillen weergegeven. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken.</p>",
+        "fr": "<p><strong>Raccord de flexible HOCO, galvanisé</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. Les variantes disponibles sont présentées séparément avec leurs différences techniques respectives. La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté.</p>",
+        "en": "<p><strong>HOCO hose coupling, electro-galvanized</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. The available variants are presented separately with their respective technical differences. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably.</p>"
+    },
+    "meta_title": {
+        "de": "Schlauchkupplung HOCO, galvanisch verzinkt",
+        "nl": "HOCO-slangkoppeling, galvanisch verzinkt",
+        "fr": "Raccord de flexible HOCO, galvanisé",
+        "en": "HOCO hose coupling, electro-galvanized"
+    },
+    "meta_description": {
+        "de": "Schlauchkupplung HOCO, galvanisch verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "HOCO-slangkoppeling, galvanisch verzinkt &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Raccord de flexible HOCO, galvanisé &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+        "en": "HOCO hose coupling, electro-galvanized &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+    },
+    "daten": {
+        "de": [
+            {
+                "schluessel": "Nennweite",
+                "wert": "50mm auf Schlauch 38mm, 50mm auf Schlauch 50mm, 63mm auf Schlauch 50mm, 63mm auf Schlauch 63mm, 76mm auf Schlauch 508mm, 76mm auf Schlauch 63mm, 76mm auf Schlauch 76mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "Stahl"
+            },
+            {
+                "schluessel": "Beschichtung",
+                "wert": "galvanisch verzinkt"
+            },
+            {
+                "schluessel": "Ausführung",
+                "wert": "ausgestattet mit Arretierknopf. Schlauchseite geriffelt"
+            }
+        ],
+        "nl": [
+            {
+                "schluessel": "Nominale maat",
+                "wert": "50mm naar slang 38mm, 50mm naar slang 50mm, 63mm naar slang 50mm, 63mm naar slang 63mm, 76mm naar slang 508mm, 76mm naar slang 63mm, 76mm naar slang 76mm"
+            },
+            {
+                "schluessel": "Materiaal",
+                "wert": "staal"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "galvanisch verzinkt"
+            },
+            {
+                "schluessel": "Uitvoering",
+                "wert": "voorzien van vergrendelknop, slangzijde geribbeld"
+            }
+        ],
+        "fr": [
+            {
+                "schluessel": "Diamètre nominal",
+                "wert": "50mm vers flexible 38mm, 50mm vers flexible 50mm, 63mm vers flexible 50mm, 63mm vers flexible 63mm, 76mm vers flexible 508mm, 76mm vers flexible 63mm, 76mm vers flexible 76mm"
+            },
+            {
+                "schluessel": "Matériau",
+                "wert": "acier"
+            },
+            {
+                "schluessel": "Revêtement",
+                "wert": "galvanisé"
+            },
+            {
+                "schluessel": "Version",
+                "wert": "avec bouton de verrouillage, côté flexible nervuré"
+            }
+        ],
+        "en": [
+            {
+                "schluessel": "Nominal size",
+                "wert": "50mm to hose 38mm, 50mm to hose 50mm, 63mm to hose 50mm, 63mm to hose 63mm, 76mm to hose 508mm, 76mm to hose 63mm, 76mm to hose 76mm"
+            },
+            {
+                "schluessel": "Material",
+                "wert": "steel"
+            },
+            {
+                "schluessel": "Coating",
+                "wert": "electro-galvanized"
+            },
+            {
+                "schluessel": "Version",
+                "wert": "fitted with locking button, hose side ribbed"
+            }
+        ]
+    },
+    "varianten": [
+        {
+            "sku": "HOCO-050-038-C verz",
+            "artikelname": {
+                "de": "Schlauchkupplung HOCO 50mm auf Schlauch 38mm",
+                "nl": "HOCO-slangkoppeling 50mm naar slang 38mm",
+                "fr": "Raccord de flexible HOCO 50mm vers flexible 38mm",
+                "en": "HOCO hose coupling 50mm to hose 38mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 50mm auf Schlauch 38mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Diese konkrete Ausführung ist über die Artikelnummer HOCO-050-038-C verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite:</strong> 50mm auf Schlauch 38mm</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li><li><strong>Ausführung:</strong> ausgestattet mit Arretierknopf. Schlauchseite geriffelt</li></ul><p>Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 50mm naar slang 38mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer HOCO-050-038-C verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale maat:</strong> 50mm naar slang 38mm</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li><li><strong>Uitvoering:</strong> voorzien van vergrendelknop, slangzijde geribbeld</li></ul><p>De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 50mm vers flexible 38mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. Cette version précise est identifiée sans ambiguïté par la référence HOCO-050-038-C verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal:</strong> 50mm vers flexible 38mm</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Version:</strong> avec bouton de verrouillage, côté flexible nervuré</li></ul><p>La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme. La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable des caractéristiques. Pour votre sélection, prenez uniquement en compte les données mentionnées pour la variante choisie.</p>",
+                "en": "<p><strong>HOCO hose coupling 50mm to hose 38mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. This specific version is identified unambiguously by item number HOCO-050-038-C verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal size:</strong> 50mm to hose 38mm</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li><li><strong>Version:</strong> fitted with locking button, hose side ribbed</li></ul><p>The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 50mm auf Schlauch 38mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die Artikelnummer HOCO-050-038-C verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 50mm naar slang 38mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Artikelnummer HOCO-050-038-C verz identificeert precies deze uitvoering en haar concrete technische waarden. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 50mm vers flexible 38mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. La référence HOCO-050-038-C verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>HOCO hose coupling 50mm to hose 38mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. Item number HOCO-050-038-C verz identifies this exact version and its specific technical values. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably.</p>"
+            },
+            "meta_title": {
+                "de": "Schlauchkupplung HOCO 50mm auf Schlauch 38mm",
+                "nl": "HOCO-slangkoppeling 50mm naar slang 38mm",
+                "fr": "Raccord de flexible HOCO 50mm vers flexible 38mm",
+                "en": "HOCO hose coupling 50mm to hose 38mm"
+            },
+            "meta_description": {
+                "de": "Schlauchkupplung HOCO 50mm auf Schlauch 38mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "HOCO-slangkoppeling 50mm naar slang 38mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Raccord de flexible HOCO 50mm vers flexible 38mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "HOCO hose coupling 50mm to hose 38mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "50mm auf Schlauch 38mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "ausgestattet mit Arretierknopf. Schlauchseite geriffelt"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "50mm naar slang 38mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "voorzien van vergrendelknop, slangzijde geribbeld"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "50mm vers flexible 38mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec bouton de verrouillage, côté flexible nervuré"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "50mm to hose 38mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "fitted with locking button, hose side ribbed"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "HOCO-050-050-C-verz",
+            "artikelname": {
+                "de": "Schlauchkupplung HOCO 50mm auf Schlauch 50mm",
+                "nl": "HOCO-slangkoppeling 50mm naar slang 50mm",
+                "fr": "Raccord de flexible HOCO 50mm vers flexible 50mm",
+                "en": "HOCO hose coupling 50mm to hose 50mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 50mm auf Schlauch 50mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Diese konkrete Ausführung ist über die Artikelnummer HOCO-050-050-C-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite:</strong> 50mm auf Schlauch 50mm</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li><li><strong>Ausführung:</strong> ausgestattet mit Arretierknopf. Schlauchseite geriffelt</li></ul><p>Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 50mm naar slang 50mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer HOCO-050-050-C-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale maat:</strong> 50mm naar slang 50mm</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li><li><strong>Uitvoering:</strong> voorzien van vergrendelknop, slangzijde geribbeld</li></ul><p>Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 50mm vers flexible 50mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. Cette version précise est identifiée sans ambiguïté par la référence HOCO-050-050-C-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal:</strong> 50mm vers flexible 50mm</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Version:</strong> avec bouton de verrouillage, côté flexible nervuré</li></ul><p>La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable des caractéristiques. Pour votre sélection, prenez uniquement en compte les données mentionnées pour la variante choisie. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques disponibles.</p>",
+                "en": "<p><strong>HOCO hose coupling 50mm to hose 50mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. This specific version is identified unambiguously by item number HOCO-050-050-C-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal size:</strong> 50mm to hose 50mm</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li><li><strong>Version:</strong> fitted with locking button, hose side ribbed</li></ul><p>The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 50mm auf Schlauch 50mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die Artikelnummer HOCO-050-050-C-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 50mm naar slang 50mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Artikelnummer HOCO-050-050-C-verz identificeert precies deze uitvoering en haar concrete technische waarden. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 50mm vers flexible 50mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. La référence HOCO-050-050-C-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>HOCO hose coupling 50mm to hose 50mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. Item number HOCO-050-050-C-verz identifies this exact version and its specific technical values. When selecting, use only the data stated for the particular variant you require.</p>"
+            },
+            "meta_title": {
+                "de": "Schlauchkupplung HOCO 50mm auf Schlauch 50mm",
+                "nl": "HOCO-slangkoppeling 50mm naar slang 50mm",
+                "fr": "Raccord de flexible HOCO 50mm vers flexible 50mm",
+                "en": "HOCO hose coupling 50mm to hose 50mm"
+            },
+            "meta_description": {
+                "de": "Schlauchkupplung HOCO 50mm auf Schlauch 50mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "HOCO-slangkoppeling 50mm naar slang 50mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Raccord de flexible HOCO 50mm vers flexible 50mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "HOCO hose coupling 50mm to hose 50mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "50mm auf Schlauch 50mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "ausgestattet mit Arretierknopf. Schlauchseite geriffelt"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "50mm naar slang 50mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "voorzien van vergrendelknop, slangzijde geribbeld"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "50mm vers flexible 50mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec bouton de verrouillage, côté flexible nervuré"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "50mm to hose 50mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "fitted with locking button, hose side ribbed"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "HOCO-063-050-C-verz",
+            "artikelname": {
+                "de": "Schlauchkupplung HOCO 63mm auf Schlauch 50mm",
+                "nl": "HOCO-slangkoppeling 63mm naar slang 50mm",
+                "fr": "Raccord de flexible HOCO 63mm vers flexible 50mm",
+                "en": "HOCO hose coupling 63mm to hose 50mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 63mm auf Schlauch 50mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Diese konkrete Ausführung ist über die Artikelnummer HOCO-063-050-C-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite:</strong> 63mm auf Schlauch 50mm</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li><li><strong>Ausführung:</strong> ausgestattet mit Arretierknopf. Schlauchseite geriffelt</li></ul><p>Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 63mm naar slang 50mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer HOCO-063-050-C-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale maat:</strong> 63mm naar slang 50mm</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li><li><strong>Uitvoering:</strong> voorzien van vergrendelknop, slangzijde geribbeld</li></ul><p>Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 63mm vers flexible 50mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. Cette version précise est identifiée sans ambiguïté par la référence HOCO-063-050-C-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal:</strong> 63mm vers flexible 50mm</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Version:</strong> avec bouton de verrouillage, côté flexible nervuré</li></ul><p>Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable des caractéristiques. Pour votre sélection, prenez uniquement en compte les données mentionnées pour la variante choisie. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques disponibles. Vous pouvez ainsi déterminer avant l’achat quelle version correspond aux paramètres techniques recherchés.</p>",
+                "en": "<p><strong>HOCO hose coupling 63mm to hose 50mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. This specific version is identified unambiguously by item number HOCO-063-050-C-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal size:</strong> 63mm to hose 50mm</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li><li><strong>Version:</strong> fitted with locking button, hose side ribbed</li></ul><p>All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 63mm auf Schlauch 50mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die Artikelnummer HOCO-063-050-C-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 63mm naar slang 50mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Artikelnummer HOCO-063-050-C-verz identificeert precies deze uitvoering en haar concrete technische waarden. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 63mm vers flexible 50mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. La référence HOCO-063-050-C-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>HOCO hose coupling 63mm to hose 50mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. Item number HOCO-063-050-C-verz identifies this exact version and its specific technical values. The structured data table presents material, dimensions and other available characteristics in a clear overview.</p>"
+            },
+            "meta_title": {
+                "de": "Schlauchkupplung HOCO 63mm auf Schlauch 50mm",
+                "nl": "HOCO-slangkoppeling 63mm naar slang 50mm",
+                "fr": "Raccord de flexible HOCO 63mm vers flexible 50mm",
+                "en": "HOCO hose coupling 63mm to hose 50mm"
+            },
+            "meta_description": {
+                "de": "Schlauchkupplung HOCO 63mm auf Schlauch 50mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "HOCO-slangkoppeling 63mm naar slang 50mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Raccord de flexible HOCO 63mm vers flexible 50mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "HOCO hose coupling 63mm to hose 50mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "63mm auf Schlauch 50mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "ausgestattet mit Arretierknopf. Schlauchseite geriffelt"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "63mm naar slang 50mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "voorzien van vergrendelknop, slangzijde geribbeld"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "63mm vers flexible 50mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec bouton de verrouillage, côté flexible nervuré"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "63mm to hose 50mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "fitted with locking button, hose side ribbed"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "HOCO-063-063-C-verz",
+            "artikelname": {
+                "de": "Schlauchkupplung HOCO 63mm auf Schlauch 63mm",
+                "nl": "HOCO-slangkoppeling 63mm naar slang 63mm",
+                "fr": "Raccord de flexible HOCO 63mm vers flexible 63mm",
+                "en": "HOCO hose coupling 63mm to hose 63mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 63mm auf Schlauch 63mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Diese konkrete Ausführung ist über die Artikelnummer HOCO-063-063-C-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite:</strong> 63mm auf Schlauch 63mm</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li><li><strong>Ausführung:</strong> ausgestattet mit Arretierknopf. Schlauchseite geriffelt</li></ul><p>Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 63mm naar slang 63mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer HOCO-063-063-C-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale maat:</strong> 63mm naar slang 63mm</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li><li><strong>Uitvoering:</strong> voorzien van vergrendelknop, slangzijde geribbeld</li></ul><p>Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 63mm vers flexible 63mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. Cette version précise est identifiée sans ambiguïté par la référence HOCO-063-063-C-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal:</strong> 63mm vers flexible 63mm</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Version:</strong> avec bouton de verrouillage, côté flexible nervuré</li></ul><p>Pour votre sélection, prenez uniquement en compte les données mentionnées pour la variante choisie. Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques disponibles. Vous pouvez ainsi déterminer avant l’achat quelle version correspond aux paramètres techniques recherchés. Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation.</p>",
+                "en": "<p><strong>HOCO hose coupling 63mm to hose 63mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. This specific version is identified unambiguously by item number HOCO-063-063-C-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal size:</strong> 63mm to hose 63mm</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li><li><strong>Version:</strong> fitted with locking button, hose side ribbed</li></ul><p>When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 63mm auf Schlauch 63mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die Artikelnummer HOCO-063-063-C-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 63mm naar slang 63mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Artikelnummer HOCO-063-063-C-verz identificeert precies deze uitvoering en haar concrete technische waarden. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 63mm vers flexible 63mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. La référence HOCO-063-063-C-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>HOCO hose coupling 63mm to hose 63mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. Item number HOCO-063-063-C-verz identifies this exact version and its specific technical values. This lets you determine before purchasing which version matches the required technical parameters.</p>"
+            },
+            "meta_title": {
+                "de": "Schlauchkupplung HOCO 63mm auf Schlauch 63mm",
+                "nl": "HOCO-slangkoppeling 63mm naar slang 63mm",
+                "fr": "Raccord de flexible HOCO 63mm vers flexible 63mm",
+                "en": "HOCO hose coupling 63mm to hose 63mm"
+            },
+            "meta_description": {
+                "de": "Schlauchkupplung HOCO 63mm auf Schlauch 63mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "HOCO-slangkoppeling 63mm naar slang 63mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Raccord de flexible HOCO 63mm vers flexible 63mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "HOCO hose coupling 63mm to hose 63mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "63mm auf Schlauch 63mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "ausgestattet mit Arretierknopf. Schlauchseite geriffelt"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "63mm naar slang 63mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "voorzien van vergrendelknop, slangzijde geribbeld"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "63mm vers flexible 63mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec bouton de verrouillage, côté flexible nervuré"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "63mm to hose 63mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "fitted with locking button, hose side ribbed"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "HOCO-076-050-C-verz",
+            "artikelname": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 508mm",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 508mm",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 508mm",
+                "en": "HOCO hose coupling 76mm to hose 508mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 76mm auf Schlauch 508mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Diese konkrete Ausführung ist über die Artikelnummer HOCO-076-050-C-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite:</strong> 76mm auf Schlauch 508mm</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li><li><strong>Ausführung:</strong> ausgestattet mit Arretierknopf. Schlauchseite geriffelt</li></ul><p>Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber. So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 76mm naar slang 508mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer HOCO-076-050-C-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale maat:</strong> 76mm naar slang 508mm</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li><li><strong>Uitvoering:</strong> voorzien van vergrendelknop, slangzijde geribbeld</li></ul><p>De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 76mm vers flexible 508mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. Cette version précise est identifiée sans ambiguïté par la référence HOCO-076-050-C-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal:</strong> 76mm vers flexible 508mm</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Version:</strong> avec bouton de verrouillage, côté flexible nervuré</li></ul><p>Le tableau structuré présente clairement le matériau, les dimensions et les autres caractéristiques disponibles. Vous pouvez ainsi déterminer avant l’achat quelle version correspond aux paramètres techniques recherchés. Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation. La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme.</p>",
+                "en": "<p><strong>HOCO hose coupling 76mm to hose 508mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. This specific version is identified unambiguously by item number HOCO-076-050-C-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal size:</strong> 76mm to hose 508mm</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li><li><strong>Version:</strong> fitted with locking button, hose side ribbed</li></ul><p>The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 76mm auf Schlauch 508mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die Artikelnummer HOCO-076-050-C-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 76mm naar slang 508mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Artikelnummer HOCO-076-050-C-verz identificeert precies deze uitvoering en haar concrete technische waarden. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 76mm vers flexible 508mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. La référence HOCO-076-050-C-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>HOCO hose coupling 76mm to hose 508mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. Item number HOCO-076-050-C-verz identifies this exact version and its specific technical values. Before ordering, carefully check the stated dimensions and connections against your existing planning.</p>"
+            },
+            "meta_title": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 508mm",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 508mm",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 508mm",
+                "en": "HOCO hose coupling 76mm to hose 508mm"
+            },
+            "meta_description": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 508mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 508mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 508mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "HOCO hose coupling 76mm to hose 508mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "76mm auf Schlauch 508mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "ausgestattet mit Arretierknopf. Schlauchseite geriffelt"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "76mm naar slang 508mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "voorzien van vergrendelknop, slangzijde geribbeld"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "76mm vers flexible 508mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec bouton de verrouillage, côté flexible nervuré"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "76mm to hose 508mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "fitted with locking button, hose side ribbed"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "HOCO-076-063-C-verz",
+            "artikelname": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 63mm",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 63mm",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 63mm",
+                "en": "HOCO hose coupling 76mm to hose 63mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 76mm auf Schlauch 63mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Diese konkrete Ausführung ist über die Artikelnummer HOCO-076-063-C-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite:</strong> 76mm auf Schlauch 63mm</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li><li><strong>Ausführung:</strong> ausgestattet mit Arretierknopf. Schlauchseite geriffelt</li></ul><p>So lässt sich vor dem Kauf nachvollziehen, welche Ausführung zu den geforderten technischen Eckdaten passt. Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 76mm naar slang 63mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer HOCO-076-063-C-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale maat:</strong> 76mm naar slang 63mm</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li><li><strong>Uitvoering:</strong> voorzien van vergrendelknop, slangzijde geribbeld</li></ul><p>Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past. Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 76mm vers flexible 63mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. Cette version précise est identifiée sans ambiguïté par la référence HOCO-076-063-C-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal:</strong> 76mm vers flexible 63mm</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Version:</strong> avec bouton de verrouillage, côté flexible nervuré</li></ul><p>Vous pouvez ainsi déterminer avant l’achat quelle version correspond aux paramètres techniques recherchés. Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation. La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme. La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté.</p>",
+                "en": "<p><strong>HOCO hose coupling 76mm to hose 63mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. This specific version is identified unambiguously by item number HOCO-076-063-C-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal size:</strong> 76mm to hose 63mm</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li><li><strong>Version:</strong> fitted with locking button, hose side ribbed</li></ul><p>This lets you determine before purchasing which version matches the required technical parameters. Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 76mm auf Schlauch 63mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die Artikelnummer HOCO-076-063-C-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 76mm naar slang 63mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Artikelnummer HOCO-076-063-C-verz identificeert precies deze uitvoering en haar concrete technische waarden. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 76mm vers flexible 63mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. La référence HOCO-076-063-C-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>HOCO hose coupling 76mm to hose 63mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. Item number HOCO-076-063-C-verz identifies this exact version and its specific technical values. The separate presentation of each version makes direct comparison within the product series easier.</p>"
+            },
+            "meta_title": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 63mm",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 63mm",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 63mm",
+                "en": "HOCO hose coupling 76mm to hose 63mm"
+            },
+            "meta_description": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 63mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 63mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 63mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "HOCO hose coupling 76mm to hose 63mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "76mm auf Schlauch 63mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "ausgestattet mit Arretierknopf. Schlauchseite geriffelt"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "76mm naar slang 63mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "voorzien van vergrendelknop, slangzijde geribbeld"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "76mm vers flexible 63mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec bouton de verrouillage, côté flexible nervuré"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "76mm to hose 63mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "fitted with locking button, hose side ribbed"
+                    }
+                ]
+            }
+        },
+        {
+            "sku": "HOCO-076-076-C-verz",
+            "artikelname": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 76mm",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 76mm",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 76mm",
+                "en": "HOCO hose coupling 76mm to hose 76mm"
+            },
+            "werbetext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 76mm auf Schlauch 76mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Diese konkrete Ausführung ist über die Artikelnummer HOCO-076-076-C-verz eindeutig zugeordnet; ihre Angaben gelten ausschließlich für diese Variante.</p><p>Zu den maßgeblichen Angaben gehören:</p><ul><li><strong>Nennweite:</strong> 76mm auf Schlauch 76mm</li><li><strong>Material:</strong> Stahl</li><li><strong>Beschichtung:</strong> galvanisch verzinkt</li><li><strong>Ausführung:</strong> ausgestattet mit Arretierknopf. Schlauchseite geriffelt</li></ul><p>Prüfen Sie vor der Bestellung die angegebenen Maße und Anschlüsse sorgfältig gegen Ihre vorhandene Planung. Die getrennte Darstellung jeder Ausführung erleichtert den direkten Vergleich innerhalb der Produktserie. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich. Alle Modellcodes, Einheiten und Größenangaben bleiben unverändert und lassen sich dadurch zuverlässig abgleichen. Berücksichtigen Sie bei der Auswahl ausschließlich die Daten, die für die gewählte Variante genannt werden. Die strukturierte Datentabelle stellt Material, Abmessungen und weitere verfügbare Merkmale übersichtlich gegenüber.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 76mm naar slang 76mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Deze concrete uitvoering is eenduidig toegewezen via artikelnummer HOCO-076-076-C-verz; de specificaties gelden uitsluitend voor deze variant.</p><p>De bepalende gegevens omvatten:</p><ul><li><strong>Nominale maat:</strong> 76mm naar slang 76mm</li><li><strong>Materiaal:</strong> staal</li><li><strong>Coating:</strong> galvanisch verzinkt</li><li><strong>Uitvoering:</strong> voorzien van vergrendelknop, slangzijde geribbeld</li></ul><p>Controleer vóór de bestelling de opgegeven maten en aansluitingen zorgvuldig aan de hand van uw bestaande planning. De afzonderlijke presentatie van elke uitvoering maakt een directe vergelijking binnen de productserie eenvoudiger. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend. Alle modelcodes, eenheden en maataanduidingen blijven ongewijzigd en kunnen daardoor betrouwbaar worden vergeleken. Gebruik bij uw keuze uitsluitend de gegevens die voor de geselecteerde variant worden vermeld. De gestructureerde gegevenstabel toont materiaal, afmetingen en andere beschikbare kenmerken in een helder overzicht. Zo kunt u vóór aankoop bepalen welke uitvoering bij de vereiste technische uitgangspunten past.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 76mm vers flexible 76mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. Cette version précise est identifiée sans ambiguïté par la référence HOCO-076-076-C-verz; ses caractéristiques concernent uniquement cette variante.</p><p>Les données déterminantes comprennent :</p><ul><li><strong>Diamètre nominal:</strong> 76mm vers flexible 76mm</li><li><strong>Matériau:</strong> acier</li><li><strong>Revêtement:</strong> galvanisé</li><li><strong>Version:</strong> avec bouton de verrouillage, côté flexible nervuré</li></ul><p>Avant de commander, vérifiez soigneusement les dimensions et les raccordements indiqués par rapport à votre installation. La présentation séparée de chaque version facilite une comparaison directe au sein de la gamme. La référence exacte et les valeurs techniques indiquées sont déterminantes pour une identification sans ambiguïté. Les codes, unités et dimensions restent inchangés afin de permettre un contrôle fiable des caractéristiques.</p>",
+                "en": "<p><strong>HOCO hose coupling 76mm to hose 76mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. This specific version is identified unambiguously by item number HOCO-076-076-C-verz; its specifications apply only to this variant.</p><p>The decisive specifications include:</p><ul><li><strong>Nominal size:</strong> 76mm to hose 76mm</li><li><strong>Material:</strong> steel</li><li><strong>Coating:</strong> electro-galvanized</li><li><strong>Version:</strong> fitted with locking button, hose side ribbed</li></ul><p>Before ordering, carefully check the stated dimensions and connections against your existing planning. The separate presentation of each version makes direct comparison within the product series easier. The specific item number and the listed technical values are decisive for unambiguous identification. All model codes, units and dimensions remain unchanged, allowing the specifications to be checked reliably. When selecting, use only the data stated for the particular variant you require. The structured data table presents material, dimensions and other available characteristics in a clear overview. This lets you determine before purchasing which version matches the required technical parameters.</p>"
+            },
+            "einleitungstext": {
+                "de": "<p><strong>Schlauchkupplung HOCO 76mm auf Schlauch 76mm</strong> ist für Klappenventile der Typen KLVA, KLVP und STCN vorgesehen. Die Stahlkupplung ist galvanisch verzinkt, mit einem Arretierknopf ausgestattet und besitzt eine geriffelte Schlauchseite. Die Artikelnummer HOCO-076-076-C-verz kennzeichnet genau diese Ausführung und ihre konkreten technischen Werte. Für die eindeutige Zuordnung sind die konkrete Artikelnummer und die aufgeführten technischen Werte maßgeblich.</p>",
+                "nl": "<p><strong>HOCO-slangkoppeling 76mm naar slang 76mm</strong> is bestemd voor klepventielen van de typen KLVA, KLVP en STCN. De stalen koppeling is galvanisch verzinkt, voorzien van een vergrendelknop en heeft een geribbelde slangzijde. Artikelnummer HOCO-076-076-C-verz identificeert precies deze uitvoering en haar concrete technische waarden. Voor een eenduidige toewijzing zijn het concrete artikelnummer en de vermelde technische waarden bepalend.</p>",
+                "fr": "<p><strong>Raccord de flexible HOCO 76mm vers flexible 76mm</strong> est prévu pour les clapets de types KLVA, KLVP et STCN. Le raccord en acier est galvanisé, équipé d’un bouton de verrouillage et présente un côté flexible nervuré. La référence HOCO-076-076-C-verz identifie précisément cette version et ses valeurs techniques concrètes.</p>",
+                "en": "<p><strong>HOCO hose coupling 76mm to hose 76mm</strong> is intended for KLVA, KLVP and STCN flap valves. The steel coupling is electro-galvanized, fitted with a locking button and has a ribbed hose side. Item number HOCO-076-076-C-verz identifies this exact version and its specific technical values. The specific item number and the listed technical values are decisive for unambiguous identification.</p>"
+            },
+            "meta_title": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 76mm",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 76mm",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 76mm",
+                "en": "HOCO hose coupling 76mm to hose 76mm"
+            },
+            "meta_description": {
+                "de": "Schlauchkupplung HOCO 76mm auf Schlauch 76mm &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+                "nl": "HOCO-slangkoppeling 76mm naar slang 76mm &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+                "fr": "Raccord de flexible HOCO 76mm vers flexible 76mm &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+                "en": "HOCO hose coupling 76mm to hose 76mm &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+            },
+            "daten": {
+                "de": [
+                    {
+                        "schluessel": "Nennweite",
+                        "wert": "76mm auf Schlauch 76mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "Stahl"
+                    },
+                    {
+                        "schluessel": "Beschichtung",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Ausführung",
+                        "wert": "ausgestattet mit Arretierknopf. Schlauchseite geriffelt"
+                    }
+                ],
+                "nl": [
+                    {
+                        "schluessel": "Nominale maat",
+                        "wert": "76mm naar slang 76mm"
+                    },
+                    {
+                        "schluessel": "Materiaal",
+                        "wert": "staal"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "galvanisch verzinkt"
+                    },
+                    {
+                        "schluessel": "Uitvoering",
+                        "wert": "voorzien van vergrendelknop, slangzijde geribbeld"
+                    }
+                ],
+                "fr": [
+                    {
+                        "schluessel": "Diamètre nominal",
+                        "wert": "76mm vers flexible 76mm"
+                    },
+                    {
+                        "schluessel": "Matériau",
+                        "wert": "acier"
+                    },
+                    {
+                        "schluessel": "Revêtement",
+                        "wert": "galvanisé"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "avec bouton de verrouillage, côté flexible nervuré"
+                    }
+                ],
+                "en": [
+                    {
+                        "schluessel": "Nominal size",
+                        "wert": "76mm to hose 76mm"
+                    },
+                    {
+                        "schluessel": "Material",
+                        "wert": "steel"
+                    },
+                    {
+                        "schluessel": "Coating",
+                        "wert": "electro-galvanized"
+                    },
+                    {
+                        "schluessel": "Version",
+                        "wert": "fitted with locking button, hose side ribbed"
+                    }
+                ]
+            }
+        }
+    ]
+}

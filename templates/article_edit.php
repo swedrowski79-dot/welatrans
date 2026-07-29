@@ -7,6 +7,12 @@ $fieldDefaults = [
     'meta_title' => '',
     'meta_description' => '',
 ];
+$item = array_merge([
+    'article_id' => '',
+    'article_number' => '',
+    'article_name' => '',
+    'is_master' => false,
+], is_array($item ?? null) ? $item : []);
 $masterSlaveExport = $masterSlaveExport ?? null;
 $singleArticleExport = $singleArticleExport ?? null;
 $articleIsMaster = false;
@@ -168,6 +174,13 @@ $aiConfig = match ($aiMode) {
                                         <span class="badge text-bg-light border">HTML</span>
                                     </label>
                                     <textarea class="form-control font-monospace" id="description_<?= e($languageCode) ?>" name="translations[<?= e($languageCode) ?>][description]" rows="9"><?= e($values['description']) ?></textarea>
+                                    <div class="article-html-preview mt-3">
+                                        <div class="article-html-preview__header">
+                                            <span class="article-html-preview__title">Quick Preview</span>
+                                            <span class="badge text-bg-light border"><?= e(strtoupper($languageCode)) ?></span>
+                                        </div>
+                                        <div class="article-html-preview__body" data-preview-source="description_<?= e($languageCode) ?>"></div>
+                                    </div>
                                 </div>
                                 <div class="mb-3">
                                     <label class="form-label d-flex align-items-center justify-content-between" for="intro_text_<?= e($languageCode) ?>">
@@ -175,6 +188,13 @@ $aiConfig = match ($aiMode) {
                                         <span class="badge text-bg-light border">HTML</span>
                                     </label>
                                     <textarea class="form-control font-monospace" id="intro_text_<?= e($languageCode) ?>" name="translations[<?= e($languageCode) ?>][intro_text]" rows="6"><?= e($values['intro_text']) ?></textarea>
+                                    <div class="article-html-preview mt-3">
+                                        <div class="article-html-preview__header">
+                                            <span class="article-html-preview__title">Quick Preview</span>
+                                            <span class="badge text-bg-light border"><?= e(strtoupper($languageCode)) ?></span>
+                                        </div>
+                                        <div class="article-html-preview__body" data-preview-source="intro_text_<?= e($languageCode) ?>"></div>
+                                    </div>
                                 </div>
                                 <div class="mb-3">
                                     <label class="form-label d-flex align-items-center justify-content-between" for="technical_data_html_<?= e($languageCode) ?>">
@@ -182,6 +202,13 @@ $aiConfig = match ($aiMode) {
                                         <span class="badge text-bg-light border">HTML</span>
                                     </label>
                                     <textarea class="form-control font-monospace" id="technical_data_html_<?= e($languageCode) ?>" name="translations[<?= e($languageCode) ?>][technical_data_html]" rows="9"><?= e($values['technical_data_html']) ?></textarea>
+                                    <div class="article-html-preview mt-3">
+                                        <div class="article-html-preview__header">
+                                            <span class="article-html-preview__title">Quick Preview</span>
+                                            <span class="badge text-bg-light border"><?= e(strtoupper($languageCode)) ?></span>
+                                        </div>
+                                        <div class="article-html-preview__body" data-preview-source="technical_data_html_<?= e($languageCode) ?>"></div>
+                                    </div>
                                 </div>
                                 <div class="mb-3">
                                     <label class="form-label" for="meta_title_<?= e($languageCode) ?>">Meta Title</label>
@@ -211,6 +238,31 @@ $aiConfig = match ($aiMode) {
         </div>
     </div>
 </form>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const previewEmptyState = <?= json_encode('Keine HTML-Vorschau vorhanden.') ?>;
+        const previewTargets = document.querySelectorAll('[data-preview-source]');
+
+        previewTargets.forEach(function (preview) {
+            const sourceId = preview.getAttribute('data-preview-source');
+            const source = sourceId ? document.getElementById(sourceId) : null;
+            if (!source) {
+                return;
+            }
+
+            const renderPreview = function () {
+                const value = source.value.trim();
+                preview.innerHTML = value === ''
+                    ? '<p class="article-html-preview__empty">' + previewEmptyState + '</p>'
+                    : value;
+            };
+
+            source.addEventListener('input', renderPreview);
+            renderPreview();
+        });
+    });
+</script>
 
 <?php if ($aiExport !== null && $aiConfig !== null): ?>
     <div class="modal fade" id="articleAiExportModal" tabindex="-1" aria-labelledby="articleAiExportModalLabel" aria-hidden="true">

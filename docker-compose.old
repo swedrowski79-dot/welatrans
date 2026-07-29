@@ -1,0 +1,26 @@
+services:
+  translationtool:
+    build:
+      context: .
+    container_name: translationtool-app
+    ports:
+      - "0.0.0.0:8082:80"
+    environment:
+      APP_NAME: TranslationTool
+      APP_BASE_PATH: ""
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_NAME: afs_extras
+      DB_USER: stage
+      DB_PASS: stage
+      DB_CHARSET: utf8mb4
+    volumes:
+      - ./:/var/www/html
+    networks:
+      - default
+      - welav2_default
+    restart: unless-stopped
+
+networks:
+  welav2_default:
+    external: true

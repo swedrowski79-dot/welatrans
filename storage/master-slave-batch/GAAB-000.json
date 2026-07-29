@@ -1,485 +1,102 @@
 {
-  "artikelname": {
-    "de": "Zusatzluftregulierung Typ GAAB, verzinkt",
-    "nl": "Extra luchtregeling type GAAB, verzinkt",
-    "fr": "Régulation d'air supplémentaire type GAAB, galvanisée",
-    "en": "Additional Air Regulation Type GAAB, galvanized"
-  },
-  "werbetext": {
-    "de": "<p><strong>Optimieren Sie Ihre Absauganlage mit der Zusatzluftregulierung Typ GAAB!</strong> Dieses verzinkte Bauteil sorgt für eine präzise Steuerung der Zusatzluft und verbessert so die Effizienz und Sicherheit Ihrer Entstaubungsanlage. Profitieren Sie von einer einfachen Montage dank beidseitigem E-Bord für Spannschellen und einer robusten Verarbeitung, die lange Haltbarkeit garantiert.</p><p>Ideal geeignet für industrielle Absauganlagen, bietet die GAAB Zusatzluftregulierung optimale Luftzufuhr und unterstützt die Einhaltung sicherer Arbeitsbedingungen. Egal ob Erweiterung oder Neubau – mit diesem Bauteil steuern Sie den Luftstrom zuverlässig und flexibel.</p><ul><li>Verzinkte Oberfläche für hohen Korrosionsschutz</li><li>Beidseitiges E-Bord für einfache Montage</li><li>Robust und langlebig im Einsatz</li><li>Verbessert die Luftstromregelung und Anlageneffizienz</li></ul>",
-    "nl": "<p><strong>Optimaliseer uw afzuigsysteem met de extra luchtregeling type GAAB!</strong> Dit verzinkte onderdeel zorgt voor een nauwkeurige regeling van de extra luchttoevoer en verhoogt zo de efficiëntie en veiligheid van uw stofafzuiging. Profiteer van een eenvoudige montage dankzij de dubbele E-rand voor spanbanden en een robuuste afwerking die langdurige duurzaamheid garandeert.</p><p>Perfect geschikt voor industriële afzuiginstallaties, biedt de GAAB extra luchtregeling optimale luchttoevoer en ondersteunt het naleven van veilige werkomstandigheden. Of het nu gaat om uitbreiding of nieuwbouw – met dit onderdeel regelt u de luchtstroom betrouwbaar en flexibel.</p><ul><li>Verzinkte oppervlakte voor hoge corrosiebescherming</li><li>Dubbele E-rand voor eenvoudige montage</li><li>Robuust en duurzaam in gebruik</li><li>Verbetert luchtstroomregeling en systeem efficiëntie</li></ul>",
-    "fr": "<p><strong>Optimisez votre système d'aspiration avec la régulation d'air supplémentaire type GAAB !</strong> Ce composant galvanisé assure un contrôle précis de l'air additionnel, améliorant ainsi l'efficacité et la sécurité de votre installation de dépoussiérage. Profitez d'un montage facile grâce aux bords en E des deux côtés pour colliers de serrage et d'une construction robuste garantissant une longue durée de vie.</p><p>Idéal pour les installations industrielles d'aspiration, la régulation GAAB assure un apport d'air optimal et soutient le respect des conditions de travail sécurisées. Que ce soit pour une extension ou une nouvelle installation, ce composant vous permet de contrôler le flux d'air de manière fiable et flexible.</p><ul><li>Surface galvanisée pour une haute protection contre la corrosion</li><li>Bords en E des deux côtés pour un montage simple</li><li>Robuste et durable en utilisation</li><li>Améliore la régulation du flux d'air et l'efficacité de l'installation</li></ul>",
-    "en": "<p><strong>Enhance your extraction system with the Additional Air Regulation Type GAAB!</strong> This galvanized component enables precise control of additional air, boosting the efficiency and safety of your dust extraction setup. Benefit from easy installation thanks to double E-edges for clamp fittings and a robust design that ensures long-lasting durability.</p><p>Ideal for industrial extraction systems, the GAAB air regulation provides optimal airflow and supports safe working conditions. Whether expanding or building new, this component allows you to reliably and flexibly control the airflow.</p><ul><li>Galvanized surface for high corrosion resistance</li><li>Double E-edge on both sides for easy mounting</li><li>Robust and durable in use</li><li>Improves airflow control and system efficiency</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die Zusatzluftregulierung Typ GAAB ist Ihr zuverlässiger Partner für die präzise Steuerung der Zusatzluft in Absauganlagen. Verzinkt und mit beidseitigem E-Bord ausgestattet, lässt sie sich unkompliziert montieren und bietet eine langlebige Lösung für Ihre Luftstromregelung. Perfekt geeignet für industrielle Anwendungen, unterstützt sie eine effiziente und sichere Luftzufuhr.</p>",
-    "nl": "<p>De extra luchtregeling type GAAB is uw betrouwbare partner voor de nauwkeurige regeling van extra lucht in afzuiginstallaties. Verzinkt en voorzien van dubbele E-rand, is hij eenvoudig te monteren en biedt hij een duurzame oplossing voor uw luchtstroomregeling. Perfect geschikt voor industriële toepassingen, ondersteunt het een efficiënte en veilige luchttoevoer.</p>",
-    "fr": "<p>La régulation d'air supplémentaire type GAAB est votre partenaire fiable pour un contrôle précis de l'air additionnel dans les installations d'aspiration. Galvanisée et équipée de bords en E des deux côtés, elle s'installe facilement et offre une solution durable pour la régulation du flux d'air. Parfaitement adaptée aux applications industrielles, elle garantit un apport d'air efficace et sécurisé.</p>",
-    "en": "<p>The Additional Air Regulation Type GAAB is your reliable partner for precise control of additional air in extraction systems. Galvanized and equipped with double E-edges, it allows for easy installation and provides a durable solution for airflow regulation. Perfectly suited for industrial applications, it supports efficient and safe air supply.</p>"
-  },
-  "meta_title": {
-    "de": "Zusatzluftregulierung Typ GAAB, verzinkt | Welafix Industrietechnik",
-    "nl": "Extra luchtregeling type GAAB, verzinkt | Welafix Industrietechniek",
-    "fr": "Régulation d'air supplémentaire type GAAB, galvanisée | Welafix Industrie",
-    "en": "Additional Air Regulation Type GAAB, galvanized | Welafix Industrial Technology"
-  },
-  "meta_description": {
-    "de": "Zusatzluftregulierung Typ GAAB, verzinkt – hohe Qualität, schnelle Lieferung, langlebig. Jetzt bei Welafix kaufen und Ihre Absauganlage optimieren!",
-    "nl": "Extra luchtregeling type GAAB, verzinkt – hoge kwaliteit, snelle levering, duurzaam. Nu kopen bij Welafix en optimaliseer uw afzuigsysteem!",
-    "fr": "Régulation d'air supplémentaire type GAAB, galvanisée – haute qualité, livraison rapide, durable. Achetez maintenant chez Welafix et optimisez votre système d'aspiration !",
-    "en": "Additional Air Regulation Type GAAB, galvanized – high quality, fast delivery, durable. Buy now at Welafix and optimize your extraction system!"
-  },
-  "varianten": [
-    {
-      "sku": "GAAB-080-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-080-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-080, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-080, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-080, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-080 Zusatzluftregulierung bietet Ihnen eine robuste und verzinkte Lösung zur optimalen Steuerung der Zusatzluft. Mit beidseitigem E-Bord für Spannschellen ausgestattet, ist die Montage schnell und sicher. Ideal für industrielle Absauganlagen mit einem Durchmesser von 80 mm.</p>",
-        "nl": "<p>De GAAB-080 extra luchtregeling biedt een robuuste en verzinkte oplossing voor optimale regeling van extra lucht. Uitgerust met dubbele E-rand voor spanbanden, is de montage snel en veilig. Ideaal voor industriële afzuiginstallaties met een diameter van 80 mm.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-080 vous offre une solution robuste et galvanisée pour un contrôle optimal de l'air additionnel. Équipée de bords en E des deux côtés pour colliers de serrage, son montage est rapide et sûr. Idéale pour les installations industrielles d'aspiration de diamètre 80 mm.</p>",
-        "en": "<p>The GAAB-080 additional air regulation provides a robust, galvanized solution for optimal control of additional air. Equipped with double E-edges for clamp fittings, installation is quick and secure. Ideal for industrial extraction systems with a diameter of 80 mm.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "80 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "80 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "80 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "80 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-100-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-100-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-100, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-100, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-100, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit der GAAB-100 Zusatzluftregulierung steuern Sie die Zusatzluft in Ihrer Absauganlage präzise. Das verzinkte Stahlblech und beidseitige E-Bord ermöglichen eine schnelle Montage und hohe Langlebigkeit. Passend für Rohrdurchmesser von 100 mm.</p>",
-        "nl": "<p>Met de GAAB-100 extra luchtregeling regelt u de extra lucht in uw afzuigsysteem nauwkeurig. Het verzinkte staalplaat en dubbele E-rand zorgen voor snelle montage en lange levensduur. Geschikt voor buisdiameters van 100 mm.</p>",
-        "fr": "<p>Avec la régulation d'air supplémentaire GAAB-100, vous contrôlez précisément l'air additionnel dans votre installation d'aspiration. La tôle d'acier galvanisée et les bords en E des deux côtés permettent un montage rapide et une grande durabilité. Convient aux diamètres de tuyaux de 100 mm.</p>",
-        "en": "<p>With the GAAB-100 additional air regulation, you precisely control additional air in your extraction system. The galvanized steel sheet and double E-edge allow quick installation and high durability. Suitable for pipe diameters of 100 mm.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "100 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "100 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "100 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "100 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-120-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-120-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-120, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-120, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-120, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-120 Zusatzluftregulierung ist perfekt für Ihre Absauganlage mit 120 mm Rohrdurchmesser. Verzinkt und mit beidseitigem E-Bord ausgestattet, gewährleistet sie eine einfache Montage und eine zuverlässige Luftstromregelung für effiziente Entstaubung.</p>",
-        "nl": "<p>De GAAB-120 extra luchtregeling is perfect voor uw afzuigsysteem met een buisdiameter van 120 mm. Verzinkt en voorzien van dubbele E-rand, zorgt hij voor eenvoudige montage en betrouwbare luchtstroomregeling voor efficiënte stofafzuiging.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-120 est parfaite pour votre installation d'aspiration avec un diamètre de tuyau de 120 mm. Galvanisée et équipée de bords en E des deux côtés, elle garantit un montage facile et un contrôle fiable du flux d'air pour un dépoussiérage efficace.</p>",
-        "en": "<p>The GAAB-120 additional air regulation is perfect for your extraction system with a 120 mm pipe diameter. Galvanized and equipped with double E-edges, it ensures easy installation and reliable airflow control for efficient dust extraction.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "120 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "120 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "120 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "120 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-125-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-125-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-125, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-125, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-125, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-125 Zusatzluftregulierung überzeugt durch ihre verzinkte Oberfläche und das beidseitige E-Bord für Spannschellen. Sie ist ideal für Rohrdurchmesser von 125 mm und sorgt für eine sichere und effiziente Regelung der Zusatzluft in Ihrer Absauganlage.</p>",
-        "nl": "<p>De GAAB-125 extra luchtregeling overtuigt met zijn verzinkte oppervlakte en dubbele E-rand voor spanbanden. Ideaal voor buisdiameters van 125 mm en zorgt voor een veilige en efficiënte regeling van extra lucht in uw afzuigsysteem.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-125 séduit par sa surface galvanisée et ses bords en E des deux côtés pour colliers de serrage. Idéale pour les diamètres de tuyaux de 125 mm, elle assure un contrôle sûr et efficace de l'air additionnel dans votre installation d'aspiration.</p>",
-        "en": "<p>The GAAB-125 additional air regulation impresses with its galvanized surface and double E-edge for clamp fittings. Ideal for pipe diameters of 125 mm, it ensures safe and efficient regulation of additional air in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "125 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "125 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "125 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "125 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-140-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-140-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-140, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-140, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-140, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Mit der GAAB-140 Zusatzluftregulierung steuern Sie Zusatzluft in einem Rohrsystem mit 140 mm Durchmesser zuverlässig und effizient. Verzinkte Ausführung und beidseitiges E-Bord ermöglichen eine einfache Montage und lange Lebensdauer.</p>",
-        "nl": "<p>Met de GAAB-140 extra luchtregeling regelt u extra lucht in een buissysteem met een diameter van 140 mm betrouwbaar en efficiënt. Verzinkte uitvoering en dubbele E-rand zorgen voor eenvoudige montage en lange levensduur.</p>",
-        "fr": "<p>Avec la régulation d'air supplémentaire GAAB-140, vous contrôlez l'air additionnel dans un système de tuyaux de 140 mm de diamètre de manière fiable et efficace. La version galvanisée et les bords en E des deux côtés permettent un montage facile et une longue durée de vie.</p>",
-        "en": "<p>With the GAAB-140 additional air regulation, you reliably and efficiently control additional air in a pipe system with a 140 mm diameter. Galvanized design and double E-edges allow easy installation and long service life.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "140 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "140 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "140 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "140 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-150-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-150-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-150, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-150, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-150, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-150 Zusatzluftregulierung ist ideal für Rohrdurchmesser von 150 mm und sorgt für eine präzise Steuerung der Zusatzluft. Verzinktes Material und beidseitiges E-Bord garantieren eine einfache Montage und lange Haltbarkeit.</p>",
-        "nl": "<p>De GAAB-150 extra luchtregeling is ideaal voor buisdiameters van 150 mm en zorgt voor een nauwkeurige regeling van extra lucht. Verzinkt materiaal en dubbele E-rand garanderen eenvoudige montage en lange levensduur.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-150 est idéale pour les diamètres de tuyaux de 150 mm et assure un contrôle précis de l'air additionnel. Le matériau galvanisé et les bords en E des deux côtés garantissent un montage facile et une longue durée de vie.</p>",
-        "en": "<p>The GAAB-150 additional air regulation is ideal for pipe diameters of 150 mm and ensures precise control of additional air. Galvanized material and double E-edge guarantee easy installation and long durability.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "150 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "150 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "150 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "150 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-160-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-160-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-160, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-160, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-160, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-160 Zusatzluftregulierung sorgt für eine effiziente und sichere Steuerung der Zusatzluft in Absauganlagen mit 160 mm Rohrdurchmesser. Verzinktes Stahlblech und beidseitiges E-Bord ermöglichen eine einfache Montage und lange Lebensdauer.</p>",
-        "nl": "<p>De GAAB-160 extra luchtregeling zorgt voor een efficiënte en veilige regeling van extra lucht in afzuiginstallaties met een buisdiameter van 160 mm. Verzinkt staalplaat en dubbele E-rand maken eenvoudige montage en lange levensduur mogelijk.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-160 assure un contrôle efficace et sûr de l'air additionnel dans les installations d'aspiration avec un diamètre de tuyau de 160 mm. La tôle d'acier galvanisée et les bords en E des deux côtés permettent un montage facile et une longue durée de vie.</p>",
-        "en": "<p>The GAAB-160 additional air regulation ensures efficient and safe control of additional air in extraction systems with a 160 mm pipe diameter. Galvanized steel sheet and double E-edge allow easy installation and long service life.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "160 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "160 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "160 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "160 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-180-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-180-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-180, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-180, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-180, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-180 Zusatzluftregulierung ist die perfekte Lösung für Rohrdurchmesser von 180 mm. Verzinkt und mit beidseitigem E-Bord ausgestattet, ermöglicht sie eine einfache Montage und sorgt für eine zuverlässige Zusatzluftsteuerung in Ihrer Absauganlage.</p>",
-        "nl": "<p>De GAAB-180 extra luchtregeling is de perfecte oplossing voor buisdiameters van 180 mm. Verzinkt en voorzien van dubbele E-rand, maakt hij eenvoudige montage mogelijk en zorgt hij voor betrouwbare regeling van extra lucht in uw afzuigsysteem.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-180 est la solution parfaite pour les diamètres de tuyaux de 180 mm. Galvanisée et équipée de bords en E des deux côtés, elle permet un montage facile et assure un contrôle fiable de l'air additionnel dans votre installation d'aspiration.</p>",
-        "en": "<p>The GAAB-180 additional air regulation is the perfect solution for pipe diameters of 180 mm. Galvanized and equipped with double E-edges, it allows easy installation and ensures reliable additional air control in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "180 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "180 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "180 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "180 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-200-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-200-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-200, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-200, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-200, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-200 Zusatzluftregulierung ist ideal für Absauganlagen mit 200 mm Rohrdurchmesser. Verzinktes Material und beidseitiges E-Bord sorgen für eine einfache Montage und eine zuverlässige Steuerung der Zusatzluft.</p>",
-        "nl": "<p>De GAAB-200 extra luchtregeling is ideaal voor afzuiginstallaties met een buisdiameter van 200 mm. Verzinkt materiaal en dubbele E-rand zorgen voor eenvoudige montage en betrouwbare regeling van extra lucht.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-200 est idéale pour les installations d'aspiration avec un diamètre de tuyau de 200 mm. Le matériau galvanisé et les bords en E des deux côtés assurent un montage facile et un contrôle fiable de l'air additionnel.</p>",
-        "en": "<p>The GAAB-200 additional air regulation is ideal for extraction systems with a 200 mm pipe diameter. Galvanized material and double E-edge ensure easy installation and reliable additional air control.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "200 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "200 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "200 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "200 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-225-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-225-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-225, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-225, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-225, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-225 Zusatzluftregulierung ist für Rohrdurchmesser von 225 mm konzipiert. Verzinktes Stahlblech und beidseitiges E-Bord bieten eine einfache Montage und eine zuverlässige Zusatzluftsteuerung für Ihre Absauganlage.</p>",
-        "nl": "<p>De GAAB-225 extra luchtregeling is ontworpen voor buisdiameters van 225 mm. Verzinkt staalplaat en dubbele E-rand bieden eenvoudige montage en betrouwbare regeling van extra lucht voor uw afzuigsysteem.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-225 est conçue pour les diamètres de tuyaux de 225 mm. La tôle d'acier galvanisée et les bords en E des deux côtés offrent un montage facile et un contrôle fiable de l'air additionnel pour votre installation d'aspiration.</p>",
-        "en": "<p>The GAAB-225 additional air regulation is designed for pipe diameters of 225 mm. Galvanized steel sheet and double E-edge provide easy installation and reliable additional air control for your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "225 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "225 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "225 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "225 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    },
-    {
-      "sku": "GAAB-250-verzinkt",
-      "artikelname": {
-        "de": "Zusatzluftregulierung Typ GAAB-250-verzinkt",
-        "nl": "Extra luchtregeling type GAAB-250, verzinkt",
-        "fr": "Régulation d'air supplémentaire type GAAB-250, galvanisée",
-        "en": "Additional Air Regulation Type GAAB-250, galvanized"
-      },
-      "einleitungstext": {
-        "de": "<p>Die GAAB-250 Zusatzluftregulierung bietet eine verzinkte, langlebige Lösung für Rohrdurchmesser von 250 mm. Beidseitiges E-Bord erleichtert die Montage und sorgt für eine präzise Steuerung der Zusatzluft in Ihrer Absauganlage.</p>",
-        "nl": "<p>De GAAB-250 extra luchtregeling biedt een verzinkte, duurzame oplossing voor buisdiameters van 250 mm. Dubbele E-rand vergemakkelijkt de montage en zorgt voor nauwkeurige regeling van extra lucht in uw afzuigsysteem.</p>",
-        "fr": "<p>La régulation d'air supplémentaire GAAB-250 offre une solution galvanisée et durable pour les diamètres de tuyaux de 250 mm. Les bords en E des deux côtés facilitent le montage et assurent un contrôle précis de l'air additionnel dans votre installation d'aspiration.</p>",
-        "en": "<p>The GAAB-250 additional air regulation provides a galvanized, durable solution for pipe diameters of 250 mm. Double E-edges facilitate installation and ensure precise control of additional air in your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "verzinktes Stahlblech" },
-          { "schluessel": "Durchmesser", "wert": "250 mm" },
-          { "schluessel": "Montage", "wert": "beidseitiges E-Bord für Spannschelle" },
-          { "schluessel": "Oberfläche", "wert": "verzinkt" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "verzinkt staalplaat" },
-          { "schluessel": "Diameter", "wert": "250 mm" },
-          { "schluessel": "Montage", "wert": "dubbele E-rand voor spanband" },
-          { "schluessel": "Oppervlakte", "wert": "verzinkt" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "tôle d'acier galvanisée" },
-          { "schluessel": "Diamètre", "wert": "250 mm" },
-          { "schluessel": "Montage", "wert": "bords en E des deux côtés pour collier de serrage" },
-          { "schluessel": "Surface", "wert": "galvanisée" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "galvanized steel sheet" },
-          { "schluessel": "Diameter", "wert": "250 mm" },
-          { "schluessel": "Mounting", "wert": "double E-edge for clamp fitting" },
-          { "schluessel": "Surface", "wert": "galvanized" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "GAAB-000",
+    "master": [
+        {
+            "artikelnummer": "GAAB-000",
+            "artikelname": "Zusatzluftregulierung Typ GAAB, verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt",
+            "afs_artikel_id": 53019,
+            "meta_title": "Zusatzluftregulierung Typ GAAB, verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB, verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-080-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-080-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 80mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 50926,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-080-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-080-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-100-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-100-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 100mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53020,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-100-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-100-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-120-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-120-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 120mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53021,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-120-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-120-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-125-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-125-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 125mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53022,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-125-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-125-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-140-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-140-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 140mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53023,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-140-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-140-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-150-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-150-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 150mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53024,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-150-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-150-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-160-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-160-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 160mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53025,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-160-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-160-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-180-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-180-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 180mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53026,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-180-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-180-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-200-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-200-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 200mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53027,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-200-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-200-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-225-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-225-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 225mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53028,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-225-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-225-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "GAAB-250-verzinkt",
+            "artikelname": "Zusatzluftregulierung Typ GAAB-250-verzinkt",
+            "kurzbeschreibung": "Zusatzluftregulierung Typ GAAB, verzinkt Nennweite : 250mm Länge : 250mm Ausführung : stufenlos verdrehbar Material : Stahl, t=0,9mm Beschichtung : verzinkt Rohranschluss : Bord für Spannschelle",
+            "afs_artikel_id": 53029,
+            "meta_title": "Zusatzluftregulierung Typ GAAB-250-verzinkt",
+            "meta_description": "Zusatzluftregulierung Typ GAAB-250-verzinkt &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

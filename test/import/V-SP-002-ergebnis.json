@@ -1,0 +1,166 @@
+{
+  "artikelname": {
+    "de": "Gerätesteckdose für Spule, Wechsel- oder Gleichspannung",
+    "nl": "Apparaatcontactdoos voor spoel, wissel- of gelijkspanning",
+    "fr": "Prise d’appareil pour bobine, courant alternatif ou continu",
+    "en": "Device socket for coil, AC or DC"
+  },
+  "werbetext": {
+    "de": "<p>Die Gerätesteckdosen der Serie V-SP-002 sind für Spulen vorgesehen und stehen passend zur verwendeten Stromart in zwei Varianten zur Verfügung. Sie wählen zwischen einer Ausführung für Wechselspannung und einer Ausführung für Gleichspannung. Beide Varianten besitzen eine LED und lassen sich über ihre eindeutige SKU sicher voneinander unterscheiden.</p><p>Der Masterartikel schafft eine gemeinsame Übersicht, ohne die elektrischen Ausführungen miteinander zu vermischen. Für eine korrekte Auswahl ist entscheidend, ob die angeschlossene Spule mit Wechsel- oder Gleichspannung betrieben wird. Konkrete Spannungswerte sind in den Quelldaten nicht angegeben und werden daher nicht ergänzt. Die LED gehört dagegen ausdrücklich zu beiden Varianten.</p><p>Die Serie im Überblick:</p><ul><li>Gerätesteckdose für Spule</li><li>Variante V-SP-AC für Wechselspannung</li><li>Variante V-SP-DC für Gleichspannung</li><li>beide Ausführungen mit LED</li><li>eindeutige Trennung über die jeweilige Artikelnummer</li></ul><p>Mit der V-SP-Serie können Sie die Gerätesteckdose gezielt nach Stromart auswählen. Die getrennten Variantenangaben erleichtern den Abgleich mit der vorgesehenen Spule und helfen, bei Bestellung, Lagerung oder Austausch die passende AC- oder DC-Ausführung eindeutig zuzuordnen.</p>",
+    "nl": "<p>De apparaatcontactdozen uit de serie V-SP-002 zijn bedoeld voor spoelen en zijn verkrijgbaar in twee varianten die passen bij het gebruikte stroomtype. U kiest tussen een uitvoering voor wisselspanning en een uitvoering voor gelijkspanning. Beide varianten hebben een led en zijn via hun eenduidige SKU betrouwbaar van elkaar te onderscheiden.</p><p>Het masterartikel biedt één gezamenlijk overzicht zonder de elektrische uitvoeringen met elkaar te vermengen. Voor de juiste keuze is bepalend of de aangesloten spoel met wissel- of gelijkspanning wordt gebruikt. Concrete spanningswaarden staan niet in de brongegevens en worden daarom niet toegevoegd. De led wordt daarentegen uitdrukkelijk voor beide varianten vermeld.</p><p>De serie in één oogopslag:</p><ul><li>apparaatcontactdoos voor spoel</li><li>variant V-SP-AC voor wisselspanning</li><li>variant V-SP-DC voor gelijkspanning</li><li>beide uitvoeringen met led</li><li>duidelijke scheiding via het betreffende artikelnummer</li></ul><p>Met de V-SP-serie selecteert u de contactdoos gericht op basis van het stroomtype. De afzonderlijke variantgegevens vereenvoudigen de vergelijking met de bedoelde spoel en helpen om bij bestelling, opslag of vervanging de juiste AC- of DC-uitvoering duidelijk toe te wijzen.</p>",
+    "fr": "<p>Les prises d’appareil de la série V-SP-002 sont destinées aux bobines et existent en deux variantes adaptées au type de courant utilisé. Vous choisissez entre une version pour courant alternatif et une version pour courant continu. Les deux modèles possèdent une LED et se distinguent clairement grâce à leur référence respective.</p><p>L’article maître fournit une vue d’ensemble commune sans mélanger les exécutions électriques. Pour sélectionner la bonne version, il faut déterminer si la bobine raccordée fonctionne en courant alternatif ou continu. Les données sources ne précisent aucune valeur de tension ; aucune valeur n’est donc ajoutée. La présence d’une LED est en revanche explicitement indiquée pour les deux variantes.</p><p>La gamme comprend :</p><ul><li>une prise d’appareil pour bobine</li><li>la variante V-SP-AC pour courant alternatif</li><li>la variante V-SP-DC pour courant continu</li><li>une LED sur les deux versions</li><li>une identification distincte par référence</li></ul><p>La série V-SP permet ainsi de choisir la prise selon le type de courant. Les informations séparées facilitent la comparaison avec la bobine prévue et garantissent une attribution claire de la version AC ou DC lors de la commande, du stockage ou du remplacement.</p>",
+    "en": "<p>The V-SP-002 device sockets are intended for coils and are available in two variants matched to the type of electrical current used. You can choose between a version for alternating current and a version for direct current. Both variants include an LED and can be distinguished reliably by their unambiguous individual SKUs.</p><p>The master product provides one shared overview without mixing the electrical designs. Correct selection depends on whether the connected coil operates with alternating or direct current. No specific voltage ratings are included in the source data, so none are added. The LED, however, is explicitly stated for both variants.</p><p>The range at a glance:</p><ul><li>device socket for a coil</li><li>V-SP-AC variant for alternating current</li><li>V-SP-DC variant for direct current</li><li>both versions equipped with an LED</li><li>clear separation through the respective item number</li></ul><p>The V-SP range lets you select the device socket specifically by current type. Separate variant details simplify comparison with the intended coil and help ensure that the correct AC or DC version is assigned during ordering, storage or replacement.</p>"
+  },
+  "einleitungstext": {
+    "de": "<p>Die Serie V-SP-002 umfasst Gerätesteckdosen für Spulen in zwei elektrischen Ausführungen: V-SP-AC für Wechselspannung und V-SP-DC für Gleichspannung. Beide Varianten verfügen über eine LED. Durch die getrennten Artikelnummern lässt sich die benötigte Stromart eindeutig auswählen und die passende Steckdose bei Bestellung oder Austausch sicher zuordnen.</p>",
+    "nl": "<p>De serie V-SP-002 omvat apparaatcontactdozen voor spoelen in twee elektrische uitvoeringen: V-SP-AC voor wisselspanning en V-SP-DC voor gelijkspanning. Beide varianten beschikken over een led. Dankzij de afzonderlijke artikelnummers kan het benodigde stroomtype duidelijk worden gekozen en kan de passende contactdoos bij bestelling of vervanging betrouwbaar en correct worden toegewezen vooraf.</p>",
+    "fr": "<p>La série V-SP-002 comprend des prises d’appareil pour bobines en deux versions électriques : V-SP-AC pour courant alternatif et V-SP-DC pour courant continu. Les deux variantes sont équipées d’une LED. Leurs références distinctes permettent de sélectionner clairement le type de courant requis et d’identifier la prise adaptée lors d’une commande ou d’un remplacement.</p>",
+    "en": "<p>The V-SP-002 range includes device sockets for coils in two electrical versions: V-SP-AC for alternating current and V-SP-DC for direct current. Both variants feature an LED. Their separate item numbers make the required current type easy to select and the correct socket straightforward to assign reliably during ordering or replacement.</p>"
+  },
+  "meta_title": {
+    "de": "Gerätesteckdose für Spule | AC oder DC",
+    "nl": "Apparaatcontactdoos voor spoel | AC of DC",
+    "fr": "Prise pour bobine | AC ou DC",
+    "en": "Device socket for coil | AC or DC"
+  },
+  "meta_description": {
+    "de": "Gerätesteckdose für Spule mit LED, als AC- oder DC-Ausführung erhältlich ✅ passende Stromart wählen ✅ Jetzt bei Welafix kaufen!",
+    "nl": "Apparaatcontactdoos voor spoel met led, verkrijgbaar als AC- of DC-uitvoering ✅ kies het juiste stroomtype ✅ Koop bij Welafix!",
+    "fr": "Prise d’appareil pour bobine avec LED, disponible en version AC ou DC ✅ choisissez le type de courant adapté ✅ Chez Welafix !",
+    "en": "Device socket for coil with LED, available in AC or DC versions ✅ select the correct current type ✅ Buy now from Welafix!"
+  },
+  "daten": {
+    "de": [
+      {"schluessel": "Produkttyp", "wert": "Gerätesteckdose für Spule"},
+      {"schluessel": "Verfügbare Ausführungen", "wert": "Wechselspannung und Gleichspannung"},
+      {"schluessel": "Anzeige", "wert": "LED"}
+    ],
+    "nl": [
+      {"schluessel": "Producttype", "wert": "Apparaatcontactdoos voor spoel"},
+      {"schluessel": "Beschikbare uitvoeringen", "wert": "wisselspanning en gelijkspanning"},
+      {"schluessel": "Indicatie", "wert": "led"}
+    ],
+    "fr": [
+      {"schluessel": "Type de produit", "wert": "Prise d’appareil pour bobine"},
+      {"schluessel": "Versions disponibles", "wert": "courant alternatif et courant continu"},
+      {"schluessel": "Indication", "wert": "LED"}
+    ],
+    "en": [
+      {"schluessel": "Product type", "wert": "Device socket for coil"},
+      {"schluessel": "Available versions", "wert": "alternating current and direct current"},
+      {"schluessel": "Indicator", "wert": "LED"}
+    ]
+  },
+  "varianten": [
+    {
+      "sku": "V-SP-AC",
+      "artikelname": {
+        "de": "Gerätesteckdose V-SP-AC für Wechselspannung mit LED",
+        "nl": "Apparaatcontactdoos V-SP-AC voor wisselspanning met led",
+        "fr": "Prise V-SP-AC pour courant alternatif avec LED",
+        "en": "V-SP-AC device socket for alternating current with LED"
+      },
+      "werbetext": {
+        "de": "<p>Die Gerätesteckdose V-SP-AC ist die konkrete Ausführung der V-SP-Serie für Wechselspannung. Sie ist für eine Spule vorgesehen und verfügt über eine LED. Damit sind Stromart, Anzeige und Artikelnummer eindeutig benannt, sodass diese Variante sicher von der äußerlich ähnlich bezeichneten Gleichspannungsausführung V-SP-DC unterschieden werden kann.</p><p>Für die Auswahl gilt ausschließlich die Angabe Wechselspannung. Konkrete Spannungswerte oder weitere elektrische Kennwerte enthält die Quelle nicht und sie werden daher nicht ergänzt. Die eigene SKU V-SP-AC bleibt das zentrale Merkmal für Bestellung, Lagerhaltung und Austausch. So lässt sich die Steckdose auch nachträglich eindeutig dem AC-Betrieb zuordnen.</p><p>Merkmale der Variante:</p><ul><li>Gerätesteckdose für Spule</li><li>Ausführung für Wechselspannung</li><li>mit LED</li><li>eindeutige SKU V-SP-AC</li><li>separate Variante gegenüber V-SP-DC</li></ul><p>Mit V-SP-AC wählen Sie gezielt die Wechselspannungsausführung. Die eigenständige Beschreibung verhindert, dass Angaben der DC-Variante übernommen werden, und unterstützt einen klaren Abgleich mit der vorgesehenen Stromart bei Auswahl, Bestellung oder Ersatz.</p>",
+        "nl": "<p>De apparaatcontactdoos V-SP-AC is de concrete uitvoering van de V-SP-serie voor wisselspanning. Hij is bedoeld voor een spoel en beschikt over een led. Stroomtype, indicatie en artikelnummer zijn daarmee duidelijk vermeld, zodat deze variant betrouwbaar van de vergelijkbaar benoemde gelijkspanningsuitvoering V-SP-DC kan worden onderscheiden.</p><p>Voor de selectie geldt uitsluitend de aanduiding wisselspanning. Concrete spanningswaarden of andere elektrische specificaties staan niet in de bron en worden daarom niet toegevoegd. De eigen SKU V-SP-AC blijft het centrale kenmerk voor bestelling, voorraadbeheer en vervanging. Daardoor kan de contactdoos ook later eenduidig aan AC-bedrijf worden toegewezen.</p><p>Kenmerken van de variant:</p><ul><li>apparaatcontactdoos voor spoel</li><li>uitvoering voor wisselspanning</li><li>met led</li><li>eenduidige SKU V-SP-AC</li><li>afzonderlijke variant ten opzichte van V-SP-DC</li></ul><p>Met V-SP-AC kiest u gericht de wisselspanningsuitvoering. De zelfstandige beschrijving voorkomt dat gegevens van de DC-variant worden overgenomen en ondersteunt een heldere en technisch eenduidige vergelijking met het bedoelde stroomtype binnen de productserie bij zorgvuldige selectie, bestelling, opslag of latere vervanging vooraf.</p>",
+        "fr": "<p>La prise d’appareil V-SP-AC est la version précise de la série V-SP destinée au courant alternatif. Elle est prévue pour une bobine et possède une LED. Le type de courant, l’indication et la référence sont ainsi clairement définis, ce qui permet de distinguer cette variante de la version pour courant continu V-SP-DC à la désignation similaire.</p><p>Seule l’indication courant alternatif s’applique à la sélection. La source ne fournit aucune tension concrète ni autre caractéristique électrique ; aucune valeur n’est donc ajoutée. La référence V-SP-AC reste l’élément principal pour la commande, le stockage et le remplacement. La prise peut ainsi être affectée sans ambiguïté à un fonctionnement AC.</p><p>Caractéristiques de la variante :</p><ul><li>prise d’appareil pour bobine</li><li>version pour courant alternatif</li><li>avec LED</li><li>référence précise V-SP-AC</li><li>variante distincte de V-SP-DC</li></ul><p>Avec V-SP-AC, vous sélectionnez précisément la version pour courant alternatif. Sa description indépendante évite de reprendre des informations de la variante DC et facilite la comparaison avec le type de courant prévu lors de la sélection, de la commande ou du remplacement.</p>",
+        "en": "<p>The V-SP-AC device socket is the specific V-SP range version for alternating current. It is intended for a coil and includes an LED. Current type, indicator and item number are therefore stated clearly, allowing this variant to be distinguished reliably from the similarly designated V-SP-DC direct-current version.</p><p>Only the alternating-current designation applies when selecting this product. The source provides no specific voltage rating or additional electrical values, so none are added. Its individual V-SP-AC SKU remains the central identifier for ordering, inventory management and replacement. This keeps the socket clearly assigned to AC operation at a later stage.</p><p>Variant characteristics:</p><ul><li>device socket for a coil</li><li>alternating-current version</li><li>with LED</li><li>unambiguous V-SP-AC SKU</li><li>separate variant from V-SP-DC</li></ul><p>V-SP-AC is the deliberate choice for alternating current. Its independent description prevents data from the DC variant being adopted and supports a clear and reliable technical comparison with the intended current type during careful selection, ordering or replacement work.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Gerätesteckdose V-SP-AC ist für eine mit Wechselspannung betriebene Spule vorgesehen und besitzt eine LED. Ihre eigene Artikelnummer grenzt sie eindeutig von der Gleichspannungsausführung V-SP-DC ab. So kann die passende AC-Variante bei Auswahl, Bestellung oder Austausch sicher identifiziert werden, ohne elektrische Angaben der anderen Ausführung zu übernehmen.</p>",
+        "nl": "<p>De apparaatcontactdoos V-SP-AC is bedoeld voor een met wisselspanning gebruikte spoel en heeft een led. Het eigen artikelnummer onderscheidt hem duidelijk van de gelijkspanningsuitvoering V-SP-DC. Zo kan de passende AC-variant bij selectie, bestelling of vervanging betrouwbaar worden geïdentificeerd zonder elektrische gegevens van de andere uitvoering onbedoeld over te nemen.</p>",
+        "fr": "<p>La prise d’appareil V-SP-AC est destinée à une bobine fonctionnant en courant alternatif et possède une LED. Sa propre référence la distingue clairement de la version V-SP-DC pour courant continu. La variante AC adaptée peut ainsi être identifiée avec fiabilité lors de la sélection, de la commande ou du remplacement sans reprendre les données de l’autre version.</p>",
+        "en": "<p>The V-SP-AC device socket is intended for a coil operated with alternating current and features an LED. Its individual item number distinguishes it clearly from the V-SP-DC direct-current version. The correct AC variant can therefore be identified reliably during selection, ordering or replacement without adopting electrical details from the other design.</p>"
+      },
+      "meta_title": {
+        "de": "Gerätesteckdose V-SP-AC mit LED",
+        "nl": "Apparaatcontactdoos V-SP-AC met led",
+        "fr": "Prise V-SP-AC avec LED",
+        "en": "V-SP-AC device socket with LED"
+      },
+      "meta_description": {
+        "de": "Gerätesteckdose V-SP-AC für Wechselspannung mit LED ✅ eindeutige AC-Ausführung ✅ schnelle Lieferung ✅ Jetzt bei Welafix kaufen!",
+        "nl": "Apparaatcontactdoos V-SP-AC voor wisselspanning met led ✅ duidelijke AC-uitvoering ✅ snelle levering ✅ Koop bij Welafix!",
+        "fr": "Prise V-SP-AC pour courant alternatif avec LED ✅ version AC clairement définie ✅ livraison rapide ✅ Achetez chez Welafix !",
+        "en": "V-SP-AC device socket for alternating current with LED ✅ clearly defined AC version ✅ fast delivery ✅ Buy from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Produkttyp", "wert": "Gerätesteckdose für Spule"},
+          {"schluessel": "Stromart", "wert": "Wechselspannung"},
+          {"schluessel": "Anzeige", "wert": "LED"}
+        ],
+        "nl": [
+          {"schluessel": "Producttype", "wert": "Apparaatcontactdoos voor spoel"},
+          {"schluessel": "Stroomtype", "wert": "wisselspanning"},
+          {"schluessel": "Indicatie", "wert": "led"}
+        ],
+        "fr": [
+          {"schluessel": "Type de produit", "wert": "Prise d’appareil pour bobine"},
+          {"schluessel": "Type de courant", "wert": "courant alternatif"},
+          {"schluessel": "Indication", "wert": "LED"}
+        ],
+        "en": [
+          {"schluessel": "Product type", "wert": "Device socket for coil"},
+          {"schluessel": "Current type", "wert": "alternating current"},
+          {"schluessel": "Indicator", "wert": "LED"}
+        ]
+      }
+    },
+    {
+      "sku": "V-SP-DC",
+      "artikelname": {
+        "de": "Gerätesteckdose V-SP-DC für Gleichspannung mit LED",
+        "nl": "Apparaatcontactdoos V-SP-DC voor gelijkspanning met led",
+        "fr": "Prise V-SP-DC pour courant continu avec LED",
+        "en": "V-SP-DC device socket for direct current with LED"
+      },
+      "werbetext": {
+        "de": "<p>Die Gerätesteckdose V-SP-DC ist die eigene Variante der V-SP-Serie für Gleichspannung. Sie ist für eine Spule vorgesehen und mit einer LED ausgestattet. Die klare DC-Kennzeichnung in Artikelname und SKU ermöglicht eine sichere Abgrenzung von V-SP-AC, das ausschließlich für Wechselspannung beschrieben wird.</p><p>Für diese Steckdose werden nur die konkret vorhandenen Angaben Gleichspannung und LED verwendet. Ein bestimmter Spannungswert ist in den Quelldaten nicht enthalten und wird deshalb nicht ergänzt. Die Artikelnummer V-SP-DC sorgt dafür, dass die Gleichspannungsausführung bei Bestellung, Lagerung und späterem Austausch eindeutig erkennbar bleibt.</p><p>Merkmale der DC-Variante:</p><ul><li>Gerätesteckdose für Spule</li><li>Ausführung für Gleichspannung</li><li>mit LED</li><li>eindeutige SKU V-SP-DC</li><li>klare Trennung von der AC-Ausführung</li></ul><p>Mit V-SP-DC wählen Sie gezielt die für Gleichspannung bezeichnete Gerätesteckdose. Der eigenständige Variantentext beschreibt ausschließlich ihre Stromart und Ausstattung. Dadurch kann die Auswahl mit der vorgesehenen Spule abgeglichen werden, ohne technische Angaben der Wechselspannungsvariante zu vermischen.</p>",
+        "nl": "<p>De apparaatcontactdoos V-SP-DC is de eigen variant van de V-SP-serie voor gelijkspanning. Hij is bedoeld voor een spoel en voorzien van een led. De duidelijke DC-aanduiding in productnaam en SKU maakt een betrouwbare scheiding van V-SP-AC mogelijk, dat uitsluitend voor wisselspanning wordt beschreven.</p><p>Voor deze contactdoos worden alleen de concreet beschikbare gegevens gelijkspanning en led gebruikt. Een specifieke spanningswaarde staat niet in de brongegevens en wordt daarom niet toegevoegd. Het artikelnummer V-SP-DC zorgt ervoor dat de gelijkspanningsuitvoering bij bestelling, opslag en latere vervanging eenduidig herkenbaar blijft.</p><p>Kenmerken van de DC-variant:</p><ul><li>apparaatcontactdoos voor spoel</li><li>uitvoering voor gelijkspanning</li><li>met led</li><li>eenduidige SKU V-SP-DC</li><li>duidelijke scheiding van de AC-uitvoering</li></ul><p>Met V-SP-DC kiest u gericht de voor gelijkspanning aangeduide contactdoos. De zelfstandige varianttekst beschrijft uitsluitend het stroomtype en de uitrusting. Daardoor kan de keuze veilig en technisch duidelijk met de bedoelde spoel worden vergeleken zonder technische gegevens van de wisselspanningsvariant onbedoeld te vermengen tijdens bestelling binnen de technische productserie.</p>",
+        "fr": "<p>La prise d’appareil V-SP-DC constitue la variante propre de la série V-SP destinée au courant continu. Elle est prévue pour une bobine et équipée d’une LED. L’indication DC clairement présente dans le nom et la référence permet de la distinguer sans ambiguïté de V-SP-AC, exclusivement décrit pour le courant alternatif.</p><p>Seules les informations concrètes courant continu et LED sont utilisées pour cette prise. Aucune tension précise ne figure dans les données sources ; aucune valeur n’est donc ajoutée. La référence V-SP-DC garantit que la version pour courant continu reste clairement identifiable lors de la commande, du stockage et d’un remplacement ultérieur.</p><p>Caractéristiques de la variante DC :</p><ul><li>prise d’appareil pour bobine</li><li>version pour courant continu</li><li>avec LED</li><li>référence exacte V-SP-DC</li><li>séparation claire de la version AC</li></ul><p>Avec V-SP-DC, vous sélectionnez précisément la prise désignée pour le courant continu. Le texte propre à cette variante décrit uniquement son type de courant et son équipement, ce qui permet une comparaison avec la bobine prévue sans mélanger les données de la version pour courant alternatif.</p>",
+        "en": "<p>The V-SP-DC device socket is the dedicated V-SP range variant for direct current. It is intended for a coil and equipped with an LED. The clear DC designation in the product name and SKU reliably separates it from V-SP-AC, which is described exclusively for alternating current.</p><p>Only the specific direct-current and LED details are used for this socket. No particular voltage value appears in the source data, so none is added. The V-SP-DC item number keeps the direct-current version unambiguously identifiable during ordering, storage and subsequent replacement.</p><p>DC variant characteristics:</p><ul><li>device socket for a coil</li><li>direct-current version</li><li>with LED</li><li>unambiguous V-SP-DC SKU</li><li>clear separation from the AC version</li></ul><p>V-SP-DC is the targeted choice for a device socket designated for direct current. Its independent variant text describes only its current type and equipment. This allows selection to be compared reliably and precisely with the intended coil without mixing technical details from the alternating-current version during ordering.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Die Gerätesteckdose V-SP-DC ist für eine mit Gleichspannung betriebene Spule bestimmt und verfügt über eine LED. Die eindeutige DC-Kennzeichnung unterscheidet sie sicher von V-SP-AC für Wechselspannung. Damit lässt sich bei Auswahl, Bestellung oder Austausch gezielt die passende Gleichspannungsvariante identifizieren, ohne Angaben der AC-Ausführung zu übernehmen.</p>",
+        "nl": "<p>De apparaatcontactdoos V-SP-DC is bedoeld voor een met gelijkspanning gebruikte spoel en beschikt over een led. De eenduidige DC-aanduiding onderscheidt hem betrouwbaar van V-SP-AC voor wisselspanning. Daardoor kan bij selectie, bestelling of vervanging gericht de passende gelijkspanningsvariant worden geïdentificeerd zonder gegevens van de andere AC-uitvoering onbedoeld over te nemen.</p>",
+        "fr": "<p>La prise d’appareil V-SP-DC est destinée à une bobine fonctionnant en courant continu et possède une LED. L’indication DC précise la distingue clairement de V-SP-AC pour courant alternatif. La variante adaptée au courant continu peut ainsi être identifiée lors de la sélection, de la commande ou du remplacement sans reprendre les informations de la version AC.</p>",
+        "en": "<p>The V-SP-DC device socket is intended for a coil operated with direct current and includes an LED. Its unambiguous DC designation separates it reliably from V-SP-AC for alternating current. The correct direct-current variant can therefore be identified reliably during selection, ordering or replacement without adopting details from the AC version.</p>"
+      },
+      "meta_title": {
+        "de": "Gerätesteckdose V-SP-DC mit LED",
+        "nl": "Apparaatcontactdoos V-SP-DC met led",
+        "fr": "Prise V-SP-DC avec LED",
+        "en": "V-SP-DC device socket with LED"
+      },
+      "meta_description": {
+        "de": "Gerätesteckdose V-SP-DC für Gleichspannung mit LED ✅ eindeutige DC-Ausführung ✅ schnelle Lieferung ✅ Jetzt bei Welafix kaufen!",
+        "nl": "Apparaatcontactdoos V-SP-DC voor gelijkspanning met led ✅ duidelijke DC-uitvoering ✅ snelle levering ✅ Koop bij Welafix!",
+        "fr": "Prise V-SP-DC pour courant continu avec LED ✅ version DC clairement définie ✅ livraison rapide ✅ Achetez chez Welafix !",
+        "en": "V-SP-DC device socket for direct current with LED ✅ clearly defined DC version ✅ fast delivery ✅ Buy from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Produkttyp", "wert": "Gerätesteckdose für Spule"},
+          {"schluessel": "Stromart", "wert": "Gleichspannung"},
+          {"schluessel": "Anzeige", "wert": "LED"}
+        ],
+        "nl": [
+          {"schluessel": "Producttype", "wert": "Apparaatcontactdoos voor spoel"},
+          {"schluessel": "Stroomtype", "wert": "gelijkspanning"},
+          {"schluessel": "Indicatie", "wert": "led"}
+        ],
+        "fr": [
+          {"schluessel": "Type de produit", "wert": "Prise d’appareil pour bobine"},
+          {"schluessel": "Type de courant", "wert": "courant continu"},
+          {"schluessel": "Indication", "wert": "LED"}
+        ],
+        "en": [
+          {"schluessel": "Product type", "wert": "Device socket for coil"},
+          {"schluessel": "Current type", "wert": "direct current"},
+          {"schluessel": "Indicator", "wert": "LED"}
+        ]
+      }
+    }
+  ]
+}

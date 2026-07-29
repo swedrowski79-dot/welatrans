@@ -1,0 +1,74 @@
+{
+  "artikelname": {
+    "de": "Mindermengenzuschlag",
+    "nl": "Minimumhoeveelheidstoeslag",
+    "fr": "Supplément pour quantité minimale",
+    "en": "Minimum quantity surcharge"
+  },
+  "werbetext": {
+    "de": "<p><strong>Mindermengenzuschlag</strong> ist die unter der Artikelnummer <strong>Mindermengenzuschlag</strong> geführte Produktausführung. Die vorliegenden Artikeldaten beschreiben sie so: Mindermengenzuschlag für einen Bestellwert unter 40€.</p><p>Damit können Sie die Ausführung anhand der eindeutigen Bezeichnung und der genannten technischen Angaben gezielt Ihrem Bedarf zuordnen. Maße, Material, Anschlussart, Beschichtung oder weitere Merkmale werden nur dann genannt, wenn sie in den Quelldaten enthalten sind. So bleiben die Informationen nachvollziehbar und auf genau diesen Artikel bezogen. Die Darstellung konzentriert sich bewusst auf dokumentierte Angaben und bietet damit eine verlässliche Grundlage für den Produktvergleich.</p><ul><li><strong>Artikelnummer:</strong> Mindermengenzuschlag</li><li><strong>Produktbezeichnung:</strong> Mindermengenzuschlag</li></ul><p>Vergleichen Sie vor der Bestellung die Artikelnummer und alle angegebenen Maße beziehungsweise Ausführungsmerkmale mit Ihrer vorgesehenen Anwendung. Besonders bei Zubehör, Ersatzteilen und Varianten ist die eindeutige Zuordnung wichtig. Die kompakte Zusammenfassung unterstützt Sie dabei, die angebotene Ausführung schnell zu prüfen und Verwechslungen mit ähnlich bezeichneten Artikeln zu vermeiden. Falls für Ihre Auswahl weitere Systemdaten erforderlich sind, gleichen Sie diese zusätzlich mit den Angaben der vorhandenen Anlage oder Komponente ab.</p>",
+    "nl": "<p><strong>Minimale hoeveelheidstoeslag</strong> is de productversie vermeld onder artikelnummer <strong>Mindermengenzuschlag</strong>. De beschikbare artikelgegevens worden als volgt beschreven: Minimale hoeveelheidstoeslag bij een bestelwaarde van minder dan € 40,-.</p><p>Hierdoor kunt u op basis van de duidelijke aanduiding en de verstrekte technische informatie de versie specifiek aan uw wensen aanpassen. Afmetingen, materiaal, aansluittype, coating of andere kenmerken worden alleen vermeld als deze zijn opgenomen in de brongegevens. Hierdoor blijft de informatie begrijpelijk en heeft deze precies betrekking op dit artikel. De presentatie is bewust gericht op gedocumenteerde informatie en biedt zo een betrouwbare basis voor productvergelijking.</p><ul><li><strong>Artikelnummer:</strong> Mindermengenzuschlag</li><li><strong>Productnaam:</strong> Minimumhoeveelheidstoeslag</li></ul><p>Voordat u bestelt, vergelijkt u het artikelnummer en alle opgegeven afmetingen of ontwerpkenmerken met uw beoogde toepassing. Een duidelijke toewijzing is vooral belangrijk bij accessoires, reserveonderdelen en varianten. Dankzij het compacte overzicht kunt u snel de aangeboden versie controleren en verwarring met gelijknamige artikelen voorkomen. Als er voor uw selectie aanvullende systeemgegevens nodig zijn, vergelijk deze dan met de informatie van het bestaande systeem of component.</p>",
+    "fr": "<p><strong>Le supplément pour quantité minimale</strong> correspond à la version du produit répertoriée sous le numéro d'article <strong>Mindermengenzuschlag</strong>. Les données d'article disponibles sont décrites comme suit : Supplément de quantité minimale pour une valeur de commande inférieure à 40 €.</p><p>Cela vous permet d'attribuer spécifiquement la version à vos besoins sur la base de la désignation claire et des informations techniques fournies. Les dimensions, le matériau, le type de connexion, le revêtement ou d'autres caractéristiques ne sont mentionnés que s'ils sont inclus dans les données sources. Cela signifie que les informations restent compréhensibles et se rapportent exactement à cet article. La présentation se concentre délibérément sur des informations documentées et offre ainsi une base fiable pour la comparaison des produits.</p><ul><li><strong>Numéro d'article :</strong> Mindermengenzuschlag</li><li><strong>Nom du produit :</strong> Supplément pour quantité minimale</li></ul><p>Avant de commander, comparez le numéro d'article et toutes les dimensions ou caractéristiques de conception indiquées avec votre application prévue. Une affectation claire est particulièrement importante pour les accessoires, les pièces de rechange et les variantes. Le résumé compact vous aide à vérifier rapidement la version proposée et à éviter toute confusion avec des éléments portant le même nom. Si des données système supplémentaires sont requises pour votre sélection, comparez-les avec les informations du système ou du composant existant.</p>",
+    "en": "<p><strong>Minimum quantity surcharge</strong> is the product version listed under the item number <strong>Mindermengenzuschlag</strong>. The available item data is described as follows: Minimum quantity surcharge for an order value of less than €40.</p><p>This allows you to specifically assign the version to your needs based on the clear designation and the technical information provided. Dimensions, material, connection type, coating or other features are only mentioned if they are included in the source data. This means the information remains comprehensible and relates to exactly this article. The presentation deliberately focuses on documented information and thus offers a reliable basis for product comparison.</p><ul><li><strong>Item number:</strong> Mindermengenzuschlag</li><li><strong>Product name:</strong> Minimum quantity surcharge</li></ul><p>Before ordering, compare the item number and all specified dimensions or design features with your intended application. Clear assignment is particularly important for accessories, spare parts and variants. The compact summary helps you quickly check the version on offer and avoid confusion with similarly named items. If additional system data is required for your selection, compare this with the information of the existing system or component.</p>"
+  },
+  "einleitungstext": {
+    "de": "<p><strong>Mindermengenzuschlag</strong> wird unter der Artikelnummer <strong>Mindermengenzuschlag</strong> geführt. Die Artikeldaten beschreiben die Ausführung als Mindermengenzuschlag für einen Bestellwert unter 40€. Die eindeutige Verbindung aus Produktbezeichnung, Artikelnummer und den vorhandenen technischen Angaben hilft Ihnen, genau diesen Artikel auszuwählen und vor der Bestellung mit den Anforderungen Ihrer Anwendung abzugleichen. Alle Angaben beziehen sich ausschließlich auf diese konkrete Ausführung.</p>",
+    "nl": "<p><strong>Toeslag voor kleine aantallen</strong> vindt u onder het artikelnummer <strong>Mindermengenzuschlag</strong>. De artikelgegevens beschrijven de versie als een minimale hoeveelheidstoeslag voor een bestelwaarde onder € 40,-. De duidelijke samenhang tussen de productnaam, het artikelnummer en de beschikbare technische informatie helpt u om precies dit artikel te selecteren en te vergelijken met de vereisten van uw toepassing voordat u bestelt. Alle informatie heeft uitsluitend betrekking op deze specifieke versie.</p>",
+    "fr": "<p><strong>Un supplément pour les petites quantités</strong> est indiqué sous le numéro d'article <strong>Mindermengenzuschlag</strong>. Les données de l'article décrivent la version comme un supplément de quantité minimale pour une valeur de commande inférieure à 40 €. Le lien clair entre le nom du produit, le numéro d'article et les informations techniques disponibles vous aide à sélectionner exactement cet article et à le comparer avec les exigences de votre application avant de le commander. Toutes les informations se réfèrent exclusivement à cette version spécifique.</p>",
+    "en": "<p><strong>Surcharge for small quantities</strong> is listed under the item number <strong>Mindermengenzuschlag</strong>. The item data describes the version as a minimum quantity surcharge for an order value under €40. The clear connection between the product name, article number and the available technical information helps you to select exactly this article and compare it with the requirements of your application before ordering. All information refers exclusively to this specific version.</p>"
+  },
+  "meta_title": {
+    "de": "Mindermengenzuschlag",
+    "nl": "Minimumhoeveelheidstoeslag",
+    "fr": "Supplément pour quantité minimale",
+    "en": "Minimum quantity surcharge"
+  },
+  "meta_description": {
+    "de": "Mindermengenzuschlag &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+    "nl": "Minimumhoeveelheidstoeslag &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
+    "fr": "Supplément pour quantité minimale &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter maintenant chez Welafix !",
+    "en": "Minimum quantity surcharge &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
+  },
+  "daten": {
+    "de": [
+      {
+        "schluessel": "Artikelnummer",
+        "wert": "Mindermengenzuschlag"
+      },
+      {
+        "schluessel": "Produktdetails",
+        "wert": "Mindermengenzuschlag für einen Bestellwert unter 40€"
+      }
+    ],
+    "nl": [
+      {
+        "schluessel": "Artikelnummer",
+        "wert": "Mindermengenzuschlag"
+      },
+      {
+        "schluessel": "Productdetails",
+        "wert": "Kleine hoeveelheidstoeslag bij bestellingen onder de € 40,-"
+      }
+    ],
+    "fr": [
+      {
+        "schluessel": "Référence article",
+        "wert": "Mindermengenzuschlag"
+      },
+      {
+        "schluessel": "Détails du produit",
+        "wert": "Supplément petite quantité pour les commandes inférieures à 40 €"
+      }
+    ],
+    "en": [
+      {
+        "schluessel": "Item number",
+        "wert": "Mindermengenzuschlag"
+      },
+      {
+        "schluessel": "Product details",
+        "wert": "Small quantity surcharge for orders under €40"
+      }
+    ]
+  }
+}

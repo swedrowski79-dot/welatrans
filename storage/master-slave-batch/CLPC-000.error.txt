@@ -1,1 +1,0 @@
-HTTP 429: {"error":{"code":"RateLimitReached","message":"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying.","details":"Rate limit of 15 per 60s exceeded for UserByModelByMinute. Please wait 7 seconds before retrying."}}

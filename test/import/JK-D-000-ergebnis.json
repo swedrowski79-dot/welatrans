@@ -1,0 +1,911 @@
+{
+  "artikelname": {
+    "de": "Ventilatorserie JK-D direktgetrieben RAL5010",
+    "nl": "Ventilatorserie JK-D direct aangedreven RAL5010",
+    "fr": "Série de ventilateurs JK-D à entraînement direct RAL5010",
+    "en": "JK-D direct-drive fan series RAL5010"
+  },
+  "werbetext": {
+    "de": "<p>Die direktgetriebene Ventilatorserie JK-D bietet eine klar abgestufte Auswahl für unterschiedliche technische Anforderungen. Alle verfügbaren Ausführungen bestehen aus Stahl, sind in RAL 5010 lackiert und arbeiten mit 50Hz. Je nach gewähltem Modell reichen die Ansaugöffnungen von 200mm bis 400mm; dazu stehen passend dimensionierte Ausblasöffnungen von 140x140mm bis 250x250mm bereit.</p><p>Für die bedarfsgerechte Auslegung deckt die Serie Volumenströme von 750-11000m³/h und Gesamtdrücke von 1100-4400Pa ab. Die angebotenen Motorleistungen liegen zwischen 1,1kW und 22,0kW. Modelle mit 230V oder 400V ermöglichen eine Auswahl passend zur vorgesehenen Spannungsversorgung. Die Einsatztemperatur beträgt bei jeder Variante max. 60°C.</p><p>Auch Gewicht und Baugröße lassen sich gezielt berücksichtigen: Die verfügbaren Ventilatoren wiegen je nach Ausführung 37Kg bis 262Kg. Damit werden alle wichtigen Auswahlwerte transparent miteinander verbunden. Wählen Sie innerhalb der JK-D Serie die konkrete Kombination aus Öffnungsmaßen, Volumenstrom, Gesamtdruck, Motorleistung und Spannung, die zu Ihrer technischen Planung passt. Jede Variante bleibt direktgetrieben und verbindet die festgelegten Leistungsdaten mit einer robusten Stahlkonstruktion sowie der einheitlichen Lackierung RAL 5010.</p>",
+    "nl": "<p>De direct aangedreven ventilatorserie JK-D biedt een overzichtelijk opgebouwde keuze voor uiteenlopende technische eisen. Alle beschikbare uitvoeringen zijn gemaakt van staal, gelakt in RAL 5010 en werken op 50Hz. Afhankelijk van het gekozen model lopen de aanzuigopeningen van 200mm tot 400mm. Daarbij horen uitblaasopeningen van 140x140mm tot 250x250mm.</p><p>Voor een passende selectie bestrijkt de serie volumestromen van 750-11000m³/h en een totale druk van 1100-4400Pa. De leverbare motorvermogens liggen tussen 1,1kW en 22,0kW. Modellen voor 230V of 400V maken een keuze mogelijk die aansluit op de geplande voedingsspanning. Voor iedere variant geldt een bedrijfstemperatuur van max. 60°C.</p><p>Ook gewicht en afmetingen kunnen doelgericht worden meegenomen: afhankelijk van de uitvoering wegen de ventilatoren 37Kg tot 262Kg. Zo zijn de belangrijkste selectiegegevens helder met elkaar te vergelijken. Kies binnen de JK-D serie de concrete combinatie van openingsmaten, volumestroom, totale druk, motorvermogen en spanning die bij uw technische planning past. Elke variant blijft direct aangedreven en combineert zijn vastgelegde prestaties met een stalen constructie en de uniforme laklaag RAL 5010.</p>",
+    "fr": "<p>La série de ventilateurs JK-D à entraînement direct propose un choix clairement échelonné pour différentes exigences techniques. Toutes les versions disponibles sont fabriquées en acier, peintes en RAL 5010 et fonctionnent à 50Hz. Selon le modèle choisi, les ouvertures d'aspiration vont de 200mm à 400mm, avec des ouvertures de soufflage correspondantes de 140x140mm à 250x250mm.</p><p>Pour un dimensionnement adapté au besoin, la série couvre des débits de 750-11000m³/h et des pressions totales de 1100-4400Pa. Les puissances moteur proposées s'étendent de 1,1kW à 22,0kW. Les modèles en 230V ou 400V permettent de sélectionner la tension prévue dans votre projet. La température d'utilisation de chaque variante est de max. 60°C.</p><p>Le poids et les dimensions peuvent également guider précisément votre choix: suivant la version, les ventilateurs pèsent de 37Kg à 262Kg. Vous disposez ainsi de toutes les valeurs importantes pour comparer les solutions. Dans la série JK-D, choisissez la combinaison exacte d'ouvertures, de débit, de pression totale, de puissance moteur et de tension correspondant à votre planification technique. Chaque variante conserve l'entraînement direct, la construction en acier et la peinture uniforme RAL 5010.</p>",
+    "en": "<p>The direct-drive JK-D fan series provides a clearly graduated selection for different technical requirements. Every available version is made of steel, painted in RAL 5010 and operates at 50Hz. Depending on the selected model, intake openings range from 200mm to 400mm, while the corresponding discharge openings extend from 140x140mm to 250x250mm.</p><p>For requirement-based sizing, the series covers airflow values from 750-11000m³/h and total pressure values from 1100-4400Pa. Available motor power extends from 1,1kW to 22,0kW. Models with 230V or 400V let you select the version that matches the planned supply voltage. Every variant has an operating temperature of max. 60°C.</p><p>Weight and dimensions can also be considered directly: depending on the version, the available fans weigh from 37Kg to 262Kg. This makes the important selection data easy to assess together. Within the JK-D series, choose the exact combination of opening dimensions, airflow, total pressure, motor power and voltage required for your technical plan. Each variant retains its direct-drive design and combines defined performance data with a steel construction and the consistent RAL 5010 painted finish.</p>"
+  },
+  "einleitungstext": {
+    "de": "<p>Die direktgetriebene Ventilatorserie JK-D aus Stahl verbindet klar definierte Leistungsbereiche mit einer einheitlichen Lackierung in RAL 5010. Neun Ausführungen decken Ansaugöffnungen von 200mm bis 400mm sowie Volumenströme von 750-11000m³/h ab. Mit Motorleistungen von 1,1kW bis 22,0kW und Modellen für 230V oder 400V lässt sich die Serie gezielt nach den technischen Anforderungen auswählen.</p>",
+    "nl": "<p>De direct aangedreven ventilatorserie JK-D van staal combineert duidelijk vastgelegde prestaties met een uniforme laklaag in RAL 5010. Negen uitvoeringen bestrijken aanzuigopeningen van 200mm tot 400mm en volumestromen van 750-11000m³/h. Dankzij motorvermogens van 1,1kW tot 22,0kW en modellen voor 230V of 400V kan de serie gericht op de technische eisen worden afgestemd.</p>",
+    "fr": "<p>La série de ventilateurs JK-D à entraînement direct en acier associe des performances clairement définies à une peinture uniforme RAL 5010. Neuf versions couvrent des ouvertures d'aspiration de 200mm à 400mm et des débits de 750-11000m³/h. Avec des puissances moteur de 1,1kW à 22,0kW et des modèles en 230V ou 400V, la sélection peut suivre précisément les exigences techniques.</p>",
+    "en": "<p>The steel JK-D direct-drive fan series combines clearly defined performance ranges with a consistent RAL 5010 painted finish. Nine versions cover intake openings from 200mm to 400mm and airflow from 750-11000m³/h. With motor power ranging from 1,1kW to 22,0kW and models for 230V or 400V, the series can be selected precisely around the technical requirements.</p>"
+  },
+  "meta_title": {
+    "de": "Ventilatorserie JK-D direktgetrieben RAL5010",
+    "nl": "Ventilatorserie JK-D direct aangedreven RAL5010",
+    "fr": "Série de ventilateurs JK-D à entraînement direct RAL5010",
+    "en": "JK-D direct-drive fan series RAL5010"
+  },
+  "meta_description": {
+    "de": "Ventilatorserie JK-D direktgetrieben RAL5010 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+    "nl": "Ventilatorserie JK-D direct aangedreven RAL5010 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+    "fr": "Série de ventilateurs JK-D à entraînement direct RAL5010 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+    "en": "JK-D direct-drive fan series RAL5010 &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+  },
+  "daten": {
+    "de": [
+      {"schluessel": "Ansaugöffnung", "wert": "200-400mm"},
+      {"schluessel": "Ausblasöffnung", "wert": "140x140mm, 166x166mm, 186x186mm, 206x206mm, 225x225mm und 250x250mm"},
+      {"schluessel": "Volumenstrom", "wert": "750-11000m³/h"},
+      {"schluessel": "Gesamtdruck", "wert": "1100-4400Pa"},
+      {"schluessel": "Motorleistung", "wert": "1,1-22,0kW"},
+      {"schluessel": "Spannung", "wert": "230V und 400V"},
+      {"schluessel": "Frequenz", "wert": "50Hz"},
+      {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+      {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+      {"schluessel": "Gewicht", "wert": "37-262Kg"},
+      {"schluessel": "Material", "wert": "Stahl"},
+      {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+    ],
+    "nl": [
+      {"schluessel": "Aanzuigopening", "wert": "200-400mm"},
+      {"schluessel": "Uitblaasopening", "wert": "140x140mm, 166x166mm, 186x186mm, 206x206mm, 225x225mm en 250x250mm"},
+      {"schluessel": "Volumestroom", "wert": "750-11000m³/h"},
+      {"schluessel": "Totale druk", "wert": "1100-4400Pa"},
+      {"schluessel": "Motorvermogen", "wert": "1,1-22,0kW"},
+      {"schluessel": "Spanning", "wert": "230V en 400V"},
+      {"schluessel": "Frequentie", "wert": "50Hz"},
+      {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+      {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+      {"schluessel": "Gewicht", "wert": "37-262Kg"},
+      {"schluessel": "Materiaal", "wert": "staal"},
+      {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+    ],
+    "fr": [
+      {"schluessel": "Ouverture d'aspiration", "wert": "200-400mm"},
+      {"schluessel": "Ouverture de soufflage", "wert": "140x140mm, 166x166mm, 186x186mm, 206x206mm, 225x225mm et 250x250mm"},
+      {"schluessel": "Débit volumique", "wert": "750-11000m³/h"},
+      {"schluessel": "Pression totale", "wert": "1100-4400Pa"},
+      {"schluessel": "Puissance moteur", "wert": "1,1-22,0kW"},
+      {"schluessel": "Tension", "wert": "230V et 400V"},
+      {"schluessel": "Fréquence", "wert": "50Hz"},
+      {"schluessel": "Version", "wert": "entraînement direct"},
+      {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+      {"schluessel": "Poids", "wert": "37-262Kg"},
+      {"schluessel": "Matériau", "wert": "acier"},
+      {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+    ],
+    "en": [
+      {"schluessel": "Intake opening", "wert": "200-400mm"},
+      {"schluessel": "Discharge opening", "wert": "140x140mm, 166x166mm, 186x186mm, 206x206mm, 225x225mm and 250x250mm"},
+      {"schluessel": "Airflow", "wert": "750-11000m³/h"},
+      {"schluessel": "Total pressure", "wert": "1100-4400Pa"},
+      {"schluessel": "Motor power", "wert": "1,1-22,0kW"},
+      {"schluessel": "Voltage", "wert": "230V and 400V"},
+      {"schluessel": "Frequency", "wert": "50Hz"},
+      {"schluessel": "Design", "wert": "direct drive"},
+      {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+      {"schluessel": "Weight", "wert": "37-262Kg"},
+      {"schluessel": "Material", "wert": "steel"},
+      {"schluessel": "Coating", "wert": "painted RAL 5010"}
+    ]
+  },
+  "varianten": [
+    {
+      "sku": "JK-020-D",
+      "artikelname": {
+        "de": "Ventilator JK-020-D",
+        "nl": "Ventilator JK-020-D",
+        "fr": "Ventilateur JK-020-D",
+        "en": "JK-020-D fan"
+      },
+      "werbetext": {
+        "de": "<p>Der Ventilator JK-020-D stellt seine konkreten Leistungsdaten übersichtlich für eine sichere technische Auswahl bereit. Die direktgetriebene Ausführung besitzt eine Ansaugöffnung von 200mm und eine Ausblasöffnung von 140x140mm. Damit sind die entscheidenden Anschlussmaße von Anfang an eindeutig definiert.</p><p>Der verfügbare Volumenstrom liegt bei 750-1800m³/h, während der Gesamtdruck 1100-1550Pa beträgt. Angetrieben wird dieses Modell mit 1,1kW Motorleistung bei 230V und 50Hz. Diese Werte geben eine klare Grundlage, um Luftleistung, Druckanforderung und elektrische Versorgung gemeinsam zu prüfen. Die zulässige Einsatztemperatur ist mit max. 60°C angegeben.</p><p>Mit einem Gewicht von 37Kg lässt sich auch die konstruktive Planung konkret auf dieses Modell abstimmen. Der Ventilator besteht aus Stahl und ist in RAL 5010 lackiert. So erhalten Sie eine eindeutig spezifizierte JK-D Ausführung, bei der Öffnungsmaße, Leistungsbereich, elektrische Daten, Temperaturgrenze und Gewicht vollständig zusammenpassen. Der JK-020-D richtet sich an Projekte, deren Vorgaben genau diese Kombination verlangen, und macht die Auswahl ohne unklare Sammelwerte möglich.</p>",
+        "nl": "<p>De ventilator JK-020-D presenteert zijn concrete prestaties overzichtelijk voor een betrouwbare technische selectie. Deze direct aangedreven uitvoering heeft een aanzuigopening van 200mm en een uitblaasopening van 140x140mm. Daarmee zijn de bepalende aansluitmaten vanaf het begin duidelijk vastgelegd.</p><p>De volumestroom bedraagt 750-1800m³/h en de totale druk ligt bij 1100-1550Pa. Dit model wordt aangedreven met een motorvermogen van 1,1kW bij 230V en 50Hz. Deze gegevens vormen een heldere basis om luchtprestatie, drukbehoefte en elektrische voeding gezamenlijk te beoordelen. De toegestane bedrijfstemperatuur is aangegeven als max. 60°C.</p><p>Met een gewicht van 37Kg kan ook de constructieve planning precies op deze ventilator worden afgestemd. Het product is vervaardigd van staal en gelakt in RAL 5010. Zo kiest u een eenduidig gespecificeerde JK-D uitvoering waarvan openingsmaten, prestatiebereik, elektrische gegevens, temperatuurgrens en gewicht op elkaar aansluiten. De JK-020-D past bij een plan dat precies deze combinatie vraagt en voorkomt dat algemene seriewaarden de keuze onnodig onduidelijk maken.</p>",
+        "fr": "<p>Le ventilateur JK-020-D présente des performances concrètes et lisibles pour faciliter une sélection technique sûre. Cette version à entraînement direct possède une ouverture d'aspiration de 200mm et une ouverture de soufflage de 140x140mm. Les dimensions de raccordement déterminantes sont ainsi clairement établies dès le départ.</p><p>Le débit disponible est de 750-1800m³/h, tandis que la pression totale atteint 1100-1550Pa. Ce modèle associe une puissance moteur de 1,1kW à une tension de 230V et une fréquence de 50Hz. Ces valeurs permettent de vérifier ensemble le débit, la pression demandée et l'alimentation électrique. La température d'utilisation admise est indiquée à max. 60°C.</p><p>Avec un poids de 37Kg, la planification constructive peut également être adaptée précisément à cette référence. Le ventilateur est fabriqué en acier et peint en RAL 5010. Vous choisissez donc une version JK-D clairement définie, réunissant dimensions, performances, données électriques, limite de température et poids. Le JK-020-D répond aux projets qui exigent exactement cette combinaison et évite toute ambiguïté liée à des valeurs générales de série.</p>",
+        "en": "<p>The JK-020-D fan presents its specific performance data clearly, supporting a reliable technical selection. This direct-drive version has a 200mm intake opening and a 140x140mm discharge opening. The determining connection dimensions are therefore defined from the outset.</p><p>Available airflow is 750-1800m³/h, while total pressure is 1100-1550Pa. This model combines 1,1kW motor power with 230V and 50Hz. These figures provide a clear basis for checking air performance, pressure requirements and the electrical supply together. Its permitted operating temperature is specified as max. 60°C.</p><p>At 37Kg, the fan also supplies a precise value for structural planning. It is made of steel and painted in RAL 5010. You receive a clearly specified JK-D version in which the opening dimensions, performance range, electrical data, temperature limit and weight form one consistent set of product information. The JK-020-D suits a plan that calls for this exact combination and enables selection without relying on broad values belonging to the complete series.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Der direktgetriebene Ventilator JK-020-D liefert bei einer Ansaugöffnung von 200mm einen Volumenstrom von 750-1800m³/h. Seine Ausblasöffnung misst 140x140mm, der Gesamtdruck beträgt 1100-1550Pa. Mit 1,1kW Motorleistung, 230V und 50Hz bietet diese Ausführung klar festgelegte Werte für die technische Auswahl; Stahl, RAL 5010 Lackierung und 37Kg Gewicht ergänzen die konkrete Spezifikation.</p>",
+        "nl": "<p>De direct aangedreven ventilator JK-020-D levert bij een aanzuigopening van 200mm een volumestroom van 750-1800m³/h. De uitblaasopening meet 140x140mm en de totale druk bedraagt 1100-1550Pa. Met 1,1kW motorvermogen, 230V en 50Hz biedt deze uitvoering duidelijke waarden voor een gerichte technische keuze; staal, lakwerk in RAL 5010 en een gewicht van 37Kg maken de specificatie compleet.</p>",
+        "fr": "<p>Le ventilateur JK-020-D à entraînement direct offre un débit de 750-1800m³/h avec une ouverture d'aspiration de 200mm. Son ouverture de soufflage mesure 140x140mm et sa pression totale atteint 1100-1550Pa. Avec une puissance moteur de 1,1kW, une tension de 230V et une fréquence de 50Hz, cette version fournit des valeurs précises; l'acier, la peinture RAL 5010 et le poids de 37Kg complètent sa définition.</p>",
+        "en": "<p>The direct-drive JK-020-D fan provides 750-1800m³/h airflow through a 200mm intake opening. Its discharge opening measures 140x140mm and total pressure is 1100-1550Pa. With 1,1kW motor power, 230V and 50Hz, this version offers clearly defined values for technical selection; steel construction, an RAL 5010 painted finish and a weight of 37Kg complete its specific profile.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-020-D",
+        "nl": "Ventilator JK-020-D",
+        "fr": "Ventilateur JK-020-D",
+        "en": "JK-020-D fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-020-D &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-020-D &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-020-D &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-020-D fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "200mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "140x140mm"},
+          {"schluessel": "Volumenstrom", "wert": "750-1800m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "1100-1550Pa"},
+          {"schluessel": "Motorleistung", "wert": "1,1kW"},
+          {"schluessel": "Spannung", "wert": "230V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "37Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "200mm"},
+          {"schluessel": "Uitblaasopening", "wert": "140x140mm"},
+          {"schluessel": "Volumestroom", "wert": "750-1800m³/h"},
+          {"schluessel": "Totale druk", "wert": "1100-1550Pa"},
+          {"schluessel": "Motorvermogen", "wert": "1,1kW"},
+          {"schluessel": "Spanning", "wert": "230V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "37Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "200mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "140x140mm"},
+          {"schluessel": "Débit volumique", "wert": "750-1800m³/h"},
+          {"schluessel": "Pression totale", "wert": "1100-1550Pa"},
+          {"schluessel": "Puissance moteur", "wert": "1,1kW"},
+          {"schluessel": "Tension", "wert": "230V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "37Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "200mm"},
+          {"schluessel": "Discharge opening", "wert": "140x140mm"},
+          {"schluessel": "Airflow", "wert": "750-1800m³/h"},
+          {"schluessel": "Total pressure", "wert": "1100-1550Pa"},
+          {"schluessel": "Motor power", "wert": "1,1kW"},
+          {"schluessel": "Voltage", "wert": "230V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "37Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    },
+    {
+      "sku": "JK-022-D",
+      "artikelname": {
+        "de": "Ventilator JK-022-D",
+        "nl": "Ventilator JK-022-D",
+        "fr": "Ventilateur JK-022-D",
+        "en": "JK-022-D fan"
+      },
+      "werbetext": {
+        "de": "<p>Beim Ventilator JK-022-D stehen definierter Druck und präzise Öffnungsmaße im Mittelpunkt. Das direktgetriebene Modell nimmt Luft über eine Ansaugöffnung von 225mm auf; die Ausblasöffnung ist mit 166x166mm angegeben. Diese konkreten Abmessungen erleichtern die Abstimmung auf die vorgesehene Einbausituation.</p><p>Der JK-022-D erreicht einen Volumenstrom von 1000-1300m³/h und einen Gesamtdruck von 1300-2000Pa. Seine Motorleistung beträgt 2,2kW. Für die elektrische Planung sind 230V Spannung und 50Hz Frequenz eindeutig festgelegt. Auch die Betriebsgrenze bleibt transparent: Die Einsatztemperatur darf max. 60°C betragen.</p><p>Die Konstruktion besteht aus Stahl, ist in RAL 5010 lackiert und bringt 44Kg auf die Waage. Dadurch liegen nicht nur die Luftleistungswerte, sondern auch Material, Oberfläche und Gewicht konkret vor. Entscheiden Sie sich für den JK-022-D, wenn Ihre technische Vorgabe genau diese direktgetriebene Kombination aus 225mm Ansaugöffnung, 166x166mm Ausblasöffnung, festem Leistungsfenster und 230V Versorgung verlangt. Sämtliche Angaben beziehen sich ausschließlich auf diese Variante und unterstützen eine eindeutige Produktauswahl.</p>",
+        "nl": "<p>Bij de ventilator JK-022-D staan een vastgelegde druk en nauwkeurige openingsmaten centraal. Dit direct aangedreven model voert lucht aan via een aanzuigopening van 225mm; de uitblaasopening is gespecificeerd als 166x166mm. Deze concrete afmetingen vereenvoudigen de afstemming op de geplande inbouwsituatie.</p><p>De JK-022-D bereikt een volumestroom van 1000-1300m³/h en een totale druk van 1300-2000Pa. Het motorvermogen bedraagt 2,2kW. Voor de elektrische planning zijn een spanning van 230V en een frequentie van 50Hz duidelijk bepaald. Ook de gebruiksgrens is transparant: de bedrijfstemperatuur mag max. 60°C bedragen.</p><p>De constructie is gemaakt van staal, gelakt in RAL 5010 en weegt 44Kg. Daardoor zijn behalve de luchtprestaties ook materiaal, afwerking en gewicht concreet bekend. Kies de JK-022-D wanneer uw technische specificatie precies deze direct aangedreven combinatie van een aanzuigopening van 225mm, een uitblaasopening van 166x166mm, het vaste prestatievenster en voeding op 230V vereist. Alle gegevens gelden uitsluitend voor deze variant en ondersteunen een eenduidige productkeuze.</p>",
+        "fr": "<p>Le ventilateur JK-022-D met en avant une pression définie et des dimensions d'ouverture précises. Ce modèle à entraînement direct aspire par une ouverture de 225mm et dispose d'une ouverture de soufflage de 166x166mm. Ces dimensions concrètes simplifient l'adaptation à la configuration prévue.</p><p>Le JK-022-D atteint un débit de 1000-1300m³/h et une pression totale de 1300-2000Pa. Sa puissance moteur est de 2,2kW. Pour la planification électrique, la tension de 230V et la fréquence de 50Hz sont clairement établies. La limite de fonctionnement est tout aussi transparente: la température d'utilisation peut atteindre max. 60°C.</p><p>La construction en acier est peinte en RAL 5010 et pèse 44Kg. Vous connaissez donc précisément les performances aérauliques, le matériau, la finition et le poids. Sélectionnez le JK-022-D si votre cahier technique demande exactement cette combinaison à entraînement direct: aspiration de 225mm, soufflage de 166x166mm, plage de performance déterminée et alimentation en 230V. Toutes les indications concernent uniquement cette variante et permettent un choix de produit sans équivoque.</p>",
+        "en": "<p>The JK-022-D fan focuses on defined pressure performance and precise opening dimensions. This direct-drive model draws air through a 225mm intake opening and has a 166x166mm discharge opening. These specific dimensions simplify coordination with the intended installation plan.</p><p>The JK-022-D delivers 1000-1300m³/h airflow and 1300-2000Pa total pressure. Its motor power is 2,2kW. For electrical planning, 230V voltage and 50Hz frequency are stated clearly. The operating limit is equally transparent: the operating temperature may reach max. 60°C.</p><p>Its steel construction is painted in RAL 5010 and weighs 44Kg. This means that the air performance, material, finish and weight are all available as specific values. Select the JK-022-D when your technical specification calls for precisely this direct-drive combination: a 225mm intake opening, a 166x166mm discharge opening, the stated performance window and a 230V supply. Every figure applies only to this variant, giving you a reliable basis for an unambiguous product choice without transferring values from another model.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Der Ventilator JK-022-D kombiniert direkten Antrieb mit einer Ansaugöffnung von 225mm und einer Ausblasöffnung von 166x166mm. Sein Volumenstrom beträgt 1000-1300m³/h bei einem Gesamtdruck von 1300-2000Pa. Die konkrete Ausführung arbeitet mit 2,2kW, 230V und 50Hz, ist aus Stahl gefertigt, in RAL 5010 lackiert und wiegt 44Kg.</p>",
+        "nl": "<p>De ventilator JK-022-D combineert directe aandrijving met een aanzuigopening van 225mm en een uitblaasopening van 166x166mm. De volumestroom bedraagt 1000-1300m³/h bij een totale druk van 1300-2000Pa. Deze concrete uitvoering werkt met 2,2kW, 230V en 50Hz, is gemaakt van staal, gelakt in RAL 5010 en heeft een gewicht van 44Kg.</p>",
+        "fr": "<p>Le ventilateur JK-022-D associe un entraînement direct à une ouverture d'aspiration de 225mm et une ouverture de soufflage de 166x166mm. Son débit est de 1000-1300m³/h pour une pression totale de 1300-2000Pa. Cette version précise fonctionne avec 2,2kW, 230V et 50Hz; elle est fabriquée en acier, peinte en RAL 5010 et pèse 44Kg.</p>",
+        "en": "<p>The JK-022-D fan combines direct drive with a 225mm intake opening and a 166x166mm discharge opening. It provides 1000-1300m³/h airflow at 1300-2000Pa total pressure. This specific version operates with 2,2kW motor power, 230V and 50Hz; it is made of steel, painted in RAL 5010 and has a defined weight of 44Kg.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-022-D",
+        "nl": "Ventilator JK-022-D",
+        "fr": "Ventilateur JK-022-D",
+        "en": "JK-022-D fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-022-D &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-022-D &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-022-D &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-022-D fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "225mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "166x166mm"},
+          {"schluessel": "Volumenstrom", "wert": "1000-1300m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "1300-2000Pa"},
+          {"schluessel": "Motorleistung", "wert": "2,2kW"},
+          {"schluessel": "Spannung", "wert": "230V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "44Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "225mm"},
+          {"schluessel": "Uitblaasopening", "wert": "166x166mm"},
+          {"schluessel": "Volumestroom", "wert": "1000-1300m³/h"},
+          {"schluessel": "Totale druk", "wert": "1300-2000Pa"},
+          {"schluessel": "Motorvermogen", "wert": "2,2kW"},
+          {"schluessel": "Spanning", "wert": "230V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "44Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "225mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "166x166mm"},
+          {"schluessel": "Débit volumique", "wert": "1000-1300m³/h"},
+          {"schluessel": "Pression totale", "wert": "1300-2000Pa"},
+          {"schluessel": "Puissance moteur", "wert": "2,2kW"},
+          {"schluessel": "Tension", "wert": "230V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "44Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "225mm"},
+          {"schluessel": "Discharge opening", "wert": "166x166mm"},
+          {"schluessel": "Airflow", "wert": "1000-1300m³/h"},
+          {"schluessel": "Total pressure", "wert": "1300-2000Pa"},
+          {"schluessel": "Motor power", "wert": "2,2kW"},
+          {"schluessel": "Voltage", "wert": "230V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "44Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    },
+    {
+      "sku": "JK-025-D",
+      "artikelname": {
+        "de": "Ventilator JK-025-D",
+        "nl": "Ventilator JK-025-D",
+        "fr": "Ventilateur JK-025-D",
+        "en": "JK-025-D fan"
+      },
+      "werbetext": {
+        "de": "<p>Der direktgetriebene Ventilator JK-025-D verbindet einen Volumenstrom von 1500-4500m³/h mit klar festgelegten Abmessungen. Seine Ansaugöffnung misst 250mm, die Ausblasöffnung 186x186mm. Damit können die Öffnungsmaße bereits in der technischen Planung präzise berücksichtigt werden.</p><p>Für die Druckauslegung steht ein Gesamtdruck von 1600-2400Pa zur Verfügung. Der Motor leistet 4,0kW und ist für 400V bei 50Hz angegeben. Volumenstrom, Druck und elektrische Werte bilden somit ein eindeutiges Datenpaket für genau diese Variante. Auch die Temperaturgrenze ist klar benannt: Der JK-025-D ist für eine Einsatztemperatur von max. 60°C spezifiziert.</p><p>Das Modell wiegt 76Kg, besteht aus Stahl und besitzt eine Lackierung in RAL 5010. Diese Angaben helfen, Leistung, Anschlüsse, Versorgung und konstruktive Eckdaten gemeinsam zu bewerten. Wählen Sie den JK-025-D, wenn eine direktgetriebene Ausführung mit 250mm Ansaugöffnung, 186x186mm Ausblasöffnung und 4,0kW Motorleistung zu Ihren Vorgaben passt. Sie erhalten eine eigenständig beschriebene Variante mit transparentem Leistungsbereich und ohne Werte, die nur für andere Ausführungen gelten.</p>",
+        "nl": "<p>De direct aangedreven ventilator JK-025-D combineert een volumestroom van 1500-4500m³/h met duidelijk vastgelegde afmetingen. De aanzuigopening meet 250mm en de uitblaasopening 186x186mm. Hierdoor kunnen beide openingsmaten al tijdens de technische planning nauwkeurig worden meegenomen.</p><p>Voor de drukberekening is een totale druk van 1600-2400Pa beschikbaar. De motor levert 4,0kW en is gespecificeerd voor 400V bij 50Hz. Volumestroom, druk en elektrische waarden vormen zo één eenduidig gegevenspakket voor precies deze variant. Ook de temperatuurgrens is helder: de JK-025-D is bedoeld voor een bedrijfstemperatuur van max. 60°C.</p><p>Het model weegt 76Kg, is vervaardigd van staal en heeft een laklaag in RAL 5010. Deze informatie helpt om prestaties, aansluitingen, voeding en constructieve kenmerken samen te beoordelen. Kies de JK-025-D wanneer een direct aangedreven uitvoering met een aanzuigopening van 250mm, een uitblaasopening van 186x186mm en 4,0kW motorvermogen aansluit op uw eisen. U krijgt een zelfstandig beschreven variant met een transparant prestatiebereik en zonder gegevens van andere uitvoeringen.</p>",
+        "fr": "<p>Le ventilateur JK-025-D à entraînement direct associe un débit de 1500-4500m³/h à des dimensions clairement établies. Son ouverture d'aspiration mesure 250mm et son ouverture de soufflage 186x186mm. Ces cotes peuvent donc être intégrées avec précision dès la planification technique.</p><p>Pour le dimensionnement de la pression, ce modèle fournit une pression totale de 1600-2400Pa. Le moteur développe 4,0kW et fonctionne en 400V à 50Hz. Débit, pression et données électriques constituent ainsi un ensemble sans ambiguïté pour cette variante précise. La limite thermique est également explicite: le JK-025-D est spécifié pour une température d'utilisation de max. 60°C.</p><p>Ce ventilateur pèse 76Kg, il est fabriqué en acier et peint en RAL 5010. Ces informations permettent d'évaluer simultanément performances, ouvertures, alimentation et caractéristiques constructives. Choisissez le JK-025-D si une version à entraînement direct avec aspiration de 250mm, soufflage de 186x186mm et puissance moteur de 4,0kW correspond à vos exigences. Vous disposez d'une variante décrite indépendamment, sans donnée issue d'une autre version.</p>",
+        "en": "<p>The direct-drive JK-025-D fan combines 1500-4500m³/h airflow with clearly defined dimensions. Its intake opening measures 250mm and its discharge opening measures 186x186mm. Both opening dimensions can therefore be incorporated precisely into the technical plan.</p><p>For pressure sizing, this model supplies 1600-2400Pa total pressure. The motor delivers 4,0kW and is specified for 400V at 50Hz. Airflow, pressure and electrical values consequently form one unambiguous data set for this particular variant. The temperature limit is also clear: the JK-025-D has an operating temperature of max. 60°C.</p><p>The fan weighs 76Kg, is made of steel and has an RAL 5010 painted finish. This information lets you assess performance, openings, supply data and structural details together. Choose the JK-025-D when a direct-drive version with a 250mm intake opening, a 186x186mm discharge opening and 4,0kW motor power meets your requirements. You receive an independently described variant with a transparent performance window and no figures that belong only to a different version.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Mit 1500-4500m³/h Volumenstrom und 1600-2400Pa Gesamtdruck bietet der Ventilator JK-025-D eindeutig definierte Leistungswerte. Die direktgetriebene Ausführung verbindet eine Ansaugöffnung von 250mm mit einer Ausblasöffnung von 186x186mm. Ihr 4,0kW Motor arbeitet bei 400V und 50Hz; Stahlbauweise, Lackierung in RAL 5010 und ein Gewicht von 76Kg vervollständigen die technischen Angaben.</p>",
+        "nl": "<p>Met een volumestroom van 1500-4500m³/h en een totale druk van 1600-2400Pa biedt de ventilator JK-025-D eenduidig bepaalde prestaties. De direct aangedreven uitvoering koppelt een aanzuigopening van 250mm aan een uitblaasopening van 186x186mm. De motor van 4,0kW werkt op 400V en 50Hz; staal, lakwerk in RAL 5010 en een gewicht van 76Kg vervolledigen de technische gegevens.</p>",
+        "fr": "<p>Avec un débit de 1500-4500m³/h et une pression totale de 1600-2400Pa, le ventilateur JK-025-D offre des performances clairement définies. Cette version à entraînement direct associe une ouverture d'aspiration de 250mm à un soufflage de 186x186mm. Son moteur de 4,0kW fonctionne en 400V à 50Hz; la construction en acier, la peinture RAL 5010 et le poids de 76Kg complètent les données techniques.</p>",
+        "en": "<p>With 1500-4500m³/h airflow and 1600-2400Pa total pressure, the JK-025-D fan offers clearly defined performance. This direct-drive version combines a 250mm intake opening with a 186x186mm discharge opening. Its 4,0kW motor operates with 400V at 50Hz; steel construction, an RAL 5010 painted finish and a weight of 76Kg complete the technical details.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-025-D",
+        "nl": "Ventilator JK-025-D",
+        "fr": "Ventilateur JK-025-D",
+        "en": "JK-025-D fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-025-D &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-025-D &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-025-D &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-025-D fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "250mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "186x186mm"},
+          {"schluessel": "Volumenstrom", "wert": "1500-4500m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "1600-2400Pa"},
+          {"schluessel": "Motorleistung", "wert": "4,0kW"},
+          {"schluessel": "Spannung", "wert": "400V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "76Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "250mm"},
+          {"schluessel": "Uitblaasopening", "wert": "186x186mm"},
+          {"schluessel": "Volumestroom", "wert": "1500-4500m³/h"},
+          {"schluessel": "Totale druk", "wert": "1600-2400Pa"},
+          {"schluessel": "Motorvermogen", "wert": "4,0kW"},
+          {"schluessel": "Spanning", "wert": "400V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "76Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "250mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "186x186mm"},
+          {"schluessel": "Débit volumique", "wert": "1500-4500m³/h"},
+          {"schluessel": "Pression totale", "wert": "1600-2400Pa"},
+          {"schluessel": "Puissance moteur", "wert": "4,0kW"},
+          {"schluessel": "Tension", "wert": "400V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "76Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "250mm"},
+          {"schluessel": "Discharge opening", "wert": "186x186mm"},
+          {"schluessel": "Airflow", "wert": "1500-4500m³/h"},
+          {"schluessel": "Total pressure", "wert": "1600-2400Pa"},
+          {"schluessel": "Motor power", "wert": "4,0kW"},
+          {"schluessel": "Voltage", "wert": "400V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "76Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    },
+    {
+      "sku": "JK-030-D-5,5",
+      "artikelname": {
+        "de": "Ventilator JK-030-D-5,5",
+        "nl": "Ventilator JK-030-D-5,5",
+        "fr": "Ventilateur JK-030-D-5,5",
+        "en": "JK-030-D-5,5 fan"
+      },
+      "werbetext": {
+        "de": "<p>Der JK-030-D-5,5 ist ein direktgetriebener Ventilator mit einer exakt ausgewiesenen Motorleistung von 5,5kW. Seine Ansaugöffnung beträgt 300mm, während die Ausblasöffnung 206x206mm misst. Die eindeutigen Öffnungsmaße schaffen eine verlässliche Grundlage für die konstruktive Abstimmung.</p><p>Mit einem Volumenstrom von 2500-6500m³/h und einem Gesamtdruck von 2000-2900Pa stellt diese Variante ihr konkretes Leistungsfenster transparent dar. Der Motor ist für 400V und 50Hz angegeben. Dadurch lassen sich Luftleistung, Druck und elektrische Versorgung direkt mit den geplanten Anforderungen abgleichen. Für die Einsatztemperatur gilt eine Obergrenze von max. 60°C.</p><p>Der Ventilator besteht aus Stahl, ist in RAL 5010 lackiert und wiegt 101Kg. Diese vollständigen Angaben machen den JK-030-D-5,5 zu einer klar abgrenzbaren Auswahl innerhalb der Produktserie. Wenn Ihre Planung einen direktgetriebenen Ventilator mit 300mm Ansaugöffnung, 206x206mm Ausblasöffnung und genau 5,5kW Motorleistung vorsieht, finden Sie hier alle relevanten Werte gebündelt. Es werden ausschließlich die technischen Merkmale dieser konkreten Ausführung berücksichtigt.</p>",
+        "nl": "<p>De JK-030-D-5,5 is een direct aangedreven ventilator met een exact gespecificeerd motorvermogen van 5,5kW. De aanzuigopening bedraagt 300mm en de uitblaasopening meet 206x206mm. Deze eenduidige openingsmaten vormen een betrouwbare basis voor de constructieve afstemming.</p><p>Met een volumestroom van 2500-6500m³/h en een totale druk van 2000-2900Pa maakt deze variant zijn concrete prestatievenster transparant. De motor is gespecificeerd voor 400V en 50Hz. Zo kunnen luchtprestatie, druk en elektrische voeding rechtstreeks met de geplande eisen worden vergeleken. Voor de bedrijfstemperatuur geldt een bovengrens van max. 60°C.</p><p>De ventilator is vervaardigd van staal, gelakt in RAL 5010 en weegt 101Kg. Deze volledige gegevens maken de JK-030-D-5,5 tot een duidelijk afgebakende keuze. Wanneer uw planning een direct aangedreven ventilator met een aanzuigopening van 300mm, een uitblaasopening van 206x206mm en precies 5,5kW motorvermogen voorschrijft, vindt u hier alle relevante waarden bijeen. Alleen de technische kenmerken van deze concrete uitvoering zijn opgenomen, zodat u zonder overgenomen seriewaarden kunt selecteren.</p>",
+        "fr": "<p>Le JK-030-D-5,5 est un ventilateur à entraînement direct doté d'une puissance moteur précisément indiquée de 5,5kW. Son ouverture d'aspiration mesure 300mm et son ouverture de soufflage 206x206mm. Ces dimensions sans équivoque constituent une base fiable pour la coordination constructive.</p><p>Avec un débit de 2500-6500m³/h et une pression totale de 2000-2900Pa, cette variante présente clairement sa plage de performance réelle. Le moteur est prévu pour 400V et 50Hz. Il devient ainsi simple de confronter débit, pression et alimentation électrique aux exigences planifiées. La température d'utilisation est limitée à max. 60°C.</p><p>Le ventilateur est fabriqué en acier, peint en RAL 5010 et pèse 101Kg. Ces indications complètes distinguent clairement le JK-030-D-5,5. Si votre planification prévoit un ventilateur à entraînement direct avec une aspiration de 300mm, un soufflage de 206x206mm et exactement 5,5kW de puissance moteur, toutes les valeurs pertinentes sont réunies ici. Seules les caractéristiques techniques de cette version concrète sont prises en compte pour garantir une sélection précise.</p>",
+        "en": "<p>The JK-030-D-5,5 is a direct-drive fan with an explicitly specified motor power of 5,5kW. Its intake opening is 300mm and its discharge opening measures 206x206mm. These unambiguous opening dimensions provide a reliable basis for structural coordination.</p><p>With 2500-6500m³/h airflow and 2000-2900Pa total pressure, this variant presents its actual performance window transparently. The motor is specified for 400V and 50Hz. Air performance, pressure and the electrical supply can therefore be checked directly against the planned requirements. The operating temperature is limited to max. 60°C.</p><p>The fan is made of steel, painted in RAL 5010 and weighs 101Kg. This complete information makes the JK-030-D-5,5 a clearly distinguishable selection. If your plan requires a direct-drive fan with a 300mm intake opening, a 206x206mm discharge opening and exactly 5,5kW motor power, all relevant figures are gathered here. Only the technical characteristics of this specific version are included, allowing selection without introducing broader series data or values assigned to another model.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Der Ventilator JK-030-D-5,5 ist direktgetrieben und exakt mit 5,5kW Motorleistung für 400V bei 50Hz ausgelegt. Eine Ansaugöffnung von 300mm und eine Ausblasöffnung von 206x206mm begleiten den Volumenstrom von 2500-6500m³/h bei 2000-2900Pa Gesamtdruck. Die Stahlkonstruktion mit RAL 5010 Lackierung wiegt 101Kg und ist für max. 60°C Einsatztemperatur angegeben.</p>",
+        "nl": "<p>De ventilator JK-030-D-5,5 is direct aangedreven en precies met 5,5kW motorvermogen voor 400V bij 50Hz gespecificeerd. Een aanzuigopening van 300mm en een uitblaasopening van 206x206mm horen bij de volumestroom van 2500-6500m³/h en de totale druk van 2000-2900Pa. De stalen constructie met lakwerk in RAL 5010 weegt 101Kg en is bedoeld voor max. 60°C bedrijfstemperatuur.</p>",
+        "fr": "<p>Le ventilateur JK-030-D-5,5 est à entraînement direct et précisément spécifié avec une puissance moteur de 5,5kW en 400V à 50Hz. Une aspiration de 300mm et un soufflage de 206x206mm accompagnent le débit de 2500-6500m³/h pour 2000-2900Pa de pression totale. La construction en acier peinte en RAL 5010 pèse 101Kg et admet une température d'utilisation de max. 60°C.</p>",
+        "en": "<p>The JK-030-D-5,5 fan is direct driven and precisely specified with 5,5kW motor power for 400V at 50Hz. A 300mm intake opening and a 206x206mm discharge opening accompany 2500-6500m³/h airflow at 2000-2900Pa total pressure. The RAL 5010 painted steel construction weighs 101Kg and is specified for an operating temperature of max. 60°C.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-030-D-5,5",
+        "nl": "Ventilator JK-030-D-5,5",
+        "fr": "Ventilateur JK-030-D-5,5",
+        "en": "JK-030-D-5,5 fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-030-D-5,5 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-030-D-5,5 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-030-D-5,5 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-030-D-5,5 fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "300mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "206x206mm"},
+          {"schluessel": "Volumenstrom", "wert": "2500-6500m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "2000-2900Pa"},
+          {"schluessel": "Motorleistung", "wert": "5,5kW"},
+          {"schluessel": "Spannung", "wert": "400V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "101Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "300mm"},
+          {"schluessel": "Uitblaasopening", "wert": "206x206mm"},
+          {"schluessel": "Volumestroom", "wert": "2500-6500m³/h"},
+          {"schluessel": "Totale druk", "wert": "2000-2900Pa"},
+          {"schluessel": "Motorvermogen", "wert": "5,5kW"},
+          {"schluessel": "Spanning", "wert": "400V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "101Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "300mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "206x206mm"},
+          {"schluessel": "Débit volumique", "wert": "2500-6500m³/h"},
+          {"schluessel": "Pression totale", "wert": "2000-2900Pa"},
+          {"schluessel": "Puissance moteur", "wert": "5,5kW"},
+          {"schluessel": "Tension", "wert": "400V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "101Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "300mm"},
+          {"schluessel": "Discharge opening", "wert": "206x206mm"},
+          {"schluessel": "Airflow", "wert": "2500-6500m³/h"},
+          {"schluessel": "Total pressure", "wert": "2000-2900Pa"},
+          {"schluessel": "Motor power", "wert": "5,5kW"},
+          {"schluessel": "Voltage", "wert": "400V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "101Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    },
+    {
+      "sku": "JK-030-D-7,5",
+      "artikelname": {
+        "de": "Ventilator JK-030-D-7,5",
+        "nl": "Ventilator JK-030-D-7,5",
+        "fr": "Ventilateur JK-030-D-7,5",
+        "en": "JK-030-D-7,5 fan"
+      },
+      "werbetext": {
+        "de": "<p>Mit exakt 7,5kW Motorleistung bietet der Ventilator JK-030-D-7,5 eine eindeutig definierte direktgetriebene Ausführung. Die Luftführung erfolgt über eine Ansaugöffnung von 300mm und eine Ausblasöffnung von 206x206mm. Beide Maße lassen sich ohne Umrechnung in die technische Abstimmung übernehmen.</p><p>Das konkrete Leistungsfenster umfasst einen Volumenstrom von 2500-6500m³/h und einen Gesamtdruck von 2000-2900Pa. Für den elektrischen Anschluss sind 400V und 50Hz vorgegeben. Damit können die mechanischen Öffnungsmaße, die Luftleistungswerte und die elektrische Spezifikation gemeinsam geprüft werden. Die zulässige Einsatztemperatur beträgt max. 60°C.</p><p>Der JK-030-D-7,5 ist aus Stahl gefertigt, in RAL 5010 lackiert und mit einem Gewicht von 101Kg angegeben. Die Variante eignet sich zur Auswahl, wenn genau die Kombination aus 300mm Ansaugöffnung, 206x206mm Ausblasöffnung und 7,5kW Motorleistung gefordert ist. Alle genannten Werte gehören ausschließlich zu diesem Modell. So bleibt die Entscheidung nachvollziehbar, ohne Leistungsdaten oder Gewichte anderer JK-D Ausführungen auf diesen Ventilator zu übertragen.</p>",
+        "nl": "<p>Met exact 7,5kW motorvermogen biedt de ventilator JK-030-D-7,5 een eenduidig bepaalde direct aangedreven uitvoering. De lucht wordt geleid via een aanzuigopening van 300mm en een uitblaasopening van 206x206mm. Beide maten kunnen zonder omrekening in de technische afstemming worden opgenomen.</p><p>Het concrete prestatievenster omvat een volumestroom van 2500-6500m³/h en een totale druk van 2000-2900Pa. Voor de elektrische aansluiting zijn 400V en 50Hz voorgeschreven. Daardoor kunnen de mechanische openingsmaten, de luchtprestaties en de elektrische specificatie samen worden gecontroleerd. De toegestane bedrijfstemperatuur bedraagt max. 60°C.</p><p>De JK-030-D-7,5 is gemaakt van staal, gelakt in RAL 5010 en heeft een opgegeven gewicht van 101Kg. Deze variant is een passende keuze wanneer precies de combinatie van een aanzuigopening van 300mm, een uitblaasopening van 206x206mm en 7,5kW motorvermogen nodig is. Alle genoemde waarden horen uitsluitend bij dit model. Zo blijft de beslissing controleerbaar, zonder prestaties of gewichten van andere JK-D uitvoeringen over te nemen.</p>",
+        "fr": "<p>Avec une puissance moteur exacte de 7,5kW, le ventilateur JK-030-D-7,5 constitue une version à entraînement direct clairement définie. L'air passe par une ouverture d'aspiration de 300mm et une ouverture de soufflage de 206x206mm. Ces deux dimensions s'intègrent directement dans la coordination technique.</p><p>La plage de performance concrète comprend un débit de 2500-6500m³/h et une pression totale de 2000-2900Pa. Le raccordement électrique est fixé à 400V et 50Hz. Les ouvertures mécaniques, les performances aérauliques et les données électriques peuvent donc être contrôlées ensemble. La température d'utilisation admissible est de max. 60°C.</p><p>Le JK-030-D-7,5 est fabriqué en acier, peint en RAL 5010 et affiche un poids de 101Kg. Cette variante convient lorsque la combinaison exacte d'une aspiration de 300mm, d'un soufflage de 206x206mm et d'une puissance moteur de 7,5kW est demandée. Toutes les valeurs citées appartiennent exclusivement à ce modèle. La décision reste ainsi vérifiable, sans lui attribuer les performances ou le poids d'une autre version JK-D.</p>",
+        "en": "<p>With exactly 7,5kW motor power, the JK-030-D-7,5 fan is a clearly defined direct-drive version. Air passes through a 300mm intake opening and a 206x206mm discharge opening. Both dimensions can be transferred directly into the technical coordination process.</p><p>The specific performance window comprises 2500-6500m³/h airflow and 2000-2900Pa total pressure. The electrical connection is defined as 400V at 50Hz. Mechanical opening dimensions, air performance and electrical specifications can therefore be checked together. The permitted operating temperature is max. 60°C.</p><p>The JK-030-D-7,5 is made of steel, painted in RAL 5010 and has a stated weight of 101Kg. This variant is the relevant selection when the exact combination of a 300mm intake opening, a 206x206mm discharge opening and 7,5kW motor power is required. Every value given here belongs exclusively to this model. The decision remains traceable without assigning performance figures or weights from any other JK-D version to this particular fan.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Der direktgetriebene Ventilator JK-030-D-7,5 stellt 7,5kW Motorleistung bei 400V und 50Hz bereit. Seine Ansaugöffnung misst 300mm, die Ausblasöffnung 206x206mm; der Volumenstrom beträgt 2500-6500m³/h bei 2000-2900Pa Gesamtdruck. Das 101Kg schwere Modell aus Stahl ist in RAL 5010 lackiert und für eine Einsatztemperatur von max. 60°C spezifiziert.</p>",
+        "nl": "<p>De direct aangedreven ventilator JK-030-D-7,5 biedt 7,5kW motorvermogen bij 400V en 50Hz. De aanzuigopening meet 300mm en de uitblaasopening 206x206mm; de volumestroom bedraagt 2500-6500m³/h bij een totale druk van 2000-2900Pa. Het stalen model van 101Kg is gelakt in RAL 5010 en gespecificeerd voor een bedrijfstemperatuur van max. 60°C.</p>",
+        "fr": "<p>Le ventilateur JK-030-D-7,5 à entraînement direct fournit une puissance moteur de 7,5kW en 400V à 50Hz. Son aspiration mesure 300mm et son soufflage 206x206mm; le débit atteint 2500-6500m³/h avec une pression totale de 2000-2900Pa. Ce modèle en acier de 101Kg est peint en RAL 5010 et spécifié pour une température d'utilisation de max. 60°C.</p>",
+        "en": "<p>The direct-drive JK-030-D-7,5 fan provides 7,5kW motor power with 400V at 50Hz. Its intake opening measures 300mm and its discharge opening 206x206mm; airflow is 2500-6500m³/h at 2000-2900Pa total pressure. This 101Kg steel model is painted in RAL 5010 and specified for an operating temperature of max. 60°C.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-030-D-7,5",
+        "nl": "Ventilator JK-030-D-7,5",
+        "fr": "Ventilateur JK-030-D-7,5",
+        "en": "JK-030-D-7,5 fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-030-D-7,5 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-030-D-7,5 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-030-D-7,5 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-030-D-7,5 fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "300mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "206x206mm"},
+          {"schluessel": "Volumenstrom", "wert": "2500-6500m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "2000-2900Pa"},
+          {"schluessel": "Motorleistung", "wert": "7,5kW"},
+          {"schluessel": "Spannung", "wert": "400V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "101Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "300mm"},
+          {"schluessel": "Uitblaasopening", "wert": "206x206mm"},
+          {"schluessel": "Volumestroom", "wert": "2500-6500m³/h"},
+          {"schluessel": "Totale druk", "wert": "2000-2900Pa"},
+          {"schluessel": "Motorvermogen", "wert": "7,5kW"},
+          {"schluessel": "Spanning", "wert": "400V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "101Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "300mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "206x206mm"},
+          {"schluessel": "Débit volumique", "wert": "2500-6500m³/h"},
+          {"schluessel": "Pression totale", "wert": "2000-2900Pa"},
+          {"schluessel": "Puissance moteur", "wert": "7,5kW"},
+          {"schluessel": "Tension", "wert": "400V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "101Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "300mm"},
+          {"schluessel": "Discharge opening", "wert": "206x206mm"},
+          {"schluessel": "Airflow", "wert": "2500-6500m³/h"},
+          {"schluessel": "Total pressure", "wert": "2000-2900Pa"},
+          {"schluessel": "Motor power", "wert": "7,5kW"},
+          {"schluessel": "Voltage", "wert": "400V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "101Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    },
+    {
+      "sku": "JK-035-D-11",
+      "artikelname": {
+        "de": "Ventilator JK-035-D-11",
+        "nl": "Ventilator JK-035-D-11",
+        "fr": "Ventilateur JK-035-D-11",
+        "en": "JK-035-D-11 fan"
+      },
+      "werbetext": {
+        "de": "<p>Der Ventilator JK-035-D-11 macht die Auswahl einer direktgetriebenen 11,0kW Ausführung einfach nachvollziehbar. Eine Ansaugöffnung von 350mm trifft auf eine Ausblasöffnung von 225x225mm. Damit stehen die konkreten mechanischen Maße für die weitere Planung eindeutig fest.</p><p>Beim Lufttransport liefert dieses Modell einen Volumenstrom von 3000-8500m³/h. Der dazugehörige Gesamtdruck beträgt 2600-3750Pa. Der 11,0kW Motor ist für 400V und 50Hz spezifiziert, sodass auch die elektrische Seite ohne Rückgriff auf allgemeine Serienwerte geprüft werden kann. Als maximale Einsatztemperatur sind max. 60°C vorgegeben.</p><p>Die Stahlkonstruktion mit Lackierung in RAL 5010 wiegt 170Kg. Neben den Leistungswerten stehen deshalb ebenso Material, Oberflächenangabe und Gewicht für die konstruktive Bewertung bereit. Der JK-035-D-11 ist die konkrete Wahl, wenn Ihre Vorgaben eine Ansaugöffnung von 350mm, einen Ausblasquerschnitt von 225x225mm und genau 11,0kW Motorleistung zusammenführen. Alle Angaben bilden ausschließlich diese Variante ab und ermöglichen eine gezielte Abstimmung von Luftleistung, Druck, Spannung und Einbaumaßen.</p>",
+        "nl": "<p>De ventilator JK-035-D-11 maakt de keuze voor een direct aangedreven uitvoering van 11,0kW helder en controleerbaar. Een aanzuigopening van 350mm wordt gecombineerd met een uitblaasopening van 225x225mm. Daarmee liggen de concrete mechanische maten voor de verdere planning eenduidig vast.</p><p>Voor de luchtverplaatsing levert dit model een volumestroom van 3000-8500m³/h. De bijbehorende totale druk bedraagt 2600-3750Pa. De motor van 11,0kW is gespecificeerd voor 400V en 50Hz, zodat ook de elektrische kant zonder algemene seriewaarden kan worden beoordeeld. Als maximale bedrijfstemperatuur geldt max. 60°C.</p><p>De stalen constructie met lakwerk in RAL 5010 weegt 170Kg. Naast de prestaties zijn dus ook materiaal, oppervlakteafwerking en gewicht beschikbaar voor de constructieve beoordeling. De JK-035-D-11 is de concrete keuze wanneer uw eisen een aanzuigopening van 350mm, een uitblaasopening van 225x225mm en precies 11,0kW motorvermogen samenbrengen. Alle gegevens beschrijven uitsluitend deze variant en maken een gerichte afstemming van luchtprestatie, druk, spanning en inbouwmaten mogelijk.</p>",
+        "fr": "<p>Le ventilateur JK-035-D-11 rend le choix d'une version à entraînement direct de 11,0kW clair et vérifiable. Une ouverture d'aspiration de 350mm est associée à une ouverture de soufflage de 225x225mm. Les dimensions mécaniques concrètes sont donc fixées pour la suite de la planification.</p><p>Pour le déplacement d'air, ce modèle fournit un débit de 3000-8500m³/h. La pression totale correspondante est de 2600-3750Pa. Le moteur de 11,0kW fonctionne en 400V à 50Hz, ce qui permet de contrôler aussi les données électriques sans recourir aux valeurs générales de la série. La température d'utilisation maximale est fixée à max. 60°C.</p><p>La construction en acier peinte en RAL 5010 pèse 170Kg. Le matériau, la finition et le poids complètent ainsi les performances pour l'évaluation constructive. Le JK-035-D-11 est le choix précis lorsque vos exigences réunissent une aspiration de 350mm, un soufflage de 225x225mm et exactement 11,0kW de puissance moteur. Toutes les données décrivent uniquement cette variante et facilitent la coordination du débit, de la pression, de la tension et des ouvertures.</p>",
+        "en": "<p>The JK-035-D-11 fan makes the selection of a direct-drive 11,0kW version clear and traceable. A 350mm intake opening is combined with a 225x225mm discharge opening. The specific mechanical dimensions are therefore established for the next planning stage.</p><p>For air movement, this model supplies 3000-8500m³/h airflow. The corresponding total pressure is 2600-3750Pa. Its 11,0kW motor is specified for 400V at 50Hz, so the electrical requirements can also be checked without referring to general series values. The maximum operating temperature is stated as max. 60°C.</p><p>The steel construction with an RAL 5010 painted finish weighs 170Kg. Material, surface finish and weight thus complement the performance figures for structural assessment. The JK-035-D-11 is the specific selection when your requirements combine a 350mm intake opening, a 225x225mm discharge opening and exactly 11,0kW motor power. All information describes this variant alone and supports targeted coordination of airflow, pressure, supply voltage and opening dimensions.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Der direktgetriebene Ventilator JK-035-D-11 arbeitet mit 11,0kW Motorleistung, 400V und 50Hz. Bei einer Ansaugöffnung von 350mm und einer Ausblasöffnung von 225x225mm erreicht er 3000-8500m³/h Volumenstrom sowie 2600-3750Pa Gesamtdruck. Die Ausführung aus Stahl ist in RAL 5010 lackiert, wiegt 170Kg und besitzt eine festgelegte Einsatztemperatur von max. 60°C.</p>",
+        "nl": "<p>De direct aangedreven ventilator JK-035-D-11 werkt met 11,0kW motorvermogen, 400V en 50Hz. Bij een aanzuigopening van 350mm en een uitblaasopening van 225x225mm bereikt hij een volumestroom van 3000-8500m³/h en een totale druk van 2600-3750Pa. De stalen uitvoering is gelakt in RAL 5010, weegt 170Kg en heeft een vastgelegde bedrijfstemperatuur van max. 60°C.</p>",
+        "fr": "<p>Le ventilateur JK-035-D-11 à entraînement direct fonctionne avec une puissance moteur de 11,0kW en 400V à 50Hz. Grâce à une aspiration de 350mm et un soufflage de 225x225mm, il fournit 3000-8500m³/h de débit et 2600-3750Pa de pression totale. Cette version en acier est peinte en RAL 5010, pèse 170Kg et admet une température d'utilisation de max. 60°C.</p>",
+        "en": "<p>The direct-drive JK-035-D-11 fan operates with 11,0kW motor power, 400V and 50Hz. With a 350mm intake opening and a 225x225mm discharge opening, it provides 3000-8500m³/h airflow and 2600-3750Pa total pressure. This steel version is painted in RAL 5010, weighs 170Kg and has a specified operating temperature of max. 60°C.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-035-D-11",
+        "nl": "Ventilator JK-035-D-11",
+        "fr": "Ventilateur JK-035-D-11",
+        "en": "JK-035-D-11 fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-035-D-11 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-035-D-11 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-035-D-11 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-035-D-11 fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "350mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "225x225mm"},
+          {"schluessel": "Volumenstrom", "wert": "3000-8500m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "2600-3750Pa"},
+          {"schluessel": "Motorleistung", "wert": "11,0kW"},
+          {"schluessel": "Spannung", "wert": "400V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "170Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "350mm"},
+          {"schluessel": "Uitblaasopening", "wert": "225x225mm"},
+          {"schluessel": "Volumestroom", "wert": "3000-8500m³/h"},
+          {"schluessel": "Totale druk", "wert": "2600-3750Pa"},
+          {"schluessel": "Motorvermogen", "wert": "11,0kW"},
+          {"schluessel": "Spanning", "wert": "400V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "170Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "350mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "225x225mm"},
+          {"schluessel": "Débit volumique", "wert": "3000-8500m³/h"},
+          {"schluessel": "Pression totale", "wert": "2600-3750Pa"},
+          {"schluessel": "Puissance moteur", "wert": "11,0kW"},
+          {"schluessel": "Tension", "wert": "400V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "170Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "350mm"},
+          {"schluessel": "Discharge opening", "wert": "225x225mm"},
+          {"schluessel": "Airflow", "wert": "3000-8500m³/h"},
+          {"schluessel": "Total pressure", "wert": "2600-3750Pa"},
+          {"schluessel": "Motor power", "wert": "11,0kW"},
+          {"schluessel": "Voltage", "wert": "400V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "170Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    },
+    {
+      "sku": "JK-035-D-15",
+      "artikelname": {
+        "de": "Ventilator JK-035-D-15",
+        "nl": "Ventilator JK-035-D-15",
+        "fr": "Ventilateur JK-035-D-15",
+        "en": "JK-035-D-15 fan"
+      },
+      "werbetext": {
+        "de": "<p>Wenn die technische Planung eine direktgetriebene Ausführung mit 15,0kW verlangt, liefert der Ventilator JK-035-D-15 ein vollständig definiertes Datenbild. Die Ansaugöffnung beträgt 350mm, die quadratische Ausblasöffnung misst 225x225mm. So stehen die wesentlichen Öffnungsmaße für die konstruktive Einordnung sofort bereit.</p><p>Der Ventilator fördert 3000-8500m³/h bei einem Gesamtdruck von 2600-3750Pa. Sein 15,0kW Motor arbeitet mit 400V bei 50Hz. Diese festgelegten Werte erlauben es, Volumenstrom, Druckbedarf und Spannungsversorgung gezielt abzugleichen. Für den Betrieb ist eine Einsatztemperatur von max. 60°C ausgewiesen.</p><p>Mit 205Kg besitzt der JK-035-D-15 ein eindeutig angegebenes Gewicht. Das Modell ist aus Stahl gefertigt und in RAL 5010 lackiert. Damit ergänzen belastbare Konstruktionsdaten die konkrete Luft- und Motorleistung. Wählen Sie diese Variante, wenn 350mm Ansaugöffnung, 225x225mm Ausblasöffnung und 15,0kW Motorleistung gemeinsam Ihrer Spezifikation entsprechen. Der Text und die technischen Daten beziehen sich allein auf den JK-035-D-15, damit keine abweichenden Werte anderer Modelle die Entscheidung beeinflussen.</p>",
+        "nl": "<p>Wanneer de technische planning een direct aangedreven uitvoering van 15,0kW vereist, biedt de ventilator JK-035-D-15 een volledig vastgelegd gegevensbeeld. De aanzuigopening bedraagt 350mm en de vierkante uitblaasopening meet 225x225mm. Zo zijn de belangrijkste openingsmaten voor de constructieve beoordeling direct beschikbaar.</p><p>De ventilator verplaatst 3000-8500m³/h bij een totale druk van 2600-3750Pa. De motor van 15,0kW werkt op 400V bij 50Hz. Met deze bepaalde waarden kunt u volumestroom, drukbehoefte en voedingsspanning gericht vergelijken. Voor het gebruik is een bedrijfstemperatuur van max. 60°C aangegeven.</p><p>Met 205Kg heeft de JK-035-D-15 een duidelijk gespecificeerd gewicht. Het model is gemaakt van staal en gelakt in RAL 5010. Betrouwbare constructieve gegevens vullen zo de concrete lucht- en motorprestaties aan. Kies deze variant wanneer een aanzuigopening van 350mm, een uitblaasopening van 225x225mm en 15,0kW motorvermogen gezamenlijk overeenkomen met uw specificatie. De tekst en technische gegevens gelden alleen voor de JK-035-D-15, zodat afwijkende waarden van andere modellen de beslissing niet beïnvloeden.</p>",
+        "fr": "<p>Lorsque la planification technique demande une version à entraînement direct de 15,0kW, le ventilateur JK-035-D-15 fournit un ensemble de données complet. L'ouverture d'aspiration mesure 350mm et l'ouverture de soufflage carrée 225x225mm. Les principales dimensions sont immédiatement disponibles pour l'évaluation constructive.</p><p>Le ventilateur déplace 3000-8500m³/h avec une pression totale de 2600-3750Pa. Son moteur de 15,0kW fonctionne en 400V à 50Hz. Ces valeurs définies permettent de confronter précisément le débit, le besoin de pression et l'alimentation électrique. La température d'utilisation indiquée est de max. 60°C.</p><p>Avec 205Kg, le JK-035-D-15 possède un poids clairement spécifié. Ce modèle en acier est peint en RAL 5010. Des données constructives fiables complètent ainsi ses performances aérauliques et sa puissance moteur. Choisissez cette variante si une aspiration de 350mm, un soufflage de 225x225mm et exactement 15,0kW correspondent ensemble à votre spécification. Le texte et les données techniques concernent uniquement le JK-035-D-15, sans introduire de valeur différente provenant d'un autre modèle.</p>",
+        "en": "<p>When technical planning calls for a direct-drive 15,0kW version, the JK-035-D-15 fan provides a fully defined set of data. Its intake opening is 350mm and the square discharge opening measures 225x225mm. The main opening dimensions are immediately available for structural assessment.</p><p>The fan moves 3000-8500m³/h at 2600-3750Pa total pressure. Its 15,0kW motor operates with 400V at 50Hz. These defined values allow airflow, pressure requirements and supply voltage to be compared directly. The stated operating temperature is max. 60°C.</p><p>At 205Kg, the JK-035-D-15 also provides a clearly specified weight. This model is made of steel and painted in RAL 5010. Reliable construction data consequently complement the specific air performance and motor rating. Select this variant when a 350mm intake opening, a 225x225mm discharge opening and exactly 15,0kW motor power together match your specification. The description and technical data apply solely to the JK-035-D-15, preventing different figures from another model from influencing the selection.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Mit 15,0kW Motorleistung ist der JK-035-D-15 eine konkret spezifizierte direktgetriebene Ventilatorausführung für 400V und 50Hz. Er verbindet 350mm Ansaugöffnung und 225x225mm Ausblasöffnung mit 3000-8500m³/h Volumenstrom sowie 2600-3750Pa Gesamtdruck. Die in RAL 5010 lackierte Stahlkonstruktion wiegt 205Kg und darf bei einer Einsatztemperatur von max. 60°C betrieben werden.</p>",
+        "nl": "<p>Met 15,0kW motorvermogen is de JK-035-D-15 een concreet gespecificeerde direct aangedreven ventilator voor 400V en 50Hz. Hij combineert een aanzuigopening van 350mm en een uitblaasopening van 225x225mm met een volumestroom van 3000-8500m³/h en een totale druk van 2600-3750Pa. De stalen constructie met lakwerk in RAL 5010 weegt 205Kg en mag worden gebruikt bij max. 60°C.</p>",
+        "fr": "<p>Avec une puissance moteur de 15,0kW, le JK-035-D-15 est un ventilateur à entraînement direct précisément spécifié en 400V à 50Hz. Il associe une aspiration de 350mm et un soufflage de 225x225mm à un débit de 3000-8500m³/h ainsi qu'une pression totale de 2600-3750Pa. La construction en acier peinte en RAL 5010 pèse 205Kg et admet une température d'utilisation de max. 60°C.</p>",
+        "en": "<p>With 15,0kW motor power, the JK-035-D-15 is a specifically defined direct-drive fan for 400V at 50Hz. It combines a 350mm intake opening and a 225x225mm discharge opening with 3000-8500m³/h airflow and 2600-3750Pa total pressure. The RAL 5010 painted steel construction weighs 205Kg and may operate at a temperature of max. 60°C.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-035-D-15",
+        "nl": "Ventilator JK-035-D-15",
+        "fr": "Ventilateur JK-035-D-15",
+        "en": "JK-035-D-15 fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-035-D-15 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-035-D-15 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-035-D-15 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-035-D-15 fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "350mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "225x225mm"},
+          {"schluessel": "Volumenstrom", "wert": "3000-8500m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "2600-3750Pa"},
+          {"schluessel": "Motorleistung", "wert": "15,0kW"},
+          {"schluessel": "Spannung", "wert": "400V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "205Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "350mm"},
+          {"schluessel": "Uitblaasopening", "wert": "225x225mm"},
+          {"schluessel": "Volumestroom", "wert": "3000-8500m³/h"},
+          {"schluessel": "Totale druk", "wert": "2600-3750Pa"},
+          {"schluessel": "Motorvermogen", "wert": "15,0kW"},
+          {"schluessel": "Spanning", "wert": "400V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "205Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "350mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "225x225mm"},
+          {"schluessel": "Débit volumique", "wert": "3000-8500m³/h"},
+          {"schluessel": "Pression totale", "wert": "2600-3750Pa"},
+          {"schluessel": "Puissance moteur", "wert": "15,0kW"},
+          {"schluessel": "Tension", "wert": "400V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "205Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "350mm"},
+          {"schluessel": "Discharge opening", "wert": "225x225mm"},
+          {"schluessel": "Airflow", "wert": "3000-8500m³/h"},
+          {"schluessel": "Total pressure", "wert": "2600-3750Pa"},
+          {"schluessel": "Motor power", "wert": "15,0kW"},
+          {"schluessel": "Voltage", "wert": "400V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "205Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    },
+    {
+      "sku": "JK-040-D-18,5",
+      "artikelname": {
+        "de": "Ventilator JK-040-D-18,5",
+        "nl": "Ventilator JK-040-D-18,5",
+        "fr": "Ventilateur JK-040-D-18,5",
+        "en": "JK-040-D-18,5 fan"
+      },
+      "werbetext": {
+        "de": "<p>Der JK-040-D-18,5 stellt hohe, klar abgegrenzte Luftleistungswerte für eine präzise Produktauswahl bereit. Dieser direktgetriebene Ventilator besitzt eine Ansaugöffnung von 400mm und eine Ausblasöffnung von 250x250mm. Die angegebenen Maße ermöglichen eine unmittelbare Abstimmung mit den geplanten Öffnungen.</p><p>Der Volumenstrom reicht bei dieser Variante von 5000-11000m³/h, der Gesamtdruck von 3400-4400Pa. Als Antrieb dient ein Motor mit exakt 18,5kW. Seine elektrischen Daten sind mit 400V und 50Hz festgelegt. So lassen sich Luftmenge, Druckleistung und Versorgung gemeinsam anhand konkreter Modellwerte beurteilen. Die maximale Einsatztemperatur beträgt max. 60°C.</p><p>Der Ventilator wiegt 231Kg und besteht aus Stahl. Seine Oberfläche ist in RAL 5010 lackiert. Diese Fakten schaffen Transparenz für die konstruktive und technische Planung. Entscheiden Sie sich für den JK-040-D-18,5, wenn 400mm Ansaugöffnung, 250x250mm Ausblasöffnung und 18,5kW Motorleistung exakt zum Anforderungsprofil gehören. Jede Angabe beschreibt nur diese Ausführung und hält die Abgrenzung zu anderen Motorleistungen oder Gewichten konsequent ein.</p>",
+        "nl": "<p>De JK-040-D-18,5 levert hoge, duidelijk afgebakende luchtprestaties voor een nauwkeurige productselectie. Deze direct aangedreven ventilator heeft een aanzuigopening van 400mm en een uitblaasopening van 250x250mm. De opgegeven maten maken een directe afstemming op de geplande openingen mogelijk.</p><p>De volumestroom van deze variant loopt van 5000-11000m³/h en de totale druk van 3400-4400Pa. De aandrijving heeft een exact motorvermogen van 18,5kW. De elektrische gegevens zijn vastgelegd als 400V en 50Hz. Hierdoor kunnen luchthoeveelheid, drukprestatie en voeding samen aan de hand van concrete modelwaarden worden beoordeeld. De maximale bedrijfstemperatuur bedraagt max. 60°C.</p><p>De ventilator weegt 231Kg en is gemaakt van staal. Het oppervlak is gelakt in RAL 5010. Deze feiten bieden transparantie voor de constructieve en technische planning. Kies de JK-040-D-18,5 wanneer een aanzuigopening van 400mm, een uitblaasopening van 250x250mm en 18,5kW motorvermogen exact bij het eisenprofiel horen. Iedere waarde beschrijft alleen deze uitvoering en houdt de afbakening tegenover andere motorvermogens of gewichten consequent in stand.</p>",
+        "fr": "<p>Le JK-040-D-18,5 fournit des performances aérauliques élevées et clairement délimitées pour une sélection précise. Ce ventilateur à entraînement direct possède une ouverture d'aspiration de 400mm et une ouverture de soufflage de 250x250mm. Les dimensions indiquées permettent une coordination immédiate avec les ouvertures planifiées.</p><p>Sur cette variante, le débit s'étend de 5000-11000m³/h et la pression totale de 3400-4400Pa. L'entraînement repose sur un moteur d'une puissance exacte de 18,5kW. Ses données électriques sont fixées à 400V et 50Hz. Débit, pression et alimentation peuvent ainsi être évalués ensemble à partir des valeurs réelles du modèle. La température d'utilisation maximale est de max. 60°C.</p><p>Le ventilateur pèse 231Kg et sa construction est en acier peint en RAL 5010. Ces faits apportent la transparence nécessaire à la planification constructive et technique. Choisissez le JK-040-D-18,5 si une aspiration de 400mm, un soufflage de 250x250mm et une puissance moteur de 18,5kW correspondent exactement au profil recherché. Chaque indication décrit uniquement cette version, sans emprunter une puissance ou un poids à une autre variante.</p>",
+        "en": "<p>The JK-040-D-18,5 provides high, clearly delimited air performance for precise product selection. This direct-drive fan has a 400mm intake opening and a 250x250mm discharge opening. The stated dimensions enable immediate coordination with the planned openings.</p><p>For this variant, airflow extends from 5000-11000m³/h and total pressure from 3400-4400Pa. The drive uses a motor with an exact rating of 18,5kW. Its electrical data are defined as 400V at 50Hz. Air volume, pressure performance and supply requirements can consequently be evaluated together using concrete model values. The maximum operating temperature is max. 60°C.</p><p>The fan weighs 231Kg and is made of steel with an RAL 5010 painted finish. These facts provide transparency for structural and technical planning. Choose the JK-040-D-18,5 when a 400mm intake opening, a 250x250mm discharge opening and 18,5kW motor power match the required profile exactly. Every detail describes only this version, consistently avoiding any motor rating or weight assigned to a different variant.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Der JK-040-D-18,5 ist ein direktgetriebener Ventilator mit 18,5kW Motorleistung für 400V bei 50Hz. Über 400mm Ansaugöffnung und 250x250mm Ausblasöffnung stellt er 5000-11000m³/h Volumenstrom sowie 3400-4400Pa Gesamtdruck bereit. Die 231Kg schwere Stahlkonstruktion ist in RAL 5010 lackiert und mit einer zulässigen Einsatztemperatur von max. 60°C vollständig spezifiziert.</p>",
+        "nl": "<p>De JK-040-D-18,5 is een direct aangedreven ventilator met 18,5kW motorvermogen voor 400V bij 50Hz. Via een aanzuigopening van 400mm en een uitblaasopening van 250x250mm levert hij een volumestroom van 5000-11000m³/h en een totale druk van 3400-4400Pa. De stalen constructie van 231Kg is gelakt in RAL 5010 en volledig gespecificeerd voor een bedrijfstemperatuur van max. 60°C.</p>",
+        "fr": "<p>Le JK-040-D-18,5 est un ventilateur à entraînement direct doté d'une puissance moteur de 18,5kW en 400V à 50Hz. Avec une aspiration de 400mm et un soufflage de 250x250mm, il fournit un débit de 5000-11000m³/h ainsi qu'une pression totale de 3400-4400Pa. La construction en acier de 231Kg est peinte en RAL 5010 et spécifiée pour une température d'utilisation de max. 60°C.</p>",
+        "en": "<p>The JK-040-D-18,5 is a direct-drive fan with 18,5kW motor power for 400V at 50Hz. Through a 400mm intake opening and a 250x250mm discharge opening, it provides 5000-11000m³/h airflow and 3400-4400Pa total pressure. The 231Kg steel construction is painted in RAL 5010 and fully specified for an operating temperature of max. 60°C.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-040-D-18,5",
+        "nl": "Ventilator JK-040-D-18,5",
+        "fr": "Ventilateur JK-040-D-18,5",
+        "en": "JK-040-D-18,5 fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-040-D-18,5 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-040-D-18,5 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-040-D-18,5 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-040-D-18,5 fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "400mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "250x250mm"},
+          {"schluessel": "Volumenstrom", "wert": "5000-11000m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "3400-4400Pa"},
+          {"schluessel": "Motorleistung", "wert": "18,5kW"},
+          {"schluessel": "Spannung", "wert": "400V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "231Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "400mm"},
+          {"schluessel": "Uitblaasopening", "wert": "250x250mm"},
+          {"schluessel": "Volumestroom", "wert": "5000-11000m³/h"},
+          {"schluessel": "Totale druk", "wert": "3400-4400Pa"},
+          {"schluessel": "Motorvermogen", "wert": "18,5kW"},
+          {"schluessel": "Spanning", "wert": "400V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "231Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "400mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "250x250mm"},
+          {"schluessel": "Débit volumique", "wert": "5000-11000m³/h"},
+          {"schluessel": "Pression totale", "wert": "3400-4400Pa"},
+          {"schluessel": "Puissance moteur", "wert": "18,5kW"},
+          {"schluessel": "Tension", "wert": "400V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "231Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "400mm"},
+          {"schluessel": "Discharge opening", "wert": "250x250mm"},
+          {"schluessel": "Airflow", "wert": "5000-11000m³/h"},
+          {"schluessel": "Total pressure", "wert": "3400-4400Pa"},
+          {"schluessel": "Motor power", "wert": "18,5kW"},
+          {"schluessel": "Voltage", "wert": "400V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "231Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    },
+    {
+      "sku": "JK-040-D-22",
+      "artikelname": {
+        "de": "Ventilator JK-040-D-22",
+        "nl": "Ventilator JK-040-D-22",
+        "fr": "Ventilateur JK-040-D-22",
+        "en": "JK-040-D-22 fan"
+      },
+      "werbetext": {
+        "de": "<p>Mit seinem exakt spezifizierten 22,0kW Motor präsentiert sich der JK-040-D-22 als klar definierte direktgetriebene Ventilatorausführung. Die Ansaugöffnung misst 400mm, während die Ausblasöffnung mit 250x250mm angegeben ist. Diese festen Maße unterstützen eine eindeutige konstruktive Planung.</p><p>Das Modell erreicht einen Volumenstrom von 5000-11000m³/h und einen Gesamtdruck von 3400-4400Pa. Die elektrische Spezifikation umfasst 400V Spannung und 50Hz Frequenz. Dadurch lassen sich die geforderte Luftleistung, das Druckniveau und der Anschluss auf Basis genau dieser Ausführung bewerten. Der Betrieb ist bis zu einer Einsatztemperatur von max. 60°C vorgesehen.</p><p>Der JK-040-D-22 besteht aus Stahl, ist in RAL 5010 lackiert und wiegt 262Kg. Damit sind auch Material, Oberfläche und Gewicht konkret dokumentiert. Diese Variante ist passend, wenn Ihre technische Vorgabe eine 400mm Ansaugöffnung, eine 250x250mm Ausblasöffnung und eine Motorleistung von genau 22,0kW kombiniert. Alle Inhalte bleiben auf den JK-040-D-22 beschränkt, sodass keine abweichenden Leistungs- oder Gewichtswerte anderer Ventilatoren in die Auswahl einfließen.</p>",
+        "nl": "<p>Met zijn exact gespecificeerde motor van 22,0kW is de JK-040-D-22 een duidelijk vastgelegde direct aangedreven ventilatoruitvoering. De aanzuigopening meet 400mm, terwijl de uitblaasopening is aangegeven als 250x250mm. Deze vaste maten ondersteunen een eenduidige constructieve planning.</p><p>Het model bereikt een volumestroom van 5000-11000m³/h en een totale druk van 3400-4400Pa. De elektrische specificatie omvat een spanning van 400V en een frequentie van 50Hz. Hierdoor kunnen de gevraagde luchtprestatie, het drukniveau en de aansluiting op basis van precies deze uitvoering worden beoordeeld. Gebruik is voorzien tot een bedrijfstemperatuur van max. 60°C.</p><p>De JK-040-D-22 is vervaardigd van staal, gelakt in RAL 5010 en weegt 262Kg. Daarmee zijn ook materiaal, afwerking en gewicht concreet gedocumenteerd. Deze variant past wanneer uw technische eisen een aanzuigopening van 400mm, een uitblaasopening van 250x250mm en precies 22,0kW motorvermogen combineren. Alle inhoud blijft beperkt tot de JK-040-D-22, zodat afwijkende prestaties of gewichten van andere ventilatoren geen invloed hebben op de selectie.</p>",
+        "fr": "<p>Avec son moteur précisément spécifié de 22,0kW, le JK-040-D-22 est une version de ventilateur à entraînement direct clairement définie. L'ouverture d'aspiration mesure 400mm, tandis que l'ouverture de soufflage est indiquée à 250x250mm. Ces dimensions fixes favorisent une planification constructive sans ambiguïté.</p><p>Le modèle atteint un débit de 5000-11000m³/h et une pression totale de 3400-4400Pa. La spécification électrique comprend une tension de 400V et une fréquence de 50Hz. Les performances aérauliques, le niveau de pression et le raccordement peuvent ainsi être évalués sur la base de cette version précise. Le fonctionnement est prévu jusqu'à une température d'utilisation de max. 60°C.</p><p>Le JK-040-D-22 est fabriqué en acier, peint en RAL 5010 et pèse 262Kg. Le matériau, la finition et le poids sont donc documentés concrètement. Cette variante convient si vos exigences réunissent une aspiration de 400mm, un soufflage de 250x250mm et exactement 22,0kW de puissance moteur. Toutes les informations restent limitées au JK-040-D-22 afin qu'aucune performance ou aucun poids différent n'influence la sélection.</p>",
+        "en": "<p>With its precisely specified 22,0kW motor, the JK-040-D-22 is a clearly defined direct-drive fan version. The intake opening measures 400mm, while the discharge opening is stated as 250x250mm. These fixed dimensions support unambiguous structural planning.</p><p>The model delivers 5000-11000m³/h airflow and 3400-4400Pa total pressure. Its electrical specification comprises 400V voltage and 50Hz frequency. Required air performance, pressure level and connection data can therefore be assessed using the values of this exact version. Operation is specified up to an operating temperature of max. 60°C.</p><p>The JK-040-D-22 is made of steel, painted in RAL 5010 and weighs 262Kg. Material, finish and weight are consequently documented as concrete values. This variant is appropriate when your technical requirements combine a 400mm intake opening, a 250x250mm discharge opening and exactly 22,0kW motor power. All content remains limited to the JK-040-D-22, ensuring that different performance figures or weights from other fans do not influence the selection.</p>"
+      },
+      "einleitungstext": {
+        "de": "<p>Der direktgetriebene Ventilator JK-040-D-22 verbindet eine Motorleistung von 22,0kW mit 400V und 50Hz. Seine 400mm Ansaugöffnung und 250x250mm Ausblasöffnung führen einen Volumenstrom von 5000-11000m³/h bei 3400-4400Pa Gesamtdruck. Das Modell aus Stahl wiegt 262Kg, ist in RAL 5010 lackiert und besitzt eine angegebene Einsatztemperatur von max. 60°C.</p>",
+        "nl": "<p>De direct aangedreven ventilator JK-040-D-22 combineert 22,0kW motorvermogen met 400V en 50Hz. De aanzuigopening van 400mm en de uitblaasopening van 250x250mm begeleiden een volumestroom van 5000-11000m³/h bij een totale druk van 3400-4400Pa. Het stalen model weegt 262Kg, is gelakt in RAL 5010 en heeft een aangegeven bedrijfstemperatuur van max. 60°C.</p>",
+        "fr": "<p>Le ventilateur JK-040-D-22 à entraînement direct associe une puissance moteur de 22,0kW à 400V et 50Hz. Son aspiration de 400mm et son soufflage de 250x250mm accompagnent un débit de 5000-11000m³/h avec une pression totale de 3400-4400Pa. Ce modèle en acier pèse 262Kg, est peint en RAL 5010 et possède une température d'utilisation indiquée à max. 60°C.</p>",
+        "en": "<p>The direct-drive JK-040-D-22 fan combines 22,0kW motor power with 400V and 50Hz. Its 400mm intake opening and 250x250mm discharge opening handle 5000-11000m³/h airflow at 3400-4400Pa total pressure. The steel model weighs 262Kg, is painted in RAL 5010 and has a stated operating temperature of max. 60°C.</p>"
+      },
+      "meta_title": {
+        "de": "Ventilator JK-040-D-22",
+        "nl": "Ventilator JK-040-D-22",
+        "fr": "Ventilateur JK-040-D-22",
+        "en": "JK-040-D-22 fan"
+      },
+      "meta_description": {
+        "de": "Ventilator JK-040-D-22 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
+        "nl": "Ventilator JK-040-D-22 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu bij Welafix kopen!",
+        "fr": "Ventilateur JK-040-D-22 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Acheter chez Welafix!",
+        "en": "JK-040-D-22 fan &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now from Welafix!"
+      },
+      "daten": {
+        "de": [
+          {"schluessel": "Ansaugöffnung", "wert": "400mm"},
+          {"schluessel": "Ausblasöffnung", "wert": "250x250mm"},
+          {"schluessel": "Volumenstrom", "wert": "5000-11000m³/h"},
+          {"schluessel": "Gesamtdruck", "wert": "3400-4400Pa"},
+          {"schluessel": "Motorleistung", "wert": "22,0kW"},
+          {"schluessel": "Spannung", "wert": "400V"},
+          {"schluessel": "Frequenz", "wert": "50Hz"},
+          {"schluessel": "Ausführung", "wert": "direktgetrieben"},
+          {"schluessel": "Einsatztemperatur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "262Kg"},
+          {"schluessel": "Material", "wert": "Stahl"},
+          {"schluessel": "Beschichtung", "wert": "lackiert RAL 5010"}
+        ],
+        "nl": [
+          {"schluessel": "Aanzuigopening", "wert": "400mm"},
+          {"schluessel": "Uitblaasopening", "wert": "250x250mm"},
+          {"schluessel": "Volumestroom", "wert": "5000-11000m³/h"},
+          {"schluessel": "Totale druk", "wert": "3400-4400Pa"},
+          {"schluessel": "Motorvermogen", "wert": "22,0kW"},
+          {"schluessel": "Spanning", "wert": "400V"},
+          {"schluessel": "Frequentie", "wert": "50Hz"},
+          {"schluessel": "Uitvoering", "wert": "direct aangedreven"},
+          {"schluessel": "Bedrijfstemperatuur", "wert": "max. 60°C"},
+          {"schluessel": "Gewicht", "wert": "262Kg"},
+          {"schluessel": "Materiaal", "wert": "staal"},
+          {"schluessel": "Coating", "wert": "gelakt RAL 5010"}
+        ],
+        "fr": [
+          {"schluessel": "Ouverture d'aspiration", "wert": "400mm"},
+          {"schluessel": "Ouverture de soufflage", "wert": "250x250mm"},
+          {"schluessel": "Débit volumique", "wert": "5000-11000m³/h"},
+          {"schluessel": "Pression totale", "wert": "3400-4400Pa"},
+          {"schluessel": "Puissance moteur", "wert": "22,0kW"},
+          {"schluessel": "Tension", "wert": "400V"},
+          {"schluessel": "Fréquence", "wert": "50Hz"},
+          {"schluessel": "Version", "wert": "entraînement direct"},
+          {"schluessel": "Température d'utilisation", "wert": "max. 60°C"},
+          {"schluessel": "Poids", "wert": "262Kg"},
+          {"schluessel": "Matériau", "wert": "acier"},
+          {"schluessel": "Revêtement", "wert": "peint RAL 5010"}
+        ],
+        "en": [
+          {"schluessel": "Intake opening", "wert": "400mm"},
+          {"schluessel": "Discharge opening", "wert": "250x250mm"},
+          {"schluessel": "Airflow", "wert": "5000-11000m³/h"},
+          {"schluessel": "Total pressure", "wert": "3400-4400Pa"},
+          {"schluessel": "Motor power", "wert": "22,0kW"},
+          {"schluessel": "Voltage", "wert": "400V"},
+          {"schluessel": "Frequency", "wert": "50Hz"},
+          {"schluessel": "Design", "wert": "direct drive"},
+          {"schluessel": "Operating temperature", "wert": "max. 60°C"},
+          {"schluessel": "Weight", "wert": "262Kg"},
+          {"schluessel": "Material", "wert": "steel"},
+          {"schluessel": "Coating", "wert": "painted RAL 5010"}
+        ]
+      }
+    }
+  ]
+}

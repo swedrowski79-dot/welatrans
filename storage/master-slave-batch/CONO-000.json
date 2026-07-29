@@ -1,108 +1,30 @@
 {
-  "artikelname": {
-    "de": "Saugdüse CONO konisch",
-    "nl": "CONO kegelvormige zuigmond",
-    "fr": "Buse d'aspiration CONO conique",
-    "en": "CONO Conical Suction Nozzle"
-  },
-  "werbetext": {
-    "de": "<p>Setzen Sie auf die Saugdüse CONO konisch – Ihre zuverlässige Lösung für effiziente Absaugung direkt am Arbeitsplatz. Diese hochwertige Düse sorgt für eine gezielte Erfassung von Staub, Rauch und Dämpfen und verbessert so die Luftqualität in Ihrem Betrieb spürbar.</p><p>Profitieren Sie von einem durchdachten Design, das einfache Montage und flexible Einsatzmöglichkeiten garantiert. Ob in der Industrie oder im Handwerk, die CONO Saugdüse passt sich Ihren Anforderungen an und unterstützt Sie dabei, sichere und saubere Arbeitsbedingungen zu schaffen.</p><ul><li>Optimale Luftführung für maximale Absaugleistung</li><li>Robustes Material für lange Lebensdauer</li><li>Vielseitig einsetzbar in verschiedenen Absauganlagen</li></ul>",
-    "nl": "<p>Ga voor de CONO kegelvormige zuigmond – uw betrouwbare oplossing voor efficiënte afzuiging direct op de werkplek. Deze hoogwaardige zuigmond zorgt voor gerichte opname van stof, rook en dampen en verbetert zo merkbaar de luchtkwaliteit in uw bedrijf.</p><p>Profiteer van een doordacht ontwerp dat eenvoudige montage en flexibele toepassingen garandeert. Of het nu in de industrie of ambacht is, de CONO zuigmond past zich aan uw behoeften aan en helpt u veilige en schone werkomstandigheden te creëren.</p><ul><li>Optimale luchtstroom voor maximale afzuigprestaties</li><li>Robuust materiaal voor lange levensduur</li><li>Veelzijdig inzetbaar in verschillende afzuigsystemen</li></ul>",
-    "fr": "<p>Optez pour la buse d'aspiration CONO conique – votre solution fiable pour une aspiration efficace directement sur le poste de travail. Cette buse de haute qualité assure une capture ciblée de la poussière, de la fumée et des vapeurs, améliorant ainsi nettement la qualité de l'air dans votre entreprise.</p><p>Bénéficiez d'un design réfléchi garantissant un montage facile et une utilisation flexible. Que ce soit dans l'industrie ou l'artisanat, la buse CONO s'adapte à vos besoins et vous aide à créer des conditions de travail sûres et propres.</p><ul><li>Flux d'air optimal pour une performance d'aspiration maximale</li><li>Matériau robuste pour une longue durée de vie</li><li>Polyvalente, adaptée à différents systèmes d'aspiration</li></ul>",
-    "en": "<p>Choose the CONO conical suction nozzle – your reliable solution for efficient extraction right at the workplace. This high-quality nozzle ensures targeted capture of dust, smoke, and fumes, significantly improving air quality in your facility.</p><p>Benefit from a smart design that guarantees easy installation and flexible use. Whether in industry or craft, the CONO suction nozzle adapts to your needs and helps create safe and clean working conditions.</p><ul><li>Optimal airflow for maximum extraction performance</li><li>Durable material for long service life</li><li>Versatile use in various extraction systems</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Die konische Saugdüse CONO von Welafix ist die perfekte Wahl für gezielte Absaugung von Staub und Dämpfen. Sie überzeugt durch robustes Kunststoffmaterial und ist in den Größen NW038 und NW050 erhältlich. Die einfache Montage und das effiziente Design sorgen für eine optimale Luftführung direkt am Arbeitsplatz.</p>",
-    "nl": "<p>De kegelvormige CONO zuigmond van Welafix is de perfecte keuze voor gerichte afzuiging van stof en dampen. Hij overtuigt met robuust kunststofmateriaal en is verkrijgbaar in de maten NW038 en NW050. De eenvoudige montage en het efficiënte ontwerp zorgen voor een optimale luchtstroom direct op de werkplek.</p>",
-    "fr": "<p>La buse d'aspiration conique CONO de Welafix est le choix idéal pour une aspiration ciblée de la poussière et des vapeurs. Elle séduit par son matériau plastique robuste et est disponible en tailles NW038 et NW050. Le montage facile et le design efficace assurent un flux d'air optimal directement sur le poste de travail.</p>",
-    "en": "<p>The CONO conical suction nozzle from Welafix is the perfect choice for targeted extraction of dust and fumes. It features durable plastic material and is available in sizes NW038 and NW050. Easy installation and efficient design ensure optimal airflow right at the workplace.</p>"
-  },
-  "meta_title": {
-    "de": "CONO-000",
-    "nl": "CONO-000",
-    "fr": "CONO-000",
-    "en": "CONO-000"
-  },
-  "meta_description": {
-    "de": "CONO-000 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "CONO-000 &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "CONO-000 &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
-    "en": "CONO-000 &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "CONO-038",
-      "artikelname": {
-        "de": "Saugdüse konisch NW038-Kunststoff",
-        "nl": "Kegelvormige zuigmond NW038-kunststof",
-        "fr": "Buse d'aspiration conique NW038-plastique",
-        "en": "Conical Suction Nozzle NW038-Plastic"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Saugdüse CONO NW038 aus robustem Kunststoff bietet gezielte Absaugung mit einem Anschlussdurchmesser von 38 mm. Ideal für den Einsatz in kompakten Absauganlagen, sorgt sie für effiziente Luftführung und einfache Montage direkt am Arbeitsplatz.</p>",
-        "nl": "<p>De CONO NW038 zuigmond van robuust kunststof biedt gerichte afzuiging met een aansluitdiameter van 38 mm. Ideaal voor gebruik in compacte afzuigsystemen, zorgt hij voor efficiënte luchtstroom en eenvoudige montage direct op de werkplek.</p>",
-        "fr": "<p>La buse d'aspiration CONO NW038 en plastique robuste offre une aspiration ciblée avec un diamètre de raccordement de 38 mm. Idéale pour une utilisation dans des systèmes d'aspiration compacts, elle assure un flux d'air efficace et un montage facile directement sur le poste de travail.</p>",
-        "en": "<p>The CONO NW038 suction nozzle made of durable plastic provides targeted extraction with a connection diameter of 38 mm. Ideal for use in compact extraction systems, it ensures efficient airflow and easy installation right at the workplace.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Kunststoff" },
-          { "schluessel": "Anschlussdurchmesser", "wert": "38 mm" },
-          { "schluessel": "Form", "wert": "konisch" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "Kunststof" },
-          { "schluessel": "Aansluitdiameter", "wert": "38 mm" },
-          { "schluessel": "Vorm", "wert": "kegelvormig" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "Plastique" },
-          { "schluessel": "Diamètre de raccordement", "wert": "38 mm" },
-          { "schluessel": "Forme", "wert": "conique" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "Plastic" },
-          { "schluessel": "Connection Diameter", "wert": "38 mm" },
-          { "schluessel": "Shape", "wert": "conical" }
-        ]
-      }
-    },
-    {
-      "sku": "CONO-050",
-      "artikelname": {
-        "de": "Saugdüse konisch NW050-Kunststoff",
-        "nl": "Kegelvormige zuigmond NW050-kunststof",
-        "fr": "Buse d'aspiration conique NW050-plastique",
-        "en": "Conical Suction Nozzle NW050-Plastic"
-      },
-      "einleitungstext": {
-        "de": "<p>Die Saugdüse CONO NW050 aus langlebigem Kunststoff überzeugt mit einem Anschlussdurchmesser von 50 mm. Sie ist optimal geeignet für größere Absauganlagen und garantiert eine effiziente Erfassung von Schadstoffen direkt am Arbeitsplatz.</p>",
-        "nl": "<p>De CONO NW050 zuigmond van duurzaam kunststof overtuigt met een aansluitdiameter van 50 mm. Hij is optimaal geschikt voor grotere afzuigsystemen en garandeert een efficiënte opname van verontreinigingen direct op de werkplek.</p>",
-        "fr": "<p>La buse d'aspiration CONO NW050 en plastique durable séduit par un diamètre de raccordement de 50 mm. Elle est idéale pour les systèmes d'aspiration plus grands et garantit une capture efficace des polluants directement sur le poste de travail.</p>",
-        "en": "<p>The CONO NW050 suction nozzle made of durable plastic features a connection diameter of 50 mm. It is perfectly suited for larger extraction systems and ensures efficient capture of contaminants right at the workplace.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Material", "wert": "Kunststoff" },
-          { "schluessel": "Anschlussdurchmesser", "wert": "50 mm" },
-          { "schluessel": "Form", "wert": "konisch" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal", "wert": "Kunststof" },
-          { "schluessel": "Aansluitdiameter", "wert": "50 mm" },
-          { "schluessel": "Vorm", "wert": "kegelvormig" }
-        ],
-        "fr": [
-          { "schluessel": "Matériau", "wert": "Plastique" },
-          { "schluessel": "Diamètre de raccordement", "wert": "50 mm" },
-          { "schluessel": "Forme", "wert": "conique" }
-        ],
-        "en": [
-          { "schluessel": "Material", "wert": "Plastic" },
-          { "schluessel": "Connection Diameter", "wert": "50 mm" },
-          { "schluessel": "Shape", "wert": "conical" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "CONO-000",
+    "master": [
+        {
+            "artikelnummer": "CONO-000",
+            "artikelname": "Saugdüse CONO konisch",
+            "kurzbeschreibung": "Saugdüse Typ CONO, konisch verlaufend, Kunststoff/Gummi",
+            "afs_artikel_id": 51596,
+            "meta_title": "Saugdüse CONO konisch",
+            "meta_description": "Saugdüse CONO konisch &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CONO-038",
+            "artikelname": "Saugdüse konisch NW038-Kunstst.",
+            "kurzbeschreibung": "Saugdüse Typ CONO, konisch verlaufend, Kunststoff/Gummi Nennweite : 38mm Material : Kunststoff / Gummi Ausführung : konisch verlaufend von 20-55mm Rohranschluss : glatt, passend für Typ STAD und MUHO",
+            "afs_artikel_id": 2855,
+            "meta_title": "Saugdüse konisch NW038-Kunstst.",
+            "meta_description": "Saugdüse konisch NW038-Kunstst. &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "CONO-050",
+            "artikelname": "Saugdüse konisch NW050-Kunstst.",
+            "kurzbeschreibung": "Saugdüse Typ CONO, konisch verlaufend, Kunststoff/Gummi Nennweite : 38mm Material : Kunststoff / Gummi Ausführung : konisch verlaufend von 20-55mm Rohranschluss : glatt, passend für Typ STAD und MUHO",
+            "afs_artikel_id": 2856,
+            "meta_title": "Saugdüse konisch NW050-Kunstst.",
+            "meta_description": "Saugdüse konisch NW050-Kunstst. &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

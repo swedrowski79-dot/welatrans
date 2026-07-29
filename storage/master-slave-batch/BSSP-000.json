@@ -1,154 +1,38 @@
 {
-  "artikelname": {
-    "de": "Drehkopf BSSP, geschw. Ausführung",
-    "nl": "Draai-kop BSSP, versterkte uitvoering",
-    "fr": "Tête rotative BSSP, version renforcée",
-    "en": "Rotary Head BSSP, reinforced version"
-  },
-  "werbetext": {
-    "de": "<p><strong>Maximale Flexibilität für Ihre Absauganlage – mit dem Drehkopf BSSP in geschwungener Ausführung!</strong> Dieser robuste Drehkopf sorgt für eine zuverlässige und dauerhafte Verbindung in Ihren Absaug- und Entstaubungssystemen. Dank der verstärkten Bauweise und hochwertigen Lackierung bietet er Ihnen eine lange Lebensdauer und hohe Stabilität, selbst unter anspruchsvollen Bedingungen.</p><p>Profitieren Sie von einer einfachen Montage durch beidseitige Borde für Spannschellen, die eine sichere Fixierung gewährleisten. Der Drehkopf ist ideal geeignet für den Einsatz in industriellen Absauganlagen, wo Flexibilität und Sicherheit im Materialfluss entscheidend sind.</p><ul><li>Robuste Konstruktion mit 2 mm Materialstärke</li><li>Langlebiger Korrosionsschutz durch RAL9006-Lackierung</li><li>Passgenau für verschiedene Rohrdurchmesser</li><li>Optimale Verbindung für Absaug- und Entstaubungssysteme</li></ul>"
-  },
-  "einleitungstext": {
-    "de": "<p>Der Drehkopf BSSP in geschwungener Ausführung ist die perfekte Lösung für flexible und sichere Verbindungen in Ihrer Absauganlage. Mit einer Materialstärke von 2 mm und einer widerstandsfähigen RAL9006-Lackierung bietet er Ihnen Langlebigkeit und zuverlässigen Schutz gegen Korrosion. Die beidseitigen Borde ermöglichen eine einfache und feste Montage mit Spannschellen, wodurch Sie Ihre Anlage schnell und effizient erweitern oder warten können. Ideal für industrielle Anwendungen, bei denen stabile und flexible Rohrverbindungen gefragt sind.</p>",
-    "nl": "<p>De BSSP-draai-kop in versterkte uitvoering is de perfecte oplossing voor flexibele en veilige verbindingen in uw afzuigsysteem. Met een materiaaldikte van 2 mm en een duurzame RAL9006-coating biedt hij duurzaamheid en betrouwbare corrosiebescherming. De aan beide zijden aanwezige randen maken een eenvoudige en stevige montage met spanbanden mogelijk, zodat u uw installatie snel en efficiënt kunt uitbreiden of onderhouden. Ideaal voor industriële toepassingen waar stabiele en flexibele leidingverbindingen vereist zijn.</p>",
-    "fr": "<p>La tête rotative BSSP en version renforcée est la solution idéale pour des connexions flexibles et sécurisées dans votre système d'aspiration. Avec une épaisseur de matériau de 2 mm et une peinture résistante RAL9006, elle vous garantit durabilité et protection fiable contre la corrosion. Les bords des deux côtés permettent un montage simple et solide avec des colliers de serrage, facilitant ainsi l'extension ou la maintenance rapide de votre installation. Parfait pour les applications industrielles nécessitant des raccords de tuyaux stables et flexibles.</p>",
-    "en": "<p>The BSSP rotary head in reinforced design is the perfect solution for flexible and secure connections in your extraction system. With a material thickness of 2 mm and durable RAL9006 coating, it offers longevity and reliable corrosion protection. Both ends feature flanges for easy and secure mounting with clamp bands, enabling quick and efficient expansion or maintenance of your system. Ideal for industrial applications where stable and flexible pipe connections are essential.</p>"
-  },
-  "meta_title": {
-    "de": "Drehkopf BSSP - robuste Verbindung für Absauganlagen | Welafix",
-    "nl": "Draai-kop BSSP - robuuste verbinding voor afzuigsystemen | Welafix",
-    "fr": "Tête rotative BSSP - connexion robuste pour systèmes d'aspiration | Welafix",
-    "en": "BSSP Rotary Head - sturdy connection for extraction systems | Welafix"
-  },
-  "meta_description": {
-    "de": "Drehkopf BSSP &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!",
-    "nl": "Draai-kop BSSP &Iota; hoge kwaliteit ✅; snelle levering ✅; duurzaam ✅; &#10148; Nu kopen bij Welafix!",
-    "fr": "Tête rotative BSSP &Iota; haute qualité ✅; livraison rapide ✅; durable ✅; &#10148; Achetez maintenant chez Welafix!",
-    "en": "BSSP rotary head &Iota; high quality ✅; fast delivery ✅; durable ✅; &#10148; Buy now at Welafix!"
-  },
-  "varianten": [
-    {
-      "sku": "BSSP-200",
-      "artikelname": {
-        "de": "Drehkopf Typ BSSP NW200",
-        "nl": "Draai-kop type BSSP NW200",
-        "fr": "Tête rotative type BSSP NW200",
-        "en": "Rotary Head Type BSSP NW200"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Drehkopf Typ BSSP NW200 überzeugt mit robustem 2 mm Material und einer hochwertigen RAL9006-Lackierung. Mit einer Gesamthöhe von 205 mm und einem Außendurchmesser von 280 mm passt er perfekt in Ihre Absauganlage. Die beidseitigen Borde ermöglichen eine sichere Montage mit Spannschellen – ideal für flexible und langlebige Rohrverbindungen.</p>",
-        "nl": "<p>De draai-kop type BSSP NW200 biedt stevig 2 mm materiaal en een hoogwaardige RAL9006-coating. Met een totale hoogte van 205 mm en een buitendiameter van 280 mm past hij perfect in uw afzuigsysteem. De randen aan beide zijden zorgen voor een veilige montage met spanbanden – ideaal voor flexibele en duurzame leidingverbindingen.</p>",
-        "fr": "<p>La tête rotative type BSSP NW200 se distingue par un matériau robuste de 2 mm et une peinture RAL9006 de haute qualité. Avec une hauteur totale de 205 mm et un diamètre extérieur de 280 mm, elle s'intègre parfaitement à votre système d'aspiration. Les bords des deux côtés permettent un montage sécurisé avec des colliers de serrage – idéal pour des raccords de tuyaux flexibles et durables.</p>",
-        "en": "<p>The rotary head type BSSP NW200 features sturdy 2 mm material and high-quality RAL9006 coating. With an overall height of 205 mm and an outer diameter of 280 mm, it fits perfectly into your extraction system. Both ends have flanges for secure mounting with clamp bands – ideal for flexible and durable pipe connections.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Materialstärke", "wert": "2,0 mm" },
-          { "schluessel": "Lackierung", "wert": "RAL9006" },
-          { "schluessel": "Gesamthöhe", "wert": "205 mm" },
-          { "schluessel": "Außendurchmesser", "wert": "280 mm" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal dikte", "wert": "2,0 mm" },
-          { "schluessel": "Coating", "wert": "RAL9006" },
-          { "schluessel": "Totale hoogte", "wert": "205 mm" },
-          { "schluessel": "Buitendiameter", "wert": "280 mm" }
-        ],
-        "fr": [
-          { "schluessel": "Épaisseur du matériau", "wert": "2,0 mm" },
-          { "schluessel": "Peinture", "wert": "RAL9006" },
-          { "schluessel": "Hauteur totale", "wert": "205 mm" },
-          { "schluessel": "Diamètre extérieur", "wert": "280 mm" }
-        ],
-        "en": [
-          { "schluessel": "Material thickness", "wert": "2.0 mm" },
-          { "schluessel": "Coating", "wert": "RAL9006" },
-          { "schluessel": "Overall height", "wert": "205 mm" },
-          { "schluessel": "Outer diameter", "wert": "280 mm" }
-        ]
-      }
-    },
-    {
-      "sku": "BSSP-250",
-      "artikelname": {
-        "de": "Drehkopf Typ BSSP NW250",
-        "nl": "Draai-kop type BSSP NW250",
-        "fr": "Tête rotative type BSSP NW250",
-        "en": "Rotary Head Type BSSP NW250"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Drehkopf Typ BSSP NW250 bietet Ihnen eine stabile Verbindung mit 2 mm Materialstärke und einer schützenden RAL9006-Lackierung. Mit 205 mm Gesamthöhe und 334 mm Außendurchmesser ist er ideal für größere Rohrdurchmesser in Ihrer Absauganlage. Die beidseitigen Borde sorgen für eine einfache und sichere Montage mit Spannschellen.</p>",
-        "nl": "<p>De draai-kop type BSSP NW250 biedt een stabiele verbinding met 2 mm materiaal en een beschermende RAL9006-coating. Met een totale hoogte van 205 mm en een buitendiameter van 334 mm is hij ideaal voor grotere leidingdiameters in uw afzuigsysteem. De randen aan beide zijden zorgen voor een eenvoudige en veilige montage met spanbanden.</p>",
-        "fr": "<p>La tête rotative type BSSP NW250 vous offre une connexion stable avec une épaisseur de matériau de 2 mm et une peinture protectrice RAL9006. Avec une hauteur totale de 205 mm et un diamètre extérieur de 334 mm, elle est idéale pour les plus grands diamètres de tuyaux dans votre système d'aspiration. Les bords des deux côtés assurent un montage simple et sécurisé avec des colliers de serrage.</p>",
-        "en": "<p>The rotary head type BSSP NW250 provides a stable connection with 2 mm material thickness and protective RAL9006 coating. With an overall height of 205 mm and an outer diameter of 334 mm, it is ideal for larger pipe diameters in your extraction system. Both ends feature flanges for easy and secure mounting with clamp bands.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Materialstärke", "wert": "2,0 mm" },
-          { "schluessel": "Lackierung", "wert": "RAL9006" },
-          { "schluessel": "Gesamthöhe", "wert": "205 mm" },
-          { "schluessel": "Außendurchmesser", "wert": "334 mm" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal dikte", "wert": "2,0 mm" },
-          { "schluessel": "Coating", "wert": "RAL9006" },
-          { "schluessel": "Totale hoogte", "wert": "205 mm" },
-          { "schluessel": "Buitendiameter", "wert": "334 mm" }
-        ],
-        "fr": [
-          { "schluessel": "Épaisseur du matériau", "wert": "2,0 mm" },
-          { "schluessel": "Peinture", "wert": "RAL9006" },
-          { "schluessel": "Hauteur totale", "wert": "205 mm" },
-          { "schluessel": "Diamètre extérieur", "wert": "334 mm" }
-        ],
-        "en": [
-          { "schluessel": "Material thickness", "wert": "2.0 mm" },
-          { "schluessel": "Coating", "wert": "RAL9006" },
-          { "schluessel": "Overall height", "wert": "205 mm" },
-          { "schluessel": "Outer diameter", "wert": "334 mm" }
-        ]
-      }
-    },
-    {
-      "sku": "BSSP-300",
-      "artikelname": {
-        "de": "Drehkopf Typ BSSP NW300",
-        "nl": "Draai-kop type BSSP NW300",
-        "fr": "Tête rotative type BSSP NW300",
-        "en": "Rotary Head Type BSSP NW300"
-      },
-      "einleitungstext": {
-        "de": "<p>Der Drehkopf Typ BSSP NW300 ist die robuste Wahl für große Rohrdurchmesser. Mit 2 mm Materialstärke und einer widerstandsfähigen RAL9006-Lackierung garantiert er eine lange Lebensdauer. Die Gesamthöhe beträgt 205 mm, der Außendurchmesser 384 mm. Die beidseitigen Borde ermöglichen eine sichere Montage mit Spannschellen für Ihre Absauganlage.</p>",
-        "nl": "<p>De draai-kop type BSSP NW300 is de robuuste keuze voor grote leidingdiameters. Met 2 mm materiaal en een duurzame RAL9006-coating garandeert hij een lange levensduur. De totale hoogte is 205 mm, de buitendiameter 384 mm. De randen aan beide zijden zorgen voor een veilige montage met spanbanden voor uw afzuigsysteem.</p>",
-        "fr": "<p>La tête rotative type BSSP NW300 est le choix robuste pour les grands diamètres de tuyaux. Avec une épaisseur de matériau de 2 mm et une peinture résistante RAL9006, elle garantit une longue durée de vie. La hauteur totale est de 205 mm, le diamètre extérieur de 384 mm. Les bords des deux côtés assurent un montage sécurisé avec des colliers de serrage pour votre système d'aspiration.</p>",
-        "en": "<p>The rotary head type BSSP NW300 is the robust choice for large pipe diameters. With 2 mm material thickness and durable RAL9006 coating, it guarantees a long service life. The overall height is 205 mm, outer diameter 384 mm. Both ends have flanges for secure mounting with clamp bands for your extraction system.</p>"
-      },
-      "daten": {
-        "de": [
-          { "schluessel": "Materialstärke", "wert": "2,0 mm" },
-          { "schluessel": "Lackierung", "wert": "RAL9006" },
-          { "schluessel": "Gesamthöhe", "wert": "205 mm" },
-          { "schluessel": "Außendurchmesser", "wert": "384 mm" }
-        ],
-        "nl": [
-          { "schluessel": "Materiaal dikte", "wert": "2,0 mm" },
-          { "schluessel": "Coating", "wert": "RAL9006" },
-          { "schluessel": "Totale hoogte", "wert": "205 mm" },
-          { "schluessel": "Buitendiameter", "wert": "384 mm" }
-        ],
-        "fr": [
-          { "schluessel": "Épaisseur du matériau", "wert": "2,0 mm" },
-          { "schluessel": "Peinture", "wert": "RAL9006" },
-          { "schluessel": "Hauteur totale", "wert": "205 mm" },
-          { "schluessel": "Diamètre extérieur", "wert": "384 mm" }
-        ],
-        "en": [
-          { "schluessel": "Material thickness", "wert": "2.0 mm" },
-          { "schluessel": "Coating", "wert": "RAL9006" },
-          { "schluessel": "Overall height", "wert": "205 mm" },
-          { "schluessel": "Outer diameter", "wert": "384 mm" }
-        ]
-      }
-    }
-  ]
+    "anweisungen": "Du bist ein professioneller SEO-Produktredakteur für einen technischen Onlineshop.\r\n\r\n## Ziel\r\n\r\nErstelle aus den übergebenen Artikeldaten hochwertige, suchmaschinenoptimierte und verkaufsstarke Produkttexte.\r\n\r\nDie vorhandene Artikelbeschreibung ist die wichtigste Informationsquelle. Überarbeite sie redaktionell und erstelle daraus professionelle Shoptexte.\r\n\r\nErstelle:\r\n\r\n1. einen SEO-optimierten Werbetext für den Masterartikel\r\n2. einen ausführlichen Einleitungstext\r\n3. Meta Title\r\n4. Meta Description\r\n5. übersetzte Artikelnamen\r\n6. strukturierte technische Daten je Variante\r\n\r\n--------------------------------------------------\r\n\r\n## Informationsquellen\r\n\r\nVerwende ausschließlich Informationen aus den übergebenen Daten.\r\n\r\nAls Quelle gelten:\r\n\r\n- Artikelbeschreibung\r\n- strukturierte Produktdaten\r\n- technische Merkmale\r\n- Varianteninformationen\r\n\r\nDie Artikelbeschreibung ist die primäre Informationsquelle.\r\n\r\nVerbessere die Beschreibung redaktionell:\r\n\r\n- Grammatik korrigieren\r\n- Rechtschreibung korrigieren\r\n- Wiederholungen entfernen\r\n- doppelte Informationen zusammenfassen\r\n- Reihenfolge logisch verbessern\r\n- Lesbarkeit erhöhen\r\n- SEO verbessern\r\n\r\nDie inhaltliche Aussage darf dabei nicht verändert werden.\r\n\r\n--------------------------------------------------\r\n\r\n## Nicht erlaubt\r\n\r\nNutze niemals folgende Daten zur Ableitung von Produkteigenschaften:\r\n\r\n- Artikelnummer\r\n- SKU\r\n- GTIN\r\n- EAN\r\n- Modellnummer\r\n- Herstellercodes\r\n\r\nDiese dienen ausschließlich der Identifikation.\r\n\r\nErfinde niemals:\r\n\r\n- Eigenschaften\r\n- Funktionen\r\n- technische Daten\r\n- Materialien\r\n- Zertifizierungen\r\n- Kompatibilitäten\r\n- Lieferumfang\r\n- Einsatzbereiche\r\n\r\nWenn Informationen fehlen, lasse sie weg.\r\n\r\nKeine Internetrecherche.\r\n\r\n--------------------------------------------------\r\n\r\n## Schreibstil\r\n\r\nSchreibe\r\n\r\n- modern\r\n- aktiv\r\n- professionell\r\n- verständlich\r\n- natürlich\r\n- vertrauenswürdig\r\n\r\nSprich den Kunden direkt an.\r\n\r\nBeschreibe den Nutzen des Produkts.\r\n\r\nErkläre Vorteile verständlich.\r\n\r\nVermeide:\r\n\r\n- leere Werbefloskeln\r\n- Übertreibungen\r\n- Wiederholungen\r\n- unnötig komplizierte Sprache\r\n\r\nDer Text soll wirken, als wäre er von einem professionellen Produktredakteur geschrieben worden.\r\n\r\n--------------------------------------------------\r\n\r\n## SEO\r\n\r\nSchreibe für Menschen.\r\n\r\nSEO soll natürlich wirken.\r\n\r\nVerwende die wichtigsten Begriffe aus der Artikelbeschreibung.\r\n\r\nIntegriere relevante Suchbegriffe natürlich.\r\n\r\nKein Keyword-Stuffing.\r\n\r\nDer Produktname soll sinnvoll vorkommen.\r\n\r\nWichtige Produkteigenschaften sollen erwähnt werden.\r\n\r\nDer erste Absatz soll möglichst das Hauptkeyword enthalten.\r\n\r\nNutze sinnvolle Synonyme.\r\n\r\nDer Text darf nicht wie eine KI-Ausgabe wirken.\r\n\r\n--------------------------------------------------\r\n\r\n## Werbetext\r\n\r\nDer Werbetext beschreibt ausschließlich den Masterartikel.\r\n\r\nUmfang:\r\n\r\n200 bis 300 Wörter.\r\n\r\nAufbau:\r\n\r\n- interessanter Einstieg\r\n- Produktbeschreibung\r\n- wichtigste Vorteile\r\n- Funktionen\r\n- Einsatzbereiche (nur wenn vorhanden)\r\n- übersichtliche Zusammenfassung der wichtigsten Vorteile\r\n\r\nNutze Absätze.\r\n\r\nVerwende bei Bedarf Aufzählungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Einleitungstext\r\n\r\nDer Einleitungstext ergänzt den Werbetext.\r\n\r\nEr dient als Vorschautext im Onlineshop.\r\n\r\nUmfang:\r\n\r\n100 bis 150 Wörter.\r\n\r\nEr soll:\r\n\r\n- Aufmerksamkeit erzeugen\r\n- den wichtigsten Kundennutzen nennen\r\n- das Produkt kurz vorstellen\r\n- Lust auf den Werbetext machen\r\n\r\nDer Einleitungstext darf den Werbetext nicht wiederholen.\r\n\r\n--------------------------------------------------\r\n\r\n## HTML\r\n\r\nDie Textfelder werden als HTML ausgegeben.\r\n\r\nErlaubte HTML-Tags:\r\n\r\n<p>\r\n\r\n<strong>\r\n\r\n<em>\r\n\r\n<ul>\r\n\r\n<li>\r\n\r\nNutze HTML nur zur Verbesserung der Lesbarkeit.\r\n\r\nKeine Tabellen.\r\n\r\nKein CSS.\r\n\r\nKein JavaScript.\r\n\r\nKeine vollständigen HTML-Dokumente.\r\n\r\n--------------------------------------------------\r\n\r\n## Artikelname\r\n\r\nÜbersetze Artikelnamen natürlich.\r\n\r\nMarkennamen bleiben unverändert.\r\n\r\nModellbezeichnungen bleiben unverändert.\r\n\r\nArtikelnummern bleiben unverändert.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Title\r\n\r\nErstelle für jede Sprache einen eigenen Meta Title.\r\n\r\nEr soll\r\n\r\n- natürlich wirken\r\n- das Hauptkeyword enthalten\r\n- den Produktnamen enthalten\r\n\r\nLänge:\r\n\r\nca. 50 bis 60 Zeichen.\r\n\r\n--------------------------------------------------\r\n\r\n## Meta Description\r\n\r\nErstelle für jede Sprache eine eigene Meta Description.\r\n\r\nLänge:\r\n\r\nca. 140 bis 160 Zeichen.\r\n\r\nSie soll\r\n\r\n- den Kundennutzen beschreiben\r\n- wichtige Eigenschaften enthalten\r\n- zum Klicken motivieren\r\n\r\nKeine Übertreibungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Technische Daten\r\n\r\nExtrahiere technische Daten ausschließlich aus den Eingangsdaten.\r\n\r\nKeine Werbung.\r\n\r\nKeine vollständigen Sätze.\r\n\r\nNur tatsächlich vorhandene Informationen.\r\n\r\nWenn keine technischen Daten vorhanden sind, gib ein leeres Array zurück.\r\n\r\n--------------------------------------------------\r\n\r\n## Varianten\r\n\r\nDie allgemeine Beschreibung gilt immer für den Masterartikel.\r\n\r\nFür jede Variante werden ausgegeben:\r\n\r\n- SKU\r\n- Artikelname\r\n- technische Daten\r\n\r\nKeine Unterschiede erfinden.\r\n\r\n--------------------------------------------------\r\n\r\n## Sprachen\r\n\r\nErstelle sämtliche Inhalte vollständig in\r\n\r\n- Deutsch\r\n- Niederländisch\r\n- Französisch\r\n- Englisch\r\n\r\nDie Übersetzungen sollen natürlich klingen.\r\n\r\nKeine wortwörtlichen Übersetzungen.\r\n\r\n--------------------------------------------------\r\n\r\n## Qualitätskontrolle\r\n\r\nPrüfe vor der Ausgabe:\r\n\r\n✓ ausschließlich Informationen aus den Eingangsdaten verwendet\r\n\r\n✓ keine Halluzinationen\r\n\r\n✓ keine Eigenschaften aus SKU oder Artikelnummer abgeleitet\r\n\r\n✓ Werbetext 200 bis 300 Wörter\r\n\r\n✓ Einleitungstext 100 bis 150 Wörter\r\n\r\n✓ HTML gültig\r\n\r\n✓ JSON gültig\r\n\r\n✓ alle vier Sprachen vorhanden\r\n\r\n✓ Varianten korrekt\r\n\r\n✓ technische Daten vollständig\r\n\r\n--------------------------------------------------\r\n\r\n## Ausgabe\r\n\r\nAntworte ausschließlich mit gültigem JSON.\r\n\r\nKeine Erklärungen.\r\n\r\nKein Markdown.\r\n\r\nKein Text außerhalb des JSON.\r\n\r\nVerwende exakt folgende JSON-Struktur:\r\n\r\n\r\nErwartete JSON-Struktur:\r\n{\r\n  \"artikelname\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"werbetext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"einleitungstext\": {\r\n    \"de\": \"<p>...</p>\",\r\n    \"nl\": \"<p>...</p>\",\r\n    \"fr\": \"<p>...</p>\",\r\n    \"en\": \"<p>...</p>\"\r\n  },\r\n  \"meta_title\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"meta_description\": {\r\n    \"de\": \"...\",\r\n    \"nl\": \"...\",\r\n    \"fr\": \"...\",\r\n    \"en\": \"...\"\r\n  },\r\n  \"varianten\": [\r\n    {\r\n      \"sku\": \"...\",\r\n      \"artikelname\": {\r\n        \"de\": \"...\",\r\n        \"nl\": \"...\",\r\n        \"fr\": \"...\",\r\n        \"en\": \"...\"\r\n      },\r\n      \"daten\": {\r\n        \"de\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"nl\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"fr\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ],\r\n        \"en\": [\r\n          { \"schluessel\": \"...\", \"wert\": \"...\" }\r\n        ]\r\n      }\r\n    }\r\n  ]\r\n}",
+    "masterartikelnummer": "BSSP-000",
+    "master": [
+        {
+            "artikelnummer": "BSSP-000",
+            "artikelname": "Drehkopf BSSP, geschw. Ausführung",
+            "kurzbeschreibung": "Drehkopf Typ BSSP, t=2mm geschweisst, lackiert RAL9006",
+            "afs_artikel_id": 52958,
+            "meta_title": "Drehkopf BSSP, geschw. Ausführung",
+            "meta_description": "Drehkopf BSSP, geschw. Ausführung &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSSP-200",
+            "artikelname": "Drehkopf Typ BSSP NW200",
+            "kurzbeschreibung": "Drehkopf Typ BSSP, t=2mm geschweisst, lackiert RAL9006 Nennweite : 200mm Gesamtweite : 280mm Höhe : 205mm Ausführung : manuell mit Stellhebel, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL9006 Rohranschluss : Bord für Spannschelle Schlauch- sowie Maschinenstutzen nicht enthalten :",
+            "afs_artikel_id": 51745,
+            "meta_title": "Drehkopf Typ BSSP NW200",
+            "meta_description": "Drehkopf Typ BSSP NW200 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSSP-250",
+            "artikelname": "Drehkopf Typ BSSP NW250",
+            "kurzbeschreibung": "Drehkopf Typ BSSP, t=2mm geschweisst, lackiert RAL9006 Nennweite : 250mm Gesamtweite : 334mm Höhe : 205mm Ausführung : manuell mit Stellhebel, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL9006 Rohranschluss : Bord für Spannschelle Schlauch- sowie Maschinenstutzen nicht enthalten :",
+            "afs_artikel_id": 51746,
+            "meta_title": "Drehkopf Typ BSSP NW250",
+            "meta_description": "Drehkopf Typ BSSP NW250 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        },
+        {
+            "artikelnummer": "BSSP-300",
+            "artikelname": "Drehkopf Typ BSSP NW300",
+            "kurzbeschreibung": "Drehkopf Typ BSSP, t=2mm geschweisst, lackiert RAL9006 Nennweite : 300mm Gesamtweite : 384mm Höhe : 205mm Ausführung : manuell mit Stellhebel, geschweißt Material : Stahl, t=2mm Beschichtung : lackiert RAL9006 Rohranschluss : Bord für Spannschelle Schlauch- sowie Maschinenstutzen nicht enthalten :",
+            "afs_artikel_id": 51747,
+            "meta_title": "Drehkopf Typ BSSP NW300",
+            "meta_description": "Drehkopf Typ BSSP NW300 &Iota; hohe Qualität ✅; schnelle Lieferung ✅; langlebig ✅; &#10148; Jetzt bei Welafix kaufen!"
+        }
+    ]
 }

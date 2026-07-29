@@ -19,6 +19,15 @@
                     <option value="in_progress" <?= $filters['overall_status'] === 'in_progress' ? 'selected' : '' ?>>In Progress</option>
                 </select>
             </div>
+            <div class="col-md-2">
+                <label for="online_status" class="form-label">Online-Status</label>
+                <select name="online_status" id="online_status" class="form-select">
+                    <option value="online" <?= ($filters['online_status'] ?? 'online') === 'online' ? 'selected' : '' ?>>Nur online</option>
+                    <option value="offline" <?= ($filters['online_status'] ?? '') === 'offline' ? 'selected' : '' ?>>Nicht online</option>
+                    <option value="not_in_stage" <?= ($filters['online_status'] ?? '') === 'not_in_stage' ? 'selected' : '' ?>>Nicht im Stage</option>
+                    <option value="" <?= ($filters['online_status'] ?? 'online') === '' ? 'selected' : '' ?>>Alle</option>
+                </select>
+            </div>
             <div class="col-md-3">
                 <label for="article_id" class="form-label">AFS-ID</label>
                 <input type="text" class="form-control" id="article_id" name="article_id" value="<?= e($filters['article_id']) ?>" placeholder="z. B. 319">
