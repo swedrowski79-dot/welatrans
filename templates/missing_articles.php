@@ -3,6 +3,16 @@
         <h1 class="h3 mb-1">Artikelübersicht</h1>
         <p class="text-muted mb-0">Eine Zeile pro Master-Artikel. Slave-Artikel lassen sich über das Plus aufklappen.</p>
     </div>
+    <form
+        method="post"
+        action="<?= e(url('missing-articles')) ?>"
+        onsubmit="return confirm('Meta Title und Meta Description wirklich für alle vorhandenen Artikel-Sprachdatensätze überschreiben?');"
+    >
+        <input type="hidden" name="action" value="regenerate_article_meta">
+        <button type="submit" class="btn btn-outline-primary">
+            <i class="bi bi-stars me-2"></i>Meta-Daten neu generieren
+        </button>
+    </form>
 </div>
 
 <div class="card border-0 shadow-sm mb-4">

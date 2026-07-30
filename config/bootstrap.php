@@ -27,8 +27,9 @@ $services = [
     'attributeTranslationRepository' => new AttributeTranslationRepository($pdo),
     'attributeNameTranslationRepository' => new AttributeNameTranslationRepository($pdo),
     'missingTranslationRepository' => $missingTranslationRepository = new MissingTranslationRepository($pdo),
-    'masterSlaveArticleExportService' => new MasterSlaveArticleExportService($pdo, $appSettingsRepository),
-    'singleArticleTranslationService' => new SingleArticleTranslationService($pdo, $appSettingsRepository, $articleTranslationRepository, $missingTranslationRepository),
+    'masterSlaveArticleExportService' => $masterSlaveArticleExportService = new MasterSlaveArticleExportService($pdo, $appSettingsRepository),
+    'singleArticleTranslationService' => $singleArticleTranslationService = new SingleArticleTranslationService($pdo, $appSettingsRepository, $articleTranslationRepository, $missingTranslationRepository),
+    'articleMetaRegenerationService' => new ArticleMetaRegenerationService($pdo, $masterSlaveArticleExportService, $singleArticleTranslationService),
     'translationBackupService' => new TranslationBackupService($pdo, __DIR__ . '/../storage/backups'),
 ];
 

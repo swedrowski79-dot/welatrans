@@ -23,7 +23,7 @@ class ArticleTranslationRepository
 
         $row = $statement->fetch();
 
-        return $row ?: null;
+        return $row === false ? null : $this->applyStageDefaultArticleName($row);
     }
 
     public function findAllByArticleId(string $articleId): array
@@ -38,6 +38,7 @@ class ArticleTranslationRepository
 
         $rows = [];
         foreach ($statement->fetchAll() as $row) {
+            $row = $this->applyStageDefaultArticleName($row);
             $rows[$row['language']] = $row;
         }
 
@@ -61,10 +62,12 @@ class ArticleTranslationRepository
             return null;
         }
 
+        $stageDefaultName = $this->findStageDefaultArticleName($articleId);
+
         return [
             'article_id' => (string) $row['artikel_id'],
             'article_number' => (string) ($row['article_number'] ?? ''),
-            'article_name' => (string) ($row['article_name'] ?? ''),
+            'article_name' => $stageDefaultName ?? (string) ($row['article_name'] ?? ''),
             'language' => (string) ($row['language'] ?? 'de'),
             'status' => 'completed',
             'detected_at' => '',
@@ -74,6 +77,13 @@ class ArticleTranslationRepository
 
     public function save(array $data): void
     {
+        if (($data['language'] ?? '') === 'de') {
+            $stageDefaultName = $this->findStageDefaultArticleName((string) $data['article_id']);
+            if ($stageDefaultName !== null) {
+                $data['article_name'] = $stageDefaultName;
+            }
+        }
+
         $this->pdo->beginTransaction();
 
         try {
@@ -215,6 +225,43 @@ class ArticleTranslationRepository
             'is_master' => $data['is_master'] ?? null,
             'source_directory' => $data['source_directory'] ?? null,
         ];
+    }
+
+    private function applyStageDefaultArticleName(array $row): array
+    {
+        if (($row['language'] ?? '') !== 'de') {
+            return $row;
+        }
+
+        $stageDefaultName = $this->findStageDefaultArticleName((string) ($row['artikel_id'] ?? ''));
+        if ($stageDefaultName !== null) {
+            $row['article_name'] = $stageDefaultName;
+        }
+
+        return $row;
+    }
+
+    private function findStageDefaultArticleName(string $articleId): ?string
+    {
+        $articleId = trim($articleId);
+        if ($articleId === '') {
+            return null;
+        }
+
+        try {
+            $statement = $this->pdo->prepare(
+                'SELECT name_default
+                 FROM stage_sync.stage_products
+                 WHERE afs_artikel_id = :article_id
+                 LIMIT 1'
+            );
+            $statement->execute(['article_id' => $articleId]);
+            $value = $statement->fetchColumn();
+        } catch (Throwable) {
+            return null;
+        }
+
+        return $value === false ? null : trim((string) $value);
     }
 
     private function ensureUpdatedAtColumn(): void

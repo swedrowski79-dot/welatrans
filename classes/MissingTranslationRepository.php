@@ -1469,7 +1469,7 @@ class MissingTranslationRepository
         }
 
         $row['article_number'] = $row['article_number'] !== '' ? $row['article_number'] : $meta['article_number'];
-        $row['article_name'] = $row['article_name'] !== '' ? $row['article_name'] : $meta['article_name'];
+        $row['article_name'] = $meta['article_name'];
         $row['master_article_number'] = $meta['master_article_number'] !== '' ? $meta['master_article_number'] : $row['master_article_number'];
         $row['is_master'] = $row['is_master'] || $meta['is_master'];
         $row['is_online'] = $existsInStage && $meta['is_online'];

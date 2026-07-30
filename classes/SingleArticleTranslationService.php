@@ -137,7 +137,7 @@ TEXT;
         $settings = $this->getSettings();
         $rawDescription = $this->loadRawDescription($context['article_id']);
         $contextValues = [
-            'article_name' => trim((string) ($translation['article_name'] ?? $context['article_name'] ?? '')),
+            'article_name' => trim((string) ($context['article_name'] ?? '')),
             'article_number' => trim((string) ($context['article_number'] ?? '')),
             'master_article_number' => trim((string) ($context['master_article_number'] ?? '')),
             'afs_article_id' => trim((string) ($context['article_id'] ?? '')),
@@ -296,7 +296,7 @@ TEXT;
             'article_id' => trim((string) ($translation['artikel_id'] ?? $stage['afs_artikel_id'] ?? $articleId)),
             'article_number' => trim((string) ($translation['article_number'] ?? $stage['sku'] ?? '')),
             'master_article_number' => trim((string) ($translation['master_article_number'] ?? $stage['master_sku'] ?? '')),
-            'article_name' => trim((string) ($translation['article_name'] ?? $stage['name_default'] ?? '')),
+            'article_name' => trim((string) ($stage['name_default'] ?? $translation['article_name'] ?? '')),
             'is_master' => $this->isTruthyValue($translation['is_master'] ?? null) || $this->isTruthyValue($stage['is_master'] ?? null),
             'is_slave' => $this->isTruthyValue($stage['is_slave'] ?? null),
         ];

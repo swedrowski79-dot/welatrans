@@ -12,6 +12,7 @@ $attributeRepository = app('attributeTranslationRepository');
 $attributeNameRepository = app('attributeNameTranslationRepository');
 $masterSlaveArticleExportService = app('masterSlaveArticleExportService');
 $singleArticleTranslationService = app('singleArticleTranslationService');
+$articleMetaRegenerationService = app('articleMetaRegenerationService');
 $backupService = app('translationBackupService');
 
 $page = request_query('page', 'dashboard');
@@ -58,6 +59,16 @@ try {
     $languages = $missingRepository->getLanguages();
 
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        if ($page === 'missing-articles' && request_post('action') === 'regenerate_article_meta') {
+            $result = $articleMetaRegenerationService->regenerateAll();
+            set_flash('success', sprintf(
+                'Meta Title und Meta Description für %d Artikel mit %d Sprachdatensätzen neu generiert.',
+                $result['articles'],
+                $result['rows']
+            ));
+            redirect(url('missing-articles'));
+        }
+
         if ($page === 'backups') {
             $action = request_post('action');
 
@@ -843,6 +854,13 @@ try {
                     ?? $fallbackTranslation['is_master']
                     ?? false,
             ];
+
+            if ((bool) ($overviewItem['exists_in_stage'] ?? false)) {
+                $translationsByLanguage['de'] = array_merge(
+                    $translationsByLanguage['de'] ?? [],
+                    ['article_name' => (string) ($overviewItem['article_name'] ?? '')]
+                );
+            }
 
             $view->render('article_edit', [
                 'page' => $page,

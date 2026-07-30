@@ -96,7 +96,8 @@ $aiConfig = match ($aiMode) {
                     </div>
                     <div class="mb-3">
                         <label class="form-label" for="article_name">Artikelname</label>
-                        <input class="form-control" id="article_name" name="article_name" value="<?= e($item['article_name']) ?>">
+                        <input class="form-control" id="article_name" name="article_name" value="<?= e($item['article_name']) ?>" readonly>
+                        <div class="form-text">Der deutsche Artikelname wird aus <code>stage_products.name_default</code> übernommen.</div>
                     </div>
                     <div class="mb-0">
                         <label class="form-label" for="copy_target_id">In neue ID kopieren</label>
@@ -163,10 +164,14 @@ $aiConfig = match ($aiMode) {
                     <div class="tab-content">
                         <?php foreach ($supportedLanguages as $index => $languageCode): ?>
                             <?php $values = array_merge($fieldDefaults, $translationsByLanguage[$languageCode] ?? []); ?>
+                            <?php $isGermanArticleName = $languageCode === 'de'; ?>
                             <div class="tab-pane fade <?= $activeLanguage === $languageCode || ($activeLanguage === '' && $index === 0) ? 'show active' : '' ?>" id="article-language-<?= e($languageCode) ?>">
                                 <div class="mb-3">
                                     <label class="form-label" for="article_name_<?= e($languageCode) ?>">Artikelname</label>
-                                    <input class="form-control" id="article_name_<?= e($languageCode) ?>" name="translations[<?= e($languageCode) ?>][article_name]" value="<?= e($values['article_name']) ?>">
+                                    <input class="form-control" id="article_name_<?= e($languageCode) ?>" name="translations[<?= e($languageCode) ?>][article_name]" value="<?= e($values['article_name']) ?>" <?= $isGermanArticleName ? 'readonly' : '' ?>>
+                                    <?php if ($isGermanArticleName): ?>
+                                        <div class="form-text">Verbindlicher deutscher Name aus <code>stage_products.name_default</code>.</div>
+                                    <?php endif; ?>
                                 </div>
                                 <div class="mb-3">
                                     <label class="form-label d-flex align-items-center justify-content-between" for="description_<?= e($languageCode) ?>">

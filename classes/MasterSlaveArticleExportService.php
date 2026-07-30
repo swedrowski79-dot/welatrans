@@ -198,7 +198,7 @@ TEXT;
         $items = [];
         foreach ($members as $member) {
             $translation = $this->findArticleTranslationForMember($member, $articleTranslations);
-            $articleName = trim((string) ($translation['article_name'] ?? $member['article_name'] ?? ''));
+            $articleName = trim((string) ($member['article_name'] ?? ''));
             $articleNumber = trim((string) ($member['article_number'] ?? ''));
             $afsArticleId = trim((string) ($member['afs_artikel_id'] ?? ''));
             $contextValues = [
@@ -493,6 +493,10 @@ TEXT;
         $articleNumber = trim((string) ($member['article_number'] ?? ''));
         if ($articleId === '') {
             return;
+        }
+
+        if ($language === 'de') {
+            $payload['article_name'] = trim((string) ($member['article_name'] ?? ''));
         }
 
         foreach (['intro_text', 'description', 'technical_data_html'] as $htmlField) {
@@ -893,7 +897,7 @@ TEXT;
             'article_id' => trim((string) ($translation['artikel_id'] ?? $stage['afs_artikel_id'] ?? $articleId)),
             'article_number' => trim((string) ($translation['article_number'] ?? $stage['sku'] ?? '')),
             'master_article_number' => trim((string) ($translation['master_article_number'] ?? $stage['master_sku'] ?? '')),
-            'article_name' => trim((string) ($translation['article_name'] ?? $stage['name_default'] ?? '')),
+            'article_name' => trim((string) ($stage['name_default'] ?? $translation['article_name'] ?? '')),
             'is_master' => $this->isTruthyValue($translation['is_master'] ?? null) || $this->isTruthyValue($stage['is_master'] ?? null),
         ];
     }
